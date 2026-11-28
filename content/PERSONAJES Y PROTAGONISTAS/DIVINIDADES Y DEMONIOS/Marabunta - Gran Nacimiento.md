@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Marabunta, la Partera Infinita
 created: 2026-09-21T19:16:50.150Z
-modified: 2026-11-12T11:37:33.210Z
-published: 2026-11-12T11:37:33.210Z
+modified: 2026-11-28T16:21:33.906Z
+published: 2026-11-28T16:21:33.906Z
 resumen: Acontecimiento primordial y divinidad del nacimiento, el ciclo vital y la continuidad de toda criatura.
 topic: conocimientos
 multi_tag:
@@ -15,8 +15,6 @@ campana:
 ---
 
 # Marabunta, la Partera Infinita
-
-![[El ártbol del retorno.png]]
 
 Marabunta es el Gran Nacimiento y el ciclo de la vida. Cada criatura porta parte de su impulso vital: la vida mortal precede a los dioses individuales, y todo nacimiento es un eco de Marabunta.
 

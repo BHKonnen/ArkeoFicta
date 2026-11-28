@@ -3,8 +3,9 @@ publish: true
 aliases:
   - El Principio del Final
 created: 2026-02-08T17:05:38.563Z
-modified: 2026-11-28T11:01:11.620Z
-published: 2026-11-28T11:01:11.620Z
+modified: 2026-11-28T12:35:40.449Z
+published: 2026-11-28T12:35:40.449Z
+resumen: Puerto industrial de la C.C.O. y puerta de entrada al Mar del Albedrío, marcado por el atentado de Manglar Homicida.
 city_type: Ciudad grande y puerto industrial
 population: Alrededor de 1 millón de habitantes
 region: "[[El Acueducto]], [[El Mar del Albedrío]]"

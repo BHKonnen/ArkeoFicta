@@ -1,21 +1,45 @@
 ---
 publish: true
+aliases:
+  - Mercucho Wattan Arjenso
+  - Mercucho Wattan
 created: 2026-02-08T17:05:38.332Z
-modified: 2026-11-13T15:37:07.961Z
-published: 2026-11-13T15:37:07.961Z
-character_type: minor
+modified: 2026-11-28T16:00:07.775Z
+published: 2026-11-28T16:00:07.775Z
+resumen: Gran wyrm de mercurio y accionista histórico de la C.C.O., desplazado del control de Brotante tras una OPA.
+character_type: major
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
   - "[[Anatar Li Stalhi]]"
   - "[[Anna Komnene Arjenso]]"
+  - "[[El Duxe]]"
 related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
 related_events: []
 related_entries:
   - "[[Brotante Prima]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Mercucho Arjenso
+>
+> ![[TEMPLATES/SAVE FOLDER/6e669947-6b2e-4437-8244-58520a20ab5b.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Alias** | Mercucho Wattan Arjenso |
+> | **Ocupación** | Principal accionista histórico de la C.C.O. |
+> | **Naturaleza** | Gran wyrm de mercurio |
+> | **Última ubicación conocida** | Fuera de [[Brotante Prima]] |
+> | **Estatus actual** | Participación congelada tras la OPA de 3033 |
+> | **Vínculos** | [[Compañía Del Canal Occidental (C.C.O.)]]; [[Anatar Li Stalhi|Stalih]]; [[Anna Komnene Arjenso]]; [[El Duxe]] |
 
 # Mercucho Arjenso
 
@@ -40,7 +64,7 @@ Su familia ha mantenido el gobierno de Brotante durante generaciones. La línea 
 
 ### Apariencia física
 
-En su forma conocida, Mercucho se presenta como una oca gigante. No hay más detalles documentados sobre su apariencia personal.
+No hay  detalles documentados sobre su apariencia personal.
 
 ---
 

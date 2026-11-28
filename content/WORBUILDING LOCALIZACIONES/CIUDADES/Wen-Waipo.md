@@ -2,9 +2,11 @@
 publish: true
 aliases:
   - Ciudad de las Brujas
+  - Wën-Waipo
+  - Wën Waipo
 created: 2026-02-08T17:05:38.564Z
-modified: 2026-11-23T14:21:42.381Z
-published: 2026-11-23T14:21:42.381Z
+modified: 2026-11-28T16:25:01.505Z
+published: 2026-11-28T16:25:01.505Z
 city_type: Ciudad grande
 population: Aproximadamente 150.000 habitantes
 region: Península de las Brujas, Alta Costa del Mar del Albedrío
