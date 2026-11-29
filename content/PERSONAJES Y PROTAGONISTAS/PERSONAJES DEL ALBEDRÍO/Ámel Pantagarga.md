@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.931Z
-modified: 2026-10-29T12:37:13.107Z
-published: 2026-10-29T12:37:13.107Z
+modified: 2026-11-28T11:54:07.318Z
+published: 2026-11-28T11:54:07.318Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -14,6 +14,21 @@ related_characters:
   - "[[Tía Aba]]"
   - "[[Selune Enneangeli]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Ámel Pantagarga
+>
+> ![[TEMPLATES/SAVE FOLDER/2e412a9a-3ad5-4a72-9242-5b8ef412769b.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | desconocido |
+> | **Tipo** | minor |
 
 # Ámel Pantagarga
 
@@ -61,7 +76,7 @@ En esta edición comparte cartel con otros destacados eruditos y especialistas a
 Con más de seis mil años de experiencia, Ámel Pantagarga representa un vínculo excepcional con las tradiciones arcanas más antiguas de Primordia. Especialmente con el Camino de Eru y por mantener la escuela Mnemónica viva.  Su papel en la Guerra por la Vida, su condición de último miembro del Camino de Eru original en Ellea y sus aportaciones al desarrollo institucional de la magia.
 
 - Uno de los Principales contribuidores de la [[Teoría Mnemónica]]
-- Descubridor del principio del [[Teorema del Perro Verde]]
+- Descubridor del [[Principio del Perro Verde|Teorema del Perro Verde]]
 - Descubridor de "Los Perros" o "Zorrolobos" Tiene un "Zorrolobo" llamado "Libro"
 - Se lea tribuye el establecimiento académico del campo de la [[Mejanomageia]]
 - Se le atribuye la educación de infinidad de alumnos, entre lo más destacados [[Selune Enneangeli]]

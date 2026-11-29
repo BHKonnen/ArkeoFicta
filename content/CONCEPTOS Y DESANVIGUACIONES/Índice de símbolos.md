@@ -6,7 +6,7 @@ created: 2026-11-23T14:13:39.545Z
 modified: 2026-11-23T14:18:46.931Z
 published: 2026-11-23T14:18:46.931Z
 tags:
-  - "#meta/wiki"
+  - meta/wiki
 ---
 
 # Índice de símbolos

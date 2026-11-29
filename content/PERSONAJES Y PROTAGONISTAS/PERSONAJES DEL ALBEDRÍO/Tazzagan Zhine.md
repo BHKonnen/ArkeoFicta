@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:16.654Z
-modified: 2026-09-30T20:52:31.242Z
-published: 2026-09-30T20:52:31.242Z
+modified: 2026-11-12T13:42:00.182Z
+published: 2026-11-12T13:42:00.182Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -11,8 +11,50 @@ related_characters:
   - "[[Kiara Pelegrino]]"
 related_groups:
   - "[[El Escriba del Peregrino]]"
+related_events: []
+related_entries: []
 ---
 
-# Tazzagan Zhine
+### Ficha de personaje
+
+| Atributo | Detalle |
+| --- | --- |
+| **Nombre completo** | Tazzagan Zhine |
+| **Ocupación / Rol** | Desconocido |
+| **Naturaleza** | Desconocida |
+| **Estatus legal** | Desconocido |
+| **Recompensa** | Desconocida |
+| **Última ubicación conocida** | Desconocida |
+| **Seguidores conocidos** | Desconocidos |
+
+### Descripción general
 
 Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+
+---
+
+### Apariencia física
+
+_Información pendiente._
+
+---
+
+### Corte de seguidores y aliados
+
+_Información pendiente._
+
+---
+
+### Cargos y delitos
+
+_Información pendiente._
+
+---
+
+### Intervenciones registradas
+
+_Información pendiente._
+
+#### Relaciones diplomáticas y de poder
+
+_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._

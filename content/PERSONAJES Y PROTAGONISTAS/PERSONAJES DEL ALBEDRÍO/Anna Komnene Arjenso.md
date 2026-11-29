@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:15.223Z
-modified: 2026-11-19T13:54:45.222Z
-published: 2026-11-19T13:54:45.222Z
+modified: 2026-11-29T10:57:47.787Z
+published: 2026-11-29T10:57:47.787Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -25,20 +25,21 @@ related_characters:
 >
 > | Atributo | Detalle |
 > | --- | --- |
+> | **Nombre completo** | Sphaîranna Komnene Arjenso |
+> | **Alias** | Anna Komnene; Sphaîra |
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
+> | **Linaje** | Casa Komnene y Casa Arjenso |
+> | **Afiliación** | [[Piratas Morados]] |
+> | **Situación actual** | Libre tras escapar de Iserlohn |
+> | **Hermana** | [[Reineri]] (hermana mayor) |
 
 # Anna Komnene Arjenso
 
-| **Dato**                | **Información**                                                         |
-| ----------------------- | ----------------------------------------------------------------------- |
-| **Nombre completo**     | Sphaîranna Komnene Arjenso                                              |
-| **Alias**               | Anna Komnene,                                                           |
-| **Linajes**             | [[Casa Komnene]] y [[Casa Arjenso]]                                     |
-| **Situación actual**    | Tripulación Piratas Moradas                                             |
-| **Personas vinculadas** | Su hermana, [[Fabio Valente]] y Cigarrito                               |
-Anna Komnene, también conocida como Sphaîra, pertenece a la familia Komnene, uno de los linajes nobiliarios más distinguidos e influyentes de Iserb. Sin embargo, la antigua familia lleva tiempo en decadencia y hoy sobrevive únicamente a través de una rama secundaria, la dinastía Komnene-Arjenso.
+## Biografía
 
-Anna acabó en prisión acusada de diversos delitos relacionados con la piratería, en parte debido a su relación sentimental con Cigarrito, un pirata de los [[Piratas Verdes]]. Su matrimonio con Catano Mediamejill se produjo, al menos en parte, bajo coacción y chantaje.
+Anna Komnene, también conocida como Sphaîra, pertenece a la familia Komnene, uno de los linajes nobiliarios más distinguidos e influyentes de [[Iserb]]. Sin embargo, la antigua familia lleva tiempo en decadencia y hoy sobrevive únicamente a través de una rama secundaria: la dinastía Komnene-Arjenso.
 
-Ahora Anna ha conseguido escapar de Iserloh. Libre de su cautiverio, busca reunirse con su hermana.
+Es hermana menor de [[Reineri]], con quien busca reunirse después de escapar. Anna acabó en prisión acusada de diversos delitos relacionados con la piratería, en parte debido a su relación sentimental con [[Cigarreto|Cigarrito]], un pirata de los [[Piratas Verdes]]. Su matrimonio con [[Cayetano Mediamejilla]] se produjo, al menos en parte, bajo coacción y chantaje.
+
+Ahora Anna ha conseguido escapar de Iserlohn. Libre de su cautiverio, busca reunirse con su hermana mayor, [[Reineri]].

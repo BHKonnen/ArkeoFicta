@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Archiardunado
 created: 2026-10-06T22:44:38.976Z
-modified: 2026-11-12T11:37:32.640Z
-published: 2026-11-12T11:37:32.640Z
+modified: 2026-11-28T11:16:20.778Z
+published: 2026-11-28T11:16:20.778Z
 resumen: Territorios autónomos vinculados a Iserb por dependencia política, religiosa y económica.
 topic: conocimientos
 multi_tag:
@@ -42,7 +42,7 @@ Mäp llegó a estar cerca de romper completamente con Iserb debido a las accione
 
 Reocardo rompió con el [[Dodecadrón]] a raíz de una disputa sobre la expansión de las competencias legislativas de Iserb, que consideraba contraria a los [[Acuerdos Anélicos]].
 
-Posteriormente se descubrió que había financiado al [[Segmento de Sangre]] y participado en el comercio de _Manglar Homicida_ y pólvora blanca.
+Posteriormente se descubrió que había financiado al [[Segmento de Sangre]] y participado en el comercio de _Manglar Homicida_ y [[Pólvora blanca]].
 
 Como consecuencia, el Dodecadrón y las autoridades correspondientes revocaron sus títulos y privilegios.
 

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Belbin "El Bardo"
 created: 2026-09-21T21:31:10.750Z
-modified: 2026-10-15T17:10:07.357Z
-published: 2026-10-15T17:10:07.357Z
+modified: 2026-11-29T14:56:44.851Z
+published: 2026-11-29T14:56:44.851Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -16,6 +16,21 @@ related_characters:
 related_groups:
   - "[[Piratas Morados]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Belbin "El Bardo"
+>
+> ![[TEMPLATES/SAVE FOLDER/111afa5a-3cc2-46cf-a7a1-33163dd295e2.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | desconocido |
+> | **Tipo** | Mayor |
 
 # [[Belbin El Bardo|Belbin "El Bardo"]]
 

@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:25.623Z
-modified: 2026-11-23T12:10:38.869Z
-published: 2026-11-23T12:10:38.869Z
+modified: 2026-11-28T12:37:15.235Z
+published: 2026-11-28T12:37:15.235Z
+resumen: Princesa guerrera de Wën Wabät, la Ciudad de los Venenos, y aliada de Amarantha en el Wämot.
 character_type: minor
 estado_vital: vivo
 campana:

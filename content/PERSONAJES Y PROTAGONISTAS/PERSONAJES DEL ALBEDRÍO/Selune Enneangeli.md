@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.659Z
-modified: 2026-10-29T13:15:33.363Z
-published: 2026-10-29T13:15:33.363Z
+modified: 2026-11-29T14:56:46.691Z
+published: 2026-11-29T14:56:46.691Z
 character_type: minor
 estado_vital: vivo
 campana:
@@ -15,8 +15,23 @@ related_characters:
   - "[[Ámel Pantagarga]]"
 related_groups:
   - "[[Sociedad Matachine]]"
-  - El Camino de Eru
+  - "[[Camino de Eru]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Selune Enneangeli
+>
+> ![[TEMPLATES/SAVE FOLDER/0baae071-1890-4d53-afc0-ec43f5ce1a2f.jpg|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | vivo |
+> | **Tipo** | minor |
 
 # Selune Enneangeli
 
@@ -59,7 +74,7 @@ A pesar de su discreción, Selune Enneangeli ha estado vinculada a algunos de lo
 
 ### La Sociedad Matachine
 
-Selune es exmiembro de la misteriosa  [[Sociedad Amtachine]], organización en cuyo seno ha desarrollado parte de su actividad como especialista en la creación de magia. Selune era responsable del desarrollo de las máscaras mágicas que usan los miembros, y fue expulsada y perseguida por la Sociedad al descubrirse que ella podía conocer las identidades de otros miembros. Tras el suceso Selune ha permanecido oculta en [[LA FORTALEZA DE ISERLONH]]
+Selune fue miembro de la misteriosa [[Sociedad Matachine]], donde desarrolló parte de su actividad como especialista en creación de magia. Era responsable del desarrollo de las máscaras mágicas de sus miembros y fue expulsada y perseguida al descubrirse que podía conocer sus identidades. Tras ese suceso permaneció oculta en [[Iserlohn]].
 
 ### Cumbre confidencial de Iserlohn
 
@@ -79,6 +94,8 @@ Entre sus contribuciones están
 - Sin embargo su logro del que está más orgullosa son sus alumnos [[Mön Wizardo]], [[Sol Betrincia]] y [[Eileen D. Betrincia]]
 
 ## La naturaleza de la ilusión y la [[Teoría Persuasiva]]
+
+Su trabajo parte de una idea central: la ilusión no se limita a falsear los sentidos, sino que puede intervenir en la relación entre memoria y realidad.
 
 Selune sostiene una concepción particular de la magia dentro de la [[Teoría Mnemónica]] y de la relación entre percepción y realidad:
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:31.248Z
-modified: 2026-09-30T20:45:09.164Z
-published: 2026-09-30T20:45:09.164Z
+modified: 2026-11-19T13:54:45.912Z
+published: 2026-11-19T13:54:45.912Z
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -12,6 +12,21 @@ related_characters:
 related_groups:
   - "[[Los Peregrinos Sordos]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Panpaparan
+>
+> ![[TEMPLATES/SAVE FOLDER/5279bfde-cabb-4b36-8cf1-4ffe704d4fad.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | desconocido |
+> | **Tipo** | PC |
 
 # Panpaparan
 

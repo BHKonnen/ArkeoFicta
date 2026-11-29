@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:27.435Z
-modified: 2026-10-04T23:49:45.115Z
-published: 2026-10-04T23:49:45.115Z
+modified: 2026-11-19T13:54:46.215Z
+published: 2026-11-19T13:54:46.215Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -12,6 +12,21 @@ related_characters:
 related_groups:
   - "[[Las Gamakas]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Tupak El Genasi
+>
+> ![[TEMPLATES/SAVE FOLDER/1dda616f-1c9c-4222-b510-c05be14587bf.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | desconocido |
+> | **Tipo** | Mayor |
 
 # [[Tupak El Genasi]]
 

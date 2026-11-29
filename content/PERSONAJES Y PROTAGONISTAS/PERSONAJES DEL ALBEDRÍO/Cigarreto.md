@@ -1,33 +1,45 @@
 ---
 publish: true
+aliases:
+  - Cigarrito
 created: 2026-09-21T21:31:19.657Z
-modified: 2026-10-05T00:01:45.892Z
-published: 2026-10-05T00:01:45.892Z
+modified: 2026-11-29T11:10:02.467Z
+published: 2026-11-29T11:10:02.467Z
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - '[["Mano Muerta" Amilwa]]'
+  - "[[Amilwa]]"
   - "[[Anna Komnene Arjenso]]"
   - "[[Netty]]"
 related_groups:
   - "[[Los Piratas Verdes]]"
 ---
 
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Cigarreto
+>
+> ![[TEMPLATES/SAVE FOLDER/c4ecf957-86d0-4b05-aec6-b0838c0f6451.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Nombre** | Cigarreto |
+> | **Alias** | Cigarrito |
+> | **Estado vital** | desconocido |
+> | **Tipo** | minor |
+> | **Especie** | Semielfo |
+> | **Afiliación** | [[Los Piratas Verdes]] |
+> | **Cargo** | Vicecapitán de la banda de [[Amilwa]] |
+> | **Ámbito de actuación** | El Mar del Albedrío y [[Wën-Waipo]] |
+> | **Asociados conocidos** | [[Amilwa]], [[Anna Komnene Arjenso]] y [[Netty]] |
+
 # Cigarreto
-
-### **Ficha de personaje**
-
-| Atributo                | Detalle                         |
-| ----------------------- | ------------------------------- |
-| **Nombre / Alias**      | Cigarrito / Cigarreto           |
-| **Afiliación**          | Los Piratas Verdes              |
-| **Ámbito de actuación** | El Mar del Albedrío / Wën-Waipo |
-| **Asociados conocidos** | Amilwä, lAnna Komnene Arjenso   |
-| **Especie**             | Semielfo                        |
-
----
 
 ### **Descripción general**
 
@@ -37,5 +49,5 @@ related_groups:
 
 ### **Intrigas políticas y conexiones**
 
-- \*\*Relación con Anan Komnene: En el pasado el y Anna mantuvieron una relacción, antes de que ella entrara en la Cárcel.
+- **Relación con Anna Komnene:** En el pasado, él y [[Anna Komnene Arjenso]] mantuvieron una relación antes de que ella entrara en prisión.
 - **La situación de la Capitana Amilwä:** El estado crítico de la capitana **Amilwä** (quien permanece inconsciente/«muerta» tras los enfrentamientos)

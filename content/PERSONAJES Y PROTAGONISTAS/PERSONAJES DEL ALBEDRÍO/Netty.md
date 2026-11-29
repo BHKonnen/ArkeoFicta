@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:16.096Z
-modified: 2026-10-04T23:53:14.744Z
-published: 2026-10-04T23:53:14.744Z
+modified: 2026-11-28T12:35:54.282Z
+published: 2026-11-28T12:35:54.282Z
+resumen: Bruja y chamana del Segmento de Sangre, vinculada al asedio de Peralte del Lago y a operaciones contra Brotante.
 character_type: minor
 estado_vital: vivo
 campana:
@@ -15,6 +16,21 @@ related_characters:
 related_groups:
   - "[[El Segmento de Sangre]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Netty
+>
+> ![[TEMPLATES/SAVE FOLDER/799ed4b1-36b5-4e14-93d4-bd2baa4fd296.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | vivo |
+> | **Tipo** | minor |
 
 # [[Netty]]
 

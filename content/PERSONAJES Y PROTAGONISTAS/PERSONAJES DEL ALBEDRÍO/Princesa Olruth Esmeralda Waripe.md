@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:30.640Z
-modified: 2026-11-23T12:21:25.416Z
-published: 2026-11-23T12:21:25.416Z
+modified: 2026-11-28T12:37:15.243Z
+published: 2026-11-28T12:37:15.243Z
+resumen: Joven princesa de Puerto Esmeralda, experta en mejanomagëia y renovadora de su industria naval.
 character_type: minor
 estado_vital: vivo
 campana:
