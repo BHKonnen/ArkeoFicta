@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:27.435Z
-modified: 2026-11-19T13:54:46.215Z
-published: 2026-11-19T13:54:46.215Z
+modified: 2026-11-30T07:43:38.290Z
+published: 2026-11-30T07:43:38.290Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -27,20 +27,17 @@ related_groups:
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
+> | **Nombre real**          | Tupak                                                                                                                  |
+> | **Apodo / Alias**        | Kaput, Kaput el Mentiroso                                                                                              |
+> | **Raza / Naturaleza**    | Genasi (de tez azul)                                                                                                   |
+> | **Edad**                 | 14 años                                                                                                                |
+> | **Ocupación / Rol**      | Camello, guía turístico, comerciante, criminal y vagabundo                                                             |
+> | **Ubicación conocida**   | [[Sorgente Prima]] (Mercado de la Locomoción)                                                                          |
+> | **Familiares conocidos** | Su padre (conductor de diligencias y representante gremial) y su madre la [[Acerola Horizonte Puñal Sobre El Corazón]] |
 
 # [[Tupak El Genasi]]
 
 ### **Ficha de personaje**
-
-| Atributo                 | Detalle                                                                                                                |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| **Nombre real**          | Tupak                                                                                                                  |
-| **Apodo / Alias**        | Kaput, Kaput el Mentiroso                                                                                              |
-| **Raza / Naturaleza**    | Genasi (de tez azul)                                                                                                   |
-| **Edad**                 | 14 años                                                                                                                |
-| **Ocupación / Rol**      | Camello, guía turístico, comerciante, criminal y vagabundo                                                             |
-| **Ubicación conocida**   | [[Sorgente Prima]] (Mercado de la Locomoción)                                                                          |
-| **Familiares conocidos** | Su padre (conductor de diligencias y representante gremial) y su madre la [[Acerola Horizonte Puñal Sobre El Corazón]] |
 
 ---
 

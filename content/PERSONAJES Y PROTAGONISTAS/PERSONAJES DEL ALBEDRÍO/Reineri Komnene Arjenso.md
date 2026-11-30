@@ -4,8 +4,8 @@ aliases:
   - Reineri
   - Reineri Komnene
 created: 2026-09-21T21:31:23.739Z
-modified: 2026-11-29T14:56:44.267Z
-published: 2026-11-29T14:56:44.267Z
+modified: 2026-11-30T07:16:20.097Z
+published: 2026-11-30T07:16:20.097Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -15,7 +15,7 @@ related_characters:
   - '[[Belbin "El Bardo"]]'
   - "[[Gonsalo Ponto - El Segundo Rey de los Piratas]]"
 related_groups:
-  - "[[C.C.0]]"
+  - "[[Compañía Del Canal Occidental (C.C.O.)]]"
 ---
 
 ## Ficha de personaje
@@ -30,17 +30,15 @@ related_groups:
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Nombre completo** | Reineri Komnene Arjenso |
+> | **Familia** | Komnene-Arjenso |
+> | **Estado vital** | Desconocido |
+> | **Situación actual** | Cautiva de la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] |
+> | **Última ubicación conocida** | [[Brotante Prima]] |
+> | **Pareja** | [[Belbin El Bardo|Belbin "El Bardo"]] |
+> | **Hermana** | [[Anna Komnene Arjenso]] (hermana menor) |
 
 # Reineri Komnene Arjenso
-
-|**Dato**|**Información**|
-|---|---|
-|**Nombre completo**|Reineri Komnene Arjenso|
-|**Familia**|Komnene-Arjenso|
-|**Situación actual**|Cautiva de la C.C.O.|
-|**Pareja**|[[Belbin El Bardo\|Belbin "El Bardo"]]|
 
 Reineri Komnene Arjenso pertenece a la noble Casa Komnene-Arjenso. Lleva años en manos de la C.C.O., tras desaparecer en circunstancias que todavía no se han esclarecido. Es hermana mayor de [[Anna Komnene Arjenso]] y pareja de [[Belbin El Bardo|Belbin "El Bardo"]].
 

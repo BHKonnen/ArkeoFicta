@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:20.733Z
-modified: 2026-11-19T13:54:46.021Z
-published: 2026-11-19T13:54:46.021Z
+modified: 2026-11-30T07:43:38.236Z
+published: 2026-11-30T07:43:38.236Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -29,18 +29,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Salud |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> | **Nombre completo** | Salud |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 ### Descripción general
 

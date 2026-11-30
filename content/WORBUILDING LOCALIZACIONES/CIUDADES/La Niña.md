@@ -24,18 +24,18 @@ location_type: city
 
 > [!infobox]
 >
-> # `=this.file.name`
+> # La Niña
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | `=this.aliases` |
-> | **Tipo de ciudad** | `=this.city_type` |
-> | **Población** | `=this.population` |
-> | **Región** | `=this.region` |
-> | **Gobernante** | `=this.ruler` |
-> | **Tipo de gobierno** | `=this.government_type` |
-> | **Grupos relacionados** | `=this.related_groups` |
-> | **PNJ relacionados** | `=this.related_characters` |
+> | **Alias** |  |
+> | **Tipo de ciudad** | Pecio y puerto flotante |
+> | **Población** | Entre 1 000 y 30 000 habitantes |
+> | **Región** | Noreste del Albedrío |
+> | **Gobernante** | No documentado todavía |
+> | **Tipo de gobierno** | Puerto neutral |
+> | **Grupos relacionados** | Piratas Azules |
+> | **PNJ relacionados** |  |
 
 # La Niña
 

@@ -4,9 +4,11 @@ aliases:
   - Gonsalo Ponto
   - El Segundo Rey
   - Segundo Rey de los Piratas
+  - Gonsalo "El Rey Amarillo"
+  - Gonsalo -El Rey Amarillo-
 created: 2026-02-08T17:05:38.528Z
-modified: 2026-11-28T12:09:55.579Z
-published: 2026-11-28T12:09:55.579Z
+modified: 2026-11-30T07:53:08.385Z
+published: 2026-11-30T07:53:08.385Z
 resumen: Capitán pirata que unificó temporalmente las facciones de Pekkia antes de desaparecer en 3000 DE.
 character_type: major
 estado_vital: desaparecido
@@ -31,15 +33,19 @@ related_events: []
 >
 > # Gonsalo Ponto
 >
+> ![[TEMPLATES/SAVE FOLDER/5f1271dc-cb71-4ab4-ab00-3b07554ca66c.jpg|240]]
+>
 > ###### Identidad
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | El Segundo Rey |
+> | **Nombre completo** | Gonsalo Ponto |
+> | **Alias** | El Segundo Rey; El Rey Amarillo |
+> | **Estado vital** | Desaparecido desde 3000 DE |
 > | **Ocupación** | Capitán pirata y dirigente revolucionario |
 > | **Naturaleza** | No documentada |
 > | **Última ubicación conocida** | Desconocida desde 3000 DE |
-> | **Vínculos** | [[La Banda del Segundo Rey]], [[Pekkia]] |
+> | **Vínculos** | [[La Banda del Segundo Rey]], [[Pekkia]], [[Gran Capitán Barba Ciprés]], [[Capitana Lady Isbel Bellona]], [[Eddy El Blanco]] y [[Pazzo El Payaso]] |
 
 # Gonsalo Ponto, el Segundo Rey de los Piratas
 

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Belbin "El Bardo"
 created: 2026-09-21T21:31:10.750Z
-modified: 2026-11-29T14:56:44.851Z
-published: 2026-11-29T14:56:44.851Z
+modified: 2026-11-30T07:43:37.918Z
+published: 2026-11-30T07:43:37.918Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -31,21 +31,18 @@ related_groups:
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
+> | **Nombre completo**      | Belbin                                                                                                      |
+> | **Alias / Título**       | [[Belbin El Bardo|Belbin "El Bardo"]],                                                                                          |
+> | **Raza / Especie**       | Mediana / Halfling                                                                                          |
+> | **Fecha de nacimiento**  | 3001                                                                                                        |
+> | **Ocupación / Rol**      | Bardo, acróbata, maestro de ceremonias y pirata                                                             |
+> | **Afiliaciones**         | Los [[Piratas Morados]] (_El Príncipe Púrpura_)                                                                 |
+> | **Familiares / Aliados** | Arlequin                                                                                                    |
+> | **Rasgos físicos**       | Heterocromía (ojo azul claro y ojo púrpura brillante)                                                       |
 
 # [[Belbin El Bardo|Belbin "El Bardo"]]
 
 ### **Ficha de personaje**
-
-| Atributo                 | Detalle                                                                                                     |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------- |
-| **Nombre completo**      | Belbin                                                                                                      |
-| **Alias / Título**       | [[Belbin El Bardo\|Belbin "El Bardo"]],                                                                                          |
-| **Raza / Especie**       | Mediana / Halfling                                                                                          |
-| **Fecha de nacimiento**  | 3001                                                                                                        |
-| **Ocupación / Rol**      | Bardo, acróbata, maestro de ceremonias y pirata                                                             |
-| **Afiliaciones**         | Los [[Piratas Morados]] (_El Príncipe Púrpura_)                                                                 |
-| **Familiares / Aliados** | Arlequin                                                                                                    |
-| **Rasgos físicos**       | Heterocromía (ojo azul claro y ojo púrpura brillante)                                                       |
 
 ---
 

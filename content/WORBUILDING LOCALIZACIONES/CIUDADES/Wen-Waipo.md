@@ -33,7 +33,7 @@ location_type: city
 > | **Gobierno** | Principado electivo |
 > | **Organización** | [[Wën Wïtan Wämot]] |
 
-# **`=this.file.name`**
+# **Wen-Waipo**
 
 > [!info|bg-c-purple]-
 

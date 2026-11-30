@@ -1,14 +1,20 @@
 ---
 publish: true
+aliases:
+  - Acerola Horizonte
+  - Acerola Horizonte Espada Sobre El Corazón
+  - La Cazapiratas
 created: 2026-02-08T17:05:38.615Z
-modified: 2026-11-18T16:16:43.507Z
-published: 2026-11-18T16:16:43.507Z
+modified: 2026-11-30T07:53:37.158Z
+published: 2026-11-30T07:53:37.158Z
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
   - "[[Tupak El Genasi]]"
+  - "[[Eritzabez]]"
+  - "[[Gonsalo Ponto - El Segundo Rey de los Piratas]]"
 related_groups:
   - "[[Las Gamakas]]"
   - "[[La Banda del Segundo Rey]]"
@@ -28,11 +34,17 @@ related_entries: []
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | Puñal Bajo el Corazón; Espada Sobre el Corazón |
+> | **Nombre completo** | Acerola Horizonte Puñal Bajo el Corazón / Señora Acerola Horizonte [[Espada]] Sobre el Corazón |
+> | **Estado vital** | Desconocido |
+> | **Alias** | Puñal Bajo el Corazón; Espada Sobre el Corazón; La Cazapiratas |
 > | **Ocupación** | Cazapiratas; vampira a tiempo completo |
 > | **Naturaleza** | Vampira |
+> | **Delitos atribuidos** | Piratería, asesinato, robo, crímenes contra los dioses, vampirismo y cazarrecompensas no regulados |
+> | **Estatus legal** | En búsqueda y captura (solo información; no confrontar) |
+> | **Recompensas registradas** | 500 piezas de oro por información sólida; 5 torres de [[Iserb]] por su captura. Otro registro: 5000 SP o un talento por información para Iserb/CCO |
 > | **Última ubicación conocida** | Brotante |
-> | **Vínculos** | [[Las Gamakas]]; [[La Banda del Segundo Rey]]; madre de [[Tupak El Genasi]] |
+> | **Seguidores conocidos** | [[Eritzabez]] (secretaria) y un demonio sin nombre |
+> | **Vínculos** | [[Las Gamakas]]; [[La Banda del Segundo Rey]]; [[Gonsalo Ponto - El Segundo Rey de los Piratas]]; madre de [[Tupak El Genasi]] |
 
 ### **Descripción general**
 

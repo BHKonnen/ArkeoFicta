@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:15.784Z
-modified: 2026-11-29T11:13:58.076Z
-published: 2026-11-29T11:13:58.076Z
+modified: 2026-11-30T07:43:37.965Z
+published: 2026-11-30T07:43:37.965Z
 resumen: Comodoro de los Piratas Verdes, muerto durante la disputa interna de Tarrade en 3033 DE.
 character_type: minor
 estado_vital: fallecido
@@ -38,6 +38,13 @@ related_entries:
 > | **Afiliación** | [[Los Piratas Verdes]] |
 > | **Cargo** | Comodoro y jefe de los Empecinados |
 > | **Última actividad documentada** | Disputa por el mando en [[Tarrade]] (3033 DE) |
+> | **Nombre completo** | Comodoro Mijxael |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 # Comodoro Mijxael
 

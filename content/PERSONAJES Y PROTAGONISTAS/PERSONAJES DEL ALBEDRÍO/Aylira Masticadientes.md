@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:19.039Z
-modified: 2026-10-04T23:51:35.019Z
-published: 2026-10-04T23:51:35.019Z
+modified: 2026-11-19T13:54:45.252Z
+published: 2026-11-19T13:54:45.252Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -13,6 +13,21 @@ related_characters:
 related_groups:
   - "[[Piratas Rojos]]"
 ---
+
+## Ficha de personaje
+
+> [!infobox]
+>
+> # Aylira Masticadientes
+>
+> ![[TEMPLATES/SAVE FOLDER/47772d61-4a4b-4132-984f-717707456c5a.png|240]]
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Estado vital** | desconocido |
+> | **Tipo** | minor |
 
 # [[Aylira Masticadientes]]
 

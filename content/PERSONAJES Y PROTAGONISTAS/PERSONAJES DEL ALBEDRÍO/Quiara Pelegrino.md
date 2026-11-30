@@ -1,11 +1,19 @@
 ---
-character_type: desconocido
+publish: true
+aliases:
+  - Kiara Pelegrino
+created: 2026-11-19T13:52:17.985Z
+modified: 2026-11-30T07:52:06.496Z
+published: 2026-11-30T07:52:06.496Z
+character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
-related_characters: []
+related_characters:
+  - "[[Anatar Li Stalhi]]"
+  - "[[Elga Tazzer -]]"
+  - "[[Tazzagan Zhine]]"
 related_groups: []
-publish: true
 ---
 
 ## Ficha de personaje
@@ -20,5 +28,8 @@ publish: true
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Estado vital** | desconocido |
-> | **Tipo** | desconocido |
+> | **Nombre completo** | Quiara Pelegrino |
+> | **Alias** | Kiara Pelegrino |
+> | **Estado vital** | Desconocido |
+> | **Tipo** | Minor |
+> | **Vínculos** | [[Anatar Li Stalhi]]; [[Elga Tazzer -]]; [[Tazzagan Zhine]] |

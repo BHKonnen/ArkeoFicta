@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Belbin "El Libre"
 created: 2026-09-21T21:31:13.567Z
-modified: 2026-11-23T11:14:47.575Z
-published: 2026-11-23T11:14:47.575Z
+modified: 2026-11-30T07:43:37.927Z
+published: 2026-11-30T07:43:37.927Z
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -31,18 +31,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | PC |
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Belbin "El Libre" |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> | **Nombre completo** | Belbin "El Libre" |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 ### Descripción general
 

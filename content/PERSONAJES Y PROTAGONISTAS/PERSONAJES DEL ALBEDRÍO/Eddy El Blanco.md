@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Eddy "El Blanco"
 created: 2026-09-21T21:31:21.801Z
-modified: 2026-11-19T13:54:45.413Z
-published: 2026-11-19T13:54:45.413Z
+modified: 2026-11-30T07:43:37.983Z
+published: 2026-11-30T07:43:37.983Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -32,18 +32,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Eddy "El Blanco" |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> | **Nombre completo** | Eddy "El Blanco" |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 ### Descripción general
 

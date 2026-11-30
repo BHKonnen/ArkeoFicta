@@ -23,18 +23,18 @@ location_type: city
 
 > [!infobox]
 >
-> # `=this.file.name`
+> # La Pintá
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | `=this.aliases` |
-> | **Tipo de ciudad** | `=this.city_type` |
-> | **Población** | `=this.population` |
-> | **Región** | `=this.region` |
-> | **Gobernante** | `=this.ruler` |
-> | **Tipo de gobierno** | `=this.government_type` |
-> | **Grupos relacionados** | `=this.related_groups` |
-> | **PNJ relacionados** | `=this.related_characters` |
+> | **Alias** |  |
+> | **Tipo de ciudad** | Pecio |
+> | **Población** | No documentada todavía |
+> | **Región** | No documentada todavía |
+> | **Gobernante** | No documentado todavía |
+> | **Tipo de gobierno** | Bajo autoridad pirata no especificada |
+> | **Grupos relacionados** |  |
+> | **PNJ relacionados** |  |
 
 # La Pintá
 

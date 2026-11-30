@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.659Z
-modified: 2026-11-29T14:56:46.691Z
-published: 2026-11-29T14:56:46.691Z
+modified: 2026-11-30T07:23:31.163Z
+published: 2026-11-30T07:23:31.163Z
 character_type: minor
 estado_vital: vivo
 campana:
@@ -30,23 +30,17 @@ related_groups:
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Estado vital** | vivo |
-> | **Tipo** | minor |
-
-# Selune Enneangeli
-
-| **Atributo**            | **Información**                                                         |
-| ----------------------- | ----------------------------------------------------------------------- |
-| **Nombre completo**     | Selune Enneangeli                                                       |
-| **Otros nombres**       | Sjelune                                                                 |
-| **Especie**             | —                                                                       |
-| **Ocupación**           | Maga, ilusionista                                                       |
-| **Título**              | Segunda Maestra de la Ilusión del Camino de Eru                         |
-| **Afiliación**          | [[Camino de Eru]] ? [[Sociedad Matachine]] ?                            |
-| **Maestros**            | [[Ámel Pantagarga]], [[Self el Astral]]                                 |
-| **Alumnos reconocidos** | [[Mön Wizardo]], [[Sol Betrincia]], [[Eileen D. Betrincia]]             |
-| **Especialidades**      | Ilusionismo avanzado, manipulación de la percepción y transporte mágico |
-| **Establecimiento**     | Selune Sivilant Secrets (actualmente Mön Wizardo)                       |
+> | **Nombre completo** | Selune Enneangeli |
+> | **Otros nombres** | Sjelune |
+> | **Estado vital** | Vivo |
+> | **Especie** | No documentada |
+> | **Ocupación** | Maga e ilusionista |
+> | **Título** | Segunda Maestra de la Ilusión del [[Camino de Eru]] |
+> | **Afiliación** | [[Camino de Eru]]; [[Sociedad Matachine]] |
+> | **Maestros** | [[Ámel Pantagarga]]; [[Self el Astral]] |
+> | **Alumnos reconocidos** | [[Mön Vizardo]] ; [[Sol Betrincia]]; [[Eileen D. Betrincia]] |
+> | **Especialidades** | Ilusionismo avanzado, manipulación de la percepción y transporte mágico |
+> | **Establecimiento** | [[Selune Sivilant Secrets]] (actualmente Món Wizardo) |
 
 ## Biografía
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.931Z
-modified: 2026-11-28T11:54:07.318Z
-published: 2026-11-28T11:54:07.318Z
+modified: 2026-11-30T07:44:13.601Z
+published: 2026-11-30T07:44:13.601Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -29,21 +29,18 @@ related_characters:
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
+> |**Nombre completo**|Ámel Pantagarga|
+> |**Especie**|Elfo|
+> |**Edad**|Más de 6.000 años|
+> |**Ocupación**|Mago, arcanista y maestro|
+> |**Especialidades**|Transmutación y Mejanomagëia|
+> |**Título**|Primer Maestro de la Transmutación|
+> |**Afiliación**|Camino de Eru|
+> |**Estado**|Último miembro del Camino de Eru original en Ellea|
+> |**Reconocimiento**|Uno de los magos más influyentes de Primordia|
+> |**Apariciones destacadas**|Guerra por la Vida, Convención M4GÍ4S EL AQUELARRE y Estatuto de la CHISPA|
 
 # Ámel Pantagarga
-
-|**Atributo**|**Información**|
-|---|---|
-|**Nombre completo**|Ámel Pantagarga|
-|**Especie**|Elfo|
-|**Edad**|Más de 6.000 años|
-|**Ocupación**|Mago, arcanista y maestro|
-|**Especialidades**|Transmutación y Mejanomagëia|
-|**Título**|Primer Maestro de la Transmutación|
-|**Afiliación**|Camino de Eru|
-|**Estado**|Último miembro del Camino de Eru original en Ellea|
-|**Reconocimiento**|Uno de los magos más influyentes de Primordia|
-|**Apariciones destacadas**|Guerra por la Vida, Convención M4GÍ4S EL AQUELARRE y Estatuto de la CHISPA|
 
 ## Biografía
 

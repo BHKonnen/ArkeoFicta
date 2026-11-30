@@ -26,18 +26,18 @@ location_type: city
 
 > [!infobox]
 >
-> # `=this.file.name`
+> # Puerto Esmeralda
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | `=this.aliases` |
-> | **Tipo de ciudad** | `=this.city_type` |
-> | **Población** | `=this.population` |
-> | **Región** | `=this.region` |
-> | **Gobernante** | `=this.ruler` |
-> | **Tipo de gobierno** | `=this.government_type` |
-> | **Grupos relacionados** | `=this.related_groups` |
-> | **PNJ relacionados** | `=this.related_characters` |
+> | **Alias** | Wën-Waripe,Ciudad del Guardián del Norte |
+> | **Tipo de ciudad** | Puerto mayor y astillero |
+> | **Población** | 750 000 habitantes |
+> | **Región** | Norte del Albedrío, crestas de la Gran Antibahía |
+> | **Gobernante** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
+> | **Tipo de gobierno** | Principado del [[Wën Wïtan Wämot]] |
+> | **Grupos relacionados** |  |
+> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
 
 # Puerto Esmeralda
 

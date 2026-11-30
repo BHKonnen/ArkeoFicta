@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:24.805Z
-modified: 2026-11-19T13:54:46.115Z
-published: 2026-11-19T13:54:46.115Z
+modified: 2026-11-30T07:43:38.248Z
+published: 2026-11-30T07:43:38.248Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -31,18 +31,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Sol Betrincia |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> | **Nombre completo** | Sol Betrincia |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 ### Descripción general
 

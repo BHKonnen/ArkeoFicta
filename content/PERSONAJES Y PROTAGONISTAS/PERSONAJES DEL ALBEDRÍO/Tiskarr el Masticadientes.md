@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.130Z
-modified: 2026-11-28T12:35:54.280Z
-published: 2026-11-28T12:35:54.280Z
+modified: 2026-11-30T07:43:38.277Z
+published: 2026-11-30T07:43:38.277Z
 resumen: Figura vinculada al B.I.P.P. y a las intrigas de Brotante, relacionada con Netty y varias redes del Albedrío.
 character_type: minor
 estado_vital: desconocido
@@ -33,18 +33,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Tiskarr el Masticadientes |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> | **Nombre completo** | Tiskarr el Masticadientes |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 ### Descripción general
 

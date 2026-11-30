@@ -28,18 +28,18 @@ location_type: city
 
 > [!infobox]
 >
-> # `=this.file.name`
+> # Fan-Ankohl
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | `=this.aliases` |
-> | **Tipo de ciudad** | `=this.city_type` |
-> | **Población** | `=this.population` |
-> | **Región** | `=this.region` |
-> | **Gobernante** | `=this.ruler` |
-> | **Tipo de gobierno** | `=this.government_type` |
-> | **Grupos relacionados** | `=this.related_groups` |
-> | **PNJ relacionados** | `=this.related_characters` |
+> | **Alias** | Fan-Ankol,El Archiardunado de Fan Ankohl |
+> | **Tipo de ciudad** | Archiardunado insular |
+> | **Población** | Menos de 100.000 habitantes |
+> | **Región** | Archipiélago de cuatro islas del Albedrío |
+> | **Gobernante** | Kanthan Hen-Zansen y el Clan Hen-Zansen |
+> | **Tipo de gobierno** | Archiardunado asociado a [[Iserb]] y observador del [[Wën Wïtan Wämot]] |
+> | **Grupos relacionados** | [[WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]],[[WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md|Wën Wïtan Wämot]] |
+> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Kanthan Hen-Zansen.md|Kanthan Hen-Zansen]] |
 
 ## Resumen
 

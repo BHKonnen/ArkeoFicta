@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:11.020Z
-modified: 2026-11-28T12:37:15.248Z
-published: 2026-11-28T12:37:15.248Z
+modified: 2026-11-30T07:48:39.788Z
+published: 2026-11-30T07:48:39.788Z
 resumen: Figura central de los Piratas Morados y antiguo miembro de la Banda del Segundo Rey.
 character_type: Mayor
 estado_vital: desconocido

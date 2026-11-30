@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:14.079Z
-modified: 2026-11-19T13:54:45.785Z
-published: 2026-11-19T13:54:45.785Z
+modified: 2026-11-30T07:43:38.128Z
+published: 2026-11-30T07:43:38.128Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -32,18 +32,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Marril Dedadana |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> | **Nombre completo** | Marril Dedadana |
+> | **Ocupación / Rol** | Desconocido |
+> | **Naturaleza** | Desconocida |
+> | **Estatus legal** | Desconocido |
+> | **Recompensa** | Desconocida |
+> | **Última ubicación conocida** | Desconocida |
+> | **Seguidores conocidos** | Desconocidos |
 
 ### Descripción general
 

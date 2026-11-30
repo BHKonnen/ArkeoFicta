@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Amarantha Alabastro Espiral
 created: 2026-09-21T21:31:22.316Z
-modified: 2026-11-28T12:37:15.223Z
-published: 2026-11-28T12:37:15.223Z
+modified: 2026-11-30T07:30:27.279Z
+published: 2026-11-30T07:30:27.279Z
 resumen: Princesa Primera de Wen-Waipo y presidenta nacionalista del Wën Wïtan Wämot.
 character_type: Mayor
 estado_vital: desconocido
@@ -37,20 +37,16 @@ related_groups:
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Estado vital** | desconocido |
-> | **Tipo** | Mayor |
+> | **Nombre completo** | Amarantha Alabastro Espiral |
+> | **Estado vital** | Desconocido |
+> | **Título** | Princesa Primera de [[Wen-Waipo]] |
+> | **Cargo político** | Presidenta actual del [[Wën Wïtan Wämot]] |
+> | **Casa** | Casa Alabastro Espiral |
+> | **Símbolo de la casa** | La espiral |
+> | **Facción** | Nacionalista |
+> | **Sede de poder** | [[Wen-Waipo]], la Ciudad de las Brujas o Ciudad de la Luna del Oeste |
 
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Amarantha Alabastro Espiral |
-| **Título** | Princesa Primera de [[Wen-Waipo]] |
-| **Cargo político** | Presidenta actual del [[Wën Wïtan Wämot]] |
-| **Casa** | Casa Alabastro Espiral |
-| **Símbolo de la casa** | La espiral |
-| **Facción** | Nacionalista |
-| **Sede de poder** | [[Wen-Waipo]], la Ciudad de las Brujas o Ciudad de la Luna del Oeste |
+# Princesa Amarantha Alabastro Espiral
 
 ### Descripción general
 

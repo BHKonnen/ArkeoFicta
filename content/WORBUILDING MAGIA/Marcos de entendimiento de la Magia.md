@@ -4,8 +4,8 @@ aliases:
   - Teorías de la magia
   - Hipótesis y teorías mágicas
 created: 2026-10-08T10:13:22.929Z
-modified: 2026-11-25T18:58:51.230Z
-published: 2026-11-25T18:58:51.230Z
+modified: 2026-11-29T14:22:39.109Z
+published: 2026-11-29T14:22:39.109Z
 resumen: Corrientes que intentan explicar qué es la magia, cómo se manifiesta o de dónde procede.
 topic: conocimientos
 multi_tag:
@@ -15,6 +15,7 @@ campana:
   - ellea-base
 related_entries:
   - "[[Magia]]"
+  - "[[Magia en la práctica]]"
   - "[[Teoría Mnemónica]]"
   - "[[Escuelas Artísticas de la Magia]]"
   - "[[Escuela del Silencio]]"
@@ -25,6 +26,8 @@ related_entries:
 # Marcos de entendimiento de la magia
 
 Los marcos de entendimiento de la magia reúnen las distintas hipótesis, teorías y tradiciones filosóficas que estudian su naturaleza, sus manifestaciones y su origen. Buena parte de la discusión académica gira en torno al [[Magia#Definición y El Principio de Indefinición|Principio de Indefinición]] y a la posibilidad de alcanzar un conocimiento completo de la magia.
+
+Aunque las escuelas de pensamiento inspiran la manera en que sus seguidores interpretan y orientan sus actos, las tradiciones regionales y culturales suelen influir más directamente en la práctica cotidiana. Véase [[Magia en la práctica]] para la distinción entre escuelas, tradiciones y [[Magia en la práctica#Ars Magëia o Artes Mágicas|Artes Mágicas]].
 
 Las principales corrientes difieren tanto en sus conclusiones como en las preguntas que consideran pertinentes. Mientras que la Escuela Mnemónica persigue una explicación unificada de los fenómenos mágicos, las Escuelas Artísticas cuestionan la necesidad o la posibilidad de dicha explicación, y la Escuela del Silencio centra su estudio en el origen ontológico de la magia.
 

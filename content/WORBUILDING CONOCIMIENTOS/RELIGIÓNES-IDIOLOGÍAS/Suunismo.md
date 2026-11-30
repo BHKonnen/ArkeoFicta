@@ -1,15 +1,14 @@
 ---
 publish: true
 created: 2026-09-21T19:16:49.548Z
-modified: 2026-09-30T20:52:31.266Z
-published: 2026-09-30T20:52:31.266Z
+modified: 2026-11-12T11:37:33.543Z
+published: 2026-11-12T11:37:33.543Z
 resumen: Culto de Suun, portadora solar de Ámon y defensora de la justicia.
 topic: conocimientos
 multi_tag:
   - religiones-e-ideologias
 campana:
   - ellea-base
-acceso: privado
 ---
 
 # Suunismo

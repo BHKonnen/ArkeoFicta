@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Anatar Li "Stalhi"
 created: 2026-09-21T21:31:32.410Z
-modified: 2026-11-28T12:37:15.245Z
-published: 2026-11-28T12:37:15.245Z
+modified: 2026-11-30T07:56:03.836Z
+published: 2026-11-30T07:56:03.836Z
 resumen: Fundador y estratega de los Recaderos, veterano del submundo del Albedrío y operador desde Iserlohn.
 character_type: Mayor
 estado_vital: desconocido
@@ -37,18 +37,13 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
-
-### Ficha de personaje
-
-| Atributo                           | Detalle                                                                                                            |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| **Nombre verdadero / Registro**    | Anatar Li                                                                                                          |
-| **Alias habitual**                 | Stalih / Stahli                                                                                                    |
-| **Naturaleza**                     | Awoken Dog                                                                                                         |
-| **Rol / Ocupación**                | Líder operativo, estratega y organizador de [[Los Recaderos]]                                                      |
-| **Estado de salud**                | Enfermedad terminal, cerca de la muerte y mantenida en secreto                                                     |
-| **Ubicación / Condición reciente** | Recluso y operador clandestino en [[Fortaleza Prisión de Iserlohn]]                                                |
-| **Contactos e influencias**        | [[Mercucho Arjenso]], [[Elga Tazzer -]], [[Selune Enneangeli]], [[Urbino Gonzzola El Azote]] y [[Pazzo El Payaso]] |
+> | **Nombre verdadero / Registro**    | Anatar Li                                                                                                          |
+> | **Alias habitual**                 | Stalih / Stahli                                                                                                    |
+> | **Naturaleza**                     | Awoken Dog                                                                                                         |
+> | **Rol / Ocupación**                | Líder operativo, estratega y organizador de [[Los Recaderos]]                                                      |
+> | **Estado de salud**                | Enfermedad terminal, cerca de la muerte y mantenida en secreto                                                     |
+> | **Ubicación / Condición reciente** | Recluso y operador clandestino en [[Fortaleza Prisión de Iserlohn]]                                                |
+> | **Contactos e influencias**        | [[Mercucho Arjenso]], [[Elga Tazzer -]], [[Selune Enneangeli]], [[Urbino Gonzzola El Azote]] y [[Pazzo El Payaso]] |
 
 ### Descripción general
 

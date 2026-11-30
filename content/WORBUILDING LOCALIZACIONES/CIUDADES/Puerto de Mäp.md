@@ -25,18 +25,18 @@ location_type: city
 
 > [!infobox]
 >
-> # `=this.file.name`
+> # Puerto de Mäp
 >
 > | Atributo | Detalle |
 > | --- | --- |
-> | **Alias** | `=this.aliases` |
-> | **Tipo de ciudad** | `=this.city_type` |
-> | **Población** | `=this.population` |
-> | **Región** | `=this.region` |
-> | **Gobernante** | `=this.ruler` |
-> | **Tipo de gobierno** | `=this.government_type` |
-> | **Grupos relacionados** | `=this.related_groups` |
-> | **PNJ relacionados** | `=this.related_characters` |
+> | **Alias** |  |
+> | **Tipo de ciudad** | Puerto menor |
+> | **Población** | No documentada todavía |
+> | **Región** | Albedrío |
+> | **Gobernante** | Círculos Revolucionarios |
+> | **Tipo de gobierno** | República de Puerto de Mäp, observadora del [[Wën Wïtan Wämot]] |
+> | **Grupos relacionados** | Círculos Revolucionarios |
+> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Reocardo de Mäp.md|Reocardo de Mäp]] |
 
 # Puerto de Mäp
 

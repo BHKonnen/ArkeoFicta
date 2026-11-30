@@ -4,8 +4,8 @@ aliases:
   - Mercucho Wattan Arjenso
   - Mercucho Wattan
 created: 2026-02-08T17:05:38.332Z
-modified: 2026-11-28T16:00:07.775Z
-published: 2026-11-28T16:00:07.775Z
+modified: 2026-11-30T07:44:13.599Z
+published: 2026-11-30T07:44:13.599Z
 resumen: Gran wyrm de mercurio y accionista histórico de la C.C.O., desplazado del control de Brotante tras una OPA.
 character_type: major
 estado_vital: desconocido
@@ -40,19 +40,14 @@ related_entries:
 > | **Última ubicación conocida** | Fuera de [[Brotante Prima]] |
 > | **Estatus actual** | Participación congelada tras la OPA de 3033 |
 > | **Vínculos** | [[Compañía Del Canal Occidental (C.C.O.)]]; [[Anatar Li Stalhi|Stalih]]; [[Anna Komnene Arjenso]]; [[El Duxe]] |
+> | Nombre completo | Mercucho Wattan Arjenso |
+> | Ocupación / rol | Principal accionista histórico de la C.C.O. |
+> | Naturaleza | Great Wyrm de mercurio |
+> | Afiliación | Sociedad Wattan y [[Compañía Del Canal Occidental (C.C.O.)]] |
+> | Estatus actual | Participación congelada tras la OPA de la C.C.O. |
+> | Última ubicación conocida | Fuera de [[Brotante Prima]] |
 
 # Mercucho Arjenso
-
-### Ficha de personaje
-
-| Atributo | Detalle |
-| --- | --- |
-| Nombre completo | Mercucho Wattan Arjenso |
-| Ocupación / rol | Principal accionista histórico de la C.C.O. |
-| Naturaleza | Great Wyrm de mercurio |
-| Afiliación | Sociedad Wattan y [[Compañía Del Canal Occidental (C.C.O.)]] |
-| Estatus actual | Participación congelada tras la OPA de la C.C.O. |
-| Última ubicación conocida | Fuera de [[Brotante Prima]] |
 
 ### Descripción general
 
