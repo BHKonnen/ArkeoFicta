@@ -1,10 +1,9 @@
 ---
 publish: true
+created: 2026-12-01T12:36:38.017Z
+modified: 2026-12-01T13:31:02.907Z
+published: 2026-12-01T13:31:02.907Z
 ---
-
-# EL ESCRIBA DEL PEREGRINO - Nº 23754
-
-> _Rabiosa actualidad · Nubium 15 de Fraternaio del 3033_
 
 ## Índice de noticias
 
@@ -36,10 +35,13 @@ publish: true
 | Nº 23741 | [Ataques de los piropiratas en el sur](#noticia-ataques-de-los-piropiratas-en-el-sur) |
 | Nº 23741 | [Entrevista al Alto Vigilio Urbino Gonzzola, «el Azote»](#noticia-entrevista-al-alto-vigilio-urbino-gonzzola-el-azote) |
 
+# EL ESCRIBA DEL PEREGRINO - Nº 23754
+
+> _Rabiosa actualidad · Nubium 15 de Fraternaio del 3033_
+
 > [!periodico-3]
 >
-> > <span id="noticia-el-precio-del-hambre-el-albedrio-se-queda-sin-comida"></span>
-> > [!noticia] El precio del hambre: ¿el Albedrío se queda sin comida?
+> > [!noticia] El precio del hambre: ¿el Albedrío se queda sin comida? <span id="noticia-el-precio-del-hambre-el-albedrio-se-queda-sin-comida"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/image.png|image.png]]
 > >
@@ -70,8 +72,7 @@ publish: true
 > >
 > > **Marteen Pelegrino**
 >
-> > <span id="noticia-el-dodecadron-al-borde-de-la-ruptura"></span>
-> > [!noticia] El Dodecadrón al borde de la ruptura
+> > [!noticia] El Dodecadrón al borde de la ruptura <span id="noticia-el-dodecadron-al-borde-de-la-ruptura"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/image 1.png|image 1.png]]
 > >
@@ -107,8 +108,7 @@ publish: true
 > >
 > > **Gavland Pelegrino**
 >
-> > <span id="noticia-todas-las-miradas-en-waipo-el-wamot-ante-su-prueba-mas-dificil"></span>
-> > [!noticia] Todas las miradas en Waipo: el Wämot, ante su prueba más difícil
+> > [!noticia] Todas las miradas en Waipo: el Wämot, ante su prueba más difícil <span id="noticia-todas-las-miradas-en-waipo-el-wamot-ante-su-prueba-mas-dificil"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/image 2.png]]
 > >
@@ -157,8 +157,7 @@ publish: true
 
 > [!periodico-1]
 >
-> > <span id="noticia-los-papeles-de-mediamejilla-corrupcion-favores-y-secretos-tras-las-murallas-de-iserlohn"></span>
-> > [!noticia] Los Papeles de Mediamejilla: corrupción, favores y secretos tras las murallas de Iserlohn
+> > [!noticia] Los Papeles de Mediamejilla: corrupción, favores y secretos tras las murallas de Iserlohn <span id="noticia-los-papeles-de-mediamejilla-corrupcion-favores-y-secretos-tras-las-murallas-de-iserlohn"></span>
 > > _Investigación especial de El Escriba del Peregrino_
 > >
 > > ![[attachments/papeles-de-mediamejilla.png]]
@@ -205,8 +204,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-fin-del-archiardunai-ahora-que"></span>
-> > [!noticia] Fin del Archiardunai: ¿ahora qué?
+> > [!noticia] Fin del Archiardunai: ¿ahora qué? <span id="noticia-fin-del-archiardunai-ahora-que"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/5d789e03a872ecbdc9326ee6a0a68395.jpg]]
 > >
@@ -242,8 +240,7 @@ publish: true
 > >
 > > **Marteen Pelegrino**
 >
-> > <span id="noticia-motin-en-iserlohn-la-fortaleza-prision-en-manos-piratas"></span>
-> > [!noticia] Motín en Iserlohn: la fortaleza prisión en manos piratas
+> > [!noticia] Motín en Iserlohn: la fortaleza prisión en manos piratas <span id="noticia-motin-en-iserlohn-la-fortaleza-prision-en-manos-piratas"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/db0a9e0f-1bdd-4908-bf70-76d1dfced34f.png]]
 > >
@@ -285,8 +282,7 @@ publish: true
 > >
 > > Quiara Pelegrino
 >
-> > <span id="noticia-el-dodecadron-se-fractura-ante-la-crisis-del-albedrio"></span>
-> > [!noticia] El Dodecadrón se fractura ante la crisis del Albedrío
+> > [!noticia] El Dodecadrón se fractura ante la crisis del Albedrío <span id="noticia-el-dodecadron-se-fractura-ante-la-crisis-del-albedrio"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/394d7338e45ab0e2639dd7c7b7112f79.jpg]]
 > >
@@ -324,8 +320,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-barba-cipres-vive-la-lucha-sigue"></span>
-> > [!noticia] Barba Ciprés vive, la lucha sigue
+> > [!noticia] Barba Ciprés vive, la lucha sigue <span id="noticia-barba-cipres-vive-la-lucha-sigue"></span>
 > >
 > > ---
 > >
@@ -353,8 +348,7 @@ publish: true
 > >
 > > Redacción
 >
-> > <span id="noticia-tormenta-del-oceano-victoria-pirrica-para-la-c-c-o"></span>
-> > [!noticia] Tormenta del océano: victoria pírrica para la C.C.O.
+> > [!noticia] Tormenta del océano: victoria pírrica para la C.C.O. <span id="noticia-tormenta-del-oceano-victoria-pirrica-para-la-c-c-o"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/image 5.png]]
 > >
@@ -381,8 +375,7 @@ publish: true
 > >
 > > Quiara Pelegrino
 >
-> > <span id="noticia-cenizas-y-polvo-alarmante-bajada-de-temperaturas"></span>
-> > [!noticia] Cenizas y polvo: alarmante bajada de temperaturas
+> > [!noticia] Cenizas y polvo: alarmante bajada de temperaturas <span id="noticia-cenizas-y-polvo-alarmante-bajada-de-temperaturas"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/image 6.png]]
 > >
@@ -414,8 +407,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-el-despenador-despenando"></span>
-> > [!noticia] El Despeñador, despeñando
+> > [!noticia] El Despeñador, despeñando <span id="noticia-el-despenador-despenando"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/download.png]]
 > >
@@ -433,8 +425,7 @@ publish: true
 > >
 > > **Gavland Pelegrino**
 >
-> > <span id="noticia-las-princesas-embarradas"></span>
-> > [!noticia] Las princesas embarradas
+> > [!noticia] Las princesas embarradas <span id="noticia-las-princesas-embarradas"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/2f6e15dd1d8fed7bd17deb7d7ad01f64.jpg]]
 > >
@@ -456,8 +447,7 @@ publish: true
 > >
 > > **Kiara Pelegrino / Redacción**
 >
-> > <span id="noticia-guerra-de-precios-o-principios"></span>
-> > [!noticia] ¿Guerra de precios o principios?
+> > [!noticia] ¿Guerra de precios o principios? <span id="noticia-guerra-de-precios-o-principios"></span>
 > >
 > > ![[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino/Captura_de_pantalla_2025-06-29_111859.png]]
 > >
@@ -535,8 +525,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot"></span>
-> > [!noticia] Reocardo de Mäp se desmarca del WënWïtanWämot
+> > [!noticia] Reocardo de Mäp se desmarca del WënWïtanWämot <span id="noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfEsI6qH1O8RAvSIG05c_yy0S-u4D4nREjZWoRY007bC6rFj8VUUq8qQmMZ9c2-hYAseQ4rgwbrIY_6h1O2kwGuDpxC58tUYWzSgOGN9F-Y3XD4h3p7tBdv7r6manMEplvlb8bekA?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfEsI6qH1O8RAvSIG05c_yy0S-u4D4nREjZWoRY007bC6rFj8VUUq8qQmMZ9c2-hYAseQ4rgwbrIY_6h1O2kwGuDpxC58tUYWzSgOGN9F-Y3XD4h3p7tBdv7r6manMEplvlb8bekA?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -556,8 +545,7 @@ publish: true
 > >
 > > **Gavland Pelegrino**
 >
-> > <span id="noticia-el-magistratus-enroca-iserlohn"></span>
-> > [!noticia] El Magistratus enroca Iserlohn
+> > [!noticia] El Magistratus enroca Iserlohn <span id="noticia-el-magistratus-enroca-iserlohn"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcgieWP2xWpy1X2rRd6lBV-B4YEdkRejayle7mlDkbAvQXsEiTve6yXT4Gs5X88Dc58wK6BYAqg6XHl412LG0C4tOsD1i26tQfM5wONum2KBElh51qP6BScadU3aqibNfnFGBHE?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcgieWP2xWpy1X2rRd6lBV-B4YEdkRejayle7mlDkbAvQXsEiTve6yXT4Gs5X88Dc58wK6BYAqg6XHl412LG0C4tOsD1i26tQfM5wONum2KBElh51qP6BScadU3aqibNfnFGBHE?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -579,8 +567,7 @@ publish: true
 > >
 > > **Tazzagan Zhine**
 >
-> > <span id="noticia-la-c-c-o-declara-la-ley-marcial"></span>
-> > [!noticia] La C.C.O. declara la ley marcial
+> > [!noticia] La C.C.O. declara la ley marcial <span id="noticia-la-c-c-o-declara-la-ley-marcial"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdPfqPQvdNaXOL8Bqw21YiiZDJLGkhqP2IemCj5kRKHviGQz9x5JSPNJBOHX7Avc_qttjD-EFE2gfDSAW4zDq5FpC2ruLz2NgsBaffcTpG2mlcuDXKLzW8rM0e6T0IVpdNKFcwh_Q?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdPfqPQvdNaXOL8Bqw21YiiZDJLGkhqP2IemCj5kRKHviGQz9x5JSPNJBOHX7Avc_qttjD-EFE2gfDSAW4zDq5FpC2ruLz2NgsBaffcTpG2mlcuDXKLzW8rM0e6T0IVpdNKFcwh_Q?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -610,8 +597,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-comienza-una-nueva-edicion-de-la-linea-azul"></span>
-> > [!noticia] Comienza una nueva edición de la Línea Azul
+> > [!noticia] Comienza una nueva edición de la Línea Azul <span id="noticia-comienza-una-nueva-edicion-de-la-linea-azul"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfGvp4CpJcS8fY7i-WgGMCG9spSGsEztEqkqn8f3onSB4QMcV6Y8psNdy8iLmU-EbFf8GCLY4zL3dNckQ7RFwzaQF9sKunEPQJ0pvWwv0aeUKSpEoLrQFzYfkE70bIwlvUCSXqBRw?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfGvp4CpJcS8fY7i-WgGMCG9spSGsEztEqkqn8f3onSB4QMcV6Y8psNdy8iLmU-EbFf8GCLY4zL3dNckQ7RFwzaQF9sKunEPQJ0pvWwv0aeUKSpEoLrQFzYfkE70bIwlvUCSXqBRw?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -631,8 +617,7 @@ publish: true
 > >
 > > **Tazzagan Zhine**
 >
-> > <span id="noticia-secuestro-en-peralte-miles-de-peregrinos-atrapados"></span>
-> > [!noticia] Secuestro en Peralte: miles de peregrinos atrapados
+> > [!noticia] Secuestro en Peralte: miles de peregrinos atrapados <span id="noticia-secuestro-en-peralte-miles-de-peregrinos-atrapados"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdlE_kHAfF434KllaOtsoLXJZxkClO0jzw9ZmNUfbApxtT3RmhQXUm1N8gLQcRrWY011cjkAfk-jbO4zTJaECe-y2nJDbEVR-kmV_TPN5CT-XWiGStj-G2NKBy9mUee7Hq6Ioxl2A?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdlE_kHAfF434KllaOtsoLXJZxkClO0jzw9ZmNUfbApxtT3RmhQXUm1N8gLQcRrWY011cjkAfk-jbO4zTJaECe-y2nJDbEVR-kmV_TPN5CT-XWiGStj-G2NKBy9mUee7Hq6Ioxl2A?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -650,8 +635,7 @@ publish: true
 > >
 > > **Kiara Pelegrino**
 >
-> > <span id="noticia-incidente-en-procesion-destapa-conflictos-internos"></span>
-> > [!noticia] Incidente en procesión destapa conflictos internos
+> > [!noticia] Incidente en procesión destapa conflictos internos <span id="noticia-incidente-en-procesion-destapa-conflictos-internos"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf-tn3zU4ByJF3CGxNVdAGsQH5LnLK6wX_iEuvFcDNAJ3cWgFDMThkaZzgB-pGMapyiwMbf_8i58LWyWgzndqUzWngR13TOFab3eKNvfLr8gcDm-6_iFimYFcpsifqOqjZJDIX_uA?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf-tn3zU4ByJF3CGxNVdAGsQH5LnLK6wX_iEuvFcDNAJ3cWgFDMThkaZzgB-pGMapyiwMbf_8i58LWyWgzndqUzWngR13TOFab3eKNvfLr8gcDm-6_iFimYFcpsifqOqjZJDIX_uA?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -677,8 +661,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-se-recrudece-la-epidemia-de-flor-de-consuelo"></span>
-> > [!noticia] Se recrudece la epidemia de flor de consuelo
+> > [!noticia] Se recrudece la epidemia de flor de consuelo <span id="noticia-se-recrudece-la-epidemia-de-flor-de-consuelo"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc7bzx8xLQlgRCKTjDUX1tkIpMF2EfPOvjF6unDJd4HPvUX87JnAeHMWFbzDNRamO6dimYT5qvkB_FoSP5EsIqBhmraF12u34Lv-vLebu5tWNfdpuf8I7OYAXkdZLRFE0BAPuz18g?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc7bzx8xLQlgRCKTjDUX1tkIpMF2EfPOvjF6unDJd4HPvUX87JnAeHMWFbzDNRamO6dimYT5qvkB_FoSP5EsIqBhmraF12u34Lv-vLebu5tWNfdpuf8I7OYAXkdZLRFE0BAPuz18g?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -696,8 +679,7 @@ publish: true
 > >
 > > **Gavlan Pelegrino**
 >
-> > <span id="noticia-el-wenwitanwamot-abandona-su-apoyo-a-la-paz"></span>
-> > [!noticia] El WënWïtanWämot abandona su apoyo a la paz
+> > [!noticia] El WënWïtanWämot abandona su apoyo a la paz <span id="noticia-el-wenwitanwamot-abandona-su-apoyo-a-la-paz"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcqdPD7PLSx2nxYj_T5whXy2I3oDiAfmfzpcQGew3lcY7dHi5jd0QgiuD2WGXdNANfFE5xm7Q2i7iQUCkiKylwfYAb_1ZBLwUXOB-AeYC_vNEzUA96Cs0cuMYlOc2iuMeuhv01AMQ?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcqdPD7PLSx2nxYj_T5whXy2I3oDiAfmfzpcQGew3lcY7dHi5jd0QgiuD2WGXdNANfFE5xm7Q2i7iQUCkiKylwfYAb_1ZBLwUXOB-AeYC_vNEzUA96Cs0cuMYlOc2iuMeuhv01AMQ?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -719,8 +701,7 @@ publish: true
 > >
 > > **Kiara Pelegrino**
 >
-> > <span id="noticia-un-nuevo-futuro-para-la-alta-costa"></span>
-> > [!noticia] Un nuevo futuro para la Alta Costa
+> > [!noticia] Un nuevo futuro para la Alta Costa <span id="noticia-un-nuevo-futuro-para-la-alta-costa"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcMOJEAh_3Z7Yt7QaRMa4Ag2Xd-C0jChmC_3IKX9DCNeZ4-ky-8m3YZ4YkyVumY67_pPx5pPtRRy2VopLNPfO4xHFm_JrIBKW3HYZ7cp763T09-30EiSZ0UYA1tNc03JE4IdEx3lg?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcMOJEAh_3Z7Yt7QaRMa4Ag2Xd-C0jChmC_3IKX9DCNeZ4-ky-8m3YZ4YkyVumY67_pPx5pPtRRy2VopLNPfO4xHFm_JrIBKW3HYZ7cp763T09-30EiSZ0UYA1tNc03JE4IdEx3lg?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -750,8 +731,7 @@ publish: true
 
 > [!periodico-3]
 >
-> > <span id="noticia-saboteados-los-acuerdos-de-paz"></span>
-> > [!noticia] Saboteados los acuerdos de paz
+> > [!noticia] Saboteados los acuerdos de paz <span id="noticia-saboteados-los-acuerdos-de-paz"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf4RiQ4h8rf3r3rF5GpibHEMjDJlORbiJqkt3Mme9jadzp2iCkvGqFJaik02iRfXYQSGNIduBwUKNFxEiv9GkBQNmWmaQoUHU5XAFIGYaHuZrnQ3qvWrBmsYzVDbkvs00uLJbtC?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf4RiQ4h8rf3r3rF5GpibHEMjDJlORbiJqkt3Mme9jadzp2iCkvGqFJaik02iRfXYQSGNIduBwUKNFxEiv9GkBQNmWmaQoUHU5XAFIGYaHuZrnQ3qvWrBmsYzVDbkvs00uLJbtC?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -769,8 +749,7 @@ publish: true
 > >
 > > ---
 >
-> > <span id="noticia-ataques-de-los-piropiratas-en-el-sur"></span>
-> > [!noticia] Ataques de los piropiratas en el sur
+> > [!noticia] Ataques de los piropiratas en el sur <span id="noticia-ataques-de-los-piropiratas-en-el-sur"></span>
 > >
 > > [![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcgGkXIWOzmj6Z_glYFEXM_bb8UOMHNOAQXAhsNUAiiUwO-gDGhMiiMe8GthD5S2DVXZww0cW17HJd1ZS5d8vjCCVYrxA7Y5da0Zm_MDlzWn3KSvtGMy2GmhZy8O32IlXWPjIU-IA?key=M_TmQV_05V-2zWr28sicB9_S)](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcgGkXIWOzmj6Z_glYFEXM_bb8UOMHNOAQXAhsNUAiiUwO-gDGhMiiMe8GthD5S2DVXZww0cW17HJd1ZS5d8vjCCVYrxA7Y5da0Zm_MDlzWn3KSvtGMy2GmhZy8O32IlXWPjIU-IA?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
@@ -792,8 +771,7 @@ publish: true
 > >
 > > ---
 >
-> > <span id="noticia-entrevista-al-alto-vigilio-urbino-gonzzola-el-azote"></span>
-> > [!noticia] Entrevista al Alto Vigilio Urbino Gonzzola, «el Azote»
+> > [!noticia] Entrevista al Alto Vigilio Urbino Gonzzola, «el Azote» <span id="noticia-entrevista-al-alto-vigilio-urbino-gonzzola-el-azote"></span>
 > > ![Retrato de Urbino Gonzzola](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfi_nzxRCGfX37LkO-ps-fnV_Rn-vlQ1EXVDoJK-6ydvoWEEkFK2EajVemV1dxKzvL60ahRlE7QI4LblbynOuqO0xhN47df4nBWEBCLuNmR_1GBHC4kE2bdNeqbt4C5bXyumty6VA?key=M_TmQV_05V-2zWr28sicB9_S)
 > >
 > > ---
