@@ -10,7 +10,7 @@
 :root[saved-theme="dark"] {
   color-scheme: dark;
   --light: #080b12;
-  --lightgray: #26344d;
+  --lightgray: #080b12; // Match background to hide idle graph links.
   --gray: #a0a9d9;
   --darkgray: #d6deec;
   --dark: #8bafe8;
