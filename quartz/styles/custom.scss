@@ -137,3 +137,82 @@
     color: var(--link-color-hover);
   }
 }
+
+// Portada de ArkeoFicta. Los callouts permiten editar el contenido en Obsidian.
+body[data-slug="index"] article {
+  .callout[data-callout^="arkeoficta-"] {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    color: var(--darkgray);
+
+    > .callout-title {
+      display: none;
+    }
+
+    > .callout-content {
+      display: block;
+      padding: 0;
+      overflow: visible;
+    }
+
+    h2,
+    h3 {
+      margin: 0;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+  }
+
+  .callout[data-callout="arkeoficta-intro"] {
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border: 1px solid color-mix(in srgb, var(--tertiary) 35%, var(--light));
+    border-radius: 1rem;
+    background:
+      radial-gradient(ellipse at top right, color-mix(in srgb, var(--tertiary) 22%, transparent), transparent 70%),
+      color-mix(in srgb, var(--secondary) 8%, var(--light));
+
+    h2 {
+      font-size: clamp(1.9rem, 5vw, 3rem);
+      line-height: 1.05;
+      letter-spacing: -0.035em;
+    }
+
+    p {
+      max-width: 62ch;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .callout[data-callout="arkeoficta-routes"] > .callout-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+  }
+
+  .callout[data-callout="arkeoficta-route"] {
+    min-width: 0;
+    padding: 1.15rem;
+    border: 1px solid color-mix(in srgb, var(--tertiary) 27%, var(--light));
+    border-radius: 0.75rem;
+    background: color-mix(in srgb, var(--secondary) 5%, var(--light));
+    overflow-wrap: anywhere;
+
+    ul {
+      margin: 0.75rem 0 0;
+      padding-inline-start: 1.2rem;
+    }
+
+    li + li {
+      margin-top: 0.4rem;
+    }
+  }
+}

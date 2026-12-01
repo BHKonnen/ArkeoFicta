@@ -9,29 +9,58 @@ publish: true
 
 _Quaerite et invenietis._
 
-ArkeoFicta es el archivo público de Ellea. Aquí puedes consultar quién gobierna un puerto, preparar la próxima travesía o seguir la historia de una facción.
+> [!arkeoficta-intro] Bienvenida
+>
+> ## Bienvenida a Ellea
+>
+> Ellea es el Mundo, aunque nadie parece ponerse de acuerdo en dónde está su centro. Hay quienes lo sitúan en Iserb y quienes lo buscan en las rutas del Mar del Albedrío. Entre ciudades, cultos y mares que se niegan a comportarse como deberían, cada pueblo conserva sus propios nombres y su propia memoria.
+>
+> ArkeoFicta es el archivo público de ese mundo. Puedes empezar por cualquiera de los recorridos y seguir los enlaces hacia lugares, personajes y conceptos de Ellea.
+>
+> **[[DATABASES/ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]** · Consulta personajes, lugares, eventos, handouts y reglas de juego.
+>
+> **[[ELLEA|Conocer Ellea]]** · [Durante la partida](#durante-la-partida)
 
-**[[DATABASES/ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]**\
-Consulta personajes, lugares, eventos, handouts y reglas de juego.
+## Explorar
+
+> [!arkeoficta-routes] Recorridos de lectura
+>
+> > [!arkeoficta-route] El mundo y sus lugares
+> >
+> > ### El mundo y sus lugares
+> >
+> > - [[El Mar del Albedrío|Mar del Albedrío]] · Costas, puertos y rutas de campaña.
+> > - [[Especies del Albedrío]] y [[WORBUILDING CONOCIMIENTOS/CULTURAS Y LENGUAS/Lenguas del Albedrío|Lenguas del Albedrío]] · Comunidades, especies inteligentes e idiomas de la región.
+> > - [[Iserb]] y [[La Ciudad de Iserb|la Ciudad de Iserb]] · El Estado y la ciudad, con sus instituciones y su vida urbana.
+>
+> > [!arkeoficta-route] Historia, tiempo y memoria
+> >
+> > ### Historia, tiempo y memoria
+> >
+> > - [[Calendario de Ellea]] · Cómo se mide el tiempo.
+> > - [[Timeline del Albedrío|Cronología del Albedrío]] · Qué ocurrió en cada época.
+> > - [[Glosario y desambiguaciones|Glosario]] · Términos y nombres que conviene distinguir.
+>
+> > [!arkeoficta-route] Sociedades y poderes
+> >
+> > ### Sociedades y poderes
+> >
+> > - [[Templo Ecuménico del Camino de Iserb]] · Institución religiosa central de Iserb.
+> > - [[Templus Magistratus]] · Orden eclesiástica y judicial.
+> > - [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] · Controla La Fuente y parte de El Acueducto.
+> > - [[Wën Wïtan Wämot]] · Asamblea de Estados y dinastías gobernantes.
+>
+> > [!arkeoficta-route] Magia y conocimientos
+> >
+> > ### Magia y conocimientos
+> >
+> > - [[CHISPA|La Chispa]] · Introducción a la magia de Ellea.
+> > - [[Magia El Aquelarre|El Aquelarre]] · Tradición y práctica mágica.
+> > - [[Marcos de entendimiento de la Magia|Marcos de entendimiento de la magia]] · Cómo se estudia y se interpreta.
 
 ## Durante la partida
 
 - **[[Escriba del peregrino (ENTRADAS)|El Escriba del Peregrino]]** · Noticias y ediciones del periódico.
 - **[[Recompensas Mar del Albedrío|Recompensas del Mar del Albedrío]]** · Piratas, apodos y recompensas.
 - **[[La Golondrina Negra]]** · Estado del barco, tripulación, puestos y maniobras.
-- **[[Feats del Albedrío|Dotes del Albedrío]]** · Requisitos y efectos de las feats de campaña.
-
-## Conocer Ellea
-
-- **[[ELLEA|Ellea]] y [[El Mar del Albedrío|el Mar del Albedrío]]** · Del planeta y sus continentes a las costas, los puertos y las rutas de campaña.
-- **[[Pueblos del Albedrío]]**, **[[Especies del Albedrío]]** y **[[WORBUILDING CONOCIMIENTOS/CULTURAS Y LENGUAS/Lenguas del Albedrío|Lenguas del Albedrío]]** · Comunidades, especies inteligentes e idiomas de la región.
-- **[[Iserb]] y [[La Ciudad de Iserb|la Ciudad de Iserb]]** · El Estado y la ciudad, con sus instituciones y su vida urbana.
-- **[[Calendario de Ellea]] y [[Timeline del Albedrío|Cronología del Albedrío]]** · Cómo se cuenta el tiempo y qué ocurrió en cada época.
-- **[[CHISPA|La Chispa]] y [[Marcos de entendimiento de la Magia|las escuelas de magia]]** · Cómo se entiende y se practica la magia en Ellea.
-
-## Sociedades y poderes
-
-- **[[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental (C.C.O.)]]** · Compañía-Estado que controla La Fuente y parte de la infraestructura de El Acueducto.
-- **[[Wën Wïtan Wämot]]** · Asamblea política que reúne a representantes de los Estados y las dinastías gobernantes.
-- **[[Templo Ecuménico del Camino de Iserb]]** · Institución religiosa central de Iserb.
-- **[[Templus Magistratus]]** · Orden eclesiástica y judicial.
+- **[[Feats del Albedrío|Dotes del Albedrío]]** · Requisitos y efectos de las dotes de campaña.
