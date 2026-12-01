@@ -19,6 +19,8 @@ _Quaerite et invenietis._
 >
 > **[[DATABASES/ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]** · Consulta personajes, lugares, eventos, handouts y reglas de juego.
 >
+> **[[Galeria de personajes|Galería de personajes]]** · Explora los retratos y las fichas de los personajes.
+>
 > **[[ELLEA|Conocer Ellea]]** · [Durante la partida](#durante-la-partida)
 
 ## Explorar
@@ -59,6 +61,8 @@ _Quaerite et invenietis._
 > > - [[Marcos de entendimiento de la Magia|Marcos de entendimiento de la magia]] · Cómo se estudia y se interpreta.
 
 ## Durante la partida
+
+- **[[Galeria de personajes|Galería de personajes]]** · Retratos y fichas de los personajes de Ellea.
 
 - **[[Escriba del peregrino (ENTRADAS)|El Escriba del Peregrino]]** · Noticias y ediciones del periódico.
 - **[[Recompensas Mar del Albedrío|Recompensas del Mar del Albedrío]]** · Piratas, apodos y recompensas.
