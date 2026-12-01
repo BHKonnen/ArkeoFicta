@@ -1,13 +1,10 @@
 ---
-publish: true
+title: ArkeoFicta
 aliases:
   - Índice de Arkeoficta
   - Guía de Ellea
-title: ArkeoFicta
-created: 2026-11-23T15:13:58.824Z
-modified: 2026-12-01T14:24:45.293Z
-published: 2026-12-01T14:24:45.293Z
 resumen: Índice público para explorar el mundo, la historia, las sociedades y la magia de Ellea.
+publish: true
 ---
 
 _Quaerite et invenietis._
@@ -27,7 +24,7 @@ Consulta personajes, lugares, eventos, handouts y reglas de juego.
 ## Conocer Ellea
 
 - **[[ELLEA|Ellea]] y [[El Mar del Albedrío|el Mar del Albedrío]]** · Del planeta y sus continentes a las costas, los puertos y las rutas de campaña.
-- **[[Pueblos y especies del Albedrío]]** · Especies inteligentes, comunidades y lenguas de la región.
+- **[[Pueblos y especies del Albedrío|Pueblos del Albedrío]]**, **[[Especies del Albedrío]]** y **[[WORBUILDING CONOCIMIENTOS/CULTURAS Y LENGUAS/Lenguas del Albedrío|Lenguas del Albedrío]]** · Comunidades, especies inteligentes e idiomas de la región.
 - **[[Iserb]] y [[La Ciudad de Iserb|la Ciudad de Iserb]]** · El Estado y la ciudad, con sus instituciones y su vida urbana.
 - **[[Calendario de Ellea]] y [[Timeline del Albedrío|Cronología del Albedrío]]** · Cómo se cuenta el tiempo y qué ocurrió en cada época.
 - **[[CHISPA|La Chispa]] y [[Marcos de entendimiento de la Magia|las escuelas de magia]]** · Cómo se entiende y se practica la magia en Ellea.

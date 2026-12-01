@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-01T14:49:48.741Z
-modified: 2026-12-01T14:59:42.958Z
-published: 2026-12-01T14:59:42.958Z
+modified: 2026-12-01T15:11:02.925Z
+published: 2026-12-01T15:11:02.925Z
 topic: historia
 multi_tag:
   - Cronología
@@ -38,21 +38,19 @@ related_characters:
 
 ## Acontecimientos
 
-**Entradas de 3033 DE · 3215 CMA**
-
-- **El Sabotaje de la Paz en Brotante** · Diplomacia. Amilwa ataca Brotante con Manglar Homicida y rompe las negociaciones entre el Segmento de Sangre y la C.C.O.
-- **Rojos vs Verdes continuan sus feudos** · Guerra. Rojos y Verdes intensifican su conflicto; el ataque a Wën-Wareni deja más de un millar de víctimas.
-- **El Wämot abandona las negociaciones de paz** · Política. El WënWïtanWämot abandona la mediación y las tesis nacionalistas ganan fuerza.
-- **El Asedio de Peralte del Lago** · Guerra. El Segmento de Sangre toma Peralte, retiene a peregrinos y paraliza rutas comerciales y religiosas.
-- **La Ley Marcial de la C.C.O.** · Seguridad. La compañía endurece controles sobre personas, mercancías y artefactos tras los ataques contra Brotante, Peralte y Sorgente Prima.
-- **La Crisis Arancelaria de Mäp** · Economía. Reocardo usa el grano para presionar a los principados, agravando las tensiones con Puerto Esmeralda, Iserb y el Wämot.
-- **El Ataque a la Asamblea de Wën-Wäbat** · Guerra. El atentado de los Piratas Verdes desacredita al Templus Magistratus y cuestiona la seguridad institucional.
-- **La Caída del Despeñador** · Política. La implicación de Reocardo en el tráfico de armamento conduce a su destitución, asedio y muerte.
-- **La Revolución Republicana de Mäp** · Política. Puerto de Mäp proclama una república mientras el territorio queda dividido entre revolucionarios y leales al antiguo régimen.
-- **La Operación Tormenta del Océano** · Guerra. La C.C.O. moviliza su armada automatizada contra las bandas piratas y vulnera los Acuerdos Anélicos.
-- **El Regreso de Barba Ciprés** · Guerra. Barba Ciprés recupera el mando de los Piratas Verdes en Terrade y restaura su autoridad.
-- **El Motín de Iserlohn** · Guerra. Una coalición pirata toma la fortaleza-prisión y establece el Triunvirato Pirata.
-- **Los Papeles de Mediamejilla** · Instituciones. Los documentos de Iserlohn revelan corrupción, tráfico de influencias y operaciones clandestinas.
-- **La Crisis del Dodecadrón** · Instituciones. Iserlohn, Mäp y la cercanía con la C.C.O. dividen las confesiones de Iserb y paralizan al consejo.
-- **La Segunda Crisis Tikar** · Crisis. Refugiados, cenizas, malas cosechas y el corte de exportaciones amenazan la subsistencia regional.
-- **La Gran Asamblea de Waipo** · Diplomacia. Las princesas debaten la guerra, los privilegios nobiliarios y el futuro del Wämot.
+- **3033 DE · 3215 CMA — El Sabotaje de la Paz en Brotante** · Diplomacia. Amilwa ataca Brotante con Manglar Homicida y rompe las negociaciones entre el Segmento de Sangre y la C.C.O.
+- **3033 DE · 3215 CMA — Rojos vs Verdes continuan sus feudos** · Guerra. Rojos y Verdes intensifican su conflicto; el ataque a Wën-Wareni deja más de un millar de víctimas.
+- **3033 DE · 3215 CMA — El Wämot abandona las negociaciones de paz** · Política. El WënWïtanWämot abandona la mediación y las tesis nacionalistas ganan fuerza.
+- **3033 DE · 3215 CMA — El Asedio de Peralte del Lago** · Guerra. El Segmento de Sangre toma Peralte, retiene a peregrinos y paraliza rutas comerciales y religiosas.
+- **3033 DE · 3215 CMA — La Ley Marcial de la C.C.O.** · Seguridad. La compañía endurece controles sobre personas, mercancías y artefactos tras los ataques contra Brotante, Peralte y Sorgente Prima.
+- **3033 DE · 3215 CMA — La Crisis Arancelaria de Mäp** · Economía. Reocardo usa el grano para presionar a los principados, agravando las tensiones con Puerto Esmeralda, Iserb y el Wämot.
+- **3033 DE · 3215 CMA — El Ataque a la Asamblea de Wën-Wäbat** · Guerra. El atentado de los Piratas Verdes desacredita al Templus Magistratus y cuestiona la seguridad institucional.
+- **3033 DE · 3215 CMA — La Caída del Despeñador** · Política. La implicación de Reocardo en el tráfico de armamento conduce a su destitución, asedio y muerte.
+- **3033 DE · 3215 CMA — La Revolución Republicana de Mäp** · Política. Puerto de Mäp proclama una república mientras el territorio queda dividido entre revolucionarios y leales al antiguo régimen.
+- **3033 DE · 3215 CMA — La Operación Tormenta del Océano** · Guerra. La C.C.O. moviliza su armada automatizada contra las bandas piratas y vulnera los Acuerdos Anélicos.
+- **3033 DE · 3215 CMA — El Regreso de Barba Ciprés** · Guerra. Barba Ciprés recupera el mando de los Piratas Verdes en Terrade y restaura su autoridad.
+- **3033 DE · 3215 CMA — El Motín de Iserlohn** · Guerra. Una coalición pirata toma la fortaleza-prisión y establece el Triunvirato Pirata.
+- **3033 DE · 3215 CMA — Los Papeles de Mediamejilla** · Instituciones. Los documentos de Iserlohn revelan corrupción, tráfico de influencias y operaciones clandestinas.
+- **3033 DE · 3215 CMA — La Crisis del Dodecadrón** · Instituciones. Iserlohn, Mäp y la cercanía con la C.C.O. dividen las confesiones de Iserb y paralizan al consejo.
+- **3033 DE · 3215 CMA — La Segunda Crisis Tikar** · Crisis. Refugiados, cenizas, malas cosechas y el corte de exportaciones amenazan la subsistencia regional.
+- **3033 DE · 3215 CMA — La Gran Asamblea de Waipo** · Diplomacia. Las princesas debaten la guerra, los privilegios nobiliarios y el futuro del Wämot.

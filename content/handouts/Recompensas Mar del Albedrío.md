@@ -7,8 +7,8 @@ created: 2026-11-30T08:06:44.415Z
 modified: 2026-11-30T08:11:07.512Z
 published: 2026-11-30T08:11:07.512Z
 tags:
-  - "#handouts"
-  - "#hanldouts"
+  - handouts
+  - hanldouts
 handout_type: registro-de-recompensas
 campana:
   - albedrio
