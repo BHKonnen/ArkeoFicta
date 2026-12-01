@@ -100,10 +100,10 @@ Timeline.afterDOMLoaded = "\n(() => {\nasync function init() {\n const host=docu
 
 
 const Gallery: QuartzComponent = ({fileData, allFiles}) => {
- if (!fileData.slug || String(fileData.slug) !== "Galeria-de-personajes") return null
+ if (!fileData.slug || ![String(fileData.slug).split("/").pop() ?? "", String(fileData.frontmatter?.title ?? "")].some(s => normalize(s) === "galeria de personajes")) return null
  const people = allFiles.flatMap(f => {
  const m = f.frontmatter as Record<string,unknown> | undefined
- if (!f.slug || !m || m.publish === false || m.unlisted || m.password || m.draft || (!m.character_type && !/^PERSONAJES-Y-PROTAGONISTAS\//i.test(String(f.slug))) || /(?:^|\/)Test$/i.test(String(f.slug))) return []
+ if (!f.slug || !m || m.publish === false || m.unlisted || m.password || m.draft || (!m.character_type && !normalize(String(f.slug).split("/")[0]).startsWith("personajes y protagonistas")) || /(?:^|\/)Test$/i.test(String(f.slug))) return []
  const title = String(m.title ?? String(f.slug).split("/").pop()?.replace(/-/g," "))
  const campaigns = values(m.campana)
  return [{title, campaigns, status: values(m.estado_vital)[0], summary: values(m.resumen)[0], aliases:values(m.aliases), url:resolveRelative(fileData.slug!,f.slug)}]
