@@ -1,9 +1,10 @@
 ---
 publish: true
 created: 2026-02-08T17:05:38.754Z
-modified: 2026-11-24T12:09:33.570Z
-published: 2026-11-24T12:09:33.570Z
+modified: 2026-12-01T13:59:20.716Z
+published: 2026-12-01T13:59:20.716Z
 resumen: El planeta habitado de Ellea, sus continentes y sus dos satélites.
+location_type: planet
 ---
 
 # ELLEA

@@ -7,6 +7,9 @@ filters:
         - file.hasProperty("character_type")
         - file.hasProperty("event_type")
         - file.hasProperty("location_type")
+        - file.hasProperty("handout_type")
+        - file.hasTag("Homebrew")
+        - handout_type == "ficha-de-barco"
 unlisted: true
 formulas:
   chronological_order: if(calendar_era && calendar_year, (if(calendar_era == "mitica", 0, if(calendar_era == "primera-era", 1, if(calendar_era == "segunda-era", 2, 3))) * 1000000000) + (calendar_year * 1000) + (if(calendar_month, (calendar_month - 1) * 40, 0)) + if(calendar_day, calendar_day, 0), 9999999999)
@@ -33,11 +36,21 @@ properties:
     displayName: Tipo de lugar
   parent_location:
     displayName: Ubicación superior
+  handout_type:
+    displayName: Tipo de handout
   campana:
     displayName: Campaña
   formula.chronological_order:
     displayName: Orden cronológico
 views:
+  - type: table
+    name: Todas
+    order:
+      - file.name
+      - resumen
+    sort:
+      - property: file.name
+        direction: ASC
   - type: table
     name: Entradas
     filters:
@@ -92,6 +105,34 @@ views:
       - location_type
       - parent_location
       - resumen
+      - campana
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Handouts
+    filters:
+      and:
+        - file.hasProperty("handout_type")
+    order:
+      - file.name
+      - resumen
+      - handout_type
+      - campana
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Homebrew
+    filters:
+      or:
+        - file.hasTag("Homebrew")
+        - handout_type == "ficha-de-barco"
+    order:
+      - file.name
+      - resumen
+      - topic
+      - handout_type
       - campana
     sort:
       - property: file.name

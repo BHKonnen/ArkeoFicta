@@ -4,11 +4,10 @@ aliases:
   - Golondrina Negra
   - Hoja de barco de los Peregrinos Sordos
 created: 2026-11-30T08:13:29.833Z
-modified: 2026-11-30T08:14:31.698Z
-published: 2026-11-30T08:14:31.698Z
+modified: 2026-11-30T09:28:10.303Z
+published: 2026-11-30T09:28:10.303Z
 tags:
-  - "#handouts"
-  - "#hanldouts"
+  - handouts
 handout_type: ficha-de-barco
 campana:
   - albedrio
