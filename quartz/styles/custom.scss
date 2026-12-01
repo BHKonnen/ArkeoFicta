@@ -29,12 +29,6 @@
   overflow: visible;
 }
 
-// Quartz envuelve los callouts anidados en un blockquote.
-.callout[data-callout^="periodico-"] > .callout-content > blockquote {
-  display: contents;
-  margin: 0;
-}
-
 .callout[data-callout="periodico-3"] > .callout-content {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
