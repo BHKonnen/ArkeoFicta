@@ -216,3 +216,50 @@ body[data-slug="index"] article {
     }
   }
 }
+
+
+// ArkeoFicta: modern encyclopedia reading layout.
+@media all and ($desktop) {
+  .page { max-width: 1800px; }
+  .page:not([data-frame="full-width"]):not([data-frame="minimal"]) > #quartz-body {
+    grid-template-columns: minmax(220px, 270px) minmax(0, 1fr) minmax(220px, 270px);
+    column-gap: 24px;
+    padding-inline: 20px;
+    & .sidebar { padding-inline: 1.25rem; min-width: 0; }
+    & .center { min-width: 0; }
+  }
+}
+
+body:not([data-slug="index"]) .page {
+  .article-title {
+    font-size: clamp(2rem, 3vw, 2.625rem);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+  .center > article {
+    font-size: 17px;
+    line-height: 1.7;
+    min-width: 0;
+    > p { line-height: 1.7; margin-block: 0.9em; }
+    > ul, > ol { line-height: 1.7; }
+    > ul li, > ol li { line-height: 1.7; }
+    > h1, > h2, > h3, > h4 { line-height: 1.25; font-weight: 650; letter-spacing: -0.015em; }
+    > h1 { font-size: 2rem; }
+    > h2 { font-size: 1.75rem; margin-top: 2rem; padding-bottom: .35rem; border-bottom: 1px solid var(--background-modifier-border, var(--gray)); }
+    > h3 { font-size: 1.4rem; margin-top: 1.65rem; }
+    > h4 { font-size: 1.15rem; }
+    > p a.internal:not(.tag-link), > ul a.internal:not(.tag-link), > ol a.internal:not(.tag-link) {
+      background: transparent;
+      padding: 0;
+      line-height: inherit;
+      text-underline-offset: .18em;
+      &:hover, &:focus-visible { text-decoration: underline; }
+    }
+    > blockquote { padding: .3rem 1rem; background: color-mix(in srgb, var(--secondary) 5%, transparent); }
+    > .table-container { max-width: 100%; }
+  }
+}
+@media all and ($mobile) {
+  body:not([data-slug="index"]) .page .center > article { font-size: 16px; }
+}
