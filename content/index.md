@@ -5,34 +5,36 @@ aliases:
   - Guía de Ellea
 title: ArkeoFicta
 created: 2026-11-23T15:13:58.824Z
-modified: 2026-11-28T10:51:36.067Z
-published: 2026-11-28T10:51:36.067Z
+modified: 2026-12-01T14:24:45.293Z
+published: 2026-12-01T14:24:45.293Z
 resumen: Índice público para explorar el mundo, la historia, las sociedades y la magia de Ellea.
 ---
 
 _Quaerite et invenietis._
 
-Bienvenido a Arkeoficta, el archivo público de [[ELLEA|Ellea]]. No hace falta conocer el mundo de antemano: cada recorrido parte de una entrada amplia y conduce hacia ciudades, grupos, personajes y conceptos más concretos.
+ArkeoFicta es el archivo público de Ellea. Aquí puedes consultar quién gobierna un puerto, preparar la próxima travesía o seguir la historia de una facción.
 
-## Explorar
+**[[DATABASES/ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]**\
+Consulta personajes, lugares, eventos, handouts y reglas de juego.
 
-### El mundo y sus lugares
+## Durante la partida
 
-- [[ELLEA|Ellea]] - una primera mirada al mundo.
-- [[Iserb]] y [[La Ciudad de Iserb]] —-Estado y centro del universo.
+- **[[Escriba del peregrino (ENTRADAS)|El Escriba del Peregrino]]** · Noticias y ediciones del periódico.
+- **[[Recompensas Mar del Albedrío|Recompensas del Mar del Albedrío]]** · Piratas, apodos y recompensas.
+- **[[La Golondrina Negra]]** · Estado del barco, tripulación, puestos y maniobras.
+- **[[Feats del Albedrío|Dotes del Albedrío]]** · Requisitos y efectos de las feats de campaña.
 
-### Historia, tiempo y memoria
+## Conocer Ellea
 
-- [[Calendario de Ellea]] - los calendarios y formas de medir el tiempo.
-- [[Glosario y desambiguaciones]] - términos y nombres que conviene distinguir.
+- **[[ELLEA|Ellea]] y [[El Mar del Albedrío|el Mar del Albedrío]]** · Del planeta y sus continentes a las costas, los puertos y las rutas de campaña.
+- **[[Pueblos y especies del Albedrío]]** · Especies inteligentes, comunidades y lenguas de la región.
+- **[[Iserb]] y [[La Ciudad de Iserb|la Ciudad de Iserb]]** · El Estado y la ciudad, con sus instituciones y su vida urbana.
+- **[[Calendario de Ellea]] y [[Timeline del Albedrío|Cronología del Albedrío]]** · Cómo se cuenta el tiempo y qué ocurrió en cada época.
+- **[[CHISPA|La Chispa]] y [[Marcos de entendimiento de la Magia|las escuelas de magia]]** · Cómo se entiende y se practica la magia en Ellea.
 
-### Sociedades y poderes
+## Sociedades y poderes
 
-- [[Templo Ecuménico del Camino de Iserb]] - institución religiosa central.
-- [[Templus Magistratus]] - orden eclesiástica y judicial.
-
-### Magia y conocimientos
-
-- [[CHISPA]] — una introducción a la magia de Ellea.
-- [[Magia El Aquelarre]] — tradición y práctica mágica.
-- [[Marcos de entendimiento de la Magia]] — maneras de pensar y estudiar la magia.
+- **[[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental (C.C.O.)]]** · Compañía-Estado que controla La Fuente y parte de la infraestructura de El Acueducto.
+- **[[Wën Wïtan Wämot]]** · Asamblea política que reúne a representantes de los Estados y las dinastías gobernantes.
+- **[[Templo Ecuménico del Camino de Iserb]]** · Institución religiosa central de Iserb.
+- **[[Templus Magistratus]]** · Orden eclesiástica y judicial.

@@ -4,11 +4,10 @@ aliases:
   - La Balada
   - Balada del Reloj Derrocado
 created: 2026-02-08T17:05:39.079Z
-modified: 2026-11-30T08:03:48.450Z
-published: 2026-11-30T08:03:48.450Z
+modified: 2026-11-30T09:47:55.832Z
+published: 2026-11-30T09:47:55.832Z
 tags:
-  - "#handouts"
-  - "#hanldouts"
+  - handouts
 handout_type: balada
 campana:
   - ellea-base
@@ -53,4 +52,4 @@ related_entries:
 > [!tip] Uso en mesa
 > Entrega la sección «Lectura en voz alta» tal cual. Las referencias de «Vínculos conocidos» sirven como apoyo para el director o para una versión anotada del handout.
 
-#handouts #hanldouts
+#handouts

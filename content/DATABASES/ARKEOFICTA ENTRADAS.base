@@ -1,3 +1,4 @@
+unlisted: true
 filters:
   and:
     - file.ext == "md"
@@ -6,13 +7,14 @@ filters:
         - file.hasProperty("topic")
         - file.hasProperty("character_type")
         - file.hasProperty("event_type")
+        - file.hasProperty("chronology_kind")
         - file.hasProperty("location_type")
         - file.hasProperty("handout_type")
         - file.hasTag("Homebrew")
         - handout_type == "ficha-de-barco"
-unlisted: true
 formulas:
-  chronological_order: if(calendar_era && calendar_year, (if(calendar_era == "mitica", 0, if(calendar_era == "primera-era", 1, if(calendar_era == "segunda-era", 2, 3))) * 1000000000) + (calendar_year * 1000) + (if(calendar_month, (calendar_month - 1) * 40, 0)) + if(calendar_day, calendar_day, 0), 9999999999)
+  chronological_order: if(calendar_year != null, (calendar_year * 1000) + if(calendar_month, (calendar_month - 1) * 40, 0) + if(calendar_day, calendar_day, 0), if(calendar_before_year != null, (calendar_before_year * 1000) - 0.5, 9999999999))
+  historical_level: if(chronology_kind == "era", "Era", if(chronology_kind == "edad", "Edad", if(chronology_kind == "periodo", "Período de años", "Evento")))
 properties:
   file.name:
     displayName: Nombre
@@ -40,6 +42,24 @@ properties:
     displayName: Tipo de handout
   campana:
     displayName: Campaña
+  formula.historical_level:
+    displayName: Nivel histórico
+  calendar_age:
+    displayName: Edad
+  calendar_year_end:
+    displayName: Fin imperial
+  iserbita_year:
+    displayName: Año iserbita
+  iserbita_year_end:
+    displayName: Fin iserbita
+  calendar_before_year:
+    displayName: Anterior al año imperial
+  calendar_precision:
+    displayName: Precisión de fecha
+  related_locations:
+    displayName: Lugares
+  related_characters:
+    displayName: Personajes
   formula.chronological_order:
     displayName: Orden cronológico
 views:
@@ -83,17 +103,26 @@ views:
   - type: table
     name: Eventos
     filters:
-      and:
+      or:
+        - file.hasProperty("chronology_kind")
         - file.hasProperty("event_type")
     order:
-      - formula.chronological_order
       - file.name
-      - calendar_era
+      - formula.historical_level
       - calendar_year
+      - calendar_year_end
+      - iserbita_year
+      - iserbita_year_end
+      - calendar_before_year
+      - calendar_era
+      - calendar_age
       - event_type
-      - campana
+      - related_locations
+      - related_characters
     sort:
       - property: formula.chronological_order
+        direction: ASC
+      - property: file.name
         direction: ASC
   - type: table
     name: Lugares

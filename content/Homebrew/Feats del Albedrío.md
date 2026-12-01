@@ -7,7 +7,7 @@ created: 2026-11-30T07:07:02.113Z
 modified: 2026-11-30T09:18:19.468Z
 published: 2026-11-30T09:18:19.468Z
 tags:
-  - "#Homebrew"
+  - Homebrew
 topic: reglas
 source_note: Notion importado
 ---

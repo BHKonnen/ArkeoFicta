@@ -5,14 +5,23 @@ aliases:
   - Mar Extraño
   - Mar del Albedrío
 created: 2026-02-08T17:05:38.769Z
-modified: 2026-11-28T10:54:17.468Z
-published: 2026-11-28T10:54:17.468Z
+modified: 2026-12-01T14:17:48.558Z
+published: 2026-12-01T14:17:48.558Z
 resumen: Gran mar de [[Primordia]] cuyas aguas desafían la gravedad.
 location_type: mar
 parent_location: "[[Primordia]]"
 campana:
   - segunda-campaña
 ---
+
+## Consulta rápida
+
+Mar interior del suroeste de [[Primordia]]. En sus costas, el agua se eleva en paredes que en algunos puntos alcanzan hasta kilómetro y medio.
+
+- **¿Qué regiones abarca?** [[#Subregiones y costas|Subregiones y costas]] y [[#Límites|límites del mar]].
+- **¿Qué puertos hay?** [[#Ciudades y asentamientos|Ciudades y asentamientos]] y [[Ciudades del Albedrío|lista de puertos y pecios]].
+- **¿Cómo se atraviesa?** [[Las Travesías del Albedrío|Rutas de navegación]].
+- **¿Quién controla qué?** [[#Poderes y Estados del Albedrío|Poderes y Estados]] y [[#Situación actual|situación actual]].
 
 <iframe
   src="https://miro.com/app/live-embed/uXjVHKMmLQc=/?autoplay=true"
