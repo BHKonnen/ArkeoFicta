@@ -4,11 +4,10 @@ aliases:
   - Recompensas del Mar del Albedrío
   - Lista de recompensas
 created: 2026-11-30T08:06:44.415Z
-modified: 2026-11-30T08:11:07.512Z
-published: 2026-11-30T08:11:07.512Z
+modified: 2026-12-01T15:15:21.750Z
+published: 2026-12-01T15:15:21.750Z
 tags:
-  - handouts
-  - hanldouts
+  - "#handouts"
 handout_type: registro-de-recompensas
 campana:
   - albedrio
