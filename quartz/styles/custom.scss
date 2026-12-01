@@ -6,6 +6,83 @@
 
 // put your custom CSS here!
 
+// El Escriba del Peregrino: ediciones en columnas.
+.callout[data-callout^="periodico-"],
+.callout[data-callout="noticia"] {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: inherit;
+}
+
+.callout[data-callout^="periodico-"] > .callout-title {
+  display: none !important;
+}
+
+.callout[data-callout^="periodico-"] > .callout-content {
+  display: grid !important;
+  gap: 28px;
+  align-items: start;
+  padding: 0;
+  overflow: visible;
+}
+
+// Quartz envuelve los callouts anidados en un blockquote.
+.callout[data-callout^="periodico-"] > .callout-content > blockquote {
+  display: contents;
+  margin: 0;
+}
+
+.callout[data-callout="periodico-3"] > .callout-content {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.callout[data-callout="periodico-2"] > .callout-content {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.callout[data-callout="periodico-1"] > .callout-content {
+  grid-template-columns: 1fr;
+}
+
+.callout[data-callout="noticia"] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.callout[data-callout="noticia"] .callout-icon {
+  display: none !important;
+}
+
+.callout[data-callout="noticia"] > .callout-title {
+  padding: 0 0 12px;
+  font-size: 1.15em;
+  font-weight: 700;
+  color: inherit;
+}
+
+.callout[data-callout="noticia"] img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+.callout[data-callout="noticia"] p {
+  font-size: 0.9em;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .callout[data-callout^="periodico-"] > .callout-content {
+    grid-template-columns: 1fr;
+  }
+}
+
 // ArkeoFicta: dark palette, above the installed theme's CSS layers.
 :root[saved-theme="dark"] {
   color-scheme: dark;
