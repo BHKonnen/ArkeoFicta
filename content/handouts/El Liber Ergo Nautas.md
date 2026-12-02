@@ -4,7 +4,7 @@ created: 2026-12-02T09:54:35.990Z
 modified: 2026-12-02T11:56:52.083Z
 published: 2026-12-02T11:56:52.083Z
 tags:
-  - "#Handouts"
+  - Handouts
 resumen: Código de conducta de la piratería en el Mar del Albedrío.
 handout_type: libro
 campana:

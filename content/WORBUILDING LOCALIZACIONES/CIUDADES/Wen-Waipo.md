@@ -5,8 +5,8 @@ aliases:
   - Wën-Waipo
   - Wën Waipo
 created: 2026-02-08T17:05:38.564Z
-modified: 2026-11-28T16:25:01.505Z
-published: 2026-11-28T16:25:01.505Z
+modified: 2026-12-02T16:43:56.102Z
+published: 2026-12-02T16:43:56.102Z
 city_type: Ciudad grande
 population: Aproximadamente 150.000 habitantes
 region: Península de las Brujas, Alta Costa del Mar del Albedrío
@@ -44,6 +44,8 @@ La ciudad de Wen-Waipo también conocida como la "Ciudad de Las brujas" es la te
 ## NOMBRE CEREMONIAL:
 
 La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Trono de Alabastro. La Gran Morada de los hojas del Éxodo, la Ciudad Sabia, Hija y sede la Luna Llena, Amiga del Oricalco, Regada con la Sangre de Mil Dinastías. Primero de los círculos.  Regalada por Wen como capital para sus enjoyadas y poderosas hijas.
+
+El [[Círculo de la Luna]], también llamado **Aquelarre de las Brujas**, es el círculo de Waipo. Lo integran docentes de la [[Universidad de la Luna Llena]] y lo lidera la princesa [[Princesa Amarantha Alabastro Espiral|Amarantha Alabastro Espiral]].
 
 ## Barrios y lugares destacados
 

@@ -6,7 +6,7 @@ created: 2026-11-23T14:13:39.545Z
 modified: 2026-12-01T13:59:20.718Z
 published: 2026-12-01T13:59:20.718Z
 tags:
-  - "#meta/wiki"
+  - meta/wiki
 handout_type: guia-de-referencia
 resumen: Guía visual de símbolos religiosos y de asociaciones de Ellea.
 ---

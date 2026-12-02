@@ -4,7 +4,7 @@ created: 2026-12-01T17:09:01.744Z
 modified: 2026-12-01T17:16:00.996Z
 published: 2026-12-01T17:16:00.996Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Relato epistolar de las aventuras de Al-Bahri y la tripulación del Santa Fortuna.
 handout_type: libro
 campana:

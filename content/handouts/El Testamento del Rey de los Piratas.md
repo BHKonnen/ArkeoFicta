@@ -4,7 +4,7 @@ created: 2026-12-01T17:16:40.636Z
 modified: 2026-12-01T17:21:28.050Z
 published: 2026-12-01T17:21:28.050Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Documento atribuido al Rey de los Piratas.
 handout_type: testamento
 campana:

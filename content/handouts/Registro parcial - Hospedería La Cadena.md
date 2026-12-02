@@ -4,7 +4,7 @@ created: 2026-12-01T17:16:40.634Z
 modified: 2026-12-01T17:22:09.724Z
 published: 2026-12-01T17:22:09.724Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Fragmentos recuperados del registro de custodia infantil de la Hospedería La Cadena.
 handout_type: registro
 campana:

@@ -4,7 +4,7 @@ created: 2026-12-01T15:37:06.939Z
 modified: 2026-12-01T15:40:15.103Z
 published: 2026-12-01T15:40:15.103Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Poemas y rimas de Pazzo el Payaso, agrupados por las personas a quienes se dirigen o mencionan.
 handout_type: poema
 campana:

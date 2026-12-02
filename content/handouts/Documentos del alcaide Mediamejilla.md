@@ -4,7 +4,7 @@ created: 2026-12-01T17:16:40.635Z
 modified: 2026-12-01T17:22:42.584Z
 published: 2026-12-01T17:22:42.584Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Documentación extraída del despacho del alcaide Caetano Mediamejilla en Iserlohn.
 handout_type: documentos
 campana:
