@@ -8,6 +8,7 @@ import spaRouterScript from "../../components/scripts/spa.inline"
 import popoverScript from "../../components/scripts/popover.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
+import wamotStyles from "../../styles/wamot.scss"
 import popoverStyle from "../../components/styles/popover.scss"
 import { BuildCtx } from "../../util/ctx"
 import { QuartzComponent } from "../../components/types"
@@ -344,7 +345,7 @@ export const ComponentResources: QuartzEmitterPlugin = () => {
         ...globalCss,
         baseStyles,
       )
-      const stylesheet = `@layer quartz-base {\n${quartzBase}\n}\n${customStyles}`
+      const stylesheet = `@layer quartz-base {\n${quartzBase}\n}\n${customStyles}\n${wamotStyles}`
 
       const prescript = await joinScripts(componentResources.beforeDOMLoaded)
 

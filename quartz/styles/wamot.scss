@@ -1,0 +1,51 @@
+.wamot-hemiciclo {
+  --wamot-national: #9c3153;
+  --wamot-conservative: #245c68;
+  --wamot-reform: #914513;
+  --wamot-dynasty: #6747a5;
+  --wamot-mahan: #83550b;
+  --wamot-observer: #62526d;
+  color: var(--darkgray);
+}
+:root[saved-theme="dark"] .wamot-hemiciclo {
+  --wamot-national: #f394b0;
+  --wamot-conservative: #8dd4e0;
+  --wamot-reform: #ffc088;
+  --wamot-dynasty: #c9b3ff;
+  --wamot-mahan: #f3cf75;
+  --wamot-observer: #d3bfe4;
+}
+.wamot-hemiciclo .wamot-diagrama {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--gray);
+  border-radius: .65rem;
+}
+.wamot-diagrama text { fill: var(--darkgray); }
+.wamot-nacionalistas { --wamot-ink: var(--wamot-national); }
+.wamot-conservadores { --wamot-ink: var(--wamot-conservative); }
+.wamot-reformistas { --wamot-ink: var(--wamot-reform); }
+.wamot-dinastia { --wamot-ink: var(--wamot-dynasty); }
+.wamot-mahan { --wamot-ink: var(--wamot-mahan); }
+.wamot-observador { --wamot-ink: var(--wamot-observer); }
+.wamot-sector circle { fill: var(--wamot-ink); stroke: var(--wamot-ink); }
+.wamot-sector.wamot-observador circle { fill: var(--light); stroke-width: 3; }
+.wamot-sector:is(:hover, :focus-visible) circle,
+.wamot-sector.wamot-observador:is(:hover, :focus-visible) circle {
+  fill: var(--wamot-ink);
+  stroke: var(--darkgray);
+  stroke-width: 2;
+}
+.wamot-leyenda { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .8rem; }
+.wamot-leyenda a {
+  color: var(--darkgray);
+  border: 1px solid var(--gray);
+  border-radius: .35rem;
+  padding: .25rem .55rem;
+}
+.wamot-leyenda a:is(:hover, :focus-visible) { outline: 2px solid currentColor; }
+.wamot-ficha { display: none; padding: .75rem 1rem; border-inline-start: .2rem solid var(--wamot-dynasty); scroll-margin-top: 5rem; }
+.wamot-ficha:target { display: block; }
+.wamot-ficha p { margin: .25rem 0 0; }
+.wamot-fichas:has(.wamot-ficha:target) .wamot-inicio { display: none; }
