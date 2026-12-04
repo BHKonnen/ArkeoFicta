@@ -1,9 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:17.433Z
-modified: 2026-11-13T10:44:08.164Z
-published: 2026-11-13T10:44:08.164Z
-resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
+modified: 2026-12-04T19:25:34.455Z
+published: 2026-12-04T19:25:34.455Z
+resumen: Institución responsable del gobierno civil y la administración municipal de Iserb.
 topic: sociedad
 multi_tag:
   - organizaciones
@@ -15,40 +15,6 @@ related_groups:
 related_characters: []
 ---
 
-### Ficha de organización
+# Círculo de la Ciudad de Iserb
 
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre** | Círculo de La Ciudad de Iserb |
-| **Tipo** | other |
-| **Ámbito de actividad** | Desconocido |
-| **Sede / territorio** | Desconocido |
-| **Liderazgo conocido** | Desconocido |
-
-### Descripción general
-
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
-
----
-
-### Miembros, aliados y entidades vinculadas
-
-_Consulta las propiedades
-elated\_characters y
-elated\_groups de esta nota._
-
----
-
-### Actividad e influencia
-
-_Información pendiente._
-
----
-
-### Historia e intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Información pendiente._
+El **Círculo de la Ciudad de Iserb** ejerce el gobierno civil de [[La Ciudad de Iserb]]. Le corresponde la administración municipal. El [[El Dodecádron|Dodecadrón]] se ocupa del marco religioso y jurídico de alcance general.

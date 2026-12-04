@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:11.902Z
-modified: 2026-11-30T07:43:38.081Z
-published: 2026-11-30T07:43:38.081Z
+modified: 2026-12-04T19:22:23.815Z
+published: 2026-12-04T19:22:23.815Z
+resumen: Dríade de fuego y tripulante del Príncipe Púrpura.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -11,7 +12,9 @@ related_groups:
   - "[[Piratas Morados]]"
 related_characters: []
 related_events: []
-related_entries: []
+related_entries:
+  - "[[Las Mahans]]"
+  - "[[Genius Loci]]"
 ---
 
 ## Ficha de personaje
@@ -28,42 +31,12 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
-> | **Nombre completo** | Mahan Día |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
+> | **Nombre** | Mahan Día |
+> | **Naturaleza** | Dríade de fuego |
+> | **Tripulación** | [[Piratas Morados]], a bordo del _Príncipe Púrpura_ |
 
-### Descripción general
+# Mahan Día
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+**Mahan Día** es una dríade de fuego que navega en el _Príncipe Púrpura_ con los [[Piratas Morados]]. Cuando la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] incendió su bosque natal, su [[Genius Loci|genius loci]] se fusionó con el espíritu de la nave.
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+Véase [[Las Mahans]].

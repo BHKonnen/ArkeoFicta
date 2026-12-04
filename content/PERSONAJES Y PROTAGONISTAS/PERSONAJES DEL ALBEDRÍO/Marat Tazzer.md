@@ -1,59 +1,36 @@
 ---
-publish: true
-created: 2026-09-21T21:31:16.368Z
-modified: 2026-11-12T13:42:00.065Z
-published: 2026-11-12T13:42:00.065Z
+aliases:
+  - El Periodista
+resumen: Pirata conocido como el Periodista y hermano de crianza de Elga Tazzer.
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - "[[Elga Tazzer -]]"
+  - '[[Elga Tazzer -]]'
 related_groups: []
 related_events: []
-related_entries: []
+related_entries:
+  - '[[Recompensas Mar del Albedrío]]'
+publish: true
 ---
 
-### Ficha de personaje
+## Ficha de personaje
 
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Marat Tazzer |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> [!infobox]
+>
+> # Marat Tazzer
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Nombre** | Marat Tazzer |
+> | **Alias** | El Periodista |
+> | **Banda** | Piratas de Tazzer |
+> | **Vínculo** | [[Elga Tazzer -|Elga Tazzer]], hermana de crianza |
+> | **Recompensa** | 79 000 SP de Iserb |
 
-### Descripción general
+# Marat Tazzer
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
-
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+**Marat Tazzer**, conocido como **el Periodista**, es hermano de crianza de [[Elga Tazzer -|Elga Tazzer]]. El [[Recompensas Mar del Albedrío|cartel de recompensas]] lo identifica con los Piratas de Tazzer y recoge una oferta de **79 000 SP** de Iserb por él.

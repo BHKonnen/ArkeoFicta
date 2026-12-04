@@ -5,8 +5,8 @@ aliases:
   - Lady Bellona
   - Isbel Bellona
 created: 2026-11-19T13:52:20.662Z
-modified: 2026-11-28T16:00:39.000Z
-published: 2026-11-28T16:00:39.000Z
+modified: 2026-12-04T19:25:34.357Z
+published: 2026-12-04T19:25:34.357Z
 resumen: Capitana piropirata de los Piratas Rojos, rival de Barba Ciprés y responsable de ataques incendiarios contra los puertos del sur.
 character_type: major
 estado_vital: desconocido
@@ -49,4 +49,4 @@ related_events: []
 
 Bellona manda la nave **La Rosa de las Tinieblas**. En operaciones conjuntas con [[Akadan -El Rojo-|Akadan el Rojo]], capitán de **La Bendición de Zohair**, sus fuerzas emplean cargas incendiarias y ataques rápidos contra infraestructuras portuarias.
 
-La rivalidad entre Bellona y [[Gran Capitán Barba Ciprés|Barba Ciprés]] se remonta a la disolución de [[La Banda del Segundo Rey]]. Dos embarcaciones de Bellona atacaron puertos bajo protección Verde, en particular [[Wën-Wareni]], durante una ausencia de Barba Ciprés de la Bahía Verde. Las crónicas del [[Artículos del Escriba del Peregrino|Escriba del Peregrino]] también la vinculan con el ataque piropirata contra [[Brotante Prima]].
+La rivalidad entre Bellona y [[Gran Capitán Barba Ciprés|Barba Ciprés]] se remonta a la disolución de [[La Banda del Segundo Rey]]. Dos embarcaciones de Bellona atacaron puertos bajo protección Verde, en particular [[Wën-Wareni]], durante una ausencia de Barba Ciprés de la Bahía Verde. Las crónicas del [[Escriba del peregrino (ENTRADAS)|Escriba del Peregrino]] también la vinculan con el ataque piropirata contra [[Brotante Prima]].

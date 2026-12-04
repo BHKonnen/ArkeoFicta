@@ -5,8 +5,8 @@ aliases:
   - Mano Muerta Amilwa
   - Capitana Mano Izquierda
 created: 2026-09-21T21:31:14.943Z
-modified: 2026-11-29T11:08:01.434Z
-published: 2026-11-29T11:08:01.434Z
+modified: 2026-12-04T19:25:34.262Z
+published: 2026-12-04T19:25:34.262Z
 resumen: Capitana elfa de los Piratas Verdes, vinculada a los atentados de Wën Wabät y Brotante en 3033 DE.
 character_type: minor
 estado_vital: desconocido
@@ -24,7 +24,7 @@ related_events:
   - "[[Amilwa-Sabotea los Acuerdos de Paz]]"
 related_entries:
   - "[[Manglar Homicida]]"
-  - "[[Artículos del Escriba del Peregrino]]"
+  - "[[Escriba del peregrino (ENTRADAS)]]"
 ---
 
 ## Ficha de personaje
@@ -75,6 +75,6 @@ La documentación relacionada con Netty describe un complot en Tarrade y afirma 
 
 ## Fuentes disponibles
 
-- [[Artículos del Escriba del Peregrino#Barba Ciprés vive: la lucha sigue|«Barba Ciprés vive: la lucha sigue»]].
-- [[Artículos del Escriba del Peregrino#Las princesas embarradas|«Las princesas embarradas»]].
-- [[Artículos del Escriba del Peregrino#Saboteados los acuerdos de paz|«Saboteados los acuerdos de paz»]].
+- [«Barba Ciprés vive: la lucha sigue»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-barba-cipres-vive-la-lucha-sigue).
+- [«Las princesas embarradas»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-las-princesas-embarradas).
+- [«Saboteados los acuerdos de paz»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-saboteados-los-acuerdos-de-paz).

@@ -5,8 +5,8 @@ aliases:
   - WënWïtanWämot
   - Wamot
 created: 2026-09-21T21:31:10.501Z
-modified: 2026-11-28T11:16:21.424Z
-published: 2026-11-28T11:16:21.424Z
+modified: 2026-12-04T19:07:09.022Z
+published: 2026-12-04T19:07:09.022Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -67,12 +67,6 @@ La autoridad de las Mahans dentro de las sesiones es superior a la de cualquier 
 
 La tradición de las Mahans es anterior a la organización política actual del Wämot y está estrechamente relacionada con el origen de los **[[Círculos del Albedrío]]**. De esta antigua tradición procede buena parte del sistema mediante el cual se organizan y representan las distintas comunidades del Albedrío.
 
-### Estados observadores
-
-El Wämot ha incluido históricamente a señores feudales y nobles regionales en calidad de **miembros observadores**, como el Archiardúnai de [[Mäp]].
-
-Los observadores pueden participar en determinadas sesiones y debates, aunque su representación no equivale a la de los estados miembros. Su estatus puede ser revocado por faltas graves o agresiones diplomáticas.
-
 ### Bloques y facciones políticas
 
 Dentro de las asambleas extraordinarias del Wämot coexisten tres grandes corrientes o partidos:
@@ -102,6 +96,8 @@ El núcleo histórico del Wämot está compuesto por las cuatro ciudades cardina
 El Wämot permite la presencia de estados que no forman parte de los miembros permanentes de la cámara. Su condición de observadores no es uniforme: algunos pueden **designar representantes y participar en las sesiones**, mientras que otros se limitan a observar los debates sin intervenir en ellos.
 
 El estatus de observador puede ser revocado por faltas graves o agresiones diplomáticas. La participación de estos estados no les otorga la misma posición institucional que a los principados miembros ni altera la representación permanente de las dinastías gobernantes.
+
+Históricamente, el Wämot también ha admitido como observadores a señores feudales y nobles regionales, como el archiardún de [[Mäp]].
 
 Actualmente existen tres estados observadores:
 

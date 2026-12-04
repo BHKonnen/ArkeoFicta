@@ -7,8 +7,8 @@ aliases:
   - Churchpol
   - Churchpolice
 created: 2026-11-18T13:35:57.943Z
-modified: 2026-11-23T12:59:42.886Z
-published: 2026-11-23T12:59:42.886Z
+modified: 2026-12-04T19:25:34.173Z
+published: 2026-12-04T19:25:34.173Z
 resumen: Organización interreligiosa que protege las travesías de peregrinación y el acceso a Iserb.
 topic: sociedad
 multi_tag:
@@ -86,5 +86,5 @@ Las críticas no prueban por sí mismas una responsabilidad institucional unific
 - [[Iserb]]
 - [[Guardia Pretoriana de la Verdad]]
 - [[Fortaleza Prisión de Iserlohn]]
-- [[Artículos del Escriba del Peregrino]]
+- [[Escriba del peregrino (ENTRADAS)]]
 - [[Timeline del Albedrío]]

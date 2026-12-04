@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:25.623Z
-modified: 2026-11-28T12:37:15.235Z
-published: 2026-11-28T12:37:15.235Z
+modified: 2026-12-04T19:25:34.153Z
+published: 2026-12-04T19:25:34.153Z
 resumen: Princesa guerrera de Wën Wabät, la Ciudad de los Venenos, y aliada de Amarantha en el Wämot.
 character_type: minor
 estado_vital: vivo
@@ -69,7 +69,7 @@ En el [[Wën Wïtan Wämot|Wämot]], Agripina se cuenta entre las aliadas de [[P
 
 La posición de Agripina es precaria frente a la de las demás princesas. Ella y su ciudad arrastran deudas importantes que el Wämot está pagando, mientras distintas fuerzas disputan el control efectivo de Wabät.
 
-La princesa ha mantenido una relación complicada con [[Agaraphon Rrrôn]], miembro de la Churchpol, y con el pirata verde [[Comodoro Mijxael]], antiguo miembro de esa misma organización. Sus relaciones y los problemas de Wabät salieron a la luz durante la asamblea del Wämot celebrada en la ciudad; el episodio fue recogido en [[Artículos del Escriba del Peregrino#Las princesas embarradas|«Las princesas embarradas»]].
+La princesa ha mantenido una relación complicada con [[Agaraphon Rrrôn]], miembro de la Churchpol, y con el pirata verde [[Comodoro Mijxael]], antiguo miembro de esa misma organización. Sus relaciones y los problemas de Wabät salieron a la luz durante la asamblea del Wämot celebrada en la ciudad; el episodio fue recogido en [«Las princesas embarradas»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-las-princesas-embarradas).
 
 La autoridad de Agripina en [[Wën Wabät]] se ve limitada por las deudas de la ciudad y por los intereses de quienes buscan influir en ella. La princesa debe moverse entre apoyos y presiones que no siempre coinciden:
 

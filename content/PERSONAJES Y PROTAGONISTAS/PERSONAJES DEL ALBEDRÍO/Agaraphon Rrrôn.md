@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:24.535Z
-modified: 2026-11-23T12:38:17.488Z
-published: 2026-11-23T12:38:17.488Z
+modified: 2026-12-04T19:25:34.191Z
+published: 2026-12-04T19:25:34.191Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -62,6 +62,6 @@ Se investiga su relación con la desaparición de [[Vivisector]] en [[Wën Wabä
 
 ### Intervenciones registradas
 
-El [[Artículos del Escriba del Peregrino#El Magistratus enroca Iserlohn|Escriba del Peregrino]] lo mencionó como subcomisario del Fraternas Forum vinculado al personal de Iserlohn. Posteriormente, el periódico informó de su dimisión y detención tras el [[Artículos del Escriba del Peregrino#Motín en Iserlohn: la fortaleza prisión, en manos piratas|motín en la fortaleza]].
+El [Escriba del Peregrino](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-el-magistratus-enroca-iserlohn) lo mencionó como subcomisario del Fraternas Forum vinculado al personal de Iserlohn. Posteriormente, el periódico informó de su dimisión y detención tras el [motín en la fortaleza](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-motin-en-iserlohn-la-fortaleza-prision-en-manos-piratas).
 
-Durante la asamblea del Wämot en Wabät salieron a la luz su relación con [[Princesa Agripina Jade de la Cruz|Agripina]] y las tensiones en torno a la ciudad. La noticia [[Artículos del Escriba del Peregrino#Las princesas embarradas|«Las princesas embarradas»]] recoge el escándalo y las acusaciones posteriores al ataque.
+Durante la asamblea del Wämot en Wabät salieron a la luz su relación con [[Princesa Agripina Jade de la Cruz|Agripina]] y las tensiones en torno a la ciudad. La noticia [«Las princesas embarradas»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-las-princesas-embarradas) recoge el escándalo y las acusaciones posteriores al ataque.

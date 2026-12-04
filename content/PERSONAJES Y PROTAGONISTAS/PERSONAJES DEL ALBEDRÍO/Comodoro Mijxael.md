@@ -1,23 +1,20 @@
 ---
-publish: true
-created: 2026-09-21T21:31:15.784Z
-modified: 2026-11-30T07:43:37.965Z
-published: 2026-11-30T07:43:37.965Z
 resumen: Comodoro de los Piratas Verdes, muerto durante la disputa interna de Tarrade en 3033 DE.
 character_type: minor
 estado_vital: fallecido
 campana:
   - albedrio
 related_characters:
-  - "[[Amilwa]]"
-  - "[[Agaraphon Rrrôn]]"
-  - "[[Gran Capitán Barba Ciprés]]"
-  - "[[Princesa Agripina Jade de la Cruz]]"
+  - '[[Amilwa]]'
+  - '[[Agaraphon Rrrôn]]'
+  - '[[Gran Capitán Barba Ciprés]]'
+  - '[[Princesa Agripina Jade de la Cruz]]'
 related_groups:
-  - "[[Los Piratas Verdes]]"
+  - '[[Los Piratas Verdes]]'
 related_events: []
 related_entries:
-  - "[[Artículos del Escriba del Peregrino]]"
+  - '[[Escriba del peregrino (ENTRADAS)]]'
+publish: true
 ---
 
 ## Ficha de personaje
@@ -38,17 +35,10 @@ related_entries:
 > | **Afiliación** | [[Los Piratas Verdes]] |
 > | **Cargo** | Comodoro y jefe de los Empecinados |
 > | **Última actividad documentada** | Disputa por el mando en [[Tarrade]] (3033 DE) |
-> | **Nombre completo** | Comodoro Mijxael |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
 # Comodoro Mijxael
 
-El **comandante Mijxael** fue una figura de mando de los [[Los Piratas Verdes|Piratas Verdes]] y jefe de los **Empecinados**. Durante la convalecencia de [[Gran Capitán Barba Ciprés|Barba Ciprés]], compartió funciones de dirección de la escuadra verde con [[Amilwa]].
+El **comodoro Mijxael** fue una figura de mando de los [[Los Piratas Verdes|Piratas Verdes]] y jefe de los **Empecinados**. Durante la convalecencia de [[Gran Capitán Barba Ciprés|Barba Ciprés]], compartió funciones de dirección de la escuadra verde con [[Amilwa]].
 
 ## La disputa de Tarrade
 

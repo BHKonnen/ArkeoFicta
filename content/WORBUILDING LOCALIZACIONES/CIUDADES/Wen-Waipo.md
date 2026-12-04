@@ -5,8 +5,8 @@ aliases:
   - Wën-Waipo
   - Wën Waipo
 created: 2026-02-08T17:05:38.564Z
-modified: 2026-12-02T16:43:56.102Z
-published: 2026-12-02T16:43:56.102Z
+modified: 2026-12-04T19:07:09.052Z
+published: 2026-12-04T19:07:09.052Z
 city_type: Ciudad grande
 population: Aproximadamente 150.000 habitantes
 region: Península de las Brujas, Alta Costa del Mar del Albedrío
@@ -37,6 +37,15 @@ location_type: city
 
 > [!info|bg-c-purple]-
 
+## Consulta rápida
+
+Waipo, la Ciudad de las Brujas, es un principado electivo del Mar del Albedrío.
+
+- [[#Quién ejerce la autoridad|¿Quién gobierna y administra la ciudad?]]
+- [[Universidad de la Luna Llena|¿Qué es la Universidad de la Luna Llena?]]
+- [[#Barrios y lugares destacados|¿Dónde están los barrios y lugares principales?]]
+- [[#Tiendas y servicios destacados|¿Dónde están las tiendas y los servicios?]]
+
 ## DESCRIPCIÓN:
 
 La ciudad de Wen-Waipo también conocida como la "Ciudad de Las brujas" es la tercera ciudad más grande del Mar del Albedrío, en dirección opuesta a [[Iserb]] en el mar. La ciudad se encuentra en un promontorio o montaña que se eleva para enfrentar al mar que se extreña en forma de valle mientras enfrenta a la montaña, este angosto paso le da una defensa natural frente a los ataques. Aunque su principal defensa son los extensos bosques y selvas impenetrables a su alrededor. El elemento más llamativo de la ciudad son las colosales losas de jade negro y verde, gravadas con millares de nombres y lenguas distintas, que se encuentran por toda la ciudad en círculos concencéntricos.
@@ -45,7 +54,11 @@ La ciudad de Wen-Waipo también conocida como la "Ciudad de Las brujas" es la te
 
 La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Trono de Alabastro. La Gran Morada de los hojas del Éxodo, la Ciudad Sabia, Hija y sede la Luna Llena, Amiga del Oricalco, Regada con la Sangre de Mil Dinastías. Primero de los círculos.  Regalada por Wen como capital para sus enjoyadas y poderosas hijas.
 
-El [[Círculo de la Luna]], también llamado **Aquelarre de las Brujas**, es el círculo de Waipo. Lo integran docentes de la [[Universidad de la Luna Llena]] y lo lidera la princesa [[Princesa Amarantha Alabastro Espiral|Amarantha Alabastro Espiral]].
+## Quién ejerce la autoridad
+
+- **La Corona.** La princesa [[Princesa Amarantha Alabastro Espiral|Amarantha Alabastro Espiral]] gobierna el principado electivo de Waipo.
+- **El [[Círculo de la Luna]].** También llamado **Aquelarre de las Brujas**, lo integra el profesorado de la [[Universidad de la Luna Llena]] y lo lidera Amarantha. Es el círculo de Waipo dentro de la tradición de los [[Círculos del Albedrío]], por la que los territorios eligen o designan a sus representantes en el [[Wën Wïtan Wämot|Wämot]].
+- **La [[La Real Orden del Servicio|Real Orden del Servicio]].** Sus funcionarios no muertos mantienen en marcha la administración del principado, desde los ministerios y los archivos hasta los tribunales.
 
 ## Barrios y lugares destacados
 
@@ -145,10 +158,4 @@ El [[Círculo de la Luna]], también llamado **Aquelarre de las Brujas**, es el 
 
 - **Puerta de Sangre:** entrada principal equipada con menhires que registran la sangre y la identidad de quienes atraviesan las murallas.
 
-Las fuentes discrepan sobre la relación entre Pozo Lago y el Puerto de la Media Luna: el directorio de la guía los agrupa, mientras que la descripción de los barrios los presenta como puertos distintos. Pendiente de aclarar.
-
 ## Personajes notables
-
-## History
-
-TBD

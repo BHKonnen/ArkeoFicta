@@ -4,8 +4,8 @@ aliases:
   - Los Piratas de Gonsalo
   - La Banda de Gonsalo
 created: 2026-09-21T21:31:08.305Z
-modified: 2026-11-17T17:32:38.882Z
-published: 2026-11-17T17:32:38.882Z
+modified: 2026-12-04T19:17:23.155Z
+published: 2026-12-04T19:17:23.155Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -37,12 +37,6 @@ related_groups:
 | **Sede / territorio** | Itinerante; antigua tripulación del Mar del Albedrío |
 | **Liderazgo conocido** | [[Gonsalo Ponto - El Segundo Rey de los Piratas\|Gonsalo Ponto]] |
 
-### Descripción general
-
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
-
----
-
 ## Integrantes conocidos
 
 | Integrante                                                       | Vínculo conocido con la Banda                                                              |
@@ -54,12 +48,6 @@ Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
 | [[Acerola Horizonte Puñal Sobre El Corazón\|Acerola Horizonte]]  | Miembro o exmiembro de la tripulación histórica.                                           |
 | [[Tiskarr el Masticadientes\|Tiskas el Masticadientes]]          | Miembro o exmiembro asociado a la banda.                                                   |
 | [[Pazzo El Payaso]]                                              | Miembro o exmiembro; posteriormente figura central de los Piratas Morados.                 |
-
-_Consulta las propiedades
-elated\_characters y
-elated\_groups de esta nota._
-
----
 
 ## Historia y legado
 
@@ -80,17 +68,3 @@ Eddy El Blanco y Pazzo el Payaso vinculan la historia de la Banda del Segundo Re
 ### [[Piratas Rojos]]
 
 Lady Bellona encarna una de las continuidades más directas entre la banda histórica y la confrontación entre las facciones de color.
-
-### Actividad e influencia
-
-_Información pendiente._
-
----
-
-### Historia e intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Información pendiente._

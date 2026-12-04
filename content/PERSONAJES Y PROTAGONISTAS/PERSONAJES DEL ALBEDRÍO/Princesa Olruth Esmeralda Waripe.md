@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:30.640Z
-modified: 2026-11-28T12:37:15.243Z
-published: 2026-11-28T12:37:15.243Z
+modified: 2026-12-04T19:25:34.284Z
+published: 2026-12-04T19:25:34.284Z
 resumen: Joven princesa de Puerto Esmeralda, experta en mejanomagëia y renovadora de su industria naval.
 character_type: minor
 estado_vital: vivo
@@ -68,8 +68,4 @@ Tras la caída de la autoridad presburriana, la familia Esmeralda Elipse fue rei
 
 Las relaciones de Olruth con el antiguo Archiardunado de Mäp se tensaron durante el gobierno de Reocardo, el Despeñador. Mäp era el principal exportador de grano de la región y, tras el rechazo de Reocardo a ampliar las competencias del Wämot, se temía que empleara su poder comercial para presionar a los principados.
 
-Olruth respondió advirtiendo de que, si volvía a subir el precio del grano, reanudaría los controles tarifarios en los astilleros de [[Puerto Esmeralda]]. El [[Artículos del Escriba del Peregrino#Reocardo de Mäp se desmarca del WënWïtanWämot|Escriba del Peregrino]] interpretó la declaración como una llamada a que las demás potencias, especialmente Iserb, intervinieran. La caída posterior de Reocardo y la aparición de una república revolucionaria alteraron la situación política de Mäp.
-
-_Consulta las propiedades
-elated\_characters y
-elated\_groups de esta nota._
+Olruth respondió advirtiendo de que, si volvía a subir el precio del grano, reanudaría los controles tarifarios en los astilleros de [[Puerto Esmeralda]]. El [Escriba del Peregrino](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot) interpretó la declaración como una llamada a que las demás potencias, especialmente Iserb, intervinieran. La caída posterior de Reocardo y la aparición de una república revolucionaria alteraron la situación política de Mäp.

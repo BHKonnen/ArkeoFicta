@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-13T10:37:12.710Z
-modified: 2026-11-28T11:52:10.617Z
-published: 2026-11-28T11:52:10.617Z
+modified: 2026-12-04T19:07:09.080Z
+published: 2026-12-04T19:07:09.080Z
 resumen: Ciudades del Mar del Albedrío con nota propia en el vault.
 topic: geobiologia
 multi_tag:
@@ -22,7 +22,7 @@ campana:
 | ---------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | [[La Ciudad de Iserb]] | [[Círculo de La Ciudad de Iserb]] y el Dodecédron                                              | República teocrática                          | Isla de Iserb, al oeste, en el extremo de la península de El Camino. Unos 11 millones de habitantes.     | Peregrinación, reliquias y bienes sagrados.                    | Principal ciudad del Mar del Albedrío, considerada el Centro del Universo y sede del Templo Ecuménico.            |
 | [[Puerto Esmeralda]]   | [[Princesa Olruth Esmeralda Waripe]]                                                           | Principado integrante del [[Wën Wïtan Wämot]] | Norte del Albedrío, en las crestas de la Gran Antibahía. 750 000 habitantes.                             | Barcos, mapas, pieles, telas y maderas del norte.              | Antigua Wën-Waripe y gran puerto astillero del norte, conocido como la Ciudad del Guardián del Norte.             |
-| [[Wen-Waipo]]          | [[Princesa Amarantha Alabastro Espiral]]                                                       | Principado integrante del [[Wën Wïtan Wämot]] | Península de las Brujas, en la Alta Costa. Aproximadamente 150.000 habitantes. | Sin precisar. | Ciudad de las Brujas, reconocible por sus menhires de jade. |
+| [[Wen-Waipo]]          | [[Princesa Amarantha Alabastro Espiral]]                                                       | Principado integrante del [[Wën Wïtan Wämot]] | Península de las Brujas, en la Alta Costa. Aproximadamente 150.000 habitantes. | Sin precisar. | Ciudad de las Brujas y sede del [[Círculo de la Luna]]. Sus menhires de jade y la [[Universidad de la Luna Llena]] son dos de sus referentes. |
 | [[Brotante Prima]]     | Junta Directiva de la [[Compañía Del Canal Occidental (C.C.O.)]]; CEO Duxe D4-V-1D de Sorgente | Compañía-Estado                               | Suroeste del Albedrío, al comienzo del Acueducto. Alrededor de 1 millón de habitantes.                   | Maquinaria pesada, autómatas, herramientas y armamento.        | Puerto clave entre la Bahía de las Repúblicas y el Albedrío, y capital de la C.C.O.                               |
 | [[SORGENTE PRIMA]]     | El Duxe, Axel / A13-X                                                                          | Administración ejecutiva de la C.C.O.         | Extremo occidental del Acueducto. Población sin precisar.                                                | Industria mecanizada, transporte y manufactura.                | Co-capital terrestre e industrial de la C.C.O., levantada alrededor de una catarata que mueve su infraestructura. |
 | [[Pekkia]]             | Autoridad pirata no especificada                                                               | República pirata del Libre Albedrío           | Suroeste del Albedrío, en el estuario del río Pekkia. Unos 200.000 habitantes.                            | Piratería, alcohol, contrabando, historias e ideas peligrosas. | Puerto fluvial y centro de la piratería del Mar Extraño.                                                          |
@@ -36,7 +36,7 @@ campana:
 | [[Nuva Mosssa]]   | [[Los Piratas Verdes]]          | Puerto bajo control pirata                                              | Puerto menor controlado por los Piratas Verdes.                                                                        |
 | [[Nemmo]]         | República Pirata de Nemmo       | República pirata                                                        | Puerto menor bajo la autoridad de la República Pirata de Nemmo.                                                        |
 | [[Puerto Nuevo]]  | Ninguna                         | Abandonado                                                              | Puerto menor abandonado, sin gobierno reconocido.                                                                      |
-| [[Wën-Wareni]]    | [[Princesa Olga Oro Oloid]]     | Principado de la dinastía Oro Oloid, integrante del [[Wën Wïtan Wämot]] | Ciudad de los Puentes y del pontazgo, sede tradicional de las asambleas extraordinarias del Wämot.                     |
+| [[Wën-Wareni]]    | [[Princesa Olga Oro Oloid]]     | Principado de la dinastía Oro Oloid, integrante del [[Wën Wïtan Wämot]] | Ciudad de los Puentes y del pontazgo. Sus puentes cruzan los cañones del río Oloid. Ha sido sede tradicional de asambleas extraordinarias del Wämot.                     |
 | [[Puerto de Mäp]] | Círculos Revolucionarios        | República de Puerto de Mäp, observadora del Wämot                       | Puerto controlado por los Círculos Revolucionarios tras la caída de Reocardo de Mäp.                                   |
 | [[Fan-Ankohl]]    | [[Archiardunado de Fan Ankohl]] | Archiardunado observador del Wämot                                      | Archiardunado insular asociado a Iserb y representado como observador en el Wämot.                                     |
 | [[Fan-Gaol]]      | [[Etna Komneme]]                 | Archiardunado asociado a Iserb                                          | Ciudad fortificada de túneles que controla una entrada a la península de Iserb. |
@@ -83,6 +83,5 @@ campana:
 
 ## Fuentes del vault
 
-- [[Ciudades del Mar del Albedrío]]
 - [[Principados y Princesas del Albedrío]]
 - [[Wën Wïtan Wämot]]

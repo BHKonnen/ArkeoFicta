@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:12.538Z
-modified: 2026-11-29T14:22:42.546Z
-published: 2026-11-29T14:22:42.546Z
+modified: 2026-12-04T19:07:09.117Z
+published: 2026-12-04T19:07:09.117Z
 resumen: Red insurgente vinculada al culto de Jernu y aliada de los Piratas Verdes en el Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -57,19 +57,3 @@ La documentación recuperada tras el asedio menciona una operación adelantada e
 ## Financiación y relaciones
 
 La caída de [[Reocardo de Mäp]] se vinculó a acusaciones de financiación del Segmento y al comercio de Manglar Homicida y [[Pólvora blanca]]. Como consecuencia, autoridades relacionadas con [[Iserb]] y el Wämot retiraron al archidunai sus títulos y privilegios.
-
----
-
-### Actividad e influencia
-
-_Información pendiente._
-
----
-
-### Historia e intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Información pendiente._

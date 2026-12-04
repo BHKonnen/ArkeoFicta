@@ -1,10 +1,8 @@
 ---
-publish: true
 aliases:
+  - El Serio
   - Eddy "El Blanco"
-created: 2026-09-21T21:31:21.801Z
-modified: 2026-11-30T07:43:37.983Z
-published: 2026-11-30T07:43:37.983Z
+resumen: Pirata de los Morados vinculado a la Banda del Segundo Rey.
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -15,7 +13,9 @@ related_groups:
   - "[[La Banda del Segundo Rey]]"
   - "[[Piratas Morados]]"
 related_events: []
-related_entries: []
+related_entries:
+  - '[[Recompensas Mar del Albedrío]]'
+publish: true
 ---
 
 ## Ficha de personaje
@@ -33,41 +33,12 @@ related_entries: []
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
 > | **Nombre completo** | Eddy "El Blanco" |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
+> | **Alias** | El Serio |
+> | **Banda** | [[Piratas Morados]] |
+> | **Recompensa** | 900 000 SP de Iserb y la C.C.O., solo vivo |
 
-### Descripción general
+# Eddy el Blanco
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+**Eddy el Blanco**, conocido como **el Serio**, forma parte de los [[Piratas Morados]]. Antes estuvo vinculado a [[La Banda del Segundo Rey]], la tripulación de [[Gonsalo Ponto - El Segundo Rey de los Piratas|Gonsalo Ponto]].
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+El [[Recompensas Mar del Albedrío|cartel de recompensas]] recoge una oferta de Iserb y la C.C.O. de **900 000 SP** por su captura con vida.

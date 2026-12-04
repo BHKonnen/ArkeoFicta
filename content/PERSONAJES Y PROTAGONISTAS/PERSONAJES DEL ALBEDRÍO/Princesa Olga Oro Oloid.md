@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Olga Oro Oloid
 created: 2026-11-23T11:58:33.261Z
-modified: 2026-11-23T14:22:09.491Z
-published: 2026-11-23T14:22:09.491Z
+modified: 2026-12-04T18:35:09.567Z
+published: 2026-12-04T18:35:09.567Z
 character_type: minor
 estado_vital: vivo
 campana:
@@ -22,6 +22,8 @@ related_entries:
 > [!infobox]
 >
 > # Olga Oro Oloid
+>
+> ![[attachments/Princesa Olga Oro Oloid.jpg|240]]
 >
 > ###### Identidad
 >

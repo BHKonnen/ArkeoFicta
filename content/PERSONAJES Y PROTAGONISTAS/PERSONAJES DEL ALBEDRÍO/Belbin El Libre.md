@@ -3,14 +3,15 @@ publish: true
 aliases:
   - Belbin "El Libre"
 created: 2026-09-21T21:31:13.567Z
-modified: 2026-11-30T07:43:37.927Z
-published: 2026-11-30T07:43:37.927Z
+modified: 2026-12-04T19:17:23.113Z
+published: 2026-12-04T19:17:23.113Z
+resumen: Tío de Belbin el Bardo, que recibió su nombre de él.
 character_type: PC
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - '[[Belbin "El Bardo"]]'
+  - "[[Belbin El Bardo]]"
   - "[[Marril Dedadana]]"
 related_groups: []
 related_events: []
@@ -31,44 +32,9 @@ related_entries: []
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | PC |
-> | **Nombre completo** | Belbin "El Libre" |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
+> | **Nombre conocido** | Belbin el Libre |
+> | **Parentesco** | Tío de [[Belbin El Bardo|Belbin el Bardo]] |
 
-### Descripción general
+# Belbin el Libre
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
-
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedades
-elated\_characters y
-elated\_groups de esta nota._
+**Belbin el Libre** es tío de [[Belbin El Bardo|Belbin el Bardo]], que recibió su nombre de él.

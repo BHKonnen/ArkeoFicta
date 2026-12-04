@@ -4,8 +4,8 @@ aliases:
   - Elga Tazzer
   - Eelga Tazzer
 created: 2026-06-23T10:29:13.222Z
-modified: 2026-11-30T07:43:38.347Z
-published: 2026-11-30T07:43:38.347Z
+modified: 2026-12-04T19:17:23.078Z
+published: 2026-12-04T19:17:23.078Z
 resumen: Operadora de los Recaderos en Santa Fortuna y figura influyente de las redes clandestinas del Albedrío.
 character_type: minor
 estado_vital: desconocido
@@ -17,7 +17,7 @@ related_groups:
   - "[[Piratas Morados]]"
 related_characters:
   - "[[Anatar Li Stalhi]]"
-  - "[[Federico J. Los Mato - El Amigo del Pueblo]]"
+  - "[[Federico J. Los Mato]]"
   - "[[Marat Tazzer]]"
 related_entries:
   - "[[Santa Fortuna]]"

@@ -6,8 +6,8 @@ aliases:
   - La Fortaleza de Iserlohn
   - LA FORTALEZA DE ISERLONH
 created: 2026-09-21T21:31:17.935Z
-modified: 2026-11-28T11:52:10.612Z
-published: 2026-11-28T11:52:10.612Z
+modified: 2026-12-04T19:25:34.333Z
+published: 2026-12-04T19:25:34.333Z
 resumen: Fortaleza prisión flotante del Mar del Albedrío, antiguo bastión del Templus Magistratus y ahora bajo control de una coalición pirata.
 topic: sociedad
 multi_tag:
@@ -22,7 +22,7 @@ related_groups:
   - "[[Templus Magistratus]]"
 related_entries:
   - "[[El Mar del Albedrío]]"
-  - "[[Artículos del Escriba del Peregrino]]"
+  - "[[Escriba del peregrino (ENTRADAS)]]"
 ---
 
 # Fortaleza Prisión de Iserlohn
@@ -47,10 +47,10 @@ El antiguo alcaide era [[Cayetano Mediamejilla]], asistido por el subcomisario [
 
 ## El motín de 3033
 
-La prisión cayó tras una revuelta de los reclusos, apoyada por fuerzas infiltradas desde el exterior. Según los primeros informes publicados por [[Artículos del Escriba del Peregrino#Motín en Iserlohn: la fortaleza prisión, en manos piratas|El Escriba del Peregrino]], la coalición estaba encabezada por [[Tiskarr el Masticadientes|Tiskar]], [[Viki Surfeatormentas|Viki de los Surfea Tormentas]] y [[Sub Zero|Menos Zero]]. La fortaleza pasó a manos del llamado **Triunvirato Pirata**.
+La prisión cayó tras una revuelta de los reclusos, apoyada por fuerzas infiltradas desde el exterior. Según los primeros informes publicados por [El Escriba del Peregrino](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-motin-en-iserlohn-la-fortaleza-prision-en-manos-piratas), la coalición estaba encabezada por [[Tiskarr el Masticadientes|Tiskar]], [[Viki Surfeatormentas|Viki de los Surfea Tormentas]] y [[Sub Zero|Menos Zero]]. La fortaleza pasó a manos del llamado **Triunvirato Pirata**.
 
 Los primeros informes indicaban también que los guardias supervivientes y el alcaide habían sido tomados como rehenes, y que los amotinados tenían acceso parcial a los sistemas de navegación. Tras la caída, Agaraphon dimitió y fue detenido mientras avanzaban las investigaciones.
 
 ## Los papeles de Mediamejilla
 
-Durante el saqueo del despacho del alcaide se encontraron registros penitenciarios, cartas y cuentas que apuntan a pagos, favores y alteraciones de documentos. Los llamados [[Artículos del Escriba del Peregrino#Los papeles de Mediamejilla: corrupción, favores y secretos tras las murallas de Iserlohn|Papeles de Mediamejilla]] siguen siendo objeto de investigación: no permiten atribuir todas las operaciones a una sola estructura ni demostrar que el alcaide fuera responsable directo de cada una.
+Durante el saqueo del despacho del alcaide se encontraron registros penitenciarios, cartas y cuentas que apuntan a pagos, favores y alteraciones de documentos. Los llamados [Papeles de Mediamejilla](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-los-papeles-de-mediamejilla-corrupcion-favores-y-secretos-tras-las-murallas-de-iserlohn) siguen siendo objeto de investigación: no permiten atribuir todas las operaciones a una sola estructura ni demostrar que el alcaide fuera responsable directo de cada una.

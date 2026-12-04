@@ -1,21 +1,19 @@
 ---
-publish: true
-created: 2026-09-21T21:31:22.851Z
-modified: 2026-11-30T07:43:37.941Z
-published: 2026-11-30T07:43:37.941Z
+resumen: Antiguo alcaide de la fortaleza prisión de Iserlohn.
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - "[[Anna Komnene Arjenso]]"
-  - "[[Hermana Carmen]]"
-  - "[[Roderico de Mäp]]"
+  - '[[Anna Komnene Arjenso]]'
+  - '[[Hermana Carmen]]'
+  - '[[Reocardo de Mäp]]'
 related_groups:
-  - '[[El Templus Magistratus "Churchpol"]]'
-  - "[[Fortaleza Prisión de Iserlohn]]"
+  - '[[Templus Magistratus]]'
+  - '[[Fortaleza Prisión de Iserlohn]]'
 related_events: []
 related_entries: []
+publish: true
 ---
 
 ## Ficha de personaje
@@ -33,41 +31,10 @@ related_entries: []
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
 > | **Nombre completo** | Cayetano Mediamejilla |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
+> | **Cargo** | Antiguo alcaide de [[Fortaleza Prisión de Iserlohn|Iserlohn]] |
 
-### Descripción general
+# Cayetano Mediamejilla
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+**Cayetano Mediamejilla** fue alcaide de la [[Fortaleza Prisión de Iserlohn|fortaleza prisión de Iserlohn]], una plaza del [[Templus Magistratus]]. [[Agaraphon Rrrôn]] era su subcomisario. Cayetano estuvo casado con [[Anna Komnene Arjenso]].
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+Tras el motín se recuperaron [[Documentos del alcaide Mediamejilla|documentos atribuidos a su despacho]]. Los registros recogen pagos, favores y alteraciones de archivos que siguen bajo investigación.

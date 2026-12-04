@@ -1,22 +1,19 @@
 ---
-publish: true
-created: 2026-09-21T21:31:09.130Z
-modified: 2026-11-30T07:43:38.277Z
-published: 2026-11-30T07:43:38.277Z
 resumen: Figura vinculada al B.I.P.P. y a las intrigas de Brotante, relacionada con Netty y varias redes del Albedrío.
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - "[[Aylira Masticadientes]]"
-  - "[[Netty]]"
-  - "[[Sub Zero]]"
+  - '[[Aylira Masticadientes]]'
+  - '[[Netty]]'
+  - '[[Sub Zero]]'
   - '[[Viki "Surfeatormentas"]]'
 related_groups:
-  - "[[El B.I.P.P]]"
+  - '[[El B.I.P.P]]'
 related_events: []
 related_entries: []
+publish: true
 ---
 
 ## Ficha de personaje
@@ -34,43 +31,10 @@ related_entries: []
 > | **Estado vital** | desconocido |
 > | **Tipo** | minor |
 > | **Nombre completo** | Tiskarr el Masticadientes |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
+> | **Vínculo conocido** | [[El B.I.P.P|Barco Internacional de Préstamos Piratas]] |
 
-### Descripción general
+# Tiskarr el Masticadientes
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+**Tiskarr el Masticadientes** es una figura de [[Brotante Prima]] vinculada al [[El B.I.P.P|Barco Internacional de Préstamos Piratas]] y a los [[Piratas Amarillos]]. También figura entre los integrantes o antiguos integrantes de [[La Banda del Segundo Rey]].
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedades
-elated\_characters y
-elated\_groups de esta nota._
+En la correspondencia recuperada tras el asedio de [[Fortaleza de Peralte del Lago|Peralte del Lago]], [[Netty]] lo considera una figura de importancia estratégica en Brotante. Esa mención aparece entre los planes del [[El Segmento de Sangre|Segmento de Sangre]] para ejercer presión sobre él.

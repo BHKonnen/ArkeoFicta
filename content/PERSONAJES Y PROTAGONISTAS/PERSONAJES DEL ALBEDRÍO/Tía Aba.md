@@ -1,60 +1,33 @@
 ---
-publish: true
-created: 2026-09-21T21:31:18.185Z
-modified: 2026-11-12T13:42:00.234Z
-published: 2026-11-12T13:42:00.234Z
+resumen: Boticaria de Santa Fortuna.
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - "[[Ámel Pantagarga]]"
+  - '[[Ámel Pantagarga]]'
   - '[[Dartil "El Viejo"]]'
 related_groups: []
 related_events: []
-related_entries: []
+related_entries:
+  - '[[Santa Fortuna]]'
+publish: true
 ---
 
-### Ficha de personaje
+## Ficha de personaje
 
-| Atributo | Detalle |
-| --- | --- |
-| **Nombre completo** | Tía Aba |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
+> [!infobox]
+>
+> # Tía Aba
+>
+> ###### Identidad
+>
+> | Atributo | Detalle |
+> | --- | --- |
+> | **Nombre conocido** | Tía Aba |
+> | **Ocupación** | Boticaria |
+> | **Ciudad** | [[Santa Fortuna]] |
 
-### Descripción general
+# Tía Aba
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
-
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+**Tía Aba** regenta una botica en [[Santa Fortuna]]. En su tienda se han vendido, entre otras cosas, varios volúmenes sobre la historia del Mar del Albedrío.
