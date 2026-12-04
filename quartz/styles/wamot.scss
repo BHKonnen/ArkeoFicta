@@ -72,3 +72,9 @@
   filter: drop-shadow(0 0 1px #171725);
 }
 .wamot-votacion .modes button[aria-pressed=true] { color: #fff; }
+
+.wamot-votacion .sector { --group: var(--wamot-dynasty) !important; }
+.wamot-votacion .sector[data-entry="national"] { --group: var(--wamot-national) !important; }
+.wamot-votacion .sector[data-entry="conservative"] { --group: var(--wamot-conservative) !important; }
+.wamot-votacion .sector[data-entry="reform"] { --group: var(--wamot-reform) !important; }
+.wamot-votacion .sector.observer { --group: var(--wamot-observer) !important; }
