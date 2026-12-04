@@ -49,3 +49,26 @@
 .wamot-ficha:target { display: block; }
 .wamot-ficha p { margin: .25rem 0 0; }
 .wamot-fichas:has(.wamot-ficha:target) .wamot-inicio { display: none; }
+
+.wamot-enhanced > :not(.wamot-votacion) { display: none; }
+.wamot-votacion {
+  --bg: var(--light);
+  --text: var(--darkgray);
+  --edge: var(--gray);
+  --yes: #006638;
+  --no: #9c1d36;
+  color: var(--text);
+  :root{color-scheme:dark;--bg:#080b12;--text:#d6deec;--edge:#a0a9d9;--yes:#72e6a3;--no:#ff919a}
+  h1,h2{line-height:1.15} p{max-width:72ch} button,input,select{font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--edge);border-radius:.35rem;padding:.28rem .5rem} button{cursor:pointer} input{width:5rem} button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:3px}
+  svg{display:block;width:100%;border:1px solid var(--edge);border-radius:.6rem}svg text{fill:var(--text)}.sector{cursor:pointer;outline:none}.sector circle{fill:var(--position,var(--group));stroke:var(--position,var(--group))}.sector.observer circle{fill:var(--bg);stroke-width:3}.sector.observer.decided circle{fill:var(--position)}.sector:is(:hover,:focus-visible,[aria-pressed=true]) circle{stroke:#fff;stroke-width:2.5}.sector.observer:is(:hover,:focus-visible,[aria-pressed=true]) circle{stroke:#fff}
+  table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.35rem;border-bottom:1px solid #39425f}td:last-child{width:34%}.yes{color:var(--yes)}.no{color:var(--no)}.readout{border-left:3px solid white;padding:.4rem .8rem}.error{color:var(--no)} fieldset{margin-block:1rem;border:1px solid #56607b}legend{padding-inline:.4rem}.counts{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end}.counts label{display:grid}.position-key{display:flex;gap:1rem;flex-wrap:wrap}
+  .modes{display:flex;gap:.45rem;margin-block:1rem}.modes button[aria-pressed=true]{background:#29334a;border-color:white}.vote-panel summary{cursor:pointer;font-weight:650}.vote-panel[open] summary{margin-bottom:.55rem}[hidden]{display:none!important}.permanent-editor{margin-block:1rem}.permanent-editor summary{cursor:pointer;font-weight:650}.permanent-controls,.permanent-row{display:flex;gap:.45rem;flex-wrap:wrap;align-items:center;margin-block:.6rem}.permanent-row input{width:min(20rem,100%);box-sizing:border-box}
+}
+:root[saved-theme="dark"] .wamot-votacion {
+  --yes: #72e6a3;
+  --no: #ff919a;
+}
+.wamot-votacion .sector:is(:hover, :focus-visible, [aria-pressed=true]) circle {
+  filter: drop-shadow(0 0 1px #171725);
+}
+.wamot-votacion .modes button[aria-pressed=true] { color: #fff; }
