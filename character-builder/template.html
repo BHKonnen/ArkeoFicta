@@ -1,0 +1,163 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arkeo Ficta · Character Builder</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:105px}body{margin:0;color:#ebedf6;background:radial-gradient(ellipse 760px 270px at 14% 0,#20243c,transparent),#0b0e15;font:14px/1.45 'Segoe UI',sans-serif;--line:#333849;--v:#b2a1ff;--green:#73e8bc}main,header,.bar{width:min(1510px,95%);margin:auto}header,.row,.bar,nav,.top,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;padding:24px 0 20px;align-items:flex-end}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,3vw,42px);line-height:1.15;letter-spacing:-1.35px}h2{font-size:23px;letter-spacing:-.6px}header p{color:#adb7ca;margin-top:8px;max-width:570px}label,small,footer,.muted{color:#a7afc3;font-size:12px}input,select,button{font:inherit;color:inherit;border:1px solid var(--line);border-radius:7px;background:#171c27;padding:8px 13px}select,input{display:block;font-size:14px;margin-top:4px}input{width:205px}button{cursor:pointer;font-weight:600;font-size:13px;transition:background .15s}button:hover:not(:disabled),button.on{color:white;background:#2c3045;border-color:#9388cd}button:disabled{opacity:.52;cursor:default}button:focus-visible,a:focus-visible{outline:2px solid var(--v)}.sticky{position:sticky;top:0;background:#0d1019f7;z-index:5;border-block:1px solid #2a3040;backdrop-filter:blur(10px)}.bar{padding:10px 0}.push{margin-left:auto}.seg{display:flex;background:#181b27;padding:3px;border-radius:8px}.seg button{border:0;background:none;color:#aab1c5;padding:6px 14px}.seg .on{background:#a99af4;color:#161329}.points{color:#eda8df;font-weight:700;font-size:15px}.meter{height:6px;width:110px;border-radius:9px;background:#353041;overflow:hidden}.meter div{background:#ea9ed8;height:100%}nav{padding:20px 0 13px;gap:6px}nav button{padding:5px 11px;font-size:12px}nav button.on{background:#afa2ed;color:#151629}nav b{margin-right:8px;color:#c8c1f3}.top{border-top:2px solid #8e81ce;justify-content:space-between;padding:12px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}.grid.single{grid-template-columns:1fr;max-width:710px;margin:auto}.col{border:1px solid #333548;background:linear-gradient(110deg,#191b29,#131722);border-radius:10px;border-top:2px solid #b1a0ff;overflow:hidden}.head{display:flex;justify-content:space-between;background:linear-gradient(100deg,#2c2848,#1b1f30);padding:13px 15px;border-bottom:1px solid var(--line);color:#bfafff;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:1.25px}.head small{letter-spacing:0;text-transform:none;color:#d0ccdf;font-weight:500}.tree{padding:16px 14px 20px}.node{position:relative}.node+.node{border-top:1px dashed #504867;padding-top:20px;margin-top:21px}.children{padding-left:clamp(18px,2.1vw,36px);position:relative}.children>.node{padding-top:17px;border:none;margin:0}.children>.node:before{content:'';position:absolute;left:-15px;top:0;width:15px;height:53px;border-left:1.5px solid #8471c8;border-bottom:1.5px solid #8471c8;border-bottom-left-radius:9px}.children>.node:not(:last-child):after{content:'';position:absolute;top:0;bottom:0;left:-15px;border-left:1.5px solid #8471c8}.children .tile:before{content:'';position:absolute;left:-4px;top:33px;width:7px;height:7px;background:#b9a2ff;border-radius:50%;z-index:1}.tile{position:relative;border:1px solid #393e52;background:#141824;border-radius:8px;max-width:340px;box-shadow:0 6px 16px #0002}.tile.learned{border-color:#ad9bff;box-shadow:0 0 0 1px #8f76ef50}.tile.cap{border-color:#917342}.visual{height:clamp(148px,12.5vw,194px);position:relative;overflow:hidden;border-radius:7px 7px 0 0;background:#292841}.visual img{width:100%;height:100%;object-fit:cover;display:block}.locked img{filter:grayscale(.93) brightness(.53)}.visual:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 27%,#11152244 48%,#141824 100%)}.visual h3,.tags,.fold{position:absolute;z-index:1}.visual h3{bottom:8px;left:13px;right:9px;font-size:20px;line-height:1.13;text-shadow:0 2px 6px #000;letter-spacing:-.5px}.tags{left:10px;top:10px;display:flex;gap:5px}.tags span,.fold{background:#0b0e17df;padding:4px 8px;border:1px solid #ffffff36;border-radius:5px;font-weight:700;font-size:11px}.tags .ok{color:var(--green)}.tags .star{color:#ffe29c}.fold{top:10px;right:10px;font-size:16px;padding:1px 8px}.info{padding:2px 13px 12px}.desc{font-size:13px;white-space:pre-line;color:#d9dce6}.locked .desc{color:#a8adbf}.actions{margin-top:11px;gap:7px}.buy{background:#b29efb;color:#17132d;border:0;padding:7px 11px}.buy:hover:not(:disabled){background:#d2c8ff;color:#15122a}.learned .buy{background:#2b2740;color:#c7bcff}.req{color:#b4adc9;font-size:11.5px;margin-top:8px}.req a{color:#c6b6ff}.art{font-size:11px;display:block;margin-top:10px;color:#989eb4;text-decoration:none}.art:hover{text-decoration:underline;color:white}.compact .visual{height:92px}.compact h3{font-size:16px}.compact .info{display:none}.locked h3{color:#c5c6cf}.toggle{position:absolute;bottom:-12px;left:5px;line-height:18px;border-radius:50%;padding:0;width:22px;height:22px;z-index:2;border-color:#b09af8;background:#111422;color:#cabfff}.missing{display:grid;place-items:center;height:100%;font-size:12px;color:#bbb}.note{font-size:12px;color:#b8c0d0;margin-bottom:12px}footer{padding:24px 0 70px}footer a{color:#c6b6ff}#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#29243f;padding:12px 20px;border-radius:10px;z-index:9;border:1px solid #9381d9;max-width:95vw}button.stat{background:transparent;border:0;color:#c9b8ff;padding:0}.over{color:#ffb08f}.tile:target{outline:2px solid #e8c568}
+@media(max-width:990px){.grid{gap:7px}.tree{padding:12px 7px}.head{font-size:11px;padding:10px 7px}.children{padding-left:14px}.meter{display:none}.visual h3{font-size:17px}.bar{gap:7px}.bar button{font-size:12px;padding:6px 8px}}
+@media(max-width:790px){.grid{grid-template-columns:1fr}.tile{max-width:none}.visual{height:182px}.tree{padding:15px}.children{padding-left:24px}.bar small{display:none}.bar{justify-content:space-between}.bar .push{margin-left:0}.points{font-size:13px}.top h2{width:100%}nav b{width:100%}header{padding-top:16px}.head{font-size:13px}.bar button{padding:5px 7px}.seg button{padding:5px}.row{gap:7px}input{width:185px}}
+header{padding:18px 0}header p{max-width:640px}h1{font-size:34px}.bar{gap:12px}.wallet{display:flex;flex:1;gap:22px;max-width:630px}.coin{flex:1;font-weight:650;font-size:13px;color:var(--ink)}.coin strong{float:right}.coin i{display:block;clear:both;border-radius:4px;height:4px;background:#ffffff14;margin-top:5px}.coin em{height:100%;display:block;background:var(--ink);border-radius:4px}.training{--ink:#ffcf80}.minor{--ink:#6be1be}.major{--ink:#e7a5e8}.artpool{--ink:#b8a5fc}
+#paths,#nav{padding:12px 0 0}#paths button{background:transparent;border:0;border-radius:16px;color:#a6aec2;padding:7px 12px;font-size:13px}#paths button.on{background:#24283a;color:white}#paths button:hover{background:#2c3045}nav button.on strong{color:#2b205a}nav button strong{color:#75e4c1;margin-left:6px}#paths b{color:#b4bdce;font-size:12px;font-weight:500}#nav{padding:12px 0}.top{padding:10px 0}.note{line-height:1.55}.top select,.actions select{margin:0;padding:5px 8px;font-size:12px;max-width:100%}.top h2{margin-right:5px}.actions input,.inputs input,.inputs select{width:100%;margin:5px 0 0;font-size:13px;padding:6px 8px;min-width:0}.inputs{margin:8px 0}.price{color:var(--ink)}.tags{flex-wrap:wrap;right:36px}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.four .children{padding-left:17px}.four .tree{padding:13px 10px}.four .visual h3{font-size:18px}.visual h3{overflow-wrap:anywhere;line-height:1.12}.visual.long h3{font-size:15px}.compact .visual.long{height:147px}.compact .visual{height:116px}.desc{overflow-wrap:anywhere}.head{gap:5px}.head small{flex-shrink:0}.actions button{font-size:12px}.req,.art{line-height:1.5}.req b{color:#ffd090}.actions .remove{padding:5px 8px;color:#d9ceff}.summary{display:flex;justify-content:space-between;align-items:center;padding:11px 0;gap:10px;border-bottom:1px solid var(--line);font-size:13px}.summary div{flex:1}.summary small{display:block}.summary button{font-size:12px;padding:5px 7px}dialog{border:1px solid #494762;background:#151926;border-radius:14px;color:#f1eefc;padding:22px;width:min(560px,92vw);max-height:82vh}dialog::backdrop{background:#04060dbd}.bar button{font-size:12px}.tile{max-width:380px}.single .tile{max-width:none}.single .visual{height:195px}.single .compact .visual{height:105px}#toast{z-index:101}.error{color:#ffb6a5}.head{align-items:center}.empty{padding:20px 10px;color:#a6aec2}.toggle{bottom:-12px}
+@media(max-width:1180px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{gap:6px}.wallet{gap:10px}.bar button{padding:7px}.coin{font-size:12px}}
+@media(max-width:950px){.wallet{order:-1;flex-basis:100%;max-width:none}.bar{padding:8px 0}.bar .push{margin-left:auto}.bar small{display:block}.coin strong{float:none;margin-left:5px}.bar button{padding:6px 8px}}
+@media(max-width:790px){.grid.four{grid-template-columns:1fr}.top h2{width:auto}.bar .push{margin-left:0}.bar small{display:none}.bar{gap:4px}.bar button{font-size:11px;padding:5px}.coin{font-size:11px}.wallet{gap:5px}.coin strong{margin-left:2px}.tile{max-width:none}#paths b{width:auto}#paths button{padding:6px 8px;font-size:12px}.row{align-items:end}#character{width:156px}h1{font-size:30px}.head small{display:block}.top .push{margin-left:0}nav{gap:5px}.top{gap:6px}.top button{font-size:12px;padding:6px}#nav button{font-size:11px;padding:6px 8px}.seg button{padding:5px 6px}}
+nav,.top,.row,.bar{flex-wrap:wrap}#branch{max-width:100%}.home{display:inline-block;color:#b8a5fc;margin-bottom:8px;font-size:14px;text-decoration:none}.home:hover{text-decoration:underline}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #75e4c1;outline-offset:2px}.coin{white-space:nowrap}@media(max-width:420px){.coin strong{display:block;margin:0}.coin{font-size:11px}.row{flex-wrap:wrap}}</style>
+<body><header><div><a class="home" href="./index.html">← ArkeoFicta</a><h1>Character Builder</h1><p>Earn one point of each type per level from level 2. Choose a character to switch builds. Test mode lets you plan beyond your current level.</p></div>
+<div class="row"><label>Character / build name<input id="character" maxlength="60"></label><label>Level<select id="level"></select></label></div></header>
+<div class="sticky"><div class="bar"><div class="seg"><button id="build">Build</button><button id="test">Test</button></div><div class="wallet" id="wallet"></div><small id="planned"></small><button class="push" id="log">Picks</button><button id="undo">Undo</button><button id="reset">Reset</button><button id="save">Export</button></div></div>
+<main><nav aria-label="Character" id="paths"></nav><nav aria-label="Skill trees" id="nav"></nav><div class="top"><h2 id="heading"></h2><small id="total"></small><select class="push" id="branch" aria-label="Branch"></select><button id="compact">Compact view</button></div>
+<div class="note" id="note"></div><div class="grid" id="grid"></div>
+<footer>Arkeo Ficta · Build data stays in this browser. Magic: The Gathering artwork © Wizards of the Coast. Credits and <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a> links on each card. Unofficial fan project.</footer></main>
+<dialog id="dialog"><div class="row"><h2>Build summary</h2><button class="push" onclick="this.closest('dialog').close()">Close</button></div><div id="list"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+const {trees,data,groups}=CATALOG_JSON
+const $=id=>document.getElementById(id),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),key='arkeo.wiki.v1.',heroes=['IJI','Eileen','Altano','Giovanny'],pools=['Training','Minor','Major']
+let hero=5,tree=5,level=8,picks=[],test=false,historyList=[],filter='',compact=false,closed=new Set,folded=new Set,timer,local=true,inputs={}
+const items=t=>data.filter(x=>x.t===t),children=x=>data.filter(s=>s.req[0]===x.id)
+const mark=n=>({Training:'▲ Training',Minor:'● Minor',Major:'■ Major',Art:'● Minor / ■ Major'})[n]||n
+function say(msg){$('toast').hidden=false;$('toast').textContent=msg;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,3600)}
+const taken=(x,l=picks)=>l.filter(p=>p.id===x.id),has=(x,l=picks)=>taken(x,l).length>0
+const spent=(t,b='',l=picks)=>l.reduce((a,p)=>a+(data[p.id].t===t&&(!b||data[p.id].branch===b)?p.cost:0),0)
+function allocate(l,lv){
+ const z=lv-1;let tr=0,mi=0,ma=0,auto=0
+ for(const p of l){
+ const a=p.cost
+ switch(data[p.id].type){
+ case 'Training':tr+=a;break
+ case 'Minor':mi+=a;break
+ case 'Major':ma+=a;break
+ case 'Art':if(p.pay==='Minor')mi+=a;else if(p.pay==='Major')ma+=a;else if(p.pay==='Split'){mi++;ma+=a-1}else auto+=a
+ }}
+ let spill=Math.max(0,tr-z);mi+=spill
+ let artMinor=Math.min(auto,Math.max(0,z-mi));mi+=artMinor;ma+=auto-artMinor
+ return {used:[Math.min(tr,z),mi,ma],ok:mi<=z&&ma<=z,spill,artMinor}
+}
+function minLevel(l){let low=1,high=l.reduce((n,p)=>n+p.cost,1);while(low<high){let m=Math.floor((high+low)/2);if(allocate(l,m).ok)high=m;else low=m+1}return low}
+const sources=(l,lv)=>{let {artMinor}=allocate(l,lv),training=lv-1;return l.map(p=>{let t=data[p.id].type,c=p.cost;if(t==='Training'){let n=Math.min(training,c);training-=n;return [[n,'Training'],[c-n,'Minor']]}if(t==='Art'){let n=p.pay==='Minor'?c:p.pay==='Major'?0:p.pay==='Split'?1:Math.min(c,artMinor);if(!p.pay||p.pay==='Auto')artMinor-=n;return [[n,'Minor'],[c-n,'Major']]}return [[c,t]]}).map(arr=>arr.filter(a=>a[0]).map(a=>a[0]+' '+mark(a[1])).join(' + ')||'0 pts · Free')}
+function status(x,l=picks,f=inputs[x.id]||{}){
+ let prev=taken(x,l),label=(f.label||'').trim(),rank=x.per?prev.filter(p=>p.label.toLowerCase()===label.toLowerCase()).length:x.repeat?0:prev.length
+ let cost=x.name==='Learn Spell'?1+Number(f.spell||0):x.ranks[rank],cap=rank>=x.ranks.length
+ let [a,b]=x.gates[rank]||[0,0],missing=x.req.filter(k=>!has(data[k],l)),left=a-spent(x.t,'',l),gap=b-spent(x.t,x.branch,l)
+ return {prev,rank,cost,cap,a,b,missing,left,gap,lock:!!missing.length||left>0||gap>0,p:{id:x.id,cost,label,spell:f.spell||0,pay:f.pay||'Auto',rank}}
+}
+function valid(l){let prev=[];for(const p of l){
+ let x=data[p.id];if(!x||x.t>=4&&x.t!==hero)return false
+ let v=status(x,prev,p);if(v.cap||v.lock||v.cost!==p.cost||v.rank!==p.rank)return false;prev.push(p)}return true}
+function storeBuild(){try{localStorage.setItem(key+hero,JSON.stringify({freePicks:true,name:$('character').value,picks:picks.map(p=>({...p,skill:trees[data[p.id].t]+'/'+data[p.id].name})),level,test}));localStorage.setItem(key+'active',hero)}catch{local=false}}
+function migrateFree(l){
+ const out=[]
+ function addParents(x){
+  for(const id of x.req){
+   let a=data[id]
+   if(a.ranks[0]===0&&!has(a,out)){
+    addParents(a)
+    out.push(status(a,out,{}).p)
+   }
+  }
+ }
+ for(const p of l){
+  addParents(data[p.id])
+  out.push(p)
+ }
+ return out
+}
+function switchTo(h){
+ hero=h;tree=h;filter='';historyList=[];inputs={};picks=[];level=8;test=false
+ $('character').value=['IJI','Eileen D. Betrincia','Altano Parraverde','Giovanny Giorgio'][h-4]
+ try{let l=JSON.parse(localStorage.getItem(key+h))
+ if(!l&&h===5){const old=JSON.parse(localStorage.getItem('arkeoficta.eileen.32.v1'));if(old)l={...old,picks:old.picks.map(j=>status(items(5)[j],[],{}).p)}}
+ if(Array.isArray(l?.picks)){const updated=[];for(const p of l.picks){const x=data.find(a=>trees[a.t]+'/'+a.name===p.skill);if(!x)continue;const s=status(x,updated,p);if(!s.cap&&!s.lock)updated.push(s.p)}if(updated.length!==l.picks.length){localStorage.setItem(key+h+'.backup',JSON.stringify(l));say('Rules changed. Unavailable picks removed. Previous build backed up locally.')}l.picks=updated}
+ if(l&&!l.freePicks&&Array.isArray(l.picks))l.picks=migrateFree(l.picks)
+ if(l&&Array.isArray(l.picks)&&valid(l.picks)&&l.level>=1&&l.level<=20){picks=l.picks;level=l.level;test=l.test||!allocate(picks,level).ok;$('character').value=l.name}
+ }catch{local=false}
+ draw()
+}
+function snap(){historyList.push({picks:[...picks],level,test})}
+function act(id){
+ let s=data[id],{p,lock,cap}=status(s)
+ if(lock||cap||!test&&!allocate([...picks,p],level).ok)return
+ if(s.per&&!p.label){say('Enter a skill name to track its ranks.');return}
+ snap();picks.push(p);draw('s'+id)
+}
+function remove(k){let next=picks.filter((p,j)=>j!==k)
+ if(!valid(next)){const blockers=next.filter(p=>data[p.id].req.includes(picks[k].id));let msg=blockers.length?'Remove first · '+[...new Set(blockers.map(p=>data[p.id].name))].join(', '):'Refund the later rank or dependent skill first.';if($('dialog').open)$('err').textContent=msg;else say(msg);return}
+ snap();let id=picks[k].id;picks=next;draw('s'+id);if($('dialog').open)ledger()}
+function activate(id){let x=data[id];tree=x.t;filter='';while(x.req.length){x=data[x.req[0]];closed.delete(x.id)}folded.delete(id);draw();$('s'+id).scrollIntoView({block:'center'});$('s'+id).focus({preventScroll:true})}
+const labels=['Acrobatics','Athletics','Sleight of Hand','Stealth'],options={'Workout Regiment':labels,'Study Plan':['Arcana','History','Investigation','Nature','Religion','Animal Handling','Insight','Medicine','Perception','Survival'],'Vocational Training':['Deception','Intimidation','Performance','Persuasion','Animal Handling','Insight','Medicine','Perception','Survival'],'Magic Initiate':['Bard','Cleric','Druid','Sorcerer','Warlock','Wizard']}
+function select(id,k,arr,val){return '<select aria-label="'+k+'" data-control="'+id+'" data-k="'+k+'">'+arr.map(([v,n])=>'<option value="'+esc(v)+'" '+(String(val)===String(v)?'selected':'')+'>'+esc(n)+'</option>').join('')+'</select>'}
+function tile(x){
+ const {id,card,name,branch,type,ranks,req}=x,kids=children(x),shut=folded.has(id),sub=closed.has(id),f=inputs[id]||(inputs[id]={})
+ const opts=options[name]
+ if(opts&&!f.label)f.label=opts[0]
+ const {prev,rank,cost,cap,a,b,lock,p}=status(x),own=has(x),locked=lock&&!cap,poor=!cap&&!test&&!allocate([...picks,p],level).ok
+ const rankable=ranks.length>1,price=cap?ranks.join('/'):cost
+ let form='',badge=own?'<span class="ok">'+(!ranks[0]?'✓ Learned':'✓ '+(x.repeat?prev.length+' learned':rankable?'Rank '+rank:'Learned'))+'</span>':''
+ if(x.repeat){
+ if(opts)form+=select(id,'label',opts.map(n=>[n,n]),f.label)
+ else form+='<input data-label="'+id+'" maxlength="90" value="'+esc(f.label||'')+'" placeholder="'+(name==='Learn Spell'?'Spell and class':'Choice or note (optional)')+'">'
+ if(name==='Learn Spell')form+=select(id,'spell',Array.from({length:10},(_,i)=>[i,i?'Spell level '+i:'Cantrip']),f.spell||0)
+ }
+ if(type==='Art'&&!cap)form+=select(id,'pay',[['Auto','Auto · ● Minor / ■ Major'],['Minor',mark('Minor')],['Major',mark('Major')],...(cost>1?[['Split','1 ● Minor + 1 ■ Major']]:[])],p.pay)
+ let desc=esc(x.text),info=req.map(k=>'<a href="#s'+k+'" data-jump="'+k+'">'+(has(data[k])?'✓ ':'')+esc(data[k].name)+'</a>')
+ if(name==='Psychokinesis')info.push('Telekinetic feat');if(name==='Telepathy')info.push('innate telepathy');if(a)info.push(a+' pts in tree')
+ if(b)info.push(b+' pts in '+esc(branch))
+ let actions=''
+ if(!cap)actions+='<button class="buy" data-buy="'+id+'" '+(locked||poor?'disabled':'')+'>'+(locked?'Locked':poor?'Over budget':cost===0?'Learn · 0 pts':(rankable?'Rank '+(rank+1):prev.length?'Learn again':'Learn')+' · '+cost+' pt'+(cost===1?'':'s'))+'</button>'
+ if(prev.length)actions+='<button class="remove" data-refund="'+picks.lastIndexOf(prev.at(-1))+'">'+(!ranks[0]?'Remove':'Refund')+(prev.length>1?' last':'')+'</button>'
+ if(kids.length)actions+='<button class="stat" data-kids="'+id+'">'+kids.length+' sub-skill'+(kids.length>1?'s':'')+'</button>'
+ let next=test&&!cap&&!lock?'<div class="req">Next pick · Level '+minLevel([...picks,p])+'</div>':''
+  if(!test&&!cap&&!lock&&!poor&&(type==='Art'||type==='Training'))next='<div class="req">Pay · '+sources([...picks,p],level).at(-1)+'</div>'
+ let notes=prev.map(r=>esc(r.label)+(r.spell>0?' · L'+r.spell:'')).filter(Boolean)
+ return '<div class="node"><article tabindex="-1" id="s'+id+'" class="tile '+(own?'learned ':locked?'locked ':'')+(shut?'compact ':'')+(x.cap?'cap':'')+'"><div class="visual '+(name.length>31?'long':'')+'"><img alt="'+esc(card.name)+'" src="'+card.image+'" onerror="this.outerHTML=\'<span class=missing>Art unavailable · Open card below</span>\'"><div class="tags"><span class="price '+(type==='Art'?'artpool':type.toLowerCase())+'">'+price+' '+mark(type)+'</span>'+badge+(x.cap?'<span class="star">★</span>':'')+'</div><button class="fold" aria-label="Toggle '+esc(name)+' details" aria-expanded="'+!shut+'" data-fold="'+id+'">'+(shut?'+':'−')+'</button><h3>'+esc(name)+'</h3></div><div class="info"><div class="desc">'+desc+'</div>'+(form?'<div class="inputs">'+form+'</div>':'')+(rankable?'<small>Rank costs · '+ranks.join(' / ')+'</small>':'')+(notes.length?'<div class="req">✓ '+notes.join(', ')+'</div>':'')+'<div class="actions">'+actions+'</div>'+next+(info.length?'<div class="req">Requires '+info.join(' · ')+'</div>':'')+'<a class="art" href="'+card.url+'" target="_blank" rel="noopener">Art · '+esc(card.name)+' · '+esc(card.artist)+' ↗</a></div>'+(kids.length?'<button aria-label="Toggle child skills" class="toggle" data-kids="'+id+'">'+(sub?'+':'−')+'</button>':'')+'</article>'+(kids.length&&!sub?'<div class="children">'+kids.map(tile).join('')+'</div>':'')+'</div>'
+}
+function draw(anchor){
+ const pos=anchor&&$(anchor)?.getBoundingClientRect().top
+ storeBuild();$('level').value=level;$('build').className=test?'':'on';$('test').className=test?'on':''
+ let a=allocate(picks,level),b=level-1,L=minLevel(picks)
+ $('wallet').innerHTML=pools.map((n,j)=>'<div class="coin '+n.toLowerCase()+'">'+mark(n)+' <strong class="'+(a.used[j]>b?'over':'')+'">'+a.used[j]+' / '+b+'</strong><i><em style="width:'+Math.min(100,a.used[j]/Math.max(1,b)*100)+'%"></em></i></div>').join('')
+ $('planned').textContent=test?'Level '+L+(L>20?' · over 20':''):'Spent / total'
+ $('log').textContent='Picks · '+picks.length;$('undo').disabled=!historyList.length;$('reset').disabled=!picks.length
+ $('paths').innerHTML='<b>Character</b>'+heroes.map((n,j)=>'<button aria-pressed="'+(hero===j+4)+'" data-hero="'+(j+4)+'" class="'+(hero===j+4?'on':'')+'">'+n+'</button>').join('')
+ $('nav').innerHTML=[0,1,2,3,hero].map(j=>'<button aria-pressed="'+(tree===j)+'" data-tree="'+j+'" class="'+(tree===j?'on':'')+'">'+trees[j]+' <strong>'+spent(j)+'</strong></button>').join('')
+ $('heading').textContent=trees[tree]
+ $('total').textContent=spent(tree)+' pts in tree'
+ $('branch').innerHTML=['',...groups[tree]].map(n=>'<option value="'+esc(n)+'">'+esc(n||'All branches')+'</option>').join('')
+ $('branch').value=filter;$('compact').textContent=compact?'Full view':'Compact view'
+ const hint=tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Personal Paths use Major points. Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
+ $('note').textContent=hint+' '+(a.spill?a.spill+' Minor used for Training. ':'')+(test?'Plan requires level '+L+'. ':'')+(local?'Saved locally.':'Local storage unavailable.')
+ $('grid').className='grid'+(filter?' single':tree===3?' four':'')
+ $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&!x.req.length).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
+ if(pos!=null&&$(anchor))scrollBy(0,$(anchor).getBoundingClientRect().top-pos)
+}
+function ledger(){
+ const costs=sources(picks,level)
+ $('list').innerHTML='<p class="note">'+esc($('character').value)+' · Level '+level+' · '+(test?'Test':'Build')+'</p><p id="err" class="error" role="status"></p>'+(picks.map((p,j)=>'<div class="summary"><div><button class="stat" data-jump="'+p.id+'">'+esc(data[p.id].name)+'</button> '+esc(p.label)+'<small>'+trees[data[p.id].t]+' · '+costs[j]+' · Level '+minLevel(picks.slice(0,j+1))+'</small></div><button data-refund="'+j+'">'+(p.cost?'Refund':'Remove')+'</button></div>').join('')||'No points spent yet.')
+}
+$('log').onclick=()=>{ledger();$('dialog').showModal()}
+$('level').innerHTML=Array.from({length:20},(_,i)=>'<option>'+(i+1)+'</option>').join('')
+$('level').onchange=e=>{snap();level=+e.target.value;if(!allocate(picks,level).ok&&!test){test=true;say('Over budget. Switched to Test to keep your choices.')}draw()}
+$('build').onclick=()=>{if(!allocate(picks,level).ok)return say('This plan requires level '+minLevel(picks)+'. Refund picks or raise your level.');test=false;draw()}
+$('test').onclick=()=>{test=true;draw()};$('character').oninput=storeBuild
+$('undo').onclick=()=>{let h=historyList.pop();if(h){({picks,level,test}=h);draw()}}
+$('reset').onclick=()=>{snap();picks=[];draw();say('Build cleared. Use Undo to restore it.')}
+$('compact').onclick=()=>{compact=!compact;folded=new Set(compact?data.map(x=>x.id):[]);closed.clear();draw()}
+$('branch').onchange=e=>{filter=e.target.value;draw()}
+document.addEventListener('change',e=>{let d=e.target.dataset;if(d.control!=null){inputs[d.control][d.k]=e.target.value;draw('s'+d.control)}})
+document.addEventListener('input',e=>{let d=e.target.dataset;if(d.label!=null)inputs[d.label].label=e.target.value})
+document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.hero!=null){if(hero!==+d.hero)switchTo(+d.hero);else{tree=hero;filter='';draw()}}if(d.tree!=null){tree=+d.tree;filter='';draw()}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
+$('save').onclick=()=>{
+ const costs=sources(picks,level)
+ const text=['# '+$('character').value,heroes[hero-4]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/markdown'}));a.download=heroes[hero-4]+'-build.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+let initial=5
+try{let h=+localStorage.getItem(key+'active');if(h>=4&&h<=7)initial=h}catch{}
+switchTo(initial)
+</script></body></html>

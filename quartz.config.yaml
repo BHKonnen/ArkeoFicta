@@ -9,6 +9,7 @@ configuration:
   locale: es-ES
   baseUrl: bhkonnen.github.io/ArkeoFicta
   ignorePatterns:
+    - "Arkeo Skill Trees/**"
     - private
     - templates
     - .obsidian

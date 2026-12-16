@@ -22,7 +22,7 @@ _Quaerite et invenietis._
 >
 > **[[DATABASES/ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]** · Consulta personajes, lugares, eventos, handouts y reglas de juego.
 >
-> **[[ELLEA|Conocer Ellea]]** · [Durante la partida](#durante-la-partida)
+> **[[ELLEA|Conocer Ellea]]** · [Durante la partida](#durante-la-partida) · <a href="./character-builder.html" data-no-spa="true" data-no-popover="true">Character Builder</a>
 
 ## Explorar
 

@@ -1,0 +1,90 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import {fileURLToPath} from 'node:url'
+const here=path.dirname(fileURLToPath(import.meta.url))
+const read=n=>fs.readFileSync(n,'utf8').replace(/^\uFEFF/,'').replace(/\r/g,'').trim()
+const trees=[
+  "Martial Mastery",
+  "Scholar Mastery",
+  "Social Mastery",
+  "The Art of Piracy",
+  "The Path of IJI",
+  "The Way of Eileen",
+  "The Way of Altano",
+  "The Way of Giovanny"
+]
+const files=[
+  "Common Masteries/Martial Mastery.md",
+  "Common Masteries/Scholar Mastery.md",
+  "Common Masteries/Social Mastery.md",
+  "Albedrío Traditional Combat Arts/The Art of Piracy.md",
+  "Personal Paths/The Path of IJI.md",
+  "Personal Paths/The Way of Eileen.md",
+  "Personal Paths/The Way of Altano.md",
+  "Personal Paths/The Way of Giovanny.md"
+]
+export function buildCharacterBuilder(input,output){
+ const cards=JSON.parse(read(path.join(here,'cards.json')))
+ const data=[],groups=[]
+ trees.forEach((tree,t)=>{
+ const file=path.join(input,'Arkeo Skill Trees',files[t])
+ groups[t]=[]
+ if(!fs.existsSync(file))return
+ const md=read(file).replace(/%%[\s\S]*?%%/g,'')
+ if(!/^---\n[\s\S]*?\n---/.exec(md)?.[0].match(/^publish: true\s*$/m))return
+ groups[t]=[]
+ for(const sec of md.split(/^## /m).slice(1)){
+ let branch=sec.split('\n')[0].trim()
+ if(['Path map','Skill map'].includes(branch))continue
+ groups[t].push(branch)
+ for(const block of sec.split(t===5?/^#{3,4} /m:/^### /m).slice(1)){
+ const name=block.split('\n')[0].trim()
+ if(['Battle Master Initiate','Die Progression','Learn Maneuver'].includes(name))continue
+ let body=block.slice(name.length).trim().split('> [!note]')[0].replace(/^> ?/gm,'').trim()
+ const meta=body.split('\n')[0],ranks=meta.match(/\d+(?:\/\d+)*/)[0].split('/').map(Number)
+ const requires=[...body.matchAll(/^.*?Requires.*$/gm)].flatMap(m=>[...m[0].matchAll(/\[\[#([^|\]]+)(?:\||\]\])/g)].map(v=>v[1])).filter(v=>!['Path map','Skill map'].includes(v))
+ const type=t===3?'Art':t>=4?'Major':/training/i.test(meta)?'Training':'Minor'
+ const repeat=meta.includes('repeatable'),per=meta.includes('per rank')
+ const gates=ranks.map(()=>[0,0])
+ for(let l of body.split('\n').filter(l=>/Requires|Investment|^\*\*\d/.test(l))){
+ for(let m of l.matchAll(/(?:(?:step|take) (\d+): )?(\d+) pts in ([^,·\n]+)/gi)){
+ let idx=m[1]?+m[1]-1:0
+ if(!gates[idx])throw Error(name+l)
+ gates[idx][m[3].trim()==='tree'?0:1]=+m[2]
+ }}
+ let text=body.slice(meta.length).replace(/^\*\*(Requires|Unlocks|Investment):.*$|^Requires (step |take |\d+ pts).*$/gm,'').replaceAll('\\.','.').replaceAll('**','').replaceAll('#### ','').replaceAll('*','').replaceAll('_','').replace(/\n{3,}/g,'\n\n').trim()
+
+ const card=cards[tree+'/'+name]??Object.entries(cards).find(([key])=>key.startsWith(tree+'/'))?.[1]??Object.values(cards)[0]
+ if(data.some(x=>x.t===t&&x.name===name))throw Error(tree+' duplicate '+name)
+ data.push({id:data.length,t,branch,name,type,ranks,repeat,per,gates,requires:[...new Set(requires)],text,card,cap:meta.includes('Capstone')})
+ }
+ }
+ })
+ for(const x of data)x.req=x.requires.map(n=>{
+ const y=data.find(a=>a.t===x.t&&a.name===n)
+ if(!y)throw Error(x.name+' requires missing skill '+n)
+ return y.id
+ })
+ const done=new Set()
+ function visit(x,stack=new Set()){
+ if(done.has(x))return
+ if(stack.has(x))throw Error('Circular requirement at '+x.name)
+ stack.add(x)
+ x.req.forEach(id=>visit(data[id],stack))
+ stack.delete(x)
+ done.add(x)
+ }
+ data.forEach(x=>visit(x))
+ const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups}).replaceAll('<','\\u003c'))
+ fs.mkdirSync(output,{recursive:true})
+ fs.writeFileSync(path.join(output,'character-builder.html'),html)
+ // Quartz strips .html from internal note links. This page runs outside its SPA.
+ const home=path.join(output,'index.html')
+ if(fs.existsSync(home)){
+ const page=fs.readFileSync(home,'utf8')
+ fs.writeFileSync(home,page.replace(/href="\.\/character-builder(?:\.html)?"(?: data-router-ignore="true")*/g,'href="./character-builder.html" data-router-ignore="true"'))
+ }
+ console.log('Character Builder · '+data.length+' skills')
+ return {trees,data,groups}
+}
+if(process.argv[1]===fileURLToPath(import.meta.url))buildCharacterBuilder(process.argv[2]||'content',process.argv[3]||'public')

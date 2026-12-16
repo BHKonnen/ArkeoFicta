@@ -1,0 +1,1332 @@
+{
+  "Martial Mastery/Fighting Style Training": {
+    "artist": "Francisco Miyara",
+    "url": "https://scryfall.com/card/bro/17/military-discipline",
+    "image": "https://cards.scryfall.io/art_crop/front/9/4/94778e17-87c4-4765-b2f0-40455069f2c4.jpg?1783920127",
+    "name": "Military Discipline",
+    "key": "bro/17"
+  },
+  "Martial Mastery/Simple Weapon Proficiency": {
+    "artist": "Wayne Reynolds",
+    "url": "https://scryfall.com/card/neo/133/ambitious-assault",
+    "image": "https://cards.scryfall.io/art_crop/front/d/0/d00d618d-abad-475b-b938-e111282ea1c3.jpg?1783923871",
+    "name": "Ambitious Assault",
+    "key": "neo/133"
+  },
+  "Martial Mastery/Simple Weapon Mastery": {
+    "artist": "Brian Valeza",
+    "url": "https://scryfall.com/card/clb/33/martial-impetus",
+    "image": "https://cards.scryfall.io/art_crop/front/e/5/e520fcba-3503-4d7d-aba9-7ed8c064700d.jpg?1783922807",
+    "name": "Martial Impetus",
+    "key": "clb/33"
+  },
+  "Martial Mastery/Martial Initiate": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/grn/1/blade-instructor",
+    "image": "https://cards.scryfall.io/art_crop/front/9/b/9b1c7f07-8d39-425b-8ae9-b3ab317cc0fe.jpg?1783934206",
+    "name": "Blade Instructor",
+    "key": "grn/1"
+  },
+  "Martial Mastery/Martial Weapon Proficiency": {
+    "artist": "Eric Deschamps",
+    "url": "https://scryfall.com/card/gtc/97/legion-loyalist",
+    "image": "https://cards.scryfall.io/art_crop/front/b/4/b47f639e-4635-4c26-bb2a-4925f0582c21.jpg?1783940123",
+    "name": "Legion Loyalist",
+    "key": "gtc/97"
+  },
+  "Martial Mastery/Martial Weapon Mastery": {
+    "artist": "Caroline Gariba",
+    "url": "https://scryfall.com/card/p22/6/training-grounds",
+    "image": "https://cards.scryfall.io/art_crop/front/9/6/969a8b6d-3186-497f-87ae-68c21d06e2a2.jpg?1783921616",
+    "name": "Training Grounds",
+    "key": "p22/6"
+  },
+  "Martial Mastery/Firearm Initiate": {
+    "artist": "Elizabeth Peiró",
+    "url": "https://scryfall.com/card/ydsk/19/effie-fast-learner",
+    "image": "https://cards.scryfall.io/art_crop/front/d/0/d0f6f30f-82f7-4f29-a3fd-467cc8ff8b6b.jpg?1783909190",
+    "name": "Effie, Fast Learner",
+    "key": "ydsk/19"
+  },
+  "Martial Mastery/Firearm Proficiency": {
+    "artist": "Denys Tsiperko",
+    "url": "https://scryfall.com/card/otj/2/archangel-of-tithes",
+    "image": "https://cards.scryfall.io/art_crop/front/c/8/c853d04c-864b-491c-8c6f-72d2d4874d2f.jpg?1783911861",
+    "name": "Archangel of Tithes",
+    "key": "otj/2"
+  },
+  "Martial Mastery/Firearm Mastery": {
+    "artist": "Heather Hudson",
+    "url": "https://scryfall.com/card/p02/3/alaborn-musketeer",
+    "image": "https://cards.scryfall.io/art_crop/front/4/7/4776a9ed-dbc6-44d2-9761-b2d09ff34008.jpg?1783946495",
+    "name": "Alaborn Musketeer",
+    "key": "p02/3"
+  },
+  "Martial Mastery/Armour Training": {
+    "artist": "Ralph Horsley",
+    "url": "https://scryfall.com/card/rav/34/veteran-armorer",
+    "image": "https://cards.scryfall.io/art_crop/front/1/5/151a455f-c364-4600-a5f8-98da86aabc48.jpg?1783943693",
+    "name": "Veteran Armorer",
+    "key": "rav/34"
+  },
+  "Martial Mastery/Workout Regiment": {
+    "artist": "Slawomir Maniak",
+    "url": "https://scryfall.com/card/bng/142/swordwise-centaur",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/1776ebd7-91fc-49e1-a978-f2012162d1cf.jpg?1783939527",
+    "name": "Swordwise Centaur",
+    "key": "bng/142"
+  },
+  "Martial Mastery/Extraneous Effort (STR/DEX)": {
+    "artist": "Marie Magny",
+    "url": "https://scryfall.com/card/lci/232/kutzil-malamet-exemplar",
+    "image": "https://cards.scryfall.io/art_crop/front/c/9/c9f88a40-a6ed-4c1f-a309-011aca1acddd.jpg?1783913732",
+    "name": "Kutzil, Malamet Exemplar",
+    "key": "lci/232"
+  },
+  "Martial Mastery/Quickdraw": {
+    "artist": "Ishikawa Kenta",
+    "url": "https://scryfall.com/card/neo/312/selfless-samurai",
+    "image": "https://cards.scryfall.io/art_crop/front/8/2/82f1ade5-06ff-41ab-9a68-bf901959b01f.jpg?1783923801",
+    "name": "Selfless Samurai",
+    "key": "neo/312"
+  },
+  "Martial Mastery/First Blood": {
+    "artist": "Alix Branwyn",
+    "url": "https://scryfall.com/card/one/11/the-eternal-wanderer",
+    "image": "https://cards.scryfall.io/art_crop/front/9/0/905f0dd4-0197-45f8-8e7f-396d6dcef600.jpg?1783918081",
+    "name": "The Eternal Wanderer",
+    "key": "one/11"
+  },
+  "Martial Mastery/Critical Focus": {
+    "artist": "Justyna Dura",
+    "url": "https://scryfall.com/card/mkm/122/demand-answers",
+    "image": "https://cards.scryfall.io/art_crop/front/e/c/eca092fc-7c67-4a73-989e-5297bbaaea76.jpg?1783912883",
+    "name": "Demand Answers",
+    "key": "mkm/122"
+  },
+  "Martial Mastery/Two Birds": {
+    "artist": "Francisco Miyara",
+    "url": "https://scryfall.com/card/neo/202/masters-rebuke",
+    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d42ca7c-5b36-45a9-b235-4f90e66f4377.jpg?1783923843",
+    "name": "Master's Rebuke",
+    "key": "neo/202"
+  },
+  "Martial Mastery/Whirlwind": {
+    "artist": "Mark Tedin",
+    "url": "https://scryfall.com/card/ody/23/gallantry",
+    "image": "https://cards.scryfall.io/art_crop/front/d/7/d7992f83-93ad-4132-b8f2-a9f93bc96b4e.jpg?1783945278",
+    "name": "Gallantry",
+    "key": "ody/23"
+  },
+  "Martial Mastery/Bigger Stone": {
+    "artist": "Julian Kok Joon Wen",
+    "url": "https://scryfall.com/card/lci/279/promising-vein",
+    "image": "https://cards.scryfall.io/art_crop/front/e/9/e9681a54-6413-4ff4-b6b1-ee4decb25bfa.jpg?1783913716",
+    "name": "Promising Vein",
+    "key": "lci/279"
+  },
+  "Martial Mastery/Area Strike": {
+    "artist": "Randy Vargas",
+    "url": "https://scryfall.com/card/grn/105/gravitic-punch",
+    "image": "https://cards.scryfall.io/art_crop/front/0/5/05fe0428-6e7d-49d4-9a29-80a3589f565a.jpg?1783934162",
+    "name": "Gravitic Punch",
+    "key": "grn/105"
+  },
+  "Martial Mastery/Feint Recover": {
+    "artist": "Justine Cruz",
+    "url": "https://scryfall.com/card/bro/106/kill-zone-acrobat",
+    "image": "https://cards.scryfall.io/art_crop/front/4/8/48f97974-bb65-46b0-a710-12fa4b9343ac.jpg?1783920086",
+    "name": "Kill-Zone Acrobat",
+    "key": "bro/106"
+  },
+  "Martial Mastery/Feint Trick": {
+    "artist": "Scott M. Fischer",
+    "url": "https://scryfall.com/card/sok/38/freed-from-the-real",
+    "image": "https://cards.scryfall.io/art_crop/front/e/9/e9ecee02-12c0-4aed-a679-41bce95e0cda.jpg?1783944164",
+    "name": "Freed from the Real",
+    "key": "sok/38"
+  },
+  "Martial Mastery/Feint Follow-up": {
+    "artist": "Maihope",
+    "url": "https://scryfall.com/card/wot/39/aggravated-assault",
+    "image": "https://cards.scryfall.io/art_crop/front/0/1/01499449-5614-428f-8fc1-1fa74f7114ad.jpg?1783914923",
+    "name": "Aggravated Assault",
+    "key": "wot/39"
+  },
+  "Martial Mastery/Extraneous Strike": {
+    "artist": "Diego Gisbert",
+    "url": "https://scryfall.com/card/otj/133/magda-the-hoardmaster",
+    "image": "https://cards.scryfall.io/art_crop/front/4/4/4443d112-209b-49ec-bc40-3a11dcdb092e.jpg?1783911819",
+    "name": "Magda, the Hoardmaster",
+    "key": "otj/133"
+  },
+  "Martial Mastery/Quick Action": {
+    "artist": "Eli Minaya",
+    "url": "https://scryfall.com/card/otj/142/return-the-favor",
+    "image": "https://cards.scryfall.io/art_crop/front/a/9/a9cc02d1-799d-42aa-9bc2-4c05452b63b4.jpg?1783911816",
+    "name": "Return the Favor",
+    "key": "otj/142"
+  },
+  "Martial Mastery/Improved Quick Action": {
+    "artist": "Tatiana Kirgetova",
+    "url": "https://scryfall.com/card/clb/30/laezels-acrobatics",
+    "image": "https://cards.scryfall.io/art_crop/front/0/d/0d102241-4463-437f-b2bb-f574d9dbbd1e.jpg?1783922809",
+    "name": "Lae'zel's Acrobatics",
+    "key": "clb/30"
+  },
+  "Martial Mastery/Redirect Momentum": {
+    "artist": "Evyn Fong",
+    "url": "https://scryfall.com/card/neo/207/spinning-wheel-kick",
+    "image": "https://cards.scryfall.io/art_crop/front/5/f/5f36ddd7-82c1-45ef-a966-ae2a34c540e1.jpg?1783923839",
+    "name": "Spinning Wheel Kick",
+    "key": "neo/207"
+  },
+  "Martial Mastery/Throw": {
+    "artist": "Paolo Parente",
+    "url": "https://scryfall.com/card/sth/82/fling",
+    "image": "https://cards.scryfall.io/art_crop/front/6/b/6b144452-2e91-4e46-abe9-ed76b39f8314.jpg?1783946556",
+    "name": "Fling",
+    "key": "sth/82"
+  },
+  "Martial Mastery/Unstoppable Force": {
+    "artist": "Slawomir Maniak",
+    "url": "https://scryfall.com/card/mh3/168/signature-slam",
+    "image": "https://cards.scryfall.io/art_crop/front/6/3/634e05c9-96da-467a-870d-3af68da53071.jpg?1783911257",
+    "name": "Signature Slam",
+    "key": "mh3/168"
+  },
+  "Martial Mastery/Catch": {
+    "artist": "Matt Cavotta",
+    "url": "https://scryfall.com/card/ons/205/goblin-piledriver",
+    "image": "https://cards.scryfall.io/art_crop/front/f/6/f6c4df1f-f148-42ec-8e22-e7114216927d.jpg?1783945054",
+    "name": "Goblin Piledriver",
+    "key": "ons/205"
+  },
+  "Martial Mastery/Extraneous Dodge": {
+    "artist": "Diana Cearley",
+    "url": "https://scryfall.com/card/otj/119/deadeye-duelist",
+    "image": "https://cards.scryfall.io/art_crop/front/e/9/e9a50b7a-8741-4520-8d45-8e6b128c2628.jpg?1783911823",
+    "name": "Deadeye Duelist",
+    "key": "otj/119"
+  },
+  "Scholar Mastery/Magic Initiate": {
+    "artist": "Steven Belledin",
+    "url": "https://scryfall.com/card/bro/12/loran-of-the-third-path",
+    "image": "https://cards.scryfall.io/art_crop/front/5/9/59faa45d-868b-4bc7-934c-0e077642e129.jpg?1783920128",
+    "name": "Loran of the Third Path",
+    "key": "bro/12"
+  },
+  "Scholar Mastery/Learn Spell": {
+    "artist": "Caio Monteiro",
+    "url": "https://scryfall.com/card/stx/37/archmage-emeritus",
+    "image": "https://cards.scryfall.io/art_crop/front/7/6/761df6cd-0928-4167-8902-58fdb50181a0.jpg?1783927381",
+    "name": "Archmage Emeritus",
+    "key": "stx/37"
+  },
+  "Scholar Mastery/Language Training": {
+    "artist": "Lie Setiawan",
+    "url": "https://scryfall.com/card/stx/54/solve-the-equation",
+    "image": "https://cards.scryfall.io/art_crop/front/6/6/66c04ee2-c1e0-45fb-aaf5-1b4459df80fc.jpg?1783927375",
+    "name": "Solve the Equation",
+    "key": "stx/54"
+  },
+  "Scholar Mastery/Simple Language Studies": {
+    "artist": "Andrey Kuzinskiy",
+    "url": "https://scryfall.com/card/stx/81/plumb-the-forbidden",
+    "image": "https://cards.scryfall.io/art_crop/front/5/0/5034227f-3b8a-45bf-917c-c2cbd98f2192.jpg?1783927362",
+    "name": "Plumb the Forbidden",
+    "key": "stx/81"
+  },
+  "Scholar Mastery/Advanced Language Studies": {
+    "artist": "Martina Fačková",
+    "url": "https://scryfall.com/card/one/10/elesh-norn-mother-of-machines",
+    "image": "https://cards.scryfall.io/art_crop/front/4/4/44dcab01-1d13-4dfc-ae2f-fbaa3dd35087.jpg?1783918082",
+    "name": "Elesh Norn, Mother of Machines",
+    "key": "one/10"
+  },
+  "Scholar Mastery/Specialised Language Studies": {
+    "artist": "Filipe Pagliuso",
+    "url": "https://scryfall.com/card/mom/383/kami-of-whispered-hopes",
+    "image": "https://cards.scryfall.io/art_crop/front/f/d/fd97ba4c-7785-4245-b091-692c8fdb68e9.jpg?1783916880",
+    "name": "Kami of Whispered Hopes",
+    "key": "mom/383"
+  },
+  "Scholar Mastery/Study Plan": {
+    "artist": "Daniel Gelon",
+    "url": "https://scryfall.com/card/lea/257/library-of-leng",
+    "image": "https://cards.scryfall.io/art_crop/front/2/3/2340edcb-8cd5-4ccd-99e2-b9a29f72c495.jpg?1783948664",
+    "name": "Library of Leng",
+    "key": "lea/257"
+  },
+  "Scholar Mastery/Extraneous Effort (INT/WIS)": {
+    "artist": "Monztre",
+    "url": "https://scryfall.com/card/mkm/287/assemble-the-players",
+    "image": "https://cards.scryfall.io/art_crop/front/c/8/c88c5959-c033-46d0-94ea-df22988dc923.jpg?1783912815",
+    "name": "Assemble the Players",
+    "key": "mkm/287"
+  },
+  "Scholar Mastery/Improvised Components": {
+    "artist": "Jesper Ejsing",
+    "url": "https://scryfall.com/card/bro/373/rescue-retriever",
+    "image": "https://cards.scryfall.io/art_crop/front/2/2/22dde654-5bde-47f9-8e90-4f38dddc07b3.jpg?1791785576",
+    "name": "Rescue Retriever",
+    "key": "bro/373"
+  },
+  "Scholar Mastery/Extraneous Casting": {
+    "artist": "Kev Walker",
+    "url": "https://scryfall.com/card/pls/11/orims-chant",
+    "image": "https://cards.scryfall.io/art_crop/front/0/5/055afa78-b969-498f-a3ad-c792426e5ee6.jpg?1783945629",
+    "name": "Orim's Chant",
+    "key": "pls/11"
+  },
+  "Scholar Mastery/Performative Casting": {
+    "artist": "Anastasia Ovchinnikova",
+    "url": "https://scryfall.com/card/stx/186/expressive-iteration",
+    "image": "https://cards.scryfall.io/art_crop/front/3/1/31b770cc-09e7-4c0b-b2a4-462ab4f7200d.jpg?1783927314",
+    "name": "Expressive Iteration",
+    "key": "stx/186"
+  },
+  "Scholar Mastery/Arcane Feint": {
+    "artist": "David A. Cherry",
+    "url": "https://scryfall.com/card/ugl/50/ricochet",
+    "image": "https://cards.scryfall.io/art_crop/front/e/a/ea993e57-b72f-48f8-9132-0693f2e78ce4.jpg?1783946425",
+    "name": "Ricochet",
+    "key": "ugl/50"
+  },
+  "Scholar Mastery/Adjust Arcana": {
+    "artist": "Isis",
+    "url": "https://scryfall.com/card/dmu/58/negate",
+    "image": "https://cards.scryfall.io/art_crop/front/4/0/4016c6f7-7cb4-46c2-af73-3bd6d682ea5e.jpg?1783921348",
+    "name": "Negate",
+    "key": "dmu/58"
+  },
+  "Scholar Mastery/Redirect Arcana": {
+    "artist": "Tyler Crook",
+    "url": "https://scryfall.com/card/otp/25/indomitable-creativity",
+    "image": "https://cards.scryfall.io/art_crop/front/1/8/18cb625b-a41f-4f3b-8f56-257a3795aa8f.jpg?1783911719",
+    "name": "Indomitable Creativity",
+    "key": "otp/25"
+  },
+  "Scholar Mastery/Power Burst": {
+    "artist": "Svetlin Velinov",
+    "url": "https://scryfall.com/card/ddj/3/goblin-electromancer",
+    "image": "https://cards.scryfall.io/art_crop/front/6/3/632af23c-eb5c-4725-afca-637e84cecf94.jpg?1783940425",
+    "name": "Goblin Electromancer",
+    "key": "ddj/3"
+  },
+  "Scholar Mastery/Routine Spellcasting": {
+    "artist": "Micah Epstein",
+    "url": "https://scryfall.com/card/stx/95/crackle-with-power",
+    "image": "https://cards.scryfall.io/art_crop/front/d/e/de547f52-3798-4b3a-947d-24873251204b.jpg?1783927356",
+    "name": "Crackle with Power",
+    "key": "stx/95"
+  },
+  "Scholar Mastery/Extraneous Spell": {
+    "artist": "Paolo Parente",
+    "url": "https://scryfall.com/card/mrd/57/barter-in-blood",
+    "image": "https://cards.scryfall.io/art_crop/front/b/e/beccbb2c-ca1d-4b72-9eca-a64a313fd830.jpg?1783944550",
+    "name": "Barter in Blood",
+    "key": "mrd/57"
+  },
+  "Scholar Mastery/Arcane Advantage": {
+    "artist": "Fariba Khamseh",
+    "url": "https://scryfall.com/card/lci/236/nicanzil-current-conductor",
+    "image": "https://cards.scryfall.io/art_crop/front/5/e/5e6f4aba-3500-4fb7-ab78-02f63c03778a.jpg?1783913730",
+    "name": "Nicanzil, Current Conductor",
+    "key": "lci/236"
+  },
+  "Scholar Mastery/Spell Recognition": {
+    "artist": "Scott Murphy",
+    "url": "https://scryfall.com/card/otj/91/insatiable-avarice",
+    "image": "https://cards.scryfall.io/art_crop/front/a/1/a108b0e4-1b43-4659-9e91-facb0bd57ebb.jpg?1783911830",
+    "name": "Insatiable Avarice",
+    "key": "otj/91"
+  },
+  "Scholar Mastery/Quick Arcane Notation": {
+    "artist": "Lindsey Look",
+    "url": "https://scryfall.com/card/sld/1696/sol-ring",
+    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d698bdd-b485-409d-b03e-c7c7d3fe9a92.jpg?1783912448",
+    "name": "Sol Ring",
+    "key": "sld/1696"
+  },
+  "Scholar Mastery/Darkvision": {
+    "artist": "Adam Burn",
+    "url": "https://scryfall.com/card/one/261/terramorphic-expanse",
+    "image": "https://cards.scryfall.io/art_crop/front/5/a/5adceb34-78c7-40dd-af31-6fb282d577ca.jpg?1783917978",
+    "name": "Terramorphic Expanse",
+    "key": "one/261"
+  },
+  "Scholar Mastery/Superior Darkvision": {
+    "artist": "Dallas Williams",
+    "url": "https://scryfall.com/card/snc/51/an-offer-you-cant-refuse",
+    "image": "https://cards.scryfall.io/art_crop/front/b/9/b9d349f3-5be2-4b1f-a4c3-ba94822cf0cf.jpg?1783923143",
+    "name": "An Offer You Can't Refuse",
+    "key": "snc/51"
+  },
+  "Scholar Mastery/Shadowsight": {
+    "artist": "Jung Park",
+    "url": "https://scryfall.com/card/kld/245/concealed-courtyard",
+    "image": "https://cards.scryfall.io/art_crop/front/c/8/c8769e97-aee8-4466-a9d7-0f4245ae4a97.jpg?1783937145",
+    "name": "Concealed Courtyard",
+    "key": "kld/245"
+  },
+  "Scholar Mastery/Truesight": {
+    "artist": "Bene Rohlmann",
+    "url": "https://scryfall.com/card/lci/343/wail-of-the-forgotten",
+    "image": "https://cards.scryfall.io/art_crop/front/e/4/e435c3bf-2b64-4db4-b9a2-322095b566bf.jpg?1783913692",
+    "name": "Wail of the Forgotten",
+    "key": "lci/343"
+  },
+  "Scholar Mastery/Tremorsense": {
+    "artist": "Franz Vohwinkel",
+    "url": "https://scryfall.com/card/7ed/180/earthquake",
+    "image": "https://cards.scryfall.io/art_crop/front/8/f/8f04dc5c-2764-42d0-974e-6d902222c138.jpg?1783945470",
+    "name": "Earthquake",
+    "key": "7ed/180"
+  },
+  "Scholar Mastery/Blindsight": {
+    "artist": "Raluca Marinescu",
+    "url": "https://scryfall.com/card/lci/105/fanatical-offering",
+    "image": "https://cards.scryfall.io/art_crop/front/d/8/d896dd52-b134-4b55-ab91-ccb05ecc50f4.jpg?1783913778",
+    "name": "Fanatical Offering",
+    "key": "lci/105"
+  },
+  "Scholar Mastery/Innate Arcane Sense": {
+    "artist": "Izzy",
+    "url": "https://scryfall.com/card/m15/14/heliods-pilgrim",
+    "image": "https://cards.scryfall.io/art_crop/front/7/e/7ea54b97-9182-4d46-9d70-3cc7f9b18ada.jpg?1783939202",
+    "name": "Heliod's Pilgrim",
+    "key": "m15/14"
+  },
+  "Scholar Mastery/Sense Latent Arcana": {
+    "artist": "Aitor Sebastián",
+    "url": "https://scryfall.com/card/soa/21/preordain",
+    "image": "https://cards.scryfall.io/art_crop/front/8/2/8221b564-acf0-4d82-94f5-2ba1337ff5e1.jpg?1783903929",
+    "name": "Preordain",
+    "key": "soa/21"
+  },
+  "Scholar Mastery/Arcane Appraisal": {
+    "artist": "Jesper Ejsing",
+    "url": "https://scryfall.com/card/thb/73/thassas-oracle",
+    "image": "https://cards.scryfall.io/art_crop/front/7/2/726e8b29-13e9-4138-b6a9-d2a0d8188d1c.jpg?1783931575",
+    "name": "Thassa's Oracle",
+    "key": "thb/73"
+  },
+  "Scholar Mastery/Threat Assessment": {
+    "artist": "Paul Scott Canavan",
+    "url": "https://scryfall.com/card/j18/7/rhystic-study",
+    "image": "https://cards.scryfall.io/art_crop/front/4/7/473d37d1-1829-47d2-99d4-ed9916520c16.jpg?1783935346",
+    "name": "Rhystic Study",
+    "key": "j18/7"
+  },
+  "Social Mastery/Tool Initiate": {
+    "artist": "Joshua Raphael",
+    "url": "https://scryfall.com/card/bro/68/thopter-mechanic",
+    "image": "https://cards.scryfall.io/art_crop/front/7/5/7577b5c7-91ed-4201-bdfd-0919142124eb.jpg?1783920102",
+    "name": "Thopter Mechanic",
+    "key": "bro/68"
+  },
+  "Social Mastery/Tool Proficiency": {
+    "artist": "Bartek Fedyczak",
+    "url": "https://scryfall.com/card/lci/131/abrade",
+    "image": "https://cards.scryfall.io/art_crop/front/4/7/47f39b5e-2e85-4f31-bbab-0b0bf58f701d.jpg?1783913768",
+    "name": "Abrade",
+    "key": "lci/131"
+  },
+  "Social Mastery/Vehicle Initiate": {
+    "artist": "Florian de Gesincourt",
+    "url": "https://scryfall.com/card/kld/235/smugglers-copter",
+    "image": "https://cards.scryfall.io/art_crop/front/7/8/7832abb5-5107-4603-904e-491b221bd3e3.jpg?1783937147",
+    "name": "Smuggler's Copter",
+    "key": "kld/235"
+  },
+  "Social Mastery/Vehicle Proficiency": {
+    "artist": "Dan Murayama Scott",
+    "url": "https://scryfall.com/card/kld/176/cloudblazer",
+    "image": "https://cards.scryfall.io/art_crop/front/3/c/3cb12355-abd8-4bf3-aac1-f710ac162585.jpg?1783937172",
+    "name": "Cloudblazer",
+    "key": "kld/176"
+  },
+  "Social Mastery/Vocational Training": {
+    "artist": "Brian Valeza",
+    "url": "https://scryfall.com/card/stx/35/thunderous-orator",
+    "image": "https://cards.scryfall.io/art_crop/front/e/f/ef3b2961-559f-42b1-be13-ff3d03e62809.jpg?1783927382",
+    "name": "Thunderous Orator",
+    "key": "stx/35"
+  },
+  "Social Mastery/Extraneous Effort (CHA)": {
+    "artist": "Martina Fačková",
+    "url": "https://scryfall.com/card/one/104/phyrexian-arena",
+    "image": "https://cards.scryfall.io/art_crop/front/5/4/54f69d43-de01-46a8-b102-b47e23e0e947.jpg?1783918042",
+    "name": "Phyrexian Arena",
+    "key": "one/104"
+  },
+  "Social Mastery/Reliability": {
+    "artist": "Jason A. Engle",
+    "url": "https://scryfall.com/card/kld/215/foundry-inspector",
+    "image": "https://cards.scryfall.io/art_crop/front/9/3/93f827e8-1cc4-4a15-a4be-2e74323963b9.jpg?1783937155",
+    "name": "Foundry Inspector",
+    "key": "kld/215"
+  },
+  "Social Mastery/David Mgciver": {
+    "artist": "Julia Metzger",
+    "url": "https://scryfall.com/card/dft/173/oviya-automech-artisan",
+    "image": "https://cards.scryfall.io/art_crop/front/e/e/ee5f504c-33fc-4a91-b69b-8ef555987c79.jpg?1783907867",
+    "name": "Oviya, Automech Artisan",
+    "key": "dft/173"
+  },
+  "Social Mastery/Slip of the Tongue": {
+    "artist": "Mark Winters",
+    "url": "https://scryfall.com/card/kld/75/diabolic-tutor",
+    "image": "https://cards.scryfall.io/art_crop/front/0/6/06750380-a9a9-4ab4-a03b-d4d35a31132a.jpg?1783937210",
+    "name": "Diabolic Tutor",
+    "key": "kld/75"
+  },
+  "Social Mastery/Dirty Trick": {
+    "artist": "Joe Slucher",
+    "url": "https://scryfall.com/card/snc/151/jewel-thief",
+    "image": "https://cards.scryfall.io/art_crop/front/7/3/736e498e-1245-40c1-96a4-c9bcfd1cfe1f.jpg?1783923101",
+    "name": "Jewel Thief",
+    "key": "snc/151"
+  },
+  "Social Mastery/Pickpocket": {
+    "artist": "David Palumbo",
+    "url": "https://scryfall.com/card/kld/100/subtle-strike",
+    "image": "https://cards.scryfall.io/art_crop/front/6/1/61a8cb98-7ee7-4f90-bfba-0a406a5e6d6b.jpg?1783937200",
+    "name": "Subtle Strike",
+    "key": "kld/100"
+  },
+  "Social Mastery/Fast Job": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/snc/20/knockout-blow",
+    "image": "https://cards.scryfall.io/art_crop/front/9/b/9b00bbec-61d0-464c-bf82-4ecf5ddb3451.jpg?1783923155",
+    "name": "Knockout Blow",
+    "key": "snc/20"
+  },
+  "Social Mastery/Call for Parley": {
+    "artist": "Michael MacRae",
+    "url": "https://scryfall.com/card/sos/292/decorum-dissertation",
+    "image": "https://cards.scryfall.io/art_crop/front/6/0/6040e27f-ed10-410c-8ae5-cfcba35c0d4c.jpg?1783903607",
+    "name": "Decorum Dissertation",
+    "key": "sos/292"
+  },
+  "Social Mastery/Person of Interest": {
+    "artist": "Caio Monteiro",
+    "url": "https://scryfall.com/card/otj/369/scorching-shot",
+    "image": "https://cards.scryfall.io/art_crop/front/1/8/188694af-b856-4439-8ce0-8306b38caacb.jpg?1783911731",
+    "name": "Scorching Shot",
+    "key": "otj/369"
+  },
+  "Social Mastery/Recruitment": {
+    "artist": "Jonas De Ro",
+    "url": "https://scryfall.com/card/kld/247/inventors-fair",
+    "image": "https://cards.scryfall.io/art_crop/front/2/7/275471e3-ded1-40ac-91ef-369dce5764d9.jpg?1783937144",
+    "name": "Inventors' Fair",
+    "key": "kld/247"
+  },
+  "Social Mastery/Entrepreneurship": {
+    "artist": "Gaboleps",
+    "url": "https://scryfall.com/card/lci/22/market-gnome",
+    "image": "https://cards.scryfall.io/art_crop/front/3/6/36dafcd6-ce4e-4a27-bd8c-fa1a3bffc99e.jpg?1783913810",
+    "name": "Market Gnome",
+    "key": "lci/22"
+  },
+  "Social Mastery/Socialite": {
+    "artist": "Peter Polach",
+    "url": "https://scryfall.com/card/mkm/140/pyrotechnic-performer",
+    "image": "https://cards.scryfall.io/art_crop/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg?1783912874",
+    "name": "Pyrotechnic Performer",
+    "key": "mkm/140"
+  },
+  "Social Mastery/Safe Haven": {
+    "artist": "Dave Dorman",
+    "url": "https://scryfall.com/card/ody/177/battle-strain",
+    "image": "https://cards.scryfall.io/art_crop/front/e/e/ee1be893-1287-40a3-81d6-271df3154b45.jpg?1783945234",
+    "name": "Battle Strain",
+    "key": "ody/177"
+  },
+  "Social Mastery/Mentoring": {
+    "artist": "Chris Seaman",
+    "url": "https://scryfall.com/card/stx/244/vanishing-verse",
+    "image": "https://cards.scryfall.io/art_crop/front/e/1/e12573fe-aee3-49db-93e2-d00972cbb3b1.jpg?1783927288",
+    "name": "Vanishing Verse",
+    "key": "stx/244"
+  },
+  "Social Mastery/Fast Worker": {
+    "artist": "Jakub Kasper",
+    "url": "https://scryfall.com/card/aer/19/felidar-guardian",
+    "image": "https://cards.scryfall.io/art_crop/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
+    "name": "Felidar Guardian",
+    "key": "aer/19"
+  },
+  "The Art of Piracy/Sea Legs": {
+    "artist": "Ryan Pancoast",
+    "url": "https://scryfall.com/card/cmr/88/sailor-of-means",
+    "image": "https://cards.scryfall.io/art_crop/front/2/1/212e9011-a9b7-4a60-bb47-ce5c3c147280.jpg?1783928854",
+    "name": "Sailor of Means",
+    "key": "Sailor of Means"
+  },
+  "The Art of Piracy/Rope Swing": {
+    "artist": "John Stanko",
+    "url": "https://scryfall.com/card/fdn/563/pirates-cutlass",
+    "image": "https://cards.scryfall.io/art_crop/front/d/9/d9d20aef-d35b-4353-a241-e6cfa9730975.jpg?1783908945",
+    "name": "Pirate's Cutlass",
+    "key": "Pirate's Cutlass"
+  },
+  "The Art of Piracy/Boarding Leap": {
+    "artist": "Randy Vargas",
+    "url": "https://scryfall.com/card/lcc/222/coercive-recruiter",
+    "image": "https://cards.scryfall.io/art_crop/front/1/6/16a1d084-34f1-4278-ae54-d0dac288b1da.jpg?1783913865",
+    "name": "Coercive Recruiter",
+    "key": "Coercive Recruiter"
+  },
+  "The Art of Piracy/Fortune Favors the Bold": {
+    "artist": "Shreya Shetty",
+    "url": "https://scryfall.com/card/gnt/21/favorable-winds",
+    "image": "https://cards.scryfall.io/art_crop/front/1/d/1de89026-13a6-4ae3-9059-460bdd657285.jpg?1783933985",
+    "name": "Favorable Winds",
+    "key": "Favorable Winds"
+  },
+  "The Art of Piracy/Daredevil": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/rix/98/daring-buccaneer",
+    "image": "https://cards.scryfall.io/art_crop/front/1/d/1d413b88-8f5d-415f-bd07-169f6c175e6b.jpg?1783935300",
+    "name": "Daring Buccaneer",
+    "key": "Daring Buccaneer"
+  },
+  "The Art of Piracy/Go Down Fighting": {
+    "artist": "Ron Spencer",
+    "url": "https://scryfall.com/card/pca/100/last-stand",
+    "image": "https://cards.scryfall.io/art_crop/front/d/7/d7f3c92b-5a31-450e-8cff-9289d266050a.jpg?1783936818",
+    "name": "Last Stand",
+    "key": "Last Stand"
+  },
+  "The Art of Piracy/Experienced Sailor": {
+    "artist": "Josu Hernaiz",
+    "url": "https://scryfall.com/card/lcc/171/siren-stormtamer",
+    "image": "https://cards.scryfall.io/art_crop/front/0/7/073c301e-5bb6-49fa-bf61-2f662030540f.jpg?1783913883",
+    "name": "Siren Stormtamer",
+    "key": "Siren Stormtamer"
+  },
+  "The Art of Piracy/Read the Currents": {
+    "artist": "James Ryman",
+    "url": "https://scryfall.com/card/fdn/586/chart-a-course",
+    "image": "https://cards.scryfall.io/art_crop/front/7/5/7599d459-fe71-48f4-8c65-0f519bb63a68.jpg?1783908936",
+    "name": "Chart a Course",
+    "key": "Chart a Course"
+  },
+  "The Art of Piracy/Storm Navigation": {
+    "artist": "Magali Villeneuve",
+    "url": "https://scryfall.com/card/mh1/191/weather-the-storm",
+    "image": "https://cards.scryfall.io/art_crop/front/f/6/f6a9fa51-78c3-42e6-8c2e-39658f59ed87.jpg?1783933087",
+    "key": "Weather the Storm",
+    "name": "Weather the Storm"
+  },
+  "The Art of Piracy/Wall Diving": {
+    "artist": "Magali Villeneuve",
+    "url": "https://scryfall.com/card/fdn/588/dive-down",
+    "image": "https://cards.scryfall.io/art_crop/front/6/5/65d5cff9-a3ec-432d-9ce5-68949e524279.jpg?1783908935",
+    "name": "Dive Down",
+    "key": "Dive Down"
+  },
+  "The Art of Piracy/Freediving": {
+    "artist": "Tristan Elwell",
+    "url": "https://scryfall.com/card/afc/86/merfolk-looter",
+    "image": "https://cards.scryfall.io/art_crop/front/6/d/6d740928-bf61-4420-a403-63097538b97d.jpg?1783926224",
+    "name": "Merfolk Looter",
+    "key": "Merfolk Looter"
+  },
+  "The Art of Piracy/Armored Swimmer": {
+    "artist": "Slawomir Maniak",
+    "url": "https://scryfall.com/card/xln/70/river-sneak",
+    "image": "https://cards.scryfall.io/art_crop/front/2/b/2be32ffc-dc1d-4bb2-926f-51d110392b06.jpg?1783935775",
+    "name": "River Sneak",
+    "key": "River Sneak"
+  },
+  "The Art of Piracy/Wreck Explorer": {
+    "artist": "Victor Adame Minguez",
+    "url": "https://scryfall.com/card/lcc/179/warkite-marauder",
+    "image": "https://cards.scryfall.io/art_crop/front/b/e/be9c4e92-7a20-4070-96b2-57f310d27c12.jpg?1783913879",
+    "name": "Warkite Marauder",
+    "key": "Warkite Marauder"
+  },
+  "The Art of Piracy/Brace for Impact": {
+    "artist": "Magali Villeneuve",
+    "url": "https://scryfall.com/card/fdn/708/make-a-stand",
+    "image": "https://cards.scryfall.io/art_crop/front/9/c/9c26415d-9e98-480b-9e30-b3aed00d5f3d.jpg?1783908893",
+    "name": "Make a Stand",
+    "key": "Make a Stand"
+  },
+  "The Art of Piracy/Emergency Maneuvers": {
+    "artist": "Matt Stewart",
+    "url": "https://scryfall.com/card/lcc/197/fathom-fleet-captain",
+    "image": "https://cards.scryfall.io/art_crop/front/7/3/7374d12c-6a0a-457a-b7b8-5aaf3c11e009.jpg?1783913872",
+    "name": "Fathom Fleet Captain",
+    "key": "Fathom Fleet Captain"
+  },
+  "The Art of Piracy/Full Sail": {
+    "artist": "Inkognit",
+    "url": "https://scryfall.com/card/otj/164/full-steam-ahead",
+    "image": "https://cards.scryfall.io/art_crop/front/0/8/084748d8-7169-4e86-a69c-631c6d7d3a1e.jpg?1783911807",
+    "name": "Full Steam Ahead",
+    "key": "Full Steam Ahead"
+  },
+  "The Art of Piracy/Damage Control": {
+    "artist": "Ben Wootten",
+    "url": "https://scryfall.com/card/bro/24/repair-and-recharge",
+    "image": "https://cards.scryfall.io/art_crop/front/0/4/04ff4a4b-4e86-41d1-a6b6-312aac0d3e1a.jpg?1783920124",
+    "name": "Repair and Recharge",
+    "key": "Repair and Recharge"
+  },
+  "The Art of Piracy/Abandon Ship": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/lcc/156/evacuation",
+    "image": "https://cards.scryfall.io/art_crop/front/b/1/b11037bc-e719-461e-a89e-9c026dfd9fd4.jpg?1783913887",
+    "name": "Evacuation",
+    "key": "Evacuation"
+  },
+  "The Art of Piracy/Boarding Party": {
+    "artist": "Sidharth Chaturvedi",
+    "url": "https://scryfall.com/card/cmr/163/boarding-party",
+    "image": "https://cards.scryfall.io/art_crop/front/1/8/186adacf-434b-475b-9b85-749615ae002b.jpg?1783928821",
+    "name": "Boarding Party",
+    "key": "Boarding Party"
+  },
+  "The Art of Piracy/Captain’s Orders": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/lcc/264/admiral-beckett-brass",
+    "image": "https://cards.scryfall.io/art_crop/front/0/2/02cbd397-3ef3-465f-84fe-765dd1444af8.jpg?1783913852",
+    "name": "Admiral Beckett Brass",
+    "key": "Admiral Beckett Brass"
+  },
+  "The Art of Piracy/Rally the Crew": {
+    "artist": "Lie Setiawan",
+    "url": "https://scryfall.com/card/khm/20/rally-the-ranks",
+    "image": "https://cards.scryfall.io/art_crop/front/0/3/03595195-3be2-4d18-b5c0-43b2dcc1c0f5.jpg?1783928282",
+    "name": "Rally the Ranks",
+    "key": "Rally the Ranks"
+  },
+  "The Art of Piracy/Inspiring Presence": {
+    "artist": "Ben Maier",
+    "url": "https://scryfall.com/card/inr/28/inspiring-captain",
+    "image": "https://cards.scryfall.io/art_crop/front/f/b/fb56d6ab-50bf-4407-9f30-595ef7ae9492.jpg?1783908181",
+    "name": "Inspiring Captain",
+    "key": "Inspiring Captain"
+  },
+  "The Art of Piracy/Share the Spoils": {
+    "artist": "Wayne Reynolds",
+    "url": "https://scryfall.com/card/2x2/120/pirates-pillage",
+    "image": "https://cards.scryfall.io/art_crop/front/1/0/1097e866-9d24-43b6-bafb-b6da05b47a30.jpg?1783921884",
+    "name": "Pirate's Pillage",
+    "key": "Pirate's Pillage"
+  },
+  "The Art of Piracy/Infamy": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/otc/162/dire-fleet-daredevil",
+    "image": "https://cards.scryfall.io/art_crop/front/9/d/9de2ad47-c6d5-4cd8-ae32-66ae167e25a0.jpg?1783911921",
+    "name": "Dire Fleet Daredevil",
+    "key": "Dire Fleet Daredevil"
+  },
+  "The Art of Piracy/King of Pirates": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/lcc/1/admiral-brass-unsinkable",
+    "image": "https://cards.scryfall.io/art_crop/front/b/d/bdc2d492-9d1e-4543-8b9c-c66ee67992ce.jpg?1783913937",
+    "name": "Admiral Brass, Unsinkable",
+    "key": "Admiral Brass, Unsinkable"
+  },
+  "The Path of IJI/Awakened Ire": {
+    "artist": "Raf Kayupov",
+    "url": "https://scryfall.com/card/bro/253/thran-power-suit",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/17bfb8c5-9105-41e4-a58f-9c9eee32b18a.jpg?1783920012",
+    "name": "Thran Power Suit",
+    "key": "bro/253"
+  },
+  "The Path of IJI/More Ire": {
+    "artist": "Lars Grant-West",
+    "url": "https://scryfall.com/card/ecl/135/enraged-flamecaster",
+    "image": "https://cards.scryfall.io/art_crop/front/1/0/104baa2c-75c5-44fc-a3b9-b19efcf3d7c2.jpg?1783904448",
+    "name": "Enraged Flamecaster",
+    "key": "ecl/135"
+  },
+  "The Path of IJI/Reaching Strike": {
+    "artist": "Deruchenko Alexander",
+    "url": "https://scryfall.com/card/snc/154/prizefight",
+    "image": "https://cards.scryfall.io/art_crop/front/5/4/544c810b-5f90-4535-aa76-14f8c6b9428a.jpg?1783923100",
+    "name": "Prizefight",
+    "key": "snc/154"
+  },
+  "The Path of IJI/Empowering Strike": {
+    "artist": "Eric Deschamps",
+    "url": "https://scryfall.com/card/kld/44/dramatic-reversal",
+    "image": "https://cards.scryfall.io/art_crop/front/d/c/dcb59045-2743-48ae-8063-727e551b1c41.jpg?1783937222",
+    "name": "Dramatic Reversal",
+    "key": "kld/44"
+  },
+  "The Path of IJI/Grasping Strike": {
+    "artist": "Naomi Baker",
+    "url": "https://scryfall.com/card/mid/107/infernal-grasp",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/17824929-f131-4b8d-addb-66c25323155e.jpg?1783925615",
+    "name": "Infernal Grasp",
+    "key": "mid/107"
+  },
+  "The Path of IJI/Devastating Strike": {
+    "artist": "Danny Schwartz",
+    "url": "https://scryfall.com/card/eoe/242/extinguisher-battleship",
+    "image": "https://cards.scryfall.io/art_crop/front/5/5/5541cdd2-84a6-4667-83eb-fffbe5b3cd3d.jpg?1783905919",
+    "name": "Extinguisher Battleship",
+    "key": "eoe/242"
+  },
+  "The Path of IJI/Syphoning Strike": {
+    "artist": "Chris Cold",
+    "url": "https://scryfall.com/card/mid/67/otherworldly-gaze",
+    "image": "https://cards.scryfall.io/art_crop/front/9/c/9cebee20-869e-45ed-9ddc-843faf4032ad.jpg?1783925634",
+    "name": "Otherworldly Gaze",
+    "key": "mid/67"
+  },
+  "The Path of IJI/Spell Syphon": {
+    "artist": "Pete Venters",
+    "url": "https://scryfall.com/card/mh3/110/warren-soultrader",
+    "image": "https://cards.scryfall.io/art_crop/front/b/3/b334e4c6-d316-4141-8889-f95afcc04701.jpg?1784634565",
+    "name": "Warren Soultrader",
+    "key": "mh3/110"
+  },
+  "The Path of IJI/Endless Ire": {
+    "artist": "Antonio José Manzanedo",
+    "url": "https://scryfall.com/card/c19/22/anjes-ravager",
+    "image": "https://cards.scryfall.io/art_crop/front/2/2/22924c44-5551-4a48-a574-dfef91a5d4d7.jpg?1783932806",
+    "name": "Anje's Ravager",
+    "key": "c19/22"
+  },
+  "The Path of IJI/Regain Control": {
+    "artist": "Anastasia Ovchinnikova",
+    "url": "https://scryfall.com/card/j19/5/monastery-mentor",
+    "image": "https://cards.scryfall.io/art_crop/front/4/0/402c9387-f74f-4ec0-8745-05e07c1966a9.jpg?1783933501",
+    "name": "Monastery Mentor",
+    "key": "j19/5"
+  },
+  "The Path of IJI/Shivers": {
+    "artist": "Irvin Rodriguez",
+    "url": "https://scryfall.com/card/mic/16/shadow-kin",
+    "image": "https://cards.scryfall.io/art_crop/front/0/0/00ca621f-c409-4255-828b-c9957e82c06f.jpg?1783925380",
+    "name": "Shadow Kin",
+    "key": "mic/16"
+  },
+  "The Path of IJI/The Heartbeat": {
+    "artist": "Josh Hass",
+    "url": "https://scryfall.com/card/stx/247/witherbloom-apprentice",
+    "image": "https://cards.scryfall.io/art_crop/front/7/f/7f80a11b-188b-464c-b00d-c9d1cfb8ddee.jpg?1783927284",
+    "name": "Witherbloom Apprentice",
+    "key": "stx/247"
+  },
+  "The Path of IJI/The Messenger": {
+    "artist": "Josu Hernaiz",
+    "url": "https://scryfall.com/card/dsk/81/unwilling-vessel",
+    "image": "https://cards.scryfall.io/art_crop/front/5/d/5d1758ed-fe33-4ead-8c83-e54fabcb4cfe.jpg?1783909487",
+    "name": "Unwilling Vessel",
+    "key": "dsk/81"
+  },
+  "The Path of IJI/Passage": {
+    "artist": "Arik Roper",
+    "url": "https://scryfall.com/card/otp/74/anguished-unmaking",
+    "image": "https://cards.scryfall.io/art_crop/front/1/1/117a70ac-ae6e-43ff-b210-c264bb8f11d2.jpg?1783911702",
+    "name": "Anguished Unmaking",
+    "key": "otp/74"
+  },
+  "The Path of IJI/Omen": {
+    "artist": "Rémi Jacquot",
+    "url": "https://scryfall.com/card/snc/25/raffines-guidance",
+    "image": "https://cards.scryfall.io/art_crop/front/f/3/f36e25fa-9ab4-4832-afb9-827c4b6ba732.jpg?1783923153",
+    "name": "Raffine's Guidance",
+    "key": "snc/25"
+  },
+  "The Path of IJI/The Curtain": {
+    "artist": "Jokubas Uogintas",
+    "url": "https://scryfall.com/card/snc/251/maestros-theater",
+    "image": "https://cards.scryfall.io/art_crop/front/5/1/51eb4a44-a5c8-49ed-b440-2462626bb638.jpg?1783923056",
+    "name": "Maestros Theater",
+    "key": "snc/251"
+  },
+  "The Path of IJI/The Wall": {
+    "artist": "Piotr Dura",
+    "url": "https://scryfall.com/card/c19/55/idol-of-oblivion",
+    "image": "https://cards.scryfall.io/art_crop/front/d/a/daed8456-011e-44e2-b180-6a8a75089257.jpg?1783932793",
+    "name": "Idol of Oblivion",
+    "key": "c19/55"
+  },
+  "The Path of IJI/Borrowed Rites": {
+    "artist": "Cristi Balanescu",
+    "url": "https://scryfall.com/card/mid/156/raze-the-effigy",
+    "image": "https://cards.scryfall.io/art_crop/front/e/0/e0dd378c-5050-48c9-9a16-6d91afa62d21.jpg?1783925591",
+    "name": "Raze the Effigy",
+    "key": "mid/156"
+  },
+  "The Path of IJI/Communion": {
+    "artist": "Wayne Reynolds",
+    "url": "https://scryfall.com/card/stx/6",
+    "image": "https://cards.scryfall.io/art_crop/front/1/8/18a2bdc8-b705-4eb5-b3a5-ff2e2ab8f312.jpg?1783927400",
+    "key": "stx/6",
+    "name": "Wandering Archaic"
+  },
+  "The Path of IJI/Affinity": {
+    "artist": "Julian Kok Joon Wen",
+    "url": "https://scryfall.com/card/neo/243/containment-construct",
+    "image": "https://cards.scryfall.io/art_crop/front/5/2/520e5505-429b-4da0-b25e-14b8d4e81ce3.jpg?1783923826",
+    "name": "Containment Construct",
+    "key": "neo/243"
+  },
+  "The Path of IJI/Petition": {
+    "artist": "Tyler Walpole",
+    "url": "https://scryfall.com/card/mid/113/morbid-opportunist",
+    "image": "https://cards.scryfall.io/art_crop/front/5/a/5a53982e-3d66-4808-bcb5-46ff40567872.jpg?1783925612",
+    "name": "Morbid Opportunist",
+    "key": "mid/113"
+  },
+  "The Path of IJI/Vision": {
+    "artist": "Cynthia Sheppard",
+    "url": "https://scryfall.com/card/c16/167/shamanic-revelation",
+    "image": "https://cards.scryfall.io/art_crop/front/d/b/dba0f546-e6b1-42fc-a041-7908b9480f70.jpg?1783937056",
+    "name": "Shamanic Revelation",
+    "key": "c16/167"
+  },
+  "The Path of IJI/Names": {
+    "artist": "Izzy",
+    "url": "https://scryfall.com/card/mkm/121/crime-novelist",
+    "image": "https://cards.scryfall.io/art_crop/front/1/4/14a5cd7c-b0b1-4ffa-a806-bb0e73baffad.jpg?1783912882",
+    "name": "Crime Novelist",
+    "key": "mkm/121"
+  },
+  "The Path of IJI/Offer Yourself to It, Let It Shape You, You Will Be Its Seed in This World": {
+    "artist": "Dave Kendall",
+    "url": "https://scryfall.com/card/nph/116/mutagenic-growth",
+    "image": "https://cards.scryfall.io/art_crop/front/a/f/af2d23da-70a1-49ba-91bf-c110cc4bbedc.jpg?1783941300",
+    "name": "Mutagenic Growth",
+    "key": "nph/116"
+  },
+  "The Path of IJI/Innate Life Support Systems Understanding": {
+    "artist": "David Álvarez",
+    "url": "https://scryfall.com/card/eoe/126/vote-out",
+    "image": "https://cards.scryfall.io/art_crop/front/4/f/4f50bb47-cc4d-4b81-b5f1-817ca8744d12.jpg?1783905958",
+    "name": "Vote Out",
+    "key": "eoe/126"
+  },
+  "The Path of IJI/Cascade Kickstart": {
+    "artist": "Kekai Kotaki",
+    "url": "https://scryfall.com/card/bro/246/steel-exemplar",
+    "image": "https://cards.scryfall.io/art_crop/front/3/8/386c139a-13fc-49ca-923d-45faca4f9a2f.jpg?1783920013",
+    "name": "Steel Exemplar",
+    "key": "bro/246"
+  },
+  "The Path of IJI/The Source of Life": {
+    "artist": "Sergey Glushakov",
+    "url": "https://scryfall.com/card/eoe/261/watery-grave",
+    "image": "https://cards.scryfall.io/art_crop/front/5/b/5b8170dc-6a90-46fc-9989-7575f3d402b5.jpg?1783905911",
+    "name": "Watery Grave",
+    "key": "eoe/261"
+  },
+  "The Path of IJI/Improvise Utensil": {
+    "artist": "Ryan Pancoast",
+    "url": "https://scryfall.com/card/mkm/181/undergrowth-recon",
+    "image": "https://cards.scryfall.io/art_crop/front/4/b/4b8a22b8-368f-41e4-8d49-432c6c2ed11e.jpg?1783912858",
+    "name": "Undergrowth Recon",
+    "key": "mkm/181"
+  },
+  "The Path of IJI/Inner Compass": {
+    "artist": "José Parodi",
+    "url": "https://scryfall.com/card/lci/62",
+    "image": "https://cards.scryfall.io/art_crop/front/d/e/dedd7a22-92e2-41fd-aa80-944c69653a5e.jpg?1783913799",
+    "key": "lci/62",
+    "name": "Lodestone Needle"
+  },
+  "The Path of IJI/Moisture Readings": {
+    "artist": "Alayna Danner",
+    "url": "https://scryfall.com/card/mid/261/evolving-wilds",
+    "image": "https://cards.scryfall.io/art_crop/front/c/b/cb471f90-46f2-4037-87fc-f523fc9d004f.jpg?1783925547",
+    "name": "Evolving Wilds",
+    "key": "mid/261"
+  },
+  "The Path of IJI/Oxygen Readings": {
+    "artist": "Bryan Sola",
+    "url": "https://scryfall.com/card/mid/2",
+    "image": "https://cards.scryfall.io/art_crop/front/5/4/54d4e7c3-294d-4900-8b70-faafda17cc33.jpg?1783925674",
+    "key": "mid/2",
+    "name": "Ambitious Farmhand"
+  },
+  "The Path of IJI/Elemental Charge": {
+    "artist": "Dan Murayama Scott",
+    "url": "https://scryfall.com/card/bro/197/boulderbranch-golem",
+    "image": "https://cards.scryfall.io/art_crop/front/6/e/6e6e5338-9b95-4ac7-a57c-5efaa6423531.jpg?1783920037",
+    "name": "Boulderbranch Golem",
+    "key": "bro/197"
+  },
+  "The Way of Eileen/Delayed Manifestation": {
+    "key": "Delay",
+    "image": "https://cards.scryfall.io/art_crop/front/3/9/3906d538-f1ca-4799-b91c-2e0d2934f241.jpg?1783927858",
+    "url": "https://scryfall.com/card/tsr/61/delay",
+    "name": "Delay",
+    "artist": "Svetlin Velinov"
+  },
+  "The Way of Eileen/Conditional Release": {
+    "key": "Contingency Plan",
+    "image": "https://cards.scryfall.io/art_crop/front/9/e/9edb76bd-db4b-4279-8eaa-dfdf5952eafc.jpg?1783937505",
+    "url": "https://scryfall.com/card/emn/52/contingency-plan",
+    "name": "Contingency Plan",
+    "artist": "Ryan Yee"
+  },
+  "The Way of Eileen/Mnemonic Imprint": {
+    "key": "Isochron Scepter",
+    "image": "https://cards.scryfall.io/art_crop/front/2/a/2aa24fe0-e275-4307-b26c-2a656068a451.jpg?1783930107",
+    "url": "https://scryfall.com/card/2xm/264/isochron-scepter",
+    "name": "Isochron Scepter",
+    "artist": "Mark Harrison"
+  },
+  "The Way of Eileen/Colapse Echo": {
+    "key": "neo/80",
+    "image": "https://cards.scryfall.io/art_crop/front/b/e/beb42273-935b-4bda-849e-c163606cf89e.jpg?1783923894",
+    "url": "https://scryfall.com/card/neo/80/spell-pierce",
+    "name": "Spell Pierce",
+    "artist": "Lie Setiawan"
+  },
+  "The Way of Eileen/Suspended Decision": {
+    "key": "Anticipate",
+    "image": "https://cards.scryfall.io/art_crop/front/4/6/46b6dfb2-ffe4-44fb-bfd9-df11bc3193df.jpg?1783931079",
+    "url": "https://scryfall.com/card/iko/40/anticipate",
+    "name": "Anticipate",
+    "artist": "Kieran Yanner"
+  },
+  "The Way of Eileen/Parallel Processing": {
+    "key": "Double Vision",
+    "image": "https://cards.scryfall.io/art_crop/front/1/b/1b597992-8e11-41a0-ac87-33fffd82b993.jpg?1783923260",
+    "url": "https://scryfall.com/card/ncc/267/double-vision",
+    "name": "Double Vision",
+    "artist": "Heonhwa"
+  },
+  "The Way of Eileen/Geometric Reconfiguration": {
+    "key": "Fractal Summoning",
+    "image": "https://cards.scryfall.io/art_crop/front/c/c/cc3f1f7e-eb19-49c1-a1ee-93b85ac8815c.jpg?1783927314",
+    "url": "https://scryfall.com/card/stx/187/fractal-summoning",
+    "name": "Fractal Summoning",
+    "artist": "Livia Prima"
+  },
+  "The Way of Eileen/Magical Palimpsest": {
+    "key": "Spellweaver Helix",
+    "image": "https://cards.scryfall.io/art_crop/front/a/4/a48d44b4-1c3b-4109-aaad-8351bf8a7624.jpg?1783944502",
+    "url": "https://scryfall.com/card/mrd/247/spellweaver-helix",
+    "name": "Spellweaver Helix",
+    "artist": "Luca Zontini"
+  },
+  "The Way of Eileen/Psychokinesis": {
+    "key": "Into the Roil",
+    "name": "Into the Roil",
+    "image": "https://cards.scryfall.io/art_crop/front/2/5/25edefa9-9fff-4b71-83ae-696c196a795c.jpg?1783908963",
+    "artist": "Campbell White",
+    "url": "https://scryfall.com/card/fdn/509/into-the-roil"
+  },
+  "The Way of Eileen/Levitation": {
+    "key": "Levitation",
+    "image": "https://cards.scryfall.io/art_crop/front/6/3/63e5124a-67c0-44ed-8085-28bf37816423.jpg?1783941091",
+    "url": "https://scryfall.com/card/m12/61/levitation",
+    "name": "Levitation",
+    "artist": "Jim Murray"
+  },
+  "The Way of Eileen/Flight": {
+    "key": "Flight",
+    "image": "https://cards.scryfall.io/art_crop/front/1/5/15316953-dcb2-4428-b90a-c90d3d4c45f3.jpg?1783941092",
+    "url": "https://scryfall.com/card/m12/53/flight",
+    "name": "Flight",
+    "artist": "Mark Zug"
+  },
+  "The Way of Eileen/Psychic Grip": {
+    "key": "kld/93",
+    "image": "https://cards.scryfall.io/art_crop/front/3/3/3317ff1a-9104-44e6-acb9-5ee09648138f.jpg?1783937202",
+    "url": "https://scryfall.com/card/kld/93/mind-rot",
+    "name": "Mind Rot",
+    "artist": "Seb McKinnon"
+  },
+  "The Way of Eileen/Telepathy": {
+    "key": "Telepathy",
+    "image": "https://cards.scryfall.io/art_crop/front/c/e/ce03b4b4-612b-4fc9-b063-b0d367712eaf.jpg?1783942387",
+    "url": "https://scryfall.com/card/m10/74/telepathy",
+    "name": "Telepathy",
+    "artist": "Matthew D. Wilson"
+  },
+  "The Way of Eileen/Thought Injection": {
+    "key": "Brainstorm",
+    "image": "https://cards.scryfall.io/art_crop/front/1/e/1ede3080-8c47-48a0-b757-92c3fa91fac0.jpg?1793281332",
+    "url": "https://scryfall.com/card/trc/434/brainstorm",
+    "name": "Brainstorm",
+    "artist": "Andreas Zafiratos"
+  },
+  "The Way of Eileen/Phantom Sensation": {
+    "key": "Phantasmal Image",
+    "image": "https://cards.scryfall.io/art_crop/front/c/1/c1c080cf-a5e8-4d9d-af49-f78588971e87.jpg?1783926223",
+    "url": "https://scryfall.com/card/afc/89/phantasmal-image",
+    "name": "Phantasmal Image",
+    "artist": "Nils Hamm"
+  },
+  "The Way of Eileen/Mind Link": {
+    "key": "Mind's Eye",
+    "name": "Mind's Eye",
+    "image": "https://cards.scryfall.io/art_crop/front/5/a/5a0e1ef4-fdb1-42bd-8e46-ba84cf850939.jpg?1783934789",
+    "artist": "Karl Kopinski",
+    "url": "https://scryfall.com/card/bbd/240/minds-eye"
+  },
+  "The Way of Eileen/Shared Senses": {
+    "key": "Shared Discovery",
+    "image": "https://cards.scryfall.io/art_crop/front/e/c/ec0b99f1-d706-4332-a1c2-86d789919069.jpg?1783941991",
+    "url": "https://scryfall.com/card/roe/87/shared-discovery",
+    "name": "Shared Discovery",
+    "artist": "Ryan Pancoast"
+  },
+  "The Way of Eileen/One Mind, Many Hands": {
+    "key": "Archetype of Imagination",
+    "name": "Archetype of Imagination",
+    "image": "https://cards.scryfall.io/art_crop/front/2/0/204972f7-8111-4e7d-97c4-53bcdc222230.jpg?1783909628",
+    "artist": "Robbie Trevino",
+    "url": "https://scryfall.com/card/dsc/111/archetype-of-imagination"
+  },
+  "The Way of Eileen/Don't Think About It": {
+    "key": "Thought Scour",
+    "image": "https://cards.scryfall.io/art_crop/front/4/a/4afee6b3-55a4-44e5-b08c-85e0c813cd09.jpg?1783921909",
+    "url": "https://scryfall.com/card/2x2/65/thought-scour",
+    "name": "Thought Scour",
+    "artist": "Julie Dillon"
+  },
+  "The Way of Eileen/Inception": {
+    "key": "Dream Twist",
+    "image": "https://cards.scryfall.io/art_crop/front/a/9/a9fa20df-b8d5-4de7-a2fa-6ced4bfcf979.jpg?1783937618",
+    "url": "https://scryfall.com/card/ema/47/dream-twist",
+    "name": "Dream Twist",
+    "artist": "Dan Murayama Scott"
+  },
+  "The Way of Eileen/Second Identity": {
+    "url": "https://scryfall.com/card/m19/61/mirror-image",
+    "image": "https://cards.scryfall.io/art_crop/front/5/b/5b3ffc69-f21b-410e-8993-8c1b4669fc19.jpg?1783934585",
+    "artist": "Randy Vargas",
+    "name": "Mirror Image",
+    "key": "Mirror19"
+  },
+  "The Way of Eileen/Which One Is Real?": {
+    "key": "Double Major",
+    "image": "https://cards.scryfall.io/art_crop/front/c/3/c3d35413-8742-4443-8859-93c91112978d.jpg?1783927318",
+    "url": "https://scryfall.com/card/stx/179/double-major",
+    "name": "Double Major",
+    "artist": "Suzanne Helmigh"
+  },
+  "The Way of Eileen/Switcheroo!": {
+    "key": "Switcheroo",
+    "image": "https://cards.scryfall.io/art_crop/front/9/d/9d3d062c-5853-44f9-b951-a264e9e0d72d.jpg?1783934577",
+    "url": "https://scryfall.com/card/m19/78/switcheroo",
+    "name": "Switcheroo",
+    "artist": "Kev Walker"
+  },
+  "The Way of Eileen/Transformation Sequence": {
+    "key": "Starlit Mantle",
+    "image": "https://cards.scryfall.io/art_crop/front/6/5/655f3f26-9cf6-48b1-863c-257d047e4125.jpg?1783908754",
+    "url": "https://scryfall.com/card/j25/366/starlit-mantle",
+    "name": "Starlit Mantle",
+    "artist": "Chris Rahn"
+  },
+  "The Way of Eileen/All Eyes on Me!": {
+    "key": "Hypnotic Pattern",
+    "image": "https://cards.scryfall.io/art_crop/front/7/1/71a4973d-3cbe-49ec-b29c-e07baa33291e.jpg?1783922119",
+    "url": "https://scryfall.com/card/hbg/34/hypnotic-pattern",
+    "name": "Hypnotic Pattern",
+    "artist": "Olena Richards"
+  },
+  "The Way of Eileen/Costume Change": {
+    "key": "Cloak of Mists",
+    "name": "Cloak of Mists",
+    "image": "https://cards.scryfall.io/art_crop/front/b/3/b36f41fa-b676-475e-bc2a-7dce5f249989.jpg?1783934632",
+    "artist": "Tingting Yeh",
+    "url": "https://scryfall.com/card/gs1/13/cloak-of-mists"
+  },
+  "The Way of Eileen/A Hero Arrives!": {
+    "key": "Heroic Intervention",
+    "image": "https://cards.scryfall.io/art_crop/front/2/e/2ed6abbe-3ec0-48a9-94ad-e62660a63de0.jpg?1793281401",
+    "url": "https://scryfall.com/card/trc/465/heroic-intervention",
+    "name": "Heroic Intervention",
+    "artist": "Carlos C Diaz"
+  },
+  "The Way of Eileen/We Are Both Eileen": {
+    "key": "Spark Double",
+    "image": "https://cards.scryfall.io/art_crop/front/c/4/c41b9ba2-0006-4d8e-b600-efe81ff5e0cc.jpg?1783913330",
+    "url": "https://scryfall.com/card/rvr/62/spark-double",
+    "name": "Spark Double",
+    "artist": "Eric Deschamps"
+  },
+  "The Way of Altano/Clinical Examination": {
+    "artist": "Matt Stewart",
+    "url": "https://scryfall.com/card/inr/45/thraben-inspector",
+    "image": "https://cards.scryfall.io/art_crop/front/0/8/08a5007f-06a0-40fa-a252-c38baa6b5c6f.jpg?1783908171",
+    "name": "Thraben Inspector",
+    "key": "Thraben Inspector"
+  },
+  "The Way of Altano/Field Dressing": {
+    "artist": "Josu Hernaiz",
+    "url": "https://scryfall.com/card/ori/17/healing-hands",
+    "image": "https://cards.scryfall.io/art_crop/front/9/a/9a26559c-0ac5-42a7-b6ac-b39938c31026.jpg?1783938362",
+    "name": "Healing Hands",
+    "key": "Healing Hands"
+  },
+  "The Way of Altano/Preventive Care": {
+    "artist": "James Paick",
+    "url": "https://scryfall.com/card/wwk/18/rest-for-the-weary",
+    "image": "https://cards.scryfall.io/art_crop/front/7/5/75eb8537-42c9-41d5-be0a-1186bc8dee0b.jpg?1783942065",
+    "name": "Rest for the Weary",
+    "key": "Rest for the Weary"
+  },
+  "The Way of Altano/Combat Triage": {
+    "artist": "Anson Maddocks",
+    "url": "https://scryfall.com/card/me2/9/combat-medic",
+    "image": "https://cards.scryfall.io/art_crop/front/9/7/97cc7e09-315f-44fd-b7ce-03d4c18d88be.jpg?1783942643",
+    "name": "Combat Medic",
+    "key": "Combat Medic"
+  },
+  "The Way of Altano/Resuscitation": {
+    "artist": "Michael Komarck",
+    "url": "https://scryfall.com/card/uma/30/resurrection",
+    "image": "https://cards.scryfall.io/art_crop/front/a/1/a176b295-9406-4d6b-b15c-e81a72e66874.jpg?1783933857",
+    "name": "Resurrection",
+    "key": "Resurrection"
+  },
+  "The Way of Altano/Course of Treatment": {
+    "artist": "Mathias Kollros",
+    "url": "https://scryfall.com/card/j25/244/revitalize",
+    "image": "https://cards.scryfall.io/art_crop/front/a/5/a5ae9732-9332-4f53-8608-52ecea32c5d2.jpg?1783908793",
+    "name": "Revitalize",
+    "key": "Revitalize"
+  },
+  "The Way of Altano/Trace the Outbreak": {
+    "artist": "Anna Steinbauer",
+    "url": "https://scryfall.com/card/rvr/89/plaguecrafter",
+    "image": "https://cards.scryfall.io/art_crop/front/9/7/97505837-e0e2-4f7b-8581-01942e886bb8.jpg?1783913321",
+    "name": "Plaguecrafter",
+    "key": "Plaguecrafter"
+  },
+  "The Way of Altano/Arcane Pathology": {
+    "artist": "Donato Giancola",
+    "key": "Experimental Augury",
+    "url": "https://scryfall.com/card/eoc/73/experimental-augury",
+    "image": "https://cards.scryfall.io/art_crop/front/8/b/8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1.jpg?1783906043",
+    "name": "Experimental Augury"
+  },
+  "The Way of Altano/Supportive Care": {
+    "artist": "Gabor Szikszai",
+    "url": "https://scryfall.com/card/xln/35/sheltering-light",
+    "image": "https://cards.scryfall.io/art_crop/front/b/0/b0c945c7-6c31-4c4f-9203-3dc2aef50820.jpg?1783935791",
+    "name": "Sheltering Light",
+    "key": "Sheltering Light"
+  },
+  "The Way of Altano/Halo of Ámon": {
+    "artist": "Lius Lasahido",
+    "url": "https://scryfall.com/card/cmm/29/heliod-sun-crowned",
+    "image": "https://cards.scryfall.io/art_crop/front/3/2/3245ff74-1f9c-4518-a23f-1579f338f232.jpg?1783915722",
+    "name": "Heliod, Sun-Crowned",
+    "key": "Heliod, Sun-Crowned"
+  },
+  "The Way of Altano/Solar Flare": {
+    "artist": "Adam Paquette",
+    "url": "https://scryfall.com/card/war/216/solar-blaze",
+    "image": "https://cards.scryfall.io/art_crop/front/e/b/eb72ba0f-ab3a-41e6-906d-a84039efa0af.jpg?1783933389",
+    "name": "Solar Blaze",
+    "key": "Solar Blaze"
+  },
+  "The Way of Altano/Crown of Noon": {
+    "artist": "Andreas Zafiratos",
+    "url": "https://scryfall.com/card/vow/200/glorious-sunrise",
+    "image": "https://cards.scryfall.io/art_crop/front/a/2/a2caf73e-c3eb-4fa8-996a-d3d18b2ffaeb.jpg?1783924813",
+    "name": "Glorious Sunrise",
+    "key": "Glorious Sunrise"
+  },
+  "The Way of Altano/Sheltering Light": {
+    "artist": "Mark Winters",
+    "url": "https://scryfall.com/card/clu/63/gods-willing",
+    "image": "https://cards.scryfall.io/art_crop/front/1/3/138f0e49-71d5-4582-92be-797e753f0f42.jpg?1783912564",
+    "name": "Gods Willing",
+    "key": "Gods Willing"
+  },
+  "The Way of Altano/Witness to Injustice": {
+    "artist": "Clint Cearley",
+    "url": "https://scryfall.com/card/grn/182/justice-strike",
+    "image": "https://cards.scryfall.io/art_crop/front/2/7/27619ce9-59df-4f0e-a5db-2d32a530e547.jpg?1783934132",
+    "name": "Justice Strike",
+    "key": "Justice Strike"
+  },
+  "The Way of Altano/Mercy of Suun": {
+    "artist": "Sung Choi",
+    "url": "https://scryfall.com/card/grn/8/dawn-of-hope",
+    "image": "https://cards.scryfall.io/art_crop/front/c/f/cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c.jpg?1783934203",
+    "name": "Dawn of Hope",
+    "key": "Dawn of Hope"
+  },
+  "The Way of Altano/All-Revealing Light": {
+    "artist": "Adam Paquette",
+    "url": "https://scryfall.com/card/2xm/28/revoke-existence",
+    "image": "https://cards.scryfall.io/art_crop/front/7/b/7bd4fc26-8351-4371-948b-f43346c3e771.jpg?1783930210",
+    "name": "Revoke Existence",
+    "key": "Revoke Existence"
+  },
+  "The Way of Altano/Alessa’s Legacy": {
+    "artist": "Chris Rallis",
+    "url": "https://scryfall.com/card/mkc/68/gideons-sacrifice",
+    "image": "https://cards.scryfall.io/art_crop/front/d/4/d483b409-1853-4456-a077-daeb77e165ba.jpg?1783913031",
+    "name": "Gideon's Sacrifice",
+    "key": "Gideon's Sacrifice"
+  },
+  "The Way of Altano/Mark of Iserb": {
+    "artist": "Howard Lyon",
+    "url": "https://scryfall.com/card/mid/33/sigardas-splendor",
+    "image": "https://cards.scryfall.io/art_crop/front/b/b/bb22626d-84ef-40d1-a4f2-771b45198eaa.jpg?1783925652",
+    "name": "Sigarda's Splendor",
+    "key": "Sigarda's Splendor"
+  },
+  "The Way of Altano/Bearing Witness": {
+    "artist": "Svetlin Velinov",
+    "url": "https://scryfall.com/card/thb/82/witness-of-tomorrows",
+    "image": "https://cards.scryfall.io/art_crop/front/6/4/64cd9d60-826c-4b35-9684-dccb0880399e.jpg?1783931572",
+    "name": "Witness of Tomorrows",
+    "key": "Witness of Tomorrows"
+  },
+  "The Way of Altano/Divine Authority": {
+    "artist": "Lake Hurwitz",
+    "url": "https://scryfall.com/card/fdn/137/authority-of-the-consuls",
+    "image": "https://cards.scryfall.io/art_crop/front/4/2/42ce2d7f-5924-47c0-b5ed-dacf9f9617a0.jpg?1783909087",
+    "name": "Authority of the Consuls",
+    "key": "Authority of the Consuls"
+  },
+  "The Way of Altano/Pilgrim’s Grace": {
+    "artist": "JiHun Lee",
+    "url": "https://scryfall.com/card/stx/22/pilgrim-of-the-ages",
+    "image": "https://cards.scryfall.io/art_crop/front/c/8/c86714f5-e909-413f-8eb6-99dbea4d1897.jpg?1783927388",
+    "name": "Pilgrim of the Ages",
+    "key": "Pilgrim of the Ages"
+  },
+  "The Way of Altano/Prayers Carried Home": {
+    "artist": "John Tyler Christopher",
+    "url": "https://scryfall.com/card/trc/473/faithful-mending",
+    "image": "https://cards.scryfall.io/art_crop/front/4/0/4092077b-15d1-4b8d-9742-fbefe1ba206f.jpg?1793111908",
+    "name": "Faithful Mending",
+    "key": "Faithful Mending"
+  },
+  "The Way of Altano/Answered Prayers": {
+    "artist": "Allen Williams",
+    "url": "https://scryfall.com/card/j25/191/divine-favor",
+    "image": "https://cards.scryfall.io/art_crop/front/9/5/95d3d625-614a-4d31-8879-ebf3aed8df89.jpg?1783908810",
+    "name": "Divine Favor",
+    "key": "Divine Favor"
+  },
+  "The Way of Altano/Serendipity": {
+    "artist": "Jesper Ejsing",
+    "url": "https://scryfall.com/card/c17/4/fortunate-few",
+    "image": "https://cards.scryfall.io/art_crop/front/d/8/d84361bb-abc3-4b2d-9475-700fd262703b.jpg?1783935951",
+    "name": "Fortunate Few",
+    "key": "Fortunate Few"
+  },
+  "The Way of Altano/Right Place, Right Time": {
+    "artist": "Joe Slucher",
+    "url": "https://scryfall.com/card/dom/63/rescue",
+    "image": "https://cards.scryfall.io/art_crop/front/0/8/08050607-b558-4f99-b716-bbbab54e9b68.jpg?1783935025",
+    "name": "Rescue",
+    "key": "Rescue"
+  }
+}
