@@ -1328,5 +1328,376 @@
     "image": "https://cards.scryfall.io/art_crop/front/0/8/08050607-b558-4f99-b716-bbbab54e9b68.jpg?1783935025",
     "name": "Rescue",
     "key": "Rescue"
+  },
+  "Maneuvers/Martial Superiority": {
+    "artist": "Caroline Gariba",
+    "url": "https://scryfall.com/card/p22/6/training-grounds",
+    "image": "https://cards.scryfall.io/art_crop/front/9/6/969a8b6d-3186-497f-87ae-68c21d06e2a2.jpg?1783921616",
+    "name": "Training Grounds",
+    "key": "p22/6"
+  },
+  "Maneuvers/Die Progression": {
+    "artist": "Francisco Miyara",
+    "url": "https://scryfall.com/card/bro/17/military-discipline",
+    "image": "https://cards.scryfall.io/art_crop/front/9/4/94778e17-87c4-4765-b2f0-40455069f2c4.jpg?1783920127",
+    "name": "Military Discipline",
+    "key": "bro/17"
+  },
+  "Maneuvers/Precision Attack": {
+    "artist": "Diana Cearley",
+    "url": "https://scryfall.com/card/otj/119/deadeye-duelist",
+    "image": "https://cards.scryfall.io/art_crop/front/e/9/e9a50b7a-8741-4520-8d45-8e6b128c2628.jpg?1783911823",
+    "name": "Deadeye Duelist",
+    "key": "otj/119"
+  },
+  "Maneuvers/Disarming Attack": {
+    "artist": "Francisco Miyara",
+    "url": "https://scryfall.com/card/neo/202/masters-rebuke",
+    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d42ca7c-5b36-45a9-b235-4f90e66f4377.jpg?1783923843",
+    "name": "Master's Rebuke",
+    "key": "neo/202"
+  },
+  "Maneuvers/Feinting Attack": {
+    "artist": "Eli Minaya",
+    "url": "https://scryfall.com/card/otj/142/return-the-favor",
+    "image": "https://cards.scryfall.io/art_crop/front/a/9/a9cc02d1-799d-42aa-9bc2-4c05452b63b4.jpg?1783911816",
+    "name": "Return the Favor",
+    "key": "otj/142"
+  },
+  "Maneuvers/Menacing Attack": {
+    "artist": "Raf Kayupov",
+    "url": "https://scryfall.com/card/bro/253/thran-power-suit",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/17bfb8c5-9105-41e4-a58f-9c9eee32b18a.jpg?1783920012",
+    "name": "Thran Power Suit",
+    "key": "bro/253"
+  },
+  "Maneuvers/Prevent Healing": {
+    "artist": "Lars Grant-West",
+    "url": "https://scryfall.com/card/ecl/135/enraged-flamecaster",
+    "image": "https://cards.scryfall.io/art_crop/front/1/0/104baa2c-75c5-44fc-a3b9-b19efcf3d7c2.jpg?1783904448",
+    "name": "Enraged Flamecaster",
+    "key": "ecl/135"
+  },
+  "Maneuvers/Pushing Attack": {
+    "artist": "Randy Vargas",
+    "url": "https://scryfall.com/card/grn/105/gravitic-punch",
+    "image": "https://cards.scryfall.io/art_crop/front/0/5/05fe0428-6e7d-49d4-9a29-80a3589f565a.jpg?1783934162",
+    "name": "Gravitic Punch",
+    "key": "grn/105"
+  },
+  "Maneuvers/Sweeping Attack": {
+    "artist": "Maihope",
+    "url": "https://scryfall.com/card/wot/39/aggravated-assault",
+    "image": "https://cards.scryfall.io/art_crop/front/0/1/01499449-5614-428f-8fc1-1fa74f7114ad.jpg?1783914923",
+    "name": "Aggravated Assault",
+    "key": "wot/39"
+  },
+  "Maneuvers/Trip Attack": {
+    "artist": "Evyn Fong",
+    "url": "https://scryfall.com/card/neo/207/spinning-wheel-kick",
+    "image": "https://cards.scryfall.io/art_crop/front/5/f/5f36ddd7-82c1-45ef-a966-ae2a34c540e1.jpg?1783923839",
+    "name": "Spinning Wheel Kick",
+    "key": "neo/207"
+  },
+  "Maneuvers/Bait and Switch": {
+    "artist": "Tatiana Kirgetova",
+    "url": "https://scryfall.com/card/clb/30/laezels-acrobatics",
+    "image": "https://cards.scryfall.io/art_crop/front/0/d/0d102241-4463-437f-b2bb-f574d9dbbd1e.jpg?1783922809",
+    "name": "Lae'zel's Acrobatics",
+    "key": "clb/30"
+  },
+  "Maneuvers/Evasive Footwork": {
+    "artist": "Justine Cruz",
+    "url": "https://scryfall.com/card/bro/106/kill-zone-acrobat",
+    "image": "https://cards.scryfall.io/art_crop/front/4/8/48f97974-bb65-46b0-a710-12fa4b9343ac.jpg?1783920086",
+    "name": "Kill-Zone Acrobat",
+    "key": "bro/106"
+  },
+  "Maneuvers/Leaping Strike": {
+    "artist": "Randy Vargas",
+    "url": "https://scryfall.com/card/lcc/222/coercive-recruiter",
+    "image": "https://cards.scryfall.io/art_crop/front/1/6/16a1d084-34f1-4278-ae54-d0dac288b1da.jpg?1783913865",
+    "name": "Coercive Recruiter",
+    "key": "Coercive Recruiter"
+  },
+  "Maneuvers/Lunging Attack": {
+    "artist": "Brian Valeza",
+    "url": "https://scryfall.com/card/clb/33/martial-impetus",
+    "image": "https://cards.scryfall.io/art_crop/front/e/5/e520fcba-3503-4d7d-aba9-7ed8c064700d.jpg?1783922807",
+    "name": "Martial Impetus",
+    "key": "clb/33"
+  },
+  "Maneuvers/Maneuvering Attack": {
+    "artist": "Matt Stewart",
+    "url": "https://scryfall.com/card/lcc/197/fathom-fleet-captain",
+    "image": "https://cards.scryfall.io/art_crop/front/7/3/7374d12c-6a0a-457a-b7b8-5aaf3c11e009.jpg?1783913872",
+    "name": "Fathom Fleet Captain",
+    "key": "Fathom Fleet Captain"
+  },
+  "Maneuvers/Parry": {
+    "artist": "Ishikawa Kenta",
+    "url": "https://scryfall.com/card/neo/312/selfless-samurai",
+    "image": "https://cards.scryfall.io/art_crop/front/8/2/82f1ade5-06ff-41ab-9a68-bf901959b01f.jpg?1783923801",
+    "name": "Selfless Samurai",
+    "key": "neo/312"
+  },
+  "Maneuvers/Riposte": {
+    "artist": "Mark Tedin",
+    "url": "https://scryfall.com/card/ody/23/gallantry",
+    "image": "https://cards.scryfall.io/art_crop/front/d/7/d7992f83-93ad-4132-b8f2-a9f93bc96b4e.jpg?1783945278",
+    "name": "Gallantry",
+    "key": "ody/23"
+  },
+  "Maneuvers/Warding Maneuver": {
+    "artist": "Ralph Horsley",
+    "url": "https://scryfall.com/card/rav/34/veteran-armorer",
+    "image": "https://cards.scryfall.io/art_crop/front/1/5/151a455f-c364-4600-a5f8-98da86aabc48.jpg?1783943693",
+    "name": "Veteran Armorer",
+    "key": "rav/34"
+  },
+  "Maneuvers/Ambush": {
+    "artist": "Eric Deschamps",
+    "url": "https://scryfall.com/card/gtc/97/legion-loyalist",
+    "image": "https://cards.scryfall.io/art_crop/front/b/4/b47f639e-4635-4c26-bb2a-4925f0582c21.jpg?1783940123",
+    "name": "Legion Loyalist",
+    "key": "gtc/97"
+  },
+  "Maneuvers/Battle Cry": {
+    "artist": "Lie Setiawan",
+    "url": "https://scryfall.com/card/khm/20/rally-the-ranks",
+    "image": "https://cards.scryfall.io/art_crop/front/0/3/03595195-3be2-4d18-b5c0-43b2dcc1c0f5.jpg?1783928282",
+    "name": "Rally the Ranks",
+    "key": "Rally the Ranks"
+  },
+  "Maneuvers/Commander's Strike": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/lcc/264/admiral-beckett-brass",
+    "image": "https://cards.scryfall.io/art_crop/front/0/2/02cbd397-3ef3-465f-84fe-765dd1444af8.jpg?1783913852",
+    "name": "Admiral Beckett Brass",
+    "key": "Admiral Beckett Brass"
+  },
+  "Maneuvers/Commanding Presence": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/grn/1/blade-instructor",
+    "image": "https://cards.scryfall.io/art_crop/front/9/b/9b1c7f07-8d39-425b-8ae9-b3ab317cc0fe.jpg?1783934206",
+    "name": "Blade Instructor",
+    "key": "grn/1"
+  },
+  "Maneuvers/Demoralizing Shout": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/otc/162/dire-fleet-daredevil",
+    "image": "https://cards.scryfall.io/art_crop/front/9/d/9de2ad47-c6d5-4cd8-ae32-66ae167e25a0.jpg?1783911921",
+    "name": "Dire Fleet Daredevil",
+    "key": "Dire Fleet Daredevil"
+  },
+  "Maneuvers/Distracting Strike": {
+    "artist": "Joe Slucher",
+    "url": "https://scryfall.com/card/snc/151/jewel-thief",
+    "image": "https://cards.scryfall.io/art_crop/front/7/3/736e498e-1245-40c1-96a4-c9bcfd1cfe1f.jpg?1783923101",
+    "name": "Jewel Thief",
+    "key": "snc/151"
+  },
+  "Maneuvers/Goading Attack": {
+    "artist": "Slawomir Maniak",
+    "url": "https://scryfall.com/card/bng/142/swordwise-centaur",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/1776ebd7-91fc-49e1-a978-f2012162d1cf.jpg?1783939527",
+    "name": "Swordwise Centaur",
+    "key": "bng/142"
+  },
+  "Maneuvers/Rally": {
+    "artist": "Ben Maier",
+    "url": "https://scryfall.com/card/inr/28/inspiring-captain",
+    "image": "https://cards.scryfall.io/art_crop/front/f/b/fb56d6ab-50bf-4407-9f30-595ef7ae9492.jpg?1783908181",
+    "name": "Inspiring Captain",
+    "key": "Inspiring Captain"
+  },
+  "Maneuvers/Tactical Assessment": {
+    "artist": "Justyna Dura",
+    "url": "https://scryfall.com/card/mkm/122/demand-answers",
+    "image": "https://cards.scryfall.io/art_crop/front/e/c/eca092fc-7c67-4a73-989e-5297bbaaea76.jpg?1783912883",
+    "name": "Demand Answers",
+    "key": "mkm/122"
+  },
+  "Maneuvers/Unexpected Double Strike": {
+    "artist": "Maihope",
+    "url": "https://scryfall.com/card/wot/39/aggravated-assault",
+    "image": "https://cards.scryfall.io/art_crop/front/0/1/01499449-5614-428f-8fc1-1fa74f7114ad.jpg?1783914923",
+    "name": "Aggravated Assault",
+    "key": "wot/39"
+  },
+  "Maneuvers/Fluid Environment": {
+    "artist": "Julia Metzger",
+    "url": "https://scryfall.com/card/dft/173/oviya-automech-artisan",
+    "image": "https://cards.scryfall.io/art_crop/front/e/e/ee5f504c-33fc-4a91-b69b-8ef555987c79.jpg?1783907867",
+    "name": "Oviya, Automech Artisan",
+    "key": "dft/173"
+  },
+  "Maneuvers/Fastball Special": {
+    "artist": "Paolo Parente",
+    "url": "https://scryfall.com/card/sth/82/fling",
+    "image": "https://cards.scryfall.io/art_crop/front/6/b/6b144452-2e91-4e46-abe9-ed76b39f8314.jpg?1783946556",
+    "name": "Fling",
+    "key": "sth/82"
+  },
+  "Maneuvers/Raging Labor": {
+    "artist": "Jakub Kasper",
+    "url": "https://scryfall.com/card/aer/19/felidar-guardian",
+    "image": "https://cards.scryfall.io/art_crop/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
+    "name": "Felidar Guardian",
+    "key": "aer/19"
+  },
+  "Maneuvers/Bloodcurdling Scream": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/otc/162/dire-fleet-daredevil",
+    "image": "https://cards.scryfall.io/art_crop/front/9/d/9de2ad47-c6d5-4cd8-ae32-66ae167e25a0.jpg?1783911921",
+    "name": "Dire Fleet Daredevil",
+    "key": "Dire Fleet Daredevil"
+  },
+  "Maneuvers/Headbutt": {
+    "artist": "Matt Cavotta",
+    "url": "https://scryfall.com/card/ons/205/goblin-piledriver",
+    "image": "https://cards.scryfall.io/art_crop/front/f/6/f6c4df1f-f148-42ec-8e22-e7114216927d.jpg?1783945054",
+    "name": "Goblin Piledriver",
+    "key": "ons/205"
+  },
+  "Maneuvers/Prone Fighting": {
+    "artist": "Evyn Fong",
+    "url": "https://scryfall.com/card/neo/207/spinning-wheel-kick",
+    "image": "https://cards.scryfall.io/art_crop/front/5/f/5f36ddd7-82c1-45ef-a966-ae2a34c540e1.jpg?1783923839",
+    "name": "Spinning Wheel Kick",
+    "key": "neo/207"
+  },
+  "Maneuvers/Pillar of Strength": {
+    "artist": "Ishikawa Kenta",
+    "url": "https://scryfall.com/card/neo/312/selfless-samurai",
+    "image": "https://cards.scryfall.io/art_crop/front/8/2/82f1ade5-06ff-41ab-9a68-bf901959b01f.jpg?1783923801",
+    "name": "Selfless Samurai",
+    "key": "neo/312"
+  },
+  "Maneuvers/Tool Grandmaster": {
+    "artist": "Bartek Fedyczak",
+    "url": "https://scryfall.com/card/lci/131/abrade",
+    "image": "https://cards.scryfall.io/art_crop/front/4/7/47f39b5e-2e85-4f31-bbab-0b0bf58f701d.jpg?1783913768",
+    "name": "Abrade",
+    "key": "lci/131"
+  },
+  "Maneuvers/Do a Barrel Roll": {
+    "artist": "Justine Cruz",
+    "url": "https://scryfall.com/card/bro/106/kill-zone-acrobat",
+    "image": "https://cards.scryfall.io/art_crop/front/4/8/48f97974-bb65-46b0-a710-12fa4b9343ac.jpg?1783920086",
+    "name": "Kill-Zone Acrobat",
+    "key": "bro/106"
+  },
+  "Maneuvers/Extract Nature": {
+    "artist": "Paul Scott Canavan",
+    "url": "https://scryfall.com/card/j18/7/rhystic-study",
+    "image": "https://cards.scryfall.io/art_crop/front/4/7/473d37d1-1829-47d2-99d4-ed9916520c16.jpg?1783935346",
+    "name": "Rhystic Study",
+    "key": "j18/7"
+  },
+  "Maneuvers/Trap": {
+    "artist": "Julia Metzger",
+    "url": "https://scryfall.com/card/dft/173/oviya-automech-artisan",
+    "image": "https://cards.scryfall.io/art_crop/front/e/e/ee5f504c-33fc-4a91-b69b-8ef555987c79.jpg?1783907867",
+    "name": "Oviya, Automech Artisan",
+    "key": "dft/173"
+  },
+  "Maneuvers/Faster Hands": {
+    "artist": "Zoltan Boros",
+    "url": "https://scryfall.com/card/snc/20/knockout-blow",
+    "image": "https://cards.scryfall.io/art_crop/front/9/b/9b00bbec-61d0-464c-bf82-4ecf5ddb3451.jpg?1783923155",
+    "name": "Knockout Blow",
+    "key": "snc/20"
+  },
+  "Maneuvers/Pocket Sand": {
+    "artist": "Joe Slucher",
+    "url": "https://scryfall.com/card/snc/151/jewel-thief",
+    "image": "https://cards.scryfall.io/art_crop/front/7/3/736e498e-1245-40c1-96a4-c9bcfd1cfe1f.jpg?1783923101",
+    "name": "Jewel Thief",
+    "key": "snc/151"
+  },
+  "Maneuvers/Vengeful Strike": {
+    "artist": "Eli Minaya",
+    "url": "https://scryfall.com/card/otj/142/return-the-favor",
+    "image": "https://cards.scryfall.io/art_crop/front/a/9/a9cc02d1-799d-42aa-9bc2-4c05452b63b4.jpg?1783911816",
+    "name": "Return the Favor",
+    "key": "otj/142"
+  },
+  "Maneuvers/Chivalric Insight": {
+    "artist": "Caio Monteiro",
+    "url": "https://scryfall.com/card/otj/369/scorching-shot",
+    "image": "https://cards.scryfall.io/art_crop/front/1/8/188694af-b856-4439-8ce0-8306b38caacb.jpg?1783911731",
+    "name": "Scorching Shot",
+    "key": "otj/369"
+  },
+  "Maneuvers/White Knight": {
+    "artist": "Peter Polach",
+    "url": "https://scryfall.com/card/mkm/140/pyrotechnic-performer",
+    "image": "https://cards.scryfall.io/art_crop/front/0/f/0fa5671b-2651-4944-a50a-c768ec70229e.jpg?1783912874",
+    "name": "Pyrotechnic Performer",
+    "key": "mkm/140"
+  },
+  "Maneuvers/Get Down, Mr. President": {
+    "artist": "Ralph Horsley",
+    "url": "https://scryfall.com/card/rav/34/veteran-armorer",
+    "image": "https://cards.scryfall.io/art_crop/front/1/5/151a455f-c364-4600-a5f8-98da86aabc48.jpg?1783943693",
+    "name": "Veteran Armorer",
+    "key": "rav/34"
+  },
+  "Maneuvers/Resourceful Strike": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/lcc/264/admiral-beckett-brass",
+    "image": "https://cards.scryfall.io/art_crop/front/0/2/02cbd397-3ef3-465f-84fe-765dd1444af8.jpg?1783913852",
+    "name": "Admiral Beckett Brass",
+    "key": "Admiral Beckett Brass"
+  },
+  "Maneuvers/Arcane Flare": {
+    "artist": "Raf Kayupov",
+    "url": "https://scryfall.com/card/bro/253/thran-power-suit",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/17bfb8c5-9105-41e4-a58f-9c9eee32b18a.jpg?1783920012",
+    "name": "Thran Power Suit",
+    "key": "bro/253"
+  },
+  "Maneuvers/Magic Seal": {
+    "artist": "Denys Tsiperko",
+    "url": "https://scryfall.com/card/otj/2/archangel-of-tithes",
+    "image": "https://cards.scryfall.io/art_crop/front/c/8/c853d04c-864b-491c-8c6f-72d2d4874d2f.jpg?1783911861",
+    "name": "Archangel of Tithes",
+    "key": "otj/2"
+  },
+  "Maneuvers/Hoarfrost": {
+    "artist": "Raluca Marinescu",
+    "url": "https://scryfall.com/card/lci/105/fanatical-offering",
+    "image": "https://cards.scryfall.io/art_crop/front/d/8/d896dd52-b134-4b55-ab91-ccb05ecc50f4.jpg?1783913778",
+    "name": "Fanatical Offering",
+    "key": "lci/105"
+  },
+  "Maneuvers/Arc Lightning": {
+    "artist": "Randy Vargas",
+    "url": "https://scryfall.com/card/grn/105/gravitic-punch",
+    "image": "https://cards.scryfall.io/art_crop/front/0/5/05fe0428-6e7d-49d4-9a29-80a3589f565a.jpg?1783934162",
+    "name": "Gravitic Punch",
+    "key": "grn/105"
+  },
+  "Maneuvers/Phantom Strike": {
+    "artist": "Scott M. Fischer",
+    "url": "https://scryfall.com/card/sok/38/freed-from-the-real",
+    "image": "https://cards.scryfall.io/art_crop/front/e/9/e9ecee02-12c0-4aed-a679-41bce95e0cda.jpg?1783944164",
+    "name": "Freed from the Real",
+    "key": "sok/38"
+  },
+  "Maneuvers/Antimagic Fist": {
+    "artist": "Francisco Miyara",
+    "url": "https://scryfall.com/card/neo/202/masters-rebuke",
+    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d42ca7c-5b36-45a9-b235-4f90e66f4377.jpg?1783923843",
+    "name": "Master's Rebuke",
+    "key": "neo/202"
+  },
+  "Maneuvers/Dance of Flying Kicks": {
+    "artist": "Evyn Fong",
+    "url": "https://scryfall.com/card/neo/207/spinning-wheel-kick",
+    "image": "https://cards.scryfall.io/art_crop/front/5/f/5f36ddd7-82c1-45ef-a966-ae2a34c540e1.jpg?1783923839",
+    "name": "Spinning Wheel Kick",
+    "key": "neo/207"
   }
 }

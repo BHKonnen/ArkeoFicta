@@ -8,7 +8,7 @@ header{padding:18px 0}header p{max-width:640px}h1{font-size:34px}.bar{gap:12px}.
 @media(max-width:1180px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{gap:6px}.wallet{gap:10px}.bar button{padding:7px}.coin{font-size:12px}}
 @media(max-width:950px){.wallet{order:-1;flex-basis:100%;max-width:none}.bar{padding:8px 0}.bar .push{margin-left:auto}.bar small{display:block}.coin strong{float:none;margin-left:5px}.bar button{padding:6px 8px}}
 @media(max-width:790px){.grid.four{grid-template-columns:1fr}.top h2{width:auto}.bar .push{margin-left:0}.bar small{display:none}.bar{gap:4px}.bar button{font-size:11px;padding:5px}.coin{font-size:11px}.wallet{gap:5px}.coin strong{margin-left:2px}.tile{max-width:none}#paths b{width:auto}#paths button{padding:6px 8px;font-size:12px}.row{align-items:end}#character{width:156px}h1{font-size:30px}.head small{display:block}.top .push{margin-left:0}nav{gap:5px}.top{gap:6px}.top button{font-size:12px;padding:6px}#nav button{font-size:11px;padding:6px 8px}.seg button{padding:5px 6px}}
-nav,.top,.row,.bar{flex-wrap:wrap}#branch{max-width:100%}.home{display:inline-block;color:#b8a5fc;margin-bottom:8px;font-size:14px;text-decoration:none}.home:hover{text-decoration:underline}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #75e4c1;outline-offset:2px}.coin{white-space:nowrap}@media(max-width:420px){.coin strong{display:block;margin:0}.coin{font-size:11px}.row{flex-wrap:wrap}}</style>
+nav,.top,.row,.bar{flex-wrap:wrap}#branch{max-width:100%}.home{display:inline-block;color:#b8a5fc;margin-bottom:8px;font-size:14px;text-decoration:none}.home:hover{text-decoration:underline}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #75e4c1;outline-offset:2px}.coin{white-space:nowrap}@media(max-width:420px){.coin strong{display:block;margin:0}.coin{font-size:11px}.row{flex-wrap:wrap}}.routes,.mCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0 24px}.poolLine,.poolRoot{padding:12px;background:#1c2030;border-radius:10px;margin:10px 0;line-height:1.55}.poolLine,.owned,.route .owned small{color:#75e4c1}.poolRoot details{white-space:pre-line;font-size:14px}.poolRoot summary{cursor:pointer;color:#c9b8ff}.route{padding:12px;min-width:0}.step{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);gap:4px}.step small{display:block;font-size:12px}.step button{font-size:12px;padding:6px}.passive{font-size:14px;line-height:1.55}.maneuvers .tile{max-width:none}@media(max-width:850px){.routes,.mCards{grid-template-columns:1fr}}</style>
 <body><header><div><a class="home" href="./index.html">← ArkeoFicta</a><h1>Character Builder</h1><p>Earn one point of each type per level from level 2. Choose a character to switch builds. Test mode lets you plan beyond your current level.</p></div>
 <div class="row"><label>Character / build name<input id="character" maxlength="60"></label><label>Level<select id="level"></select></label></div></header>
 <div class="sticky"><div class="bar"><div class="seg"><button id="build">Build</button><button id="test">Test</button></div><div class="wallet" id="wallet"></div><small id="planned"></small><button class="push" id="log">Picks</button><button id="undo">Undo</button><button id="reset">Reset</button><button id="save">Export</button></div></div>
@@ -21,7 +21,7 @@ nav,.top,.row,.bar{flex-wrap:wrap}#branch{max-width:100%}.home{display:inline-bl
 const {trees,data,groups}=CATALOG_JSON
 const $=id=>document.getElementById(id),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),key='arkeo.wiki.v1.',heroes=['IJI','Eileen','Altano','Giovanny'],pools=['Training','Minor','Major']
 let hero=5,tree=5,level=8,picks=[],test=false,historyList=[],filter='',compact=false,closed=new Set,folded=new Set,timer,local=true,inputs={}
-const items=t=>data.filter(x=>x.t===t),children=x=>data.filter(s=>s.req[0]===x.id)
+const items=t=>data.filter(x=>x.t===t),children=x=>x.t===8?[]:data.filter(s=>s.req[0]===x.id)
 const mark=n=>({Training:'▲ Training',Minor:'● Minor',Major:'■ Major',Art:'● Minor / ■ Major'})[n]||n
 function say(msg){$('toast').hidden=false;$('toast').textContent=msg;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,3600)}
 const taken=(x,l=picks)=>l.filter(p=>p.id===x.id),has=(x,l=picks)=>taken(x,l).length>0
@@ -45,11 +45,13 @@ const sources=(l,lv)=>{let {artMinor}=allocate(l,lv),training=lv-1;return l.map(
 function status(x,l=picks,f=inputs[x.id]||{}){
  let prev=taken(x,l),label=(f.label||'').trim(),rank=x.per?prev.filter(p=>p.label.toLowerCase()===label.toLowerCase()).length:x.repeat?0:prev.length
  let cost=x.name==='Learn Spell'?1+Number(f.spell||0):x.ranks[rank],cap=rank>=x.ranks.length
+ if(x.t===8&&x.type==='Training'&&!l.some(q=>data[q.id].t===8&&data[q.id].type==='Training'))cost=0
+ const chosen=x.spec&&currentPool(l)?.spec
  let [a,b]=x.gates[rank]||[0,0],missing=x.req.filter(k=>!has(data[k],l)),left=a-spent(x.t,'',l),gap=b-spent(x.t,x.branch,l)
- return {prev,rank,cost,cap,a,b,missing,left,gap,lock:!!missing.length||left>0||gap>0,p:{id:x.id,cost,label,spell:f.spell||0,pay:f.pay||'Auto',rank}}
+ return {prev,rank,cost,cap,a,b,missing,left,gap,lock:!!(chosen&&chosen!==x.spec)||!!missing.length||left>0||gap>0,p:{id:x.id,cost,label,spell:f.spell||0,pay:f.pay||'Auto',rank}}
 }
 function valid(l){let prev=[];for(const p of l){
- let x=data[p.id];if(!x||x.t>=4&&x.t!==hero)return false
+ let x=data[p.id];if(!x||x.t>=4&&x.t<8&&x.t!==hero)return false
  let v=status(x,prev,p);if(v.cap||v.lock||v.cost!==p.cost||v.rank!==p.rank)return false;prev.push(p)}return true}
 function storeBuild(){try{localStorage.setItem(key+hero,JSON.stringify({freePicks:true,name:$('character').value,picks:picks.map(p=>({...p,skill:trees[data[p.id].t]+'/'+data[p.id].name})),level,test}));localStorage.setItem(key+'active',hero)}catch{local=false}}
 function migrateFree(l){
@@ -98,7 +100,7 @@ function tile(x){
  const opts=options[name]
  if(opts&&!f.label)f.label=opts[0]
  const {prev,rank,cost,cap,a,b,lock,p}=status(x),own=has(x),locked=lock&&!cap,poor=!cap&&!test&&!allocate([...picks,p],level).ok
- const rankable=ranks.length>1,price=cap?ranks.join('/'):cost
+ const rankable=ranks.length>1,price=cap&&x.t===8?prev[0].cost:cap?ranks.join('/'):cost
  let form='',badge=own?'<span class="ok">'+(!ranks[0]?'✓ Learned':'✓ '+(x.repeat?prev.length+' learned':rankable?'Rank '+rank:'Learned'))+'</span>':''
  if(x.repeat){
  if(opts)form+=select(id,'label',opts.map(n=>[n,n]),f.label)
@@ -118,6 +120,40 @@ function tile(x){
  let notes=prev.map(r=>esc(r.label)+(r.spell>0?' · L'+r.spell:'')).filter(Boolean)
  return '<div class="node"><article tabindex="-1" id="s'+id+'" class="tile '+(own?'learned ':locked?'locked ':'')+(shut?'compact ':'')+(x.cap?'cap':'')+'"><div class="visual '+(name.length>31?'long':'')+'"><img alt="'+esc(card.name)+'" src="'+card.image+'" onerror="this.outerHTML=\'<span class=missing>Art unavailable · Open card below</span>\'"><div class="tags"><span class="price '+(type==='Art'?'artpool':type.toLowerCase())+'">'+price+' '+mark(type)+'</span>'+badge+(x.cap?'<span class="star">★</span>':'')+'</div><button class="fold" aria-label="Toggle '+esc(name)+' details" aria-expanded="'+!shut+'" data-fold="'+id+'">'+(shut?'+':'−')+'</button><h3>'+esc(name)+'</h3></div><div class="info"><div class="desc">'+desc+'</div>'+(form?'<div class="inputs">'+form+'</div>':'')+(rankable?'<small>Rank costs · '+ranks.join(' / ')+'</small>':'')+(notes.length?'<div class="req">✓ '+notes.join(', ')+'</div>':'')+'<div class="actions">'+actions+'</div>'+next+(info.length?'<div class="req">Requires '+info.join(' · ')+'</div>':'')+'<a class="art" href="'+card.url+'" target="_blank" rel="noopener">Art · '+esc(card.name)+' · '+esc(card.artist)+' ↗</a></div>'+(kids.length?'<button aria-label="Toggle child skills" class="toggle" data-kids="'+id+'">'+(sub?'+':'−')+'</button>':'')+'</article>'+(kids.length&&!sub?'<div class="children">'+kids.map(tile).join('')+'</div>':'')+'</div>'
 }
+function currentPool(l=picks){return l.map(p=>data[p.id]).filter(x=>x.pool).at(-1)}
+function maneuverView(){
+ const all=items(8),active=currentPool(),picked=active?.spec
+ const basics=all.filter(x=>x.type==='Training'&&has(x)).length
+ const pool=active?active.pool+' · '+active.name:'No dice'
+ $('total').textContent=pool+' · '+spent(8)+' pts · '+basics+' basics'
+ $('grid').className='maneuvers'
+ const root=all.find(x=>x.pool&&!x.spec)
+ let html='<div class="poolLine">'+esc(pool)+(active?.cap?' · '+esc(active.text.split('★').at(-1)):'')+'</div>'
+ if(!filter||filter===root.branch){
+ html+='<article tabindex="-1" class="poolRoot" id="s'+root.id+'"><b>Martial Superiority · 2d6</b> '+(has(root)?'<button data-refund="'+picks.findIndex(p=>p.id===root.id)+'">Refund</button>':'<button class="buy" data-buy="'+root.id+'" '+(!test&&!allocate([...picks,status(root).p],level).ok?'disabled':'')+'>Learn · 2 ● Minor</button>')+'<details><summary>Rules & recovery</summary>'+esc(root.text)+'</details></article><div class="routes">'
+ for(const spec of [...new Set(all.map(x=>x.spec).filter(Boolean))]){
+ const blocked=picked&&picked!==spec
+ html+='<section class="col route"><div class="head">'+esc(spec)+'</div><small>'+(blocked?'Locked by '+esc(picked):picked?'Selected':'Choose at rank I')+'</small>'
+ for(const x of all.filter(x=>x.spec===spec)){
+ const s=status(x),own=has(x),poor=!test&&!allocate([...picks,s.p],level).ok
+ html+='<article tabindex="-1" id="s'+x.id+'" class="step '+(own?'owned':'')+'"><div><b>'+esc(x.name.split(' ')[1])+' · '+esc(x.pool)+'</b><small>'+sGate(x)+'+ pts · 1 ●</small></div>'
+ html+=own?'<button data-refund="'+picks.findIndex(p=>p.id===x.id)+'">✓ Refund</button>':'<button data-buy="'+x.id+'" '+(s.lock||poor?'disabled':'')+'>'+(s.lock?'Locked':poor?'Over budget':'Learn')+'</button>'
+ html+='</article>'
+ if(x.cap)html+='<p class="passive '+(own?'owned':'')+'">★ '+esc(x.text.split('★').at(-1))+'</p>'
+ }
+ html+='</section>'
+ }
+ html+='</div>'
+ }
+ for(const br of groups[8].slice(1)){
+ if(filter&&filter!==br)continue
+ const list=all.filter(x=>x.branch===br)
+ html+='<div class="head">'+(list[0].type==='Training'?'▲ Basic · ':br==='Unique Maneuvers'?'● Specialized · ★ ':'● Specialized · ')+esc(br)+'</div><div class="mCards">'+list.map(tile).join('')+'</div>'
+ }
+ $('grid').innerHTML=html
+}
+function sGate(x){return x.gates[0][0]}
+
 function draw(anchor){
  const pos=anchor&&$(anchor)?.getBoundingClientRect().top
  storeBuild();$('level').value=level;$('build').className=test?'':'on';$('test').className=test?'on':''
@@ -126,15 +162,15 @@ function draw(anchor){
  $('planned').textContent=test?'Level '+L+(L>20?' · over 20':''):'Spent / total'
  $('log').textContent='Picks · '+picks.length;$('undo').disabled=!historyList.length;$('reset').disabled=!picks.length
  $('paths').innerHTML='<b>Character</b>'+heroes.map((n,j)=>'<button aria-pressed="'+(hero===j+4)+'" data-hero="'+(j+4)+'" class="'+(hero===j+4?'on':'')+'">'+n+'</button>').join('')
- $('nav').innerHTML=[0,1,2,3,hero].map(j=>'<button aria-pressed="'+(tree===j)+'" data-tree="'+j+'" class="'+(tree===j?'on':'')+'">'+trees[j]+' <strong>'+spent(j)+'</strong></button>').join('')
+ $('nav').innerHTML=[0,1,2,...(items(8).length?[8]:[]),3,hero].map(j=>'<button aria-pressed="'+(tree===j)+'" data-tree="'+j+'" class="'+(tree===j?'on':'')+'">'+trees[j]+' <strong>'+spent(j)+'</strong></button>').join('')
  $('heading').textContent=trees[tree]
  $('total').textContent=spent(tree)+' pts in tree'
  $('branch').innerHTML=['',...groups[tree]].map(n=>'<option value="'+esc(n)+'">'+esc(n||'All branches')+'</option>').join('')
  $('branch').value=filter;$('compact').textContent=compact?'Full view':'Compact view'
- const hint=tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Personal Paths use Major points. Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
+ const hint=tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Check ★ Unique class requirements at the table.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Personal Paths use Major points. Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
  $('note').textContent=hint+' '+(a.spill?a.spill+' Minor used for Training. ':'')+(test?'Plan requires level '+L+'. ':'')+(local?'Saved locally.':'Local storage unavailable.')
  $('grid').className='grid'+(filter?' single':tree===3?' four':'')
- $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&!x.req.length).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
+ if(tree===8)maneuverView();else $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&!x.req.length).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
  if(pos!=null&&$(anchor))scrollBy(0,$(anchor).getBoundingClientRect().top-pos)
 }
 function ledger(){
@@ -155,7 +191,7 @@ document.addEventListener('input',e=>{let d=e.target.dataset;if(d.label!=null)in
 document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.hero!=null){if(hero!==+d.hero)switchTo(+d.hero);else{tree=hero;filter='';draw()}}if(d.tree!=null){tree=+d.tree;filter='';draw()}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
 $('save').onclick=()=>{
  const costs=sources(picks,level)
- const text=['# '+$('character').value,heroes[hero-4]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
+ const text=['# '+$('character').value,heroes[hero-4]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...(currentPool()?['Superiority Dice · '+currentPool().pool+' · '+currentPool().name]:[]),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/markdown'}));a.download=heroes[hero-4]+'-build.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 let initial=5
 try{let h=+localStorage.getItem(key+'active');if(h>=4&&h<=7)initial=h}catch{}

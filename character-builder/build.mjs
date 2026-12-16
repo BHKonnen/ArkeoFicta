@@ -11,7 +11,7 @@ const trees=[
   "The Path of IJI",
   "The Way of Eileen",
   "The Way of Altano",
-  "The Way of Giovanny"
+  "The Way of Giovanny", "Maneuvers"
 ]
 const files=[
   "Common Masteries/Martial Mastery.md",
@@ -21,7 +21,7 @@ const files=[
   "Personal Paths/The Path of IJI.md",
   "Personal Paths/The Way of Eileen.md",
   "Personal Paths/The Way of Altano.md",
-  "Personal Paths/The Way of Giovanny.md"
+  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md"
 ]
 export function buildCharacterBuilder(input,output){
  const cards=JSON.parse(read(path.join(here,'cards.json')))
@@ -33,6 +33,32 @@ export function buildCharacterBuilder(input,output){
  const md=read(file).replace(/%%[\s\S]*?%%/g,'')
  if(!/^---\n[\s\S]*?\n---/.exec(md)?.[0].match(/^publish: true\s*$/m))return
  groups[t]=[]
+ if(t===8){
+  let section='',category=''
+  for(const chunk of md.split(/^(?=#{2,4} )/m)){
+   let [heading,...rest]=chunk.split('\n')
+   if(heading.startsWith('## ')){section=heading.slice(3);continue}
+   if(!['Superiority Dice','Basic Maneuvers','Specialized Maneuvers'].includes(section))continue
+   if(heading.startsWith('### ')){
+    category=heading.slice(4)
+    if(category!=='Martial Superiority')continue
+   }
+   const name=heading.replace(/^#+ /,''),[meta,...rules]=rest.join('\n').trim().split('\n')
+   const root=name==='Martial Superiority',path=section==='Superiority Dice'&&!root
+   const branch=section==='Superiority Dice'?section:category
+   if(!groups[t].includes(branch))groups[t].push(branch)
+   const kind=section==='Basic Maneuvers'?'Training':'Minor'
+   const pool=root?'2d6':path?meta.match(/\d+d\d+/)[0]:null
+   const spec=path?name.split(' ')[0]:null
+   const requires=root?[]:[path?meta.match(/Requires \[\[#([^|]+)/)[1]:'Martial Superiority']
+   const use=pool?'':meta.split(' · ').at(-2)
+   const text=(use?use+' · ':'')+rules.join('\n').trim().replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replaceAll('**','').replace(/\n\n\*Freedom Update Legacy.*$/,'')
+   const card=cards['Maneuvers/'+name]||cards['Maneuvers/Martial Superiority']
+   data.push({id:data.length,t,branch,name,type:kind,card,spec,pool,use,text,requires,ranks:[Number(meta.match(/\d+/)[0])],gates:[[Number(meta.match(/(\d+)\+ spent/)?.[1]||0),0]],cap:path&&name.endsWith(' IV')})
+  }
+  return
+ }
+
  for(const sec of md.split(/^## /m).slice(1)){
  let branch=sec.split('\n')[0].trim()
  if(['Path map','Skill map'].includes(branch))continue
