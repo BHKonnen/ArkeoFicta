@@ -54,7 +54,7 @@ export function buildCharacterBuilder(input,output){
    const use=pool?'':meta.split(' · ').at(-2)
    const text=(use?use+' · ':'')+rules.join('\n').trim().replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replaceAll('**','').replace(/\n\n\*Freedom Update Legacy.*$/,'')
    const card=cards['Maneuvers/'+name]||cards['Maneuvers/Martial Superiority']
-   data.push({id:data.length,t,branch,name,type:kind,card,spec,pool,use,text,requires,ranks:[Number(meta.match(/\d+/)[0])],gates:[[Number(meta.match(/(\d+)\+ spent/)?.[1]||0),0]],cap:path&&name.endsWith(' IV')})
+   data.push({id:data.length,t,branch,name,type:kind,card,spec,pool,use,text,requires,ranks:[Number(meta.match(/\d+/)[0])],gates:[[Number(meta.match(/(\d+)\+ spent/)?.[1]||0),0]],unique:meta.includes('★ Unique'),cap:false})
   }
   return
  }

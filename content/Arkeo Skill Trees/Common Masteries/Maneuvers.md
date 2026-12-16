@@ -11,40 +11,51 @@ cssclasses:
 
 ## Path map
 
-[[#Martial Superiority|Martial Superiority]] · [[#Die Progression|Die Progression]] · [[#Unique Maneuvers|★ Unique]] · [[#Legacy pools|Legacy pools]]
+Fold each column with its arrow. Hover a maneuver link to preview its rules (Ctrl + hover in Live Preview), or follow the link and use ↑ Map to return.
+
+[[#Martial Superiority|Martial Superiority]] · [[#Die Progression|Die Progression]] · [[#Pillar of Strength|★ Fighter]] · [[#Legacy pools|Legacy pools]]
 
 Gain 2d6 superiority dice. Recover all spent dice on a Short or Long Rest. Choose one Basic Maneuver for free. Each additional Basic costs 1 ▲ Training. All maneuvers share one pool.
 
-Specialized Maneuvers cost 1 ● Minor each after 4 points in Maneuvers. ★ Unique is a tag for a specialized technique that also needs a class resource. Check class features and equipment at the table.
+Specialized Maneuvers cost 1 ● Minor each after 4 points in Maneuvers. ★ Unique requires the listed class feature. Pillar of Strength requires Fighter and Second Wind.
 
-Choose one specialization. Rank I locks the other two until refunded. Each rank replaces your entire pool. Count all Training and Minor points spent in Maneuvers before buying a rank. Rank IV grants its passive at no extra cost.
+Choose one specialization. Rank I locks the other two until refunded. Each rank replaces your entire pool. Count all Training and Minor points spent in Maneuvers before buying a rank. Your passive is active from Rank I at no extra cost. Rank IV upgrades the dice only.
 
-> [!iji-map] Martial Superiority · 2d6 · ● 2 Minor
+> [!iji-map]+ Martial Superiority · 2d6 · ● 2 Minor
 >
-> > [!iji-0] Relentless
+> > [!iji-0]+ Relentless
+> > More uses between rests. Pick this for control effects such as Trip Attack or Pocket Sand, where forcing a save matters more than the roll.
+> >
+> > - ★ [[#Relentless I|Constant Pressure]] · Rank I
+> > - Once per Long Rest, when you roll Initiative and have no Superiority Dice remaining, regain one Superiority Die.
 > > - [[#Relentless I|I · 3d6]] · ● 1 (2+)
 > > - [[#Relentless II|II · 4d6]] · ● 1 (4+)
 > > - [[#Relentless III|III · 5d6]] · ● 1 (8+)
 > > - [[#Relentless IV|IV · 6d6]] · ● 1 (12+)
-> > - ★ [[#Relentless IV|Constant Pressure]]
 >
-> > [!iji-1] Versatile
+> > [!iji-1]+ Versatile
+> > Balance uses and die size. Pick this to alternate between Parry, Riposte and utility, and change one Basic after a Long Rest.
+> >
+> > - ★ [[#Versatile I|Adaptability]] · Rank I
+> > - When you finish a Long Rest, you may replace one Basic Maneuver you know with another Basic Maneuver of your choice until your next Long Rest.
 > > - [[#Versatile I|I · 2d8]] · ● 1 (2+)
 > > - [[#Versatile II|II · 3d8]] · ● 1 (4+)
 > > - [[#Versatile III|III · 4d8]] · ● 1 (8+)
 > > - [[#Versatile IV|IV · 4d10]] · ● 1 (12+)
-> > - ★ [[#Versatile IV|Adaptability]]
 >
-> > [!iji-2] Decisive
+> > [!iji-2]+ Decisive
+> > Fewer, stronger rolls. Pick this when one Precision Attack or Parry matters most. Every die can count as at least 5.
+> >
+> > - ★ [[#Decisive I|Perfect Execution]] · Rank I
+> > - Whenever you roll a Superiority Die, you can treat a roll of 4 or lower as a 5.
 > > - [[#Decisive I|I · 2d10]] · ● 1 (2+)
 > > - [[#Decisive II|II · 2d12]] · ● 1 (4+)
 > > - [[#Decisive III|III · 3d10]] · ● 1 (8+)
 > > - [[#Decisive IV|IV · 3d12]] · ● 1 (12+)
-> > - ★ [[#Decisive IV|Perfect Execution]]
 
-> [!iji-map] Basic Maneuvers · ▲ 1 Training · first choice free
+> [!iji-map]+ Basic Maneuvers · ▲ 1 Training · first choice free
 >
-> > [!iji-0] [[#Strikes|Strikes]]
+> > [!iji-0]+ [[#Strikes|Strikes]]
 > > - [[#Precision Attack|Precision Attack]]
 > > - [[#Disarming Attack|Disarming Attack]]
 > > - [[#Feinting Attack|Feinting Attack]]
@@ -54,7 +65,7 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Sweeping Attack|Sweeping Attack]]
 > > - [[#Trip Attack|Trip Attack]]
 >
-> > [!iji-1] [[#Guard & Movement|Guard & Movement]]
+> > [!iji-1]+ [[#Guard & Movement|Guard & Movement]]
 > > - [[#Bait and Switch|Bait and Switch]]
 > > - [[#Evasive Footwork|Evasive Footwork]]
 > > - [[#Leaping Strike|Leaping Strike]]
@@ -64,7 +75,7 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Riposte|Riposte]]
 > > - [[#Warding Maneuver|Warding Maneuver]]
 >
-> > [!iji-2] [[#Command & Utility|Command & Utility]]
+> > [!iji-2]+ [[#Command & Utility|Command & Utility]]
 > > - [[#Ambush|Ambush]]
 > > - [[#Battle Cry|Battle Cry]]
 > > - [[#Commander's Strike|Commander's Strike]]
@@ -75,9 +86,9 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Rally|Rally]]
 > > - [[#Tactical Assessment|Tactical Assessment]]
 
-> [!iji-map] Specialized Maneuvers · ● 1 Minor · 4+ spent
+> [!iji-map]+ Specialized Maneuvers · ● 1 Minor · 4+ spent
 >
-> > [!iji-0] [[#Martial Techniques|Martial Techniques]]
+> > [!iji-0]+ [[#Martial Techniques|Martial Techniques]]
 > > - [[#Unexpected Double Strike|Unexpected Double Strike]]
 > > - [[#Fluid Environment|Fluid Environment]]
 > > - [[#Fastball Special|Fastball Special]] · 1–3 dice
@@ -85,9 +96,9 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Bloodcurdling Scream|Bloodcurdling Scream]]
 > > - [[#Headbutt|Headbutt]]
 > > - [[#Prone Fighting|Prone Fighting]]
-> > - [[#Pillar of Strength|Pillar of Strength]]
+> > - [[#Pillar of Strength|★ Pillar of Strength]] · Fighter
 >
-> > [!iji-1] [[#Fieldcraft|Fieldcraft]]
+> > [!iji-1]+ [[#Fieldcraft|Fieldcraft]]
 > > - [[#Tool Grandmaster|Tool Grandmaster]]
 > > - [[#Do a Barrel Roll|Do a Barrel Roll]]
 > > - [[#Extract Nature|Extract Nature]]
@@ -97,17 +108,12 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Vengeful Strike|Vengeful Strike]]
 > > - [[#Chivalric Insight|Chivalric Insight]]
 >
-> > [!iji-2] [[#Oaths & Magic|Oaths & Magic]]
+> > [!iji-2]+ [[#Oaths & Magic|Oaths & Magic]]
 > > - [[#White Knight|White Knight]]
 > > - [[#Get Down, Mr. President|Get Down, Mr. President]]
 > > - [[#Resourceful Strike|Resourceful Strike]]
 > > - [[#Arcane Flare|Arcane Flare]]
 > > - [[#Magic Seal|Magic Seal]]
-> > - [[#Hoarfrost|Hoarfrost]]
-> > - [[#Arc Lightning|Arc Lightning]]
-> > - [[#Phantom Strike|Phantom Strike]]
-
-**★ Unique** · [[#Antimagic Fist|Antimagic Fist]] · 1 die + 2 Ki · [[#Dance of Flying Kicks|Dance of Flying Kicks]] · 2 dice + 3 Ki
 
 ## Superiority Dice
 
@@ -117,19 +123,23 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 
 Gain 2d6 superiority dice. Recover all spent dice on a Short or Long Rest. Choose one Basic Maneuver for free. Each additional Basic costs 1 ▲ Training. All maneuvers share one pool.
 
-Roll only when instructed. Use one maneuver per turn, including on another creature’s turn. Battle Masters may use more than one, but never stack maneuvers on a single attack or check. Save DC = 8 + proficiency bonus + Strength or Dexterity modifier unless specified. Ki can be paid with Focus Points.
+Roll only when instructed. Use one maneuver per turn, including on another creature’s turn. Battle Masters may use more than one, but never stack maneuvers on a single attack or check. Save DC = 8 + proficiency bonus + Strength or Dexterity modifier unless specified.
 
 Use this entry instead of Battle Master Initiate and Learn Maneuver. Use the progression below instead of the Martial Mastery version. Do not stack duplicate grants.
 
 ### Die Progression
 
-Choose one specialization. Rank I locks the other two until refunded. Each rank replaces your entire pool. Count all Training and Minor points spent in Maneuvers before buying a rank. Rank IV grants its passive at no extra cost.
+Choose one specialization. Rank I locks the other two until refunded. Each rank replaces your entire pool. Count all Training and Minor points spent in Maneuvers before buying a rank. Your passive is active from Rank I at no extra cost. Rank IV upgrades the dice only.
 
 #### Relentless I
 
 **1 ● Minor** · 3d6 · 2+ spent · Requires [[#Martial Superiority|Martial Superiority]] · [[#Path map|↑ Map]]
 
 Your pool becomes 3d6 Superiority Dice.
+
+More uses between rests. Pick this for control effects such as Trip Attack or Pocket Sand, where forcing a save matters more than the roll.
+
+**★ Constant Pressure** · Active from Rank I. Once per Long Rest, when you roll Initiative and have no Superiority Dice remaining, regain one Superiority Die.
 
 #### Relentless II
 
@@ -149,13 +159,15 @@ Your pool becomes 5d6 Superiority Dice.
 
 Your pool becomes 6d6 Superiority Dice.
 
-**★ Constant Pressure** · Once per Long Rest, when you roll Initiative and have no Superiority Dice remaining, regain one Superiority Die.
-
 #### Versatile I
 
 **1 ● Minor** · 2d8 · 2+ spent · Requires [[#Martial Superiority|Martial Superiority]] · [[#Path map|↑ Map]]
 
 Your pool becomes 2d8 Superiority Dice.
+
+Balance uses and die size. Pick this to alternate between Parry, Riposte and utility, and change one Basic after a Long Rest.
+
+**★ Adaptability** · Active from Rank I. When you finish a Long Rest, you may replace one Basic Maneuver you know with another Basic Maneuver of your choice until your next Long Rest.
 
 #### Versatile II
 
@@ -175,13 +187,15 @@ Your pool becomes 4d8 Superiority Dice.
 
 Your pool becomes 4d10 Superiority Dice.
 
-**★ Adaptability** · When you finish a Long Rest, you may replace one Basic Maneuver you know with another Basic Maneuver of your choice until your next Long Rest.
-
 #### Decisive I
 
 **1 ● Minor** · 2d10 · 2+ spent · Requires [[#Martial Superiority|Martial Superiority]] · [[#Path map|↑ Map]]
 
 Your pool becomes 2d10 Superiority Dice.
+
+Fewer, stronger rolls. Pick this when one Precision Attack or Parry matters most. Every die can count as at least 5.
+
+**★ Perfect Execution** · Active from Rank I. Whenever you roll a Superiority Die, you can treat a roll of 4 or lower as a 5.
 
 #### Decisive II
 
@@ -200,8 +214,6 @@ Your pool becomes 3d10 Superiority Dice.
 **1 ● Minor** · 3d12 · 12+ spent · Requires [[#Decisive III|Decisive III]] · [[#Path map|↑ Map]]
 
 Your pool becomes 3d12 Superiority Dice.
-
-**★ Perfect Execution** · Whenever you roll a Superiority Die, you can treat a roll of 4 or lower as a 5.
 
 ## Basic Maneuvers
 
@@ -371,7 +383,7 @@ When you make an Intelligence ([History](https://www.dndbeyond.com/sources/dnd/f
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-After you hit on your turn, use a Bonus Action to deal extra Bludgeoning, Piercing, or Slashing damage equal to the die to that target. This does not trigger another hit.
+When you hit with a weapon on your turn, use a Bonus Action and expend one Superiority Die. The target takes extra Bludgeoning, Piercing, or Slashing damage (your choice) equal to the Superiority Die roll. Do not repeat the weapon’s dice, modifiers, or magical effects. This is not a second hit. For example, with a +1 greatsword and a d8 Superiority Die, the extra damage is 1d8, not 2d6 + 1.
 
 *Freedom Update Legacy · p. 53 · adapted*
 
@@ -387,7 +399,7 @@ When a creature you see moves within your reach, use your Reaction to interact w
 
 **● 1 Minor · 4+ spent** · 1–3 dice · [[#Path map|↑ Map]]
 
-As a Bonus Action, move a Medium or smaller creature within 5 feet of you to an unoccupied space 5 feet away from it per die spent, up to 3 dice. An unwilling target can resist with a Strength save. This movement provokes no Opportunity Attacks.
+As a Bonus Action, choose a Medium or smaller creature within 5 feet and expend 1 to 3 Superiority Dice. An unwilling target can resist with a successful Strength saving throw. Roll the dice and move the target to an unoccupied space up to 10 feet + the sum of the rolls away from its starting space. This movement provokes no Opportunity Attacks. For example, rolls of 4 and 6 allow up to 20 feet.
 
 *Freedom Update Legacy · p. 57 · adapted*
 
@@ -403,7 +415,7 @@ Before a physical task lasting at least 10 minutes, spend 1–3 dice. Each die h
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-As an action, roll the die. Choose up to that many creatures within 30 feet that can hear you. Each must succeed on a Wisdom save or be Frightened of you until the end of your next turn. For 1 hour, you have Advantage on Intimidation checks against those who failed.
+As an action, roll one Superiority Die. Choose up to that many creatures within 30 feet that can hear you. Each must make a Wisdom saving throw. On a failure, the creature is Frightened of you until the end of your next turn and you have Advantage on Intimidation checks against it for 1 hour. On a success, it is immune to your Bloodcurdling Scream for 24 hours.
 
 *Freedom Update Legacy · p. 57 · adapted*
 
@@ -411,7 +423,7 @@ As an action, roll the die. Choose up to that many creatures within 30 feet that
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-When a creature within 5 feet misses you with a melee attack, use your Reaction to deal Bludgeoning damage equal to 1 + your Strength modifier + the die. On a failed Constitution save, it cannot take Reactions or Bonus Actions until the end of its next turn.
+When a creature within 5 feet misses you with a melee attack, use your Reaction and expend one Superiority Die. The creature takes Bludgeoning damage equal to 1 + your Strength modifier + the die roll. It must then succeed on a Constitution saving throw against your maneuver save DC or be unable to take Reactions or Bonus Actions until the end of its next turn. A successful save does not reduce the damage.
 
 *Freedom Update Legacy · p. 60 · adapted*
 
@@ -425,9 +437,9 @@ When you fall Prone within 5 feet of an enemy, use your Reaction to contest its 
 
 #### Pillar of Strength
 
-**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+**★ Unique · Fighter · ● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-When you use Second Wind, roll the die. You and one ally you can see within 30 feet each regain additional Hit Points equal to the roll + your Constitution modifier (minimum 1). Requires Second Wind.
+Requires Fighter and the Second Wind feature. When you use Second Wind, roll one Superiority Die. In addition to the normal healing, you and one ally you can see within 30 feet each regain Hit Points equal to the roll + your Constitution modifier (minimum 1).
 
 *Freedom Update Legacy · p. 54 · adapted*
 
@@ -453,7 +465,7 @@ When an enemy ends its turn within 5 feet of you, use your Reaction to move up t
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-As a Bonus Action, study a creature you can see. Add the die to a check to identify its abilities, or compare its Strength, Dexterity, Constitution, or current Hit Points with yours. The DM tells you higher, lower, or equal.
+As a Bonus Action, study a creature you can see. Add one Superiority Die to an ability check to identify its abilities, or expend the die to compare its Armor Class, Strength, Dexterity, Constitution, or current Hit Points with yours. Choose one value. The DM tells you whether it is higher, lower, or equal.
 
 *Freedom Update Legacy · p. 55 · adapted*
 
@@ -461,7 +473,7 @@ As a Bonus Action, study a creature you can see. Add the die to a check to ident
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-As a Bonus Action, set a trap with suitable supplies in a free 5-foot square within reach. Spot it with Perception or Investigation against your maneuver DC. The first creature entering within 1 minute makes a Dexterity save. On a failure, it takes Piercing damage equal to the die and stops moving this turn. The trap then expires.
+As a Bonus Action, expend one Superiority Die and use suitable supplies to set a trap in an unoccupied 5-foot square within reach. A creature can spot it with a Wisdom (Perception) or Intelligence (Investigation) check against your maneuver save DC. The first creature to enter the square within 1 minute makes a Dexterity saving throw. On a failure, they take Piercing damage equal to the die roll and their Speed becomes 0 until the end of the current turn. The trap expires after the save or after 1 minute.
 
 *Freedom Update Legacy · p. 55 · adapted*
 
@@ -469,7 +481,7 @@ As a Bonus Action, set a trap with suitable supplies in a free 5-foot square wit
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-As a Bonus Action, take the Utilize action with a nonmagical object. This does not activate a magic item.
+Expend one Superiority Die to take the Utilize action as a Bonus Action.
 
 *Freedom Update Legacy · p. 60 · adapted*
 
@@ -535,51 +547,9 @@ When you hit with a weapon that deals elemental damage, the target and enemies w
 
 **● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
 
-As a Bonus Action, ward yourself against the next spell or magical effect targeting you before your next turn. You have Advantage on its save and its spell attacks have Disadvantage against you. Reduce its damage to you by the die.
+As a Bonus Action, expend one Superiority Die to ward yourself until the start of your next turn. The next time you make a saving throw against a spell or a creature makes a spell attack roll against you, roll the die. Add it to your saving throw or subtract it from the spell attack roll, as appropriate, before the outcome is determined. The ward then ends.
 
 *Freedom Update Legacy · p. 62 · adapted*
-
-#### Hoarfrost
-
-**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
-
-On a hit with a weapon that deals Cold damage, add the die as Cold damage. On a failed Constitution save, the target cannot take Reactions, has Disadvantage on Dexterity saves and has half Speed until the end of its next turn.
-
-*Freedom Update Legacy · p. 62 · adapted*
-
-#### Arc Lightning
-
-**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
-
-On a hit with a weapon that deals Lightning damage, add the die as Lightning damage. Chain to up to three other distinct enemies, each within 10 feet of the previous creature. Each takes half the roll as Lightning damage, rounded down.
-
-*Freedom Update Legacy · p. 62 · adapted*
-
-#### Phantom Strike
-
-**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
-
-On a hit with a weapon that deals Force damage, add the die as Force damage. Choose a second creature you can see within 30 feet of the first. It takes Force damage equal to the roll on a failed Strength save, half on a success.
-
-*Freedom Update Legacy · p. 63 · adapted*
-
-### Unique Maneuvers
-
-#### Antimagic Fist
-
-**● 1 Minor · 4+ spent** · 1 die + 2 Ki · [[#Path map|↑ Map]]
-
-When you hit with an Unarmed Strike, choose one ongoing spell on the target. Roll 1d20 + your Wisdom modifier against DC 10 + the spell’s level. On a success, the spell ends on that creature. Requires Ki or Focus Points.
-
-*Freedom Update Legacy · p. 53 · adapted*
-
-#### Dance of Flying Kicks
-
-**● 1 Minor · 4+ spent** · 2 dice + 3 Ki · [[#Path map|↑ Map]]
-
-As a Bonus Action, enter a stance for 1 minute. Gain +2 AC and one extra Reaction per round usable only for Opportunity Attacks. Enemies entering within 10 feet provoke an Opportunity Attack with an Unarmed Strike, which has 10-foot reach for that attack. Ends early if Incapacitated. Requires Ki or Focus Points.
-
-*Freedom Update Legacy · p. 53 · adapted*
 
 ## Legacy pools
 

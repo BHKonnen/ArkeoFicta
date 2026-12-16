@@ -1664,40 +1664,5 @@
     "image": "https://cards.scryfall.io/art_crop/front/c/8/c853d04c-864b-491c-8c6f-72d2d4874d2f.jpg?1783911861",
     "name": "Archangel of Tithes",
     "key": "otj/2"
-  },
-  "Maneuvers/Hoarfrost": {
-    "artist": "Raluca Marinescu",
-    "url": "https://scryfall.com/card/lci/105/fanatical-offering",
-    "image": "https://cards.scryfall.io/art_crop/front/d/8/d896dd52-b134-4b55-ab91-ccb05ecc50f4.jpg?1783913778",
-    "name": "Fanatical Offering",
-    "key": "lci/105"
-  },
-  "Maneuvers/Arc Lightning": {
-    "artist": "Randy Vargas",
-    "url": "https://scryfall.com/card/grn/105/gravitic-punch",
-    "image": "https://cards.scryfall.io/art_crop/front/0/5/05fe0428-6e7d-49d4-9a29-80a3589f565a.jpg?1783934162",
-    "name": "Gravitic Punch",
-    "key": "grn/105"
-  },
-  "Maneuvers/Phantom Strike": {
-    "artist": "Scott M. Fischer",
-    "url": "https://scryfall.com/card/sok/38/freed-from-the-real",
-    "image": "https://cards.scryfall.io/art_crop/front/e/9/e9ecee02-12c0-4aed-a679-41bce95e0cda.jpg?1783944164",
-    "name": "Freed from the Real",
-    "key": "sok/38"
-  },
-  "Maneuvers/Antimagic Fist": {
-    "artist": "Francisco Miyara",
-    "url": "https://scryfall.com/card/neo/202/masters-rebuke",
-    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d42ca7c-5b36-45a9-b235-4f90e66f4377.jpg?1783923843",
-    "name": "Master's Rebuke",
-    "key": "neo/202"
-  },
-  "Maneuvers/Dance of Flying Kicks": {
-    "artist": "Evyn Fong",
-    "url": "https://scryfall.com/card/neo/207/spinning-wheel-kick",
-    "image": "https://cards.scryfall.io/art_crop/front/5/f/5f36ddd7-82c1-45ef-a966-ae2a34c540e1.jpg?1783923839",
-    "name": "Spinning Wheel Kick",
-    "key": "neo/207"
   }
 }
