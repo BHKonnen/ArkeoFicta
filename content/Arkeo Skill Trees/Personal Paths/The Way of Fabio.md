@@ -53,61 +53,59 @@ cssclasses:
 
 **1 pt** · Major · [[#Path map|↑ Map]]
 
-When a creature you can see finishes an action, you can use your Reaction to capture that moment with Instant Portrait (Cuadro Instantáneo). As a Bonus Action, you can gain Advantage on your next Instant Portrait check before the start of your next turn. All other costs and limits apply.
+Reaction when a visible creature finishes an action: use Instant Portrait (Cuadro Instantáneo) normally. As a Bonus Action, gain Advantage on your next portrait check before your next turn.
 
-When you show someone a portrait that directly supports your account, you have Advantage on your first Charisma check to convince them of what it depicts.
+Show a portrait for Advantage on your first Charisma check to convince someone of what it depicts.
 
 ### The Telltale Detail
 
 **1 pt** · Major · Requires [[#Front-Page Shot|Front-Page Shot]] · [[#Path map|↑ Map]]
 
-Study a scene for 1 minute or examine your portrait of it as a Study action. Choose one question. What was moved or concealed? Who was watching whom? Which detail contradicts the apparent story?
-
-The DM points out one observable clue or confirms there is none. You can ask once per scene, even if you have multiple portraits.
+Study a scene for 1 minute or its portrait as a Study action. Ask what was moved or hidden, who watched whom, or what contradicts the story. The DM gives one visible clue, if any. Once per scene.
 
 ### Poison Pen
 
 **2 pts** · Major · [[#Path map|↑ Map]]
 
-When you deal damage to a creature with a Bard cantrip, you can expose a flaw in its performance. The next time another creature hits it before the start of your next turn, that hit deals extra Psychic damage equal to your Charisma modifier (minimum 1). Once per turn, on one target only.
+Once per turn, mark one creature damaged by your Bard cantrip. The next hit by someone else before your next turn deals extra Psychic damage equal to your Charisma modifier (minimum 1).
 
-When you publicly challenge a statement with contradictory testimony or evidence, you can use Charisma (Performance) instead of Wisdom (Insight) to expose the lie in a contest against the speaker’s Deception.
+When publicly presenting contradictory evidence, you can contest Deception with Performance instead of Insight.
 
 ### Right of Reply
 
 **1 pt** · Major · Requires [[#Poison Pen|Poison Pen]] + 2 pts in Paparazzo · [[#Path map|↑ Map]]
 
-When a creature you can hear and understand finishes answering a question, you may ask the DM whether it believes its answer, knowingly misled you, or avoided the question. If it evaded the question, learn which part it avoided. This reveals no hidden facts.
+After hearing an answer you understand, learn whether the speaker believes it, deliberately misled you, or dodged part of the question. Learn which part they dodged.
 
-You can do this once per Short or Long Rest. Once per Long Rest, you can use it again by showing the speaker an Instant Portrait that contradicts the answer.
+Once per Short or Long Rest. Once more per Long Rest with a contradictory portrait.
 
 ### Contact List
 
 **1 pt** · Major · [[#Path map|↑ Map]]
 
-Spend 10 minutes exchanging news in a settlement, camp, port or traveling company. Name a subject. Learn who has firsthand knowledge, how to reach them, and what they want for an interview. If no one here knows, learn where the story came from instead. Once per Long Rest.
+Once per Long Rest, use Favor Broker’s Professional Connections in 10 minutes instead of 1 hour, even in a camp or traveling company. Ask for a firsthand source on a topic. If none is available, learn where the story originated.
 
 ### Contact List ++
 
 **1 pt** · Major · Requires [[#Contact List|Contact List]] + 2 pts in Paparazzo · [[#Path map|↑ Map]]
 
-When you use Contact List, choose one extra lead the source can provide: a route past a local obstacle, the last known location of someone or something, or a name that will get you an introduction. You also gain a second use of Contact List per Long Rest.
+You can now use Contact List twice per Long Rest. Each time, choose one extra lead: a route past an obstacle, the last known location of a person or object, or a name that gets you an introduction.
 
 ### Off the Record
 
 **1 pt** · Major · Requires [[#Contact List|Contact List]] · [[#Path map|↑ Map]]
 
-You can spend 1 minute interviewing a willing creature to record up to 1 minute of speech in its own voice. Touch the written record to play it back in the speaker’s voice or your own. The recording cannot reproduce magical effects or activate items. Only you can start playback. You can keep a number of recordings equal to your Proficiency Bonus.
+Record 1 minute of willing testimony on paper. Only you can replay it by touch, in the witness’s voice or yours. Playback cannot trigger magic or items. Keep up to your Proficiency Bonus in recordings.
 
-You have Advantage on checks to persuade a hesitant witness to speak if you offer anonymity.
+Offering anonymity grants Advantage on checks to persuade a witness to talk.
 
 ### Fabio Valeente!
 
 **3 pts** · ★ Capstone · Requires [[#Front-Page Shot|Front-Page Shot]] + [[#Poison Pen|Poison Pen]] + 6 pts in Paparazzo · [[#Path map|↑ Map]]
 
-Once per Long Rest, when a creature you can see within 60 feet succeeds on an attack roll, ability check or saving throw, use your Reaction to shout your byline and force it to reroll before the result takes effect. It must use the new roll.
+Reaction, once per Long Rest. Force a visible creature within 60 feet to reroll a successful attack, check or save and use the new result. You may capture it with Instant Portrait as part of this Reaction.
 
-As part of that Reaction, you may use Instant Portrait to capture the moment under its normal rules. If the reroll fails, one ally within 60 feet who hears you and lacks Bardic Inspiration gains one die without expending a use of your Bardic Inspiration.
+On a failure, one ally within 60 feet who hears you and lacks Bardic Inspiration gains a free die.
 
 ## Circus Person
 
@@ -117,53 +115,53 @@ As part of that Reaction, you may use Instant Portrait to capture the moment und
 
 **1 pt** · Major · [[#Path map|↑ Map]]
 
-When you give a creature Bardic Inspiration as a Bonus Action, you can move up to half your Speed as part of that Bonus Action. This movement does not provoke Opportunity Attacks from one creature you can see. Once during that movement, you can spend 5 feet of it to swap places with a willing ally within 5 feet of you. The swap provokes no Opportunity Attacks.
+When granting Bardic Inspiration as a Bonus Action, move up to half your Speed without provoking Opportunity Attacks from one visible creature. Spend 5 feet of this movement to swap without provoking Opportunity Attacks with a willing ally within 5 feet, once.
 
 ### High Wire
 
 **1 pt** · Major · Requires [[#Enter the Ring|Enter the Ring]] · [[#Path map|↑ Map]]
 
-You can use Dexterity instead of Strength to determine your jump distances and for Athletics checks to jump or climb. You can move along taut lines and narrow ledges at normal Speed without a balance check unless an outside force threatens to knock you off.
+You can use Dexterity for jump distances and Athletics checks to jump or climb. Cross ropes and ledges at normal Speed without balance checks unless disturbed.
 
 ### No Safety Net
 
 **1 pt** · Major · Requires [[#High Wire|High Wire]] + 2 pts in Circus Person · [[#Path map|↑ Map]]
 
-When an ally within 15 feet falls, is knocked Prone or is pushed or pulled against their will, use your Reaction to move up to 15 feet toward them. If you reach them with a hand free, choose one: keep them standing, reduce the forced movement by up to 15 feet, or reduce their falling damage by five times your Bard level. This movement can provoke Opportunity Attacks.
+Reaction when an ally within 15 feet falls, is knocked Prone or is forcibly moved. Move up to 15 feet toward them. If you reach them with a free hand, prevent Prone, reduce forced movement by 15 feet or reduce falling damage by five times your Bard level.
 
 ### The Great Escape
 
 **1 pt** · Major · Requires [[#Enter the Ring|Enter the Ring]] · [[#Path map|↑ Map]]
 
-As a Bonus Action, take the Disengage action or attempt to escape a grapple, ropes or manacles. You can use Dexterity (Acrobatics) for that escape check. This does not allow a check where none is permitted.
+As a Bonus Action, Disengage or attempt to escape a grapple, ropes or manacles. You may use Acrobatics for any permitted escape check.
 
 ### Uncanny Dodge
 
 **2 pts** · Major · Requires [[#The Great Escape|The Great Escape]] + 3 pts in Circus Person · [[#Path map|↑ Map]]
 
-When an attacker you can see hits you with an attack roll, use your Reaction to halve the damage you take from that attack. You cannot apply Uncanny Dodge twice to the same hit.
+Reaction when a visible attacker hits you. Halve that attack’s damage against you. Uncanny Dodge cannot stack with itself.
 
 ### Pazzo’s Patter
 
 **1 pt** · Major · [[#Path map|↑ Map]]
 
-As a Bonus Action, take the Help action using a joke, a song or a deliberately mistimed cue. Choose an ally and a creature to distract, both within 30 feet and able to see or hear you. Your ally has Advantage on their next attack roll against that creature or their next Deception, Performance or Sleight of Hand check involving it, whichever comes first before the start of your next turn.
+Bonus Action. Distract a target for an ally. Both must see or hear you within 30 feet. Before your next turn, the ally gains Advantage on their first attack against the target or Deception, Performance or Sleight of Hand check involving it, whichever comes first.
 
-Uses equal to your Proficiency Bonus per Long Rest.
+Uses per Long Rest equal your Proficiency Bonus.
 
 ### The Vanishing Act
 
 **1 pt** · Major · Requires [[#Pazzo’s Patter|Pazzo’s Patter]] + 2 pts in Circus Person · [[#Path map|↑ Map]]
 
-When you use Pazzo’s Patter, the ally you help can immediately use its Reaction to move up to half its Speed without provoking Opportunity Attacks from the distracted target. If the ally ends this move where it can hide, it may Hide as part of the same Reaction.
+With Pazzo’s Patter, the ally can immediately use their Reaction to move up to half their Speed without provoking Opportunity Attacks from the distracted target, then Hide if eligible.
 
 ### The Show Must Go On
 
 **3 pts** · ★ Capstone · Requires [[#Uncanny Dodge|Uncanny Dodge]] + [[#Pazzo’s Patter|Pazzo’s Patter]] + 6 pts in Circus Person · [[#Path map|↑ Map]]
 
-When you use Uncanny Dodge or Pazzo’s Patter, turn it into a troupe escape. You and up to two willing allies within 30 feet who can see or hear you may each immediately move up to half your Speed without provoking Opportunity Attacks. This costs no additional actions or Reactions. If you know The Vanishing Act and used Pazzo’s Patter, the ally you helped may still Hide at the end of this move if eligible, but cannot move twice.
+Once per Short or Long Rest, when using Uncanny Dodge or Pazzo’s Patter, you and up to two willing allies within 30 feet who see or hear you can each move up to half Speed without provoking Opportunity Attacks. No extra actions required.
 
-You also gain the benefits of Dodge until the start of your next turn. Once per Short or Long Rest.
+You Dodge until your next turn. This replaces Vanishing Act’s movement but preserves its Hide option.
 
 ## Courtier
 
@@ -173,44 +171,42 @@ You also gain the benefits of Dodge until the start of your next turn. Once per 
 
 **1 pt** · Major · [[#Path map|↑ Map]]
 
-When you or an ally within 30 feet fails a Charisma check in conversation, you can immediately offer a harmless excuse if the listener can hear and understand you. This requires no action. The check still fails, but the failure alone does not worsen the listener’s attitude or end the conversation. You cannot repeat the same request without new leverage. Once per Short or Long Rest.
+Once per Short or Long Rest, excuse a failed conversational Charisma check by you or an ally within 30 feet. No action required. If the listener hears and understands you, the failure neither worsens their attitude nor ends the conversation. A retry requires new leverage.
 
 ### A Word in Your Ear
 
 **1 pt** · Major · Requires [[#Little White Lies|Little White Lies]] · [[#Path map|↑ Map]]
 
-When an ally within 30 feet who can hear you fails an ability check and has no Bardic Inspiration die, use your Reaction before the outcome takes effect and expend one use of Bardic Inspiration. Roll your Bardic Inspiration die and add it to the check, potentially turning the failure into a success. The ally does not keep the die. You cannot use this feature on a check that has already benefited from Bardic Inspiration.
+Reaction when an ally within 30 feet who hears you fails an ability check. Spend one Bardic Inspiration use and add the die roll immediately. The ally must neither hold a die nor have used one on this check.
 
 ### A Matter of Precedence
 
 **1 pt** · Major · [[#Path map|↑ Map]]
 
-After observing two or more creatures interact for 1 minute, identify who actually makes decisions, whose opinion sways them most, and one visible sign of tension or loyalty. This works on a crew, patrol or gang as well as a court. Once per group until its leadership changes.
+Observe a group for 1 minute. Identify its real decision-maker, who influences them most and one visible sign of tension or loyalty. Once per group until leadership changes.
 
 ### On the Guest List
 
 **1 pt** · Major · Requires [[#A Matter of Precedence|A Matter of Precedence]] · [[#Path map|↑ Map]]
 
-When you offer to perform for a household, crew, guild or gathering, you can secure a brief audience with its organizer or bring up to three companions into its public and backstage areas as your troupe. The group must be willing to receive performers. This grants no entry to private quarters and cannot override an explicit ban. Once per Long Rest.
+Once per Long Rest, offer a performance to a receptive group. Secure a brief audience with the organizer or backstage and public access for yourself and three companions. Private rooms and explicit bans remain off limits.
 
 ### Royal Correspondence
 
 **2 pts** · Major · Requires [[#On the Guest List|On the Guest List]] + 3 pts in Courtier · [[#Path map|↑ Map]]
 
-After speaking with a willing creature, exchange signatures or personal tokens to make it a correspondent. You can keep up to three correspondents, including allies.
-
-Twice per Long Rest, write a message of up to 25 words. It appears privately to one correspondent on the same plane, who can immediately reply in as many words. No courier, spell slot or shared location is required.
+Exchange signatures or tokens with up to three willing correspondents. Twice per Long Rest, write up to 25 words to one on your plane. They receive it privately and can immediately reply in up to 25 words.
 
 ### May I Have This Dance?
 
 **1 pt** · Major · Requires [[#A Matter of Precedence|A Matter of Precedence]] + 2 pts in Courtier · [[#Path map|↑ Map]]
 
-After a minute of conversation, music or dancing with a willing creature, learn one thing it wants from the current situation. The next Charisma check you or an ally makes to offer it that thing within 1 hour has Advantage. Once per creature per Long Rest.
+After 1 minute of conversation, music or dance with a willing creature, learn one thing it wants. Within 1 hour, you or an ally gains Advantage on the first Charisma check offering it. Once per creature per Long Rest.
 
 ### By Royal Appointment
 
 **3 pts** · ★ Capstone · Requires [[#Little White Lies|Little White Lies]] + [[#A Matter of Precedence|A Matter of Precedence]] + 6 pts in Courtier · [[#Path map|↑ Map]]
 
-As a Bonus Action, name up to three willing allies within 60 feet who can hear you as your delegation for 1 hour. Once during that hour, each delegate can roll your Bardic Inspiration die and add it to a failed ability check or saving throw before the outcome takes effect. This requires no action from you and expends no uses of Bardic Inspiration. It cannot combine with Bardic Inspiration on the same roll.
+Bonus Action, once per Long Rest. Appoint up to three willing allies who hear you within 60 feet. For 1 hour, they can speak for you at audiences you attend.
 
-While you are present, your delegates may speak on your behalf in any audience granted to you. Once per Long Rest.
+Each may add your Bardic Inspiration die to one failed ability check or save during that hour, free of charge. No stacking with Bardic Inspiration.
