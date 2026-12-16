@@ -253,7 +253,7 @@ function draw(anchor){
  $('branch').value=filter;$('compact').hidden=tree===8&&filter==='Superiority Dice';$('compact').textContent=tree===8?(groups[8].slice(1).some(n=>(!filter||filter===n)&&!shutGroups.has(n))?'Collapse columns':'Expand columns'):compact?'Full view':'Compact view'
  const hint=tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Personal Paths use Major points. Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
  $('note').textContent=hint+' '+(a.spill?a.spill+' Minor used for Training. ':'')+(test?'Plan requires level '+L+'. ':'')+(local?'Saved locally.':'Local storage unavailable.')
- $('grid').className='grid'+(filter?' single':tree===3?' four':'')
+ $('grid').className='grid'+(filter?' single':groups[tree].length===4?' four':'')
  if(tree===8)maneuverView();else $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&!x.req.length).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
  if(pos!=null&&$(anchor))scrollBy(0,$(anchor).getBoundingClientRect().top-pos)
 }

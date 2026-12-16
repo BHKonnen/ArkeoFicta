@@ -3,7 +3,7 @@ publish: true
 cssclasses:
   - arkeo-skills
   - iji-pilot
-  - piracy-tree
+  - maneuver-map
 ---
 # The Art of Piracy
 
@@ -13,7 +13,7 @@ cssclasses:
 
 ## Skill map
 
-**32 points · 8 per column.** Spend ● Minor or ■ Major points. Parentheses show points required in that column before purchase. Freediving improves automatically at 3 and 5 points.
+**24 points · 8 per column.** Spend ● Minor or ■ Major points. Parentheses show points required in that column before purchase. Freediving improves automatically at 3 and 5 points.
 
 > [!iji-map]+ The Art of Piracy
 >
@@ -33,15 +33,7 @@ cssclasses:
 > >         - [[#Overboard Rescue|Overboard Rescue]] · 2 (3+)
 > >     - [[#Patch the Hull|Patch the Hull]] · 1
 >
-> > [!iji-2]+ [[#Naval Warfare|Naval Warfare]] · 8 pts
-> > - [[#Watch Officer|Watch Officer]] · 1
-> >     - [[#Hard Alee|Hard Alee]] · 1
-> >         - [[#Break Free|Break Free]] · 1 (2+)
-> >         - [[#Glancing Blow|Glancing Blow]] · 2 (5+)
-> >     - [[#Hold Fast|Hold Fast]] · 1
-> >         - [[#Close Quarters|Close Quarters]] · 2 (3+)
->
-> > [!iji-3]+ [[#Captaincy|Captaincy]] · 8 pts
+> > [!iji-2]+ [[#Captaincy|Captaincy]] · 8 pts
 > > - [[#Captain’s Orders|Captain’s Orders]] · 1
 > >     - [[#Rally the Crew|Rally the Crew]] · 1
 > >         - [[#Inspiring Presence|Inspiring Presence]] · 2 (2+)
@@ -130,46 +122,6 @@ When a creature you can see within 30 feet falls into water or starts sinking, u
 **1 pt** · Requires [[#Experienced Sailor|Experienced Sailor]] · [[#Skill map|↑ Map]]
 
 As an action with repair supplies, contain one leak within reach for 10 minutes. Water stops entering through it, but no Damage is removed. Once per Long Rest, when you lead a repair with the appropriate tools, you may reroll one failed repair check. Normal limits still apply (2 ordinary Damage at sea, 4 while docked). Serious Damage requires a dry dock.
-
-## Naval Warfare
-
-[[#Skill map|↑ Map]] · 8 pts
-
-### Watch Officer
-
-**1 pt** · [[#Skill map|↑ Map]]
-
-Before your navigator starts moving the ship, use your Reaction to report a visible hazard or another vessel’s heading. If the navigator can hear you, they gain 1d4 on the next opposed ship maneuver check against that vessel or hazard before their next turn. Only one report can benefit a check.
-
-### Hard Alee
-
-**1 pt** · Requires [[#Watch Officer|Watch Officer]] · [[#Skill map|↑ Map]]
-
-As navigator, once per round when you use Quick Turn (Cambio de rumbo rápido), spend 5 feet of ship movement instead of 10. The usual Dexterity rule for rerolling Initiative still applies.
-
-### Break Free
-
-**1 pt** · Requires [[#Hard Alee|Hard Alee]] and 2 pts in Naval Warfare · [[#Skill map|↑ Map]]
-
-When you win Break Away (Separar encalle) as the navigator of the trapped vessel, regain 20 feet of ship movement instead of 10. You may use it immediately, even if your ship already moved this round. This does not grant another turn.
-
-### Hold Fast
-
-**1 pt** · Requires [[#Watch Officer|Watch Officer]] · [[#Skill map|↑ Map]]
-
-When another vessel attempts to lock alongside yours (Encallar) within 20 feet, use your Reaction before the opposed check to give your navigator Advantage on that check. Both ships retain their normal Speed if the attempt fails. Once per Short Rest.
-
-### Close Quarters
-
-**2 pts** · Requires [[#Hold Fast|Hold Fast]] and 3 pts in Naval Warfare · [[#Skill map|↑ Map]]
-
-When your ship successfully locks alongside another vessel (Encallar), the trapped vessel’s Speed becomes 0 as usual. Choose up to three willing allies who can hear you. Each may use its Reaction to move up to half its Speed toward or across the point of contact without provoking Opportunity Attacks. Each must have a viable route. Once per Short Rest.
-
-### Glancing Blow
-
-**2 pts** · Requires [[#Hard Alee|Hard Alee]] and 5 pts in Naval Warfare · [[#Skill map|↑ Map]]
-
-When your ship would mark Damage from a Ram (Embestida) after the opposed Wisdom (Vehicles) check, use your Reaction to reduce that Damage by 1, to a minimum of 0. This can prevent the ordinary Damage of a failed maneuver or soften an exceptional impact. It cannot remove Serious Damage. Once per Long Rest per vessel.
 
 ## Captaincy
 

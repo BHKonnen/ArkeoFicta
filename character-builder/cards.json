@@ -1699,47 +1699,5 @@
     "image": "https://cards.scryfall.io/art_crop/front/0/8/084748d8-7169-4e86-a69c-631c6d7d3a1e.jpg?1783911807",
     "name": "Full Steam Ahead",
     "key": "Full Steam Ahead"
-  },
-  "The Art of Piracy/Watch Officer": {
-    "artist": "James Ryman",
-    "url": "https://scryfall.com/card/fdn/586/chart-a-course",
-    "image": "https://cards.scryfall.io/art_crop/front/7/5/7599d459-fe71-48f4-8c65-0f519bb63a68.jpg?1783908936",
-    "name": "Chart a Course",
-    "key": "Chart a Course"
-  },
-  "The Art of Piracy/Hard Alee": {
-    "artist": "Matt Stewart",
-    "url": "https://scryfall.com/card/lcc/197/fathom-fleet-captain",
-    "image": "https://cards.scryfall.io/art_crop/front/7/3/7374d12c-6a0a-457a-b7b8-5aaf3c11e009.jpg?1783913872",
-    "name": "Fathom Fleet Captain",
-    "key": "Fathom Fleet Captain"
-  },
-  "The Art of Piracy/Break Free": {
-    "artist": "Jason Rainville",
-    "url": "https://scryfall.com/card/lcc/156/evacuation",
-    "image": "https://cards.scryfall.io/art_crop/front/b/1/b11037bc-e719-461e-a89e-9c026dfd9fd4.jpg?1783913887",
-    "name": "Evacuation",
-    "key": "Evacuation"
-  },
-  "The Art of Piracy/Hold Fast": {
-    "artist": "Magali Villeneuve",
-    "url": "https://scryfall.com/card/fdn/708/make-a-stand",
-    "image": "https://cards.scryfall.io/art_crop/front/9/c/9c26415d-9e98-480b-9e30-b3aed00d5f3d.jpg?1783908893",
-    "name": "Make a Stand",
-    "key": "Make a Stand"
-  },
-  "The Art of Piracy/Close Quarters": {
-    "artist": "Sidharth Chaturvedi",
-    "url": "https://scryfall.com/card/cmr/163/boarding-party",
-    "image": "https://cards.scryfall.io/art_crop/front/1/8/186adacf-434b-475b-9b85-749615ae002b.jpg?1783928821",
-    "name": "Boarding Party",
-    "key": "Boarding Party"
-  },
-  "The Art of Piracy/Glancing Blow": {
-    "artist": "Ben Wootten",
-    "url": "https://scryfall.com/card/bro/24/repair-and-recharge",
-    "image": "https://cards.scryfall.io/art_crop/front/0/4/04ff4a4b-4e86-41d1-a6b6-312aac0d3e1a.jpg?1783920124",
-    "name": "Repair and Recharge",
-    "key": "Repair and Recharge"
   }
 }
