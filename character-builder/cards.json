@@ -622,75 +622,12 @@
     "key": "Weather the Storm",
     "name": "Weather the Storm"
   },
-  "The Art of Piracy/Wall Diving": {
-    "artist": "Magali Villeneuve",
-    "url": "https://scryfall.com/card/fdn/588/dive-down",
-    "image": "https://cards.scryfall.io/art_crop/front/6/5/65d5cff9-a3ec-432d-9ce5-68949e524279.jpg?1783908935",
-    "name": "Dive Down",
-    "key": "Dive Down"
-  },
   "The Art of Piracy/Freediving": {
     "artist": "Tristan Elwell",
     "url": "https://scryfall.com/card/afc/86/merfolk-looter",
     "image": "https://cards.scryfall.io/art_crop/front/6/d/6d740928-bf61-4420-a403-63097538b97d.jpg?1783926224",
     "name": "Merfolk Looter",
     "key": "Merfolk Looter"
-  },
-  "The Art of Piracy/Armored Swimmer": {
-    "artist": "Slawomir Maniak",
-    "url": "https://scryfall.com/card/xln/70/river-sneak",
-    "image": "https://cards.scryfall.io/art_crop/front/2/b/2be32ffc-dc1d-4bb2-926f-51d110392b06.jpg?1783935775",
-    "name": "River Sneak",
-    "key": "River Sneak"
-  },
-  "The Art of Piracy/Wreck Explorer": {
-    "artist": "Victor Adame Minguez",
-    "url": "https://scryfall.com/card/lcc/179/warkite-marauder",
-    "image": "https://cards.scryfall.io/art_crop/front/b/e/be9c4e92-7a20-4070-96b2-57f310d27c12.jpg?1783913879",
-    "name": "Warkite Marauder",
-    "key": "Warkite Marauder"
-  },
-  "The Art of Piracy/Brace for Impact": {
-    "artist": "Magali Villeneuve",
-    "url": "https://scryfall.com/card/fdn/708/make-a-stand",
-    "image": "https://cards.scryfall.io/art_crop/front/9/c/9c26415d-9e98-480b-9e30-b3aed00d5f3d.jpg?1783908893",
-    "name": "Make a Stand",
-    "key": "Make a Stand"
-  },
-  "The Art of Piracy/Emergency Maneuvers": {
-    "artist": "Matt Stewart",
-    "url": "https://scryfall.com/card/lcc/197/fathom-fleet-captain",
-    "image": "https://cards.scryfall.io/art_crop/front/7/3/7374d12c-6a0a-457a-b7b8-5aaf3c11e009.jpg?1783913872",
-    "name": "Fathom Fleet Captain",
-    "key": "Fathom Fleet Captain"
-  },
-  "The Art of Piracy/Full Sail": {
-    "artist": "Inkognit",
-    "url": "https://scryfall.com/card/otj/164/full-steam-ahead",
-    "image": "https://cards.scryfall.io/art_crop/front/0/8/084748d8-7169-4e86-a69c-631c6d7d3a1e.jpg?1783911807",
-    "name": "Full Steam Ahead",
-    "key": "Full Steam Ahead"
-  },
-  "The Art of Piracy/Damage Control": {
-    "artist": "Ben Wootten",
-    "url": "https://scryfall.com/card/bro/24/repair-and-recharge",
-    "image": "https://cards.scryfall.io/art_crop/front/0/4/04ff4a4b-4e86-41d1-a6b6-312aac0d3e1a.jpg?1783920124",
-    "name": "Repair and Recharge",
-    "key": "Repair and Recharge"
-  },
-  "The Art of Piracy/Abandon Ship": {
-    "artist": "Jason Rainville",
-    "url": "https://scryfall.com/card/lcc/156/evacuation",
-    "image": "https://cards.scryfall.io/art_crop/front/b/1/b11037bc-e719-461e-a89e-9c026dfd9fd4.jpg?1783913887",
-    "name": "Evacuation",
-    "key": "Evacuation"
-  },
-  "The Art of Piracy/Boarding Party": {
-    "artist": "Sidharth Chaturvedi",
-    "url": "https://scryfall.com/card/cmr/163/boarding-party",
-    "image": "https://cards.scryfall.io/art_crop/front/1/8/186adacf-434b-475b-9b85-749615ae002b.jpg?1783928821",
-    "name": "Boarding Party",
-    "key": "Boarding Party"
   },
   "The Art of Piracy/Captain’s Orders": {
     "artist": "Jason Rainville",
@@ -1748,5 +1685,61 @@
     "image": "https://cards.scryfall.io/art_crop/front/1/0/104baa2c-75c5-44fc-a3b9-b19efcf3d7c2.jpg?1783904448",
     "name": "Enraged Flamecaster",
     "key": "ecl/135"
+  },
+  "The Art of Piracy/Overboard Rescue": {
+    "artist": "Joe Slucher",
+    "url": "https://scryfall.com/card/dom/63/rescue",
+    "image": "https://cards.scryfall.io/art_crop/front/0/8/08050607-b558-4f99-b716-bbbab54e9b68.jpg?1783935025",
+    "name": "Rescue",
+    "key": "Rescue"
+  },
+  "The Art of Piracy/Patch the Hull": {
+    "artist": "Inkognit",
+    "url": "https://scryfall.com/card/otj/164/full-steam-ahead",
+    "image": "https://cards.scryfall.io/art_crop/front/0/8/084748d8-7169-4e86-a69c-631c6d7d3a1e.jpg?1783911807",
+    "name": "Full Steam Ahead",
+    "key": "Full Steam Ahead"
+  },
+  "The Art of Piracy/Watch Officer": {
+    "artist": "James Ryman",
+    "url": "https://scryfall.com/card/fdn/586/chart-a-course",
+    "image": "https://cards.scryfall.io/art_crop/front/7/5/7599d459-fe71-48f4-8c65-0f519bb63a68.jpg?1783908936",
+    "name": "Chart a Course",
+    "key": "Chart a Course"
+  },
+  "The Art of Piracy/Hard Alee": {
+    "artist": "Matt Stewart",
+    "url": "https://scryfall.com/card/lcc/197/fathom-fleet-captain",
+    "image": "https://cards.scryfall.io/art_crop/front/7/3/7374d12c-6a0a-457a-b7b8-5aaf3c11e009.jpg?1783913872",
+    "name": "Fathom Fleet Captain",
+    "key": "Fathom Fleet Captain"
+  },
+  "The Art of Piracy/Break Free": {
+    "artist": "Jason Rainville",
+    "url": "https://scryfall.com/card/lcc/156/evacuation",
+    "image": "https://cards.scryfall.io/art_crop/front/b/1/b11037bc-e719-461e-a89e-9c026dfd9fd4.jpg?1783913887",
+    "name": "Evacuation",
+    "key": "Evacuation"
+  },
+  "The Art of Piracy/Hold Fast": {
+    "artist": "Magali Villeneuve",
+    "url": "https://scryfall.com/card/fdn/708/make-a-stand",
+    "image": "https://cards.scryfall.io/art_crop/front/9/c/9c26415d-9e98-480b-9e30-b3aed00d5f3d.jpg?1783908893",
+    "name": "Make a Stand",
+    "key": "Make a Stand"
+  },
+  "The Art of Piracy/Close Quarters": {
+    "artist": "Sidharth Chaturvedi",
+    "url": "https://scryfall.com/card/cmr/163/boarding-party",
+    "image": "https://cards.scryfall.io/art_crop/front/1/8/186adacf-434b-475b-9b85-749615ae002b.jpg?1783928821",
+    "name": "Boarding Party",
+    "key": "Boarding Party"
+  },
+  "The Art of Piracy/Glancing Blow": {
+    "artist": "Ben Wootten",
+    "url": "https://scryfall.com/card/bro/24/repair-and-recharge",
+    "image": "https://cards.scryfall.io/art_crop/front/0/4/04ff4a4b-4e86-41d1-a6b6-312aac0d3e1a.jpg?1783920124",
+    "name": "Repair and Recharge",
+    "key": "Repair and Recharge"
   }
 }

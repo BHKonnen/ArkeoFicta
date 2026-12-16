@@ -77,7 +77,31 @@ function switchTo(h){
  $('character').value=['IJI','Eileen D. Betrincia','Altano Parraverde','Giovanny Giorgio'][h-4]
  try{let l=JSON.parse(localStorage.getItem(key+h))
  if(!l&&h===5){const old=JSON.parse(localStorage.getItem('arkeoficta.eileen.32.v1'));if(old)l={...old,picks:old.picks.map(j=>status(items(5)[j],[],{}).p)}}
- if(Array.isArray(l?.picks)){const updated=[];for(const p of l.picks){const x=data.find(a=>trees[a.t]+'/'+a.name===p.skill);if(!x)continue;const s=status(x,updated,p);if(!s.cap&&!s.lock)updated.push(s.p)}if(updated.length!==l.picks.length){localStorage.setItem(key+h+'.backup',JSON.stringify(l));say('Rules changed. Unavailable picks removed. Previous build backed up locally.')}l.picks=updated}
+ if(Array.isArray(l?.picks)){
+  const updated=[]
+  let pending=l.picks.slice(),repriced=false
+  while(pending.length){
+   const later=[]
+   for(const p of pending){
+    const x=data.find(a=>trees[a.t]+'/'+a.name===p.skill)
+    if(!x)continue
+    const s=status(x,updated,p)
+    if(s.lock){later.push(p);continue}
+    if(!s.cap){
+     if(p.cost!==s.cost)repriced=true
+     if(s.p.pay==='Split'&&s.cost!==2)s.p.pay='Auto'
+     updated.push(s.p)
+    }
+   }
+   if(later.length===pending.length)break
+   pending=later
+  }
+  if(repriced||updated.length!==l.picks.length){
+   localStorage.setItem(key+h+'.backup',JSON.stringify(l))
+   say('Rules changed. Costs recalculated. '+(l.picks.length-updated.length)+' unavailable picks removed. Previous build backed up locally.')
+  }
+  l.picks=updated
+ }
  if(l&&!l.freePicks&&Array.isArray(l.picks))l.picks=migrateFree(l.picks)
  if(l&&Array.isArray(l.picks)&&valid(l.picks)&&l.level>=1&&l.level<=20){picks=l.picks;level=l.level;test=l.test||!allocate(picks,level).ok;$('character').value=l.name}
  }catch{local=false}
@@ -110,6 +134,7 @@ function tile(x){
  }
  if(type==='Art'&&!cap)form+=select(id,'pay',[['Auto','Auto · ● Minor / ■ Major'],['Minor',mark('Minor')],['Major',mark('Major')],...(cost>1?[['Split','1 ● Minor + 1 ■ Major']]:[])],p.pay)
  let desc=esc(x.text),info=req.map(k=>'<a href="#s'+k+'" data-jump="'+k+'">'+(has(data[k])?'✓ ':'')+esc(data[k].name)+'</a>')
+ if(x.t===3&&piracyBenefit(name))desc='<strong>'+esc(piracyBenefit(name))+'</strong><br><br>'+desc
  if(name==='Psychokinesis')info.push('Telekinetic feat');if(name==='Telepathy')info.push('innate telepathy');if(a)info.push(a+' pts in tree')
  if(b)info.push(b+' pts in '+esc(branch))
  let actions=''
@@ -120,6 +145,16 @@ function tile(x){
   if(!test&&!cap&&!lock&&!poor&&(type==='Art'||type==='Training'))next='<div class="req">Pay · '+sources([...picks,p],level).at(-1)+'</div>'
  let notes=prev.map(r=>esc(r.label)+(r.spell>0?' · L'+r.spell:'')).filter(Boolean)
  return '<div class="node"><article tabindex="-1" id="s'+id+'" class="tile '+(own?'learned ':locked?'locked ':'')+(shut?'compact ':'')+(x.cap?'cap':'')+'"><div class="visual '+(name.length>31?'long':'')+'"><img alt="'+esc(card.name)+'" src="'+card.image+'" onerror="this.outerHTML=\'<span class=missing>Art unavailable · Open card below</span>\'"><div class="tags"><span class="price '+(type==='Art'?'artpool':type.toLowerCase())+'">'+price+' '+mark(type)+'</span>'+badge+(x.cap?'<span class="star">★</span>':'')+'</div><button class="fold" aria-label="Toggle '+esc(name)+' details" aria-expanded="'+!shut+'" data-fold="'+id+'">'+(shut?'+':'−')+'</button><h3>'+esc(name)+'</h3></div><div class="info"><div class="desc">'+desc+'</div>'+(form?'<div class="inputs">'+form+'</div>':'')+(rankable?'<small>Rank costs · '+ranks.join(' / ')+'</small>':'')+(notes.length?'<div class="req">✓ '+notes.join(', ')+'</div>':'')+'<div class="actions">'+actions+'</div>'+next+(info.length?'<div class="req">Requires '+info.join(' · ')+'</div>':'')+'<a class="art" href="'+card.url+'" target="_blank" rel="noopener">Art · '+esc(card.name)+' · '+esc(card.artist)+' ↗</a></div>'+(kids.length?'<button aria-label="Toggle child skills" class="toggle" data-kids="'+id+'">'+(sub?'+':'−')+'</button>':'')+'</article>'+(kids.length&&!sub?'<div class="children">'+kids.map(tile).join('')+'</div>':'')+'</div>'
+}
+function piracyBenefit(name,l=picks){
+ const knows=n=>l.some(p=>data[p.id].t===3&&data[p.id].name===n)
+ if(!knows(name))return ''
+ if(name==='Captain’s Orders')return 'Orders per Long Rest · '+['Captain’s Orders','Rally the Crew','Inspiring Presence'].filter(knows).length+' / 3'
+ if(name==='Freediving'){
+ const n=spent(3,'Seamanship',l)
+ return 'Swim Speed · '+(n>=5?'All armor':n>=3?'Up to Medium Armor':'Up to Light Armor')
+ }
+ return ''
 }
 function currentPool(l=picks){return l.map(p=>data[p.id]).filter(x=>x.pool).at(-1)}
 const shutGroups=new Set(),shownRules=new Set()
@@ -213,7 +248,7 @@ function draw(anchor){
  $('paths').innerHTML='<b>Character</b>'+heroes.map((n,j)=>'<button aria-pressed="'+(hero===j+4)+'" data-hero="'+(j+4)+'" class="'+(hero===j+4?'on':'')+'">'+n+'</button>').join('')
  $('nav').innerHTML=[0,1,2,...(items(8).length?[8]:[]),3,hero].map(j=>'<button aria-pressed="'+(tree===j)+'" data-tree="'+j+'" class="'+(tree===j?'on':'')+'">'+trees[j]+' <strong>'+spent(j)+'</strong></button>').join('')
  $('heading').textContent=trees[tree]
- $('total').textContent=spent(tree)+' pts in tree'
+ $('total').textContent=[spent(tree)+' pts in tree',...(tree===3?[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')]:[])].filter(Boolean).join(' · ')
  $('branch').innerHTML=['',...groups[tree]].map(n=>'<option value="'+esc(n)+'">'+esc(n||'All branches')+'</option>').join('')
  $('branch').value=filter;$('compact').hidden=tree===8&&filter==='Superiority Dice';$('compact').textContent=tree===8?(groups[8].slice(1).some(n=>(!filter||filter===n)&&!shutGroups.has(n))?'Collapse columns':'Expand columns'):compact?'Full view':'Compact view'
  const hint=tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Personal Paths use Major points. Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
@@ -240,7 +275,7 @@ document.addEventListener('input',e=>{let d=e.target.dataset;if(d.label!=null)in
 document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.rule!=null){hideRule();const id=+d.rule,b=e.target.closest('button'),show=!shownRules.has(id);if(show)shownRules.add(id);else shownRules.delete(id);b.setAttribute('aria-expanded',show);$('s'+id).querySelector('.mRule').hidden=!show;return}if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.hero!=null){if(hero!==+d.hero)switchTo(+d.hero);else{tree=hero;filter='';draw()}}if(d.tree!=null){tree=+d.tree;filter='';draw()}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
 $('save').onclick=()=>{
  const costs=sources(picks,level)
- const text=['# '+$('character').value,heroes[hero-4]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...(currentPool()?['Superiority Dice · '+currentPool().pool+' · '+currentPool().name]:[]),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
+ const text=['# '+$('character').value,heroes[hero-4]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...(currentPool()?['Superiority Dice · '+currentPool().pool+' · '+currentPool().name]:[]),...[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')].filter(Boolean),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/markdown'}));a.download=heroes[hero-4]+'-build.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 let initial=5
 try{let h=+localStorage.getItem(key+'active');if(h>=4&&h<=7)initial=h}catch{}

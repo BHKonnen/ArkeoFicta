@@ -9,50 +9,49 @@ cssclasses:
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]] · [[Liber Ergo Nautas|Pirate Code]]
 
-**Albedrío Traditional Combat Arts** · Draft 0.2
+**Albedrío Traditional Combat Arts** · [[La Golondrina Negra|Ship sheet]]
 
 ## Skill map
 
-Spend Minor or Major points in any column. Each number is the skill cost. **(3+)** requires 3 points already spent in that column, including prerequisites. Each column has its own entry skill.
+**32 points · 8 per column.** Spend ● Minor or ■ Major points. Parentheses show points required in that column before purchase. Freediving improves automatically at 3 and 5 points.
 
-> [!iji-map] The Art of Piracy
+> [!iji-map]+ The Art of Piracy
 >
-> > [!iji-0] [[#Swashbuckling|Swashbuckling]]
-> > - **[[#Sea Legs|Sea Legs]]** · 1
+> > [!iji-0]+ [[#Swashbuckling|Swashbuckling]] · 8 pts
+> > - [[#Sea Legs|Sea Legs]] · 1
 > >     - [[#Rope Swing|Rope Swing]] · 1
-> >     - [[#Boarding Leap|Boarding Leap]] · 1
+> >     - [[#Boarding Leap|Boarding Leap]] · 1 (2+)
 > >     - [[#Fortune Favors the Bold|Fortune Favors the Bold]] · 1
-> >         - [[#Daredevil|Daredevil]] · 1
-> >         - [[#Go Down Fighting|Go Down Fighting]] · 2 (4+)
+> >         - [[#Daredevil|Daredevil]] · 2 (3+)
+> >         - [[#Go Down Fighting|Go Down Fighting]] · 2 (5+)
 >
-> > [!iji-1] [[#Seamanship|Seamanship]]
-> > - **[[#Experienced Sailor|Experienced Sailor]]** · 1
+> > [!iji-1]+ [[#Seamanship|Seamanship]] · 8 pts
+> > - [[#Experienced Sailor|Experienced Sailor]] · 1
 > >     - [[#Read the Currents|Read the Currents]] · 1
-> >         - [[#Storm Navigation|Storm Navigation]] · 2 (3+)
-> >         - [[#Wall Diving|Wall Diving]] · 2 (3+)
+> >         - [[#Storm Navigation|Storm Navigation]] · 2 (4+)
 > >     - [[#Freediving|Freediving]] · 1
-> >         - [[#Armored Swimmer|Armored Swimmer]] · 1
-> >         - [[#Wreck Explorer|Wreck Explorer]] · 1
+> >         - [[#Overboard Rescue|Overboard Rescue]] · 2 (3+)
+> >     - [[#Patch the Hull|Patch the Hull]] · 1
 >
-> > [!iji-2] [[#Naval Warfare|Naval Warfare]]
-> > - **[[#Brace for Impact|Brace for Impact]]** · 1
-> >     - [[#Emergency Maneuvers|Emergency Maneuvers]] · 1
-> >         - [[#Full Sail|Full Sail]] · 2 (3+)
-> >     - [[#Damage Control|Damage Control]] · 1
-> >         - [[#Abandon Ship|Abandon Ship]] · 1
-> >     - [[#Boarding Party|Boarding Party]] · 2 (3+)
+> > [!iji-2]+ [[#Naval Warfare|Naval Warfare]] · 8 pts
+> > - [[#Watch Officer|Watch Officer]] · 1
+> >     - [[#Hard Alee|Hard Alee]] · 1
+> >         - [[#Break Free|Break Free]] · 1 (2+)
+> >         - [[#Glancing Blow|Glancing Blow]] · 2 (5+)
+> >     - [[#Hold Fast|Hold Fast]] · 1
+> >         - [[#Close Quarters|Close Quarters]] · 2 (3+)
 >
-> > [!iji-3] [[#Captaincy|Captaincy]]
-> > - **[[#Captain’s Orders|Captain’s Orders]]** · 1
+> > [!iji-3]+ [[#Captaincy|Captaincy]] · 8 pts
+> > - [[#Captain’s Orders|Captain’s Orders]] · 1
 > >     - [[#Rally the Crew|Rally the Crew]] · 1
-> >         - [[#Inspiring Presence|Inspiring Presence]] · 2 (3+)
+> >         - [[#Inspiring Presence|Inspiring Presence]] · 2 (2+)
 > >     - [[#Share the Spoils|Share the Spoils]] · 1
 > >     - [[#Infamy|Infamy]] · 1
-> >         - [[#King of Pirates|King of Pirates]] · 2 (4+)
+> >         - [[#King of Pirates|King of Pirates]] · 2 (5+)
 
 ## Swashbuckling
 
-[[#Skill map|↑ Map]]
+[[#Skill map|↑ Map]] · 8 pts
 
 ### Sea Legs
 
@@ -68,7 +67,7 @@ Climbing ropes, rigging, chains, and ladders costs no extra movement. Once per t
 
 ### Boarding Leap
 
-**1 pt** · Requires [[#Sea Legs|Sea Legs]] · [[#Skill map|↑ Map]]
+**1 pt** · Requires [[#Sea Legs|Sea Legs]] and 2 pts in Swashbuckling · [[#Skill map|↑ Map]]
 
 After moving at least 10 feet in a straight line toward an enemy and ending within reach, you can Shove it as a Bonus Action. If you crossed a gap, vaulted an obstacle, or used Rope Swing during that approach, you can push it an extra 5 feet on a successful push.
 
@@ -80,7 +79,7 @@ Before attempting a risky jump, climb, or balancing act, choose to gain Advantag
 
 ### Daredevil
 
-**1 pt** · Requires [[#Fortune Favors the Bold|Fortune Favors the Bold]] · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Fortune Favors the Bold|Fortune Favors the Bold]] and 3 pts in Swashbuckling · [[#Skill map|↑ Map]]
 
 Once on your turn, you can vault through the space of a hostile creature no more than one size larger than you. That space costs no extra movement, and the vaulting movement does not provoke Opportunity Attacks from that creature. You must land in an unoccupied space.
 
@@ -88,13 +87,13 @@ When you fall, you can use your Reaction and a free hand to catch a ledge, line,
 
 ### Go Down Fighting
 
-**2 pts** · Requires [[#Fortune Favors the Bold|Fortune Favors the Bold]] and 4 pts in Swashbuckling · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Fortune Favors the Bold|Fortune Favors the Bold]] and 5 pts in Swashbuckling · [[#Skill map|↑ Map]]
 
 When damage would reduce you to 0 Hit Points without killing you outright, use your Reaction to drop to 1 Hit Point instead. Immediately move up to half your Speed or make one melee attack. Once per Long Rest.
 
 ## Seamanship
 
-[[#Skill map|↑ Map]]
+[[#Skill map|↑ Map]] · 8 pts
 
 ### Experienced Sailor
 
@@ -110,95 +109,89 @@ Spend 1 minute observing a body of water. Learn the direction of its strongest c
 
 ### Storm Navigation
 
-**2 pts** · Requires [[#Read the Currents|Read the Currents]] and 3 pts in Seamanship · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Read the Currents|Read the Currents]] and 4 pts in Seamanship · [[#Skill map|↑ Map]]
 
 When your vessel would lose time or go off course due to weather, choose to reach shelter without losing your bearings or stay on course and halve the delay. The weather still poses its other hazards. Once per voyage leg.
-
-### Wall Diving
-
-**2 pts** · Requires [[#Read the Currents|Read the Currents]] and 3 pts in Seamanship · [[#Skill map|↑ Map]]
-
-After studying a vertical wall of the Albedrío for 1 minute, identify a stable entry or exit within sight. For 10 minutes, you and up to five companions following your lead can cross that boundary without being swept away or disoriented. You still need a safe place to land.
 
 ### Freediving
 
 **1 pt** · Requires [[#Experienced Sailor|Experienced Sailor]] · [[#Skill map|↑ Map]]
 
-Double the time you can hold your breath. You gain a Swim Speed equal to your walking Speed while wearing no armor or Light Armor. In Medium or Heavy Armor, you also gain this benefit if your total load, including armor, is no more than half your carrying capacity.
+You can hold your breath twice as long. Gain a Swim Speed equal to your walking Speed while unarmored or in Light Armor. At 3 points in Seamanship, this also applies in Medium Armor. At 5 points, it applies in Heavy Armor. Count this skill toward both thresholds. You must stay within your carrying capacity.
 
-### Armored Swimmer
+### Overboard Rescue
 
-**1 pt** · Requires [[#Freediving|Freediving]] · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Freediving|Freediving]] and 3 pts in Seamanship · [[#Skill map|↑ Map]]
 
-Your Swim Speed from Freediving applies in any armor up to your full carrying capacity. You can tow one willing or unconscious creature of your size or smaller at half your Swim Speed, provided your combined load stays within that limit.
+When a creature you can see within 30 feet falls into water or starts sinking, use your Reaction to move up to your Swim Speed toward it. If you reach it, you can bring it to the surface using your remaining movement. You can tow one willing or unconscious creature of your size or smaller at half your Swim Speed.
 
-### Wreck Explorer
+### Patch the Hull
 
-**1 pt** · Requires [[#Freediving|Freediving]] · [[#Skill map|↑ Map]]
+**1 pt** · Requires [[#Experienced Sailor|Experienced Sailor]] · [[#Skill map|↑ Map]]
 
-After 10 minutes exploring a wreck or flooded structure, you can retrace your route without a check. Learn the direction of the nearest accessible air pocket or exit within 60 feet, if any.
+As an action with repair supplies, contain one leak within reach for 10 minutes. Water stops entering through it, but no Damage is removed. Once per Long Rest, when you lead a repair with the appropriate tools, you may reroll one failed repair check. Normal limits still apply (2 ordinary Damage at sea, 4 while docked). Serious Damage requires a dry dock.
 
 ## Naval Warfare
 
-[[#Skill map|↑ Map]]
+[[#Skill map|↑ Map]] · 8 pts
 
-### Brace for Impact
+### Watch Officer
 
 **1 pt** · [[#Skill map|↑ Map]]
 
-When a collision, sudden turn, or wave would knock you Prone or move you against your will aboard a vessel, use your Reaction to stay in place and keep your footing. One willing creature within reach can do the same without spending its Reaction.
+Before your navigator starts moving the ship, use your Reaction to report a visible hazard or another vessel’s heading. If the navigator can hear you, they gain 1d4 on the next opposed ship maneuver check against that vessel or hazard before their next turn. Only one report can benefit a check.
 
-### Emergency Maneuvers
+### Hard Alee
 
-**1 pt** · Requires [[#Brace for Impact|Brace for Impact]] · [[#Skill map|↑ Map]]
+**1 pt** · Requires [[#Watch Officer|Watch Officer]] · [[#Skill map|↑ Map]]
 
-While steering, use your Reaction when your vessel would collide with an obstacle. Halve the collision damage to your vessel and everyone aboard it. Once per Short Rest.
+As navigator, once per round when you use Quick Turn (Cambio de rumbo rápido), spend 5 feet of ship movement instead of 10. The usual Dexterity rule for rerolling Initiative still applies.
 
-### Full Sail
+### Break Free
 
-**2 pts** · Requires [[#Emergency Maneuvers|Emergency Maneuvers]] and 3 pts in Naval Warfare · [[#Skill map|↑ Map]]
+**1 pt** · Requires [[#Hard Alee|Hard Alee]] and 2 pts in Naval Warfare · [[#Skill map|↑ Map]]
 
-When you direct a crewed vessel under sail, increase its sailing speed by half for 1 minute. In a chase run as a series of checks, gain Advantage on the next chase check instead. Once per Short Rest.
+When you win Break Away (Separar encalle) as the navigator of the trapped vessel, regain 20 feet of ship movement instead of 10. You may use it immediately, even if your ship already moved this round. This does not grant another turn.
 
-### Damage Control
+### Hold Fast
 
-**1 pt** · Requires [[#Brace for Impact|Brace for Impact]] · [[#Skill map|↑ Map]]
+**1 pt** · Requires [[#Watch Officer|Watch Officer]] · [[#Skill map|↑ Map]]
 
-As a Utilize action, use available repair supplies to contain one leak, jammed mechanism, or damaged sail for 1 minute. Suspend its ongoing penalty without restoring Hit Points. The same fault cannot benefit again until repaired.
+When another vessel attempts to lock alongside yours (Encallar) within 20 feet, use your Reaction before the opposed check to give your navigator Advantage on that check. Both ships retain their normal Speed if the attempt fails. Once per Short Rest.
 
-### Abandon Ship
+### Close Quarters
 
-**1 pt** · Requires [[#Damage Control|Damage Control]] · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Hold Fast|Hold Fast]] and 3 pts in Naval Warfare · [[#Skill map|↑ Map]]
 
-When your vessel begins to sink or break apart, use your Reaction to call an evacuation. Up to six allies who hear you can each use their Reaction to move up to their Speed toward safety, ignoring Difficult Terrain caused by the wreck. Once per vessel.
+When your ship successfully locks alongside another vessel (Encallar), the trapped vessel’s Speed becomes 0 as usual. Choose up to three willing allies who can hear you. Each may use its Reaction to move up to half its Speed toward or across the point of contact without provoking Opportunity Attacks. Each must have a viable route. Once per Short Rest.
 
-### Boarding Party
+### Glancing Blow
 
-**2 pts** · Requires [[#Brace for Impact|Brace for Impact]] and 3 pts in Naval Warfare · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Hard Alee|Hard Alee]] and 5 pts in Naval Warfare · [[#Skill map|↑ Map]]
 
-When you cross onto another vessel, choose up to three willing allies who can see or hear you. Each can use its Reaction to move up to half its Speed along your route without provoking Opportunity Attacks. Each must be able to cross the gap. Once per Short Rest.
+When your ship would mark Damage from a Ram (Embestida) after the opposed Wisdom (Vehicles) check, use your Reaction to reduce that Damage by 1, to a minimum of 0. This can prevent the ordinary Damage of a failed maneuver or soften an exceptional impact. It cannot remove Serious Damage. Once per Long Rest per vessel.
 
 ## Captaincy
 
-[[#Skill map|↑ Map]]
+[[#Skill map|↑ Map]] · 8 pts
 
 ### Captain’s Orders
 
 **1 pt** · [[#Skill map|↑ Map]]
 
-As a Bonus Action, direct a willing ally within 60 feet who can hear you. It can use its Reaction to move up to half its Speed or take the Utilize action. Uses equal to your Proficiency Bonus per Long Rest.
+As a Bonus Action, direct one willing ally within 60 feet who can hear you. It can use its Reaction to move up to half its Speed or take the Utilize action. You have one use per Long Rest. Rally the Crew and Inspiring Presence each add one use, to a maximum of three. All uses return after a Long Rest.
 
 ### Rally the Crew
 
 **1 pt** · Requires [[#Captain’s Orders|Captain’s Orders]] · [[#Skill map|↑ Map]]
 
-When you issue an order, the chosen ally can immediately repeat a saving throw against one effect causing it to be Frightened, even if it cannot follow the order. Once per ally per Long Rest.
+Gain one additional use of Captain’s Orders per Long Rest. When you issue an order, each chosen ally can immediately repeat one saving throw against an effect causing it to be Frightened, even if it cannot follow the order. This retry costs no Reaction and can benefit each ally once per Long Rest.
 
 ### Inspiring Presence
 
-**2 pts** · Requires [[#Rally the Crew|Rally the Crew]] and 3 pts in Captaincy · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Rally the Crew|Rally the Crew]] and 2 pts in Captaincy · [[#Skill map|↑ Map]]
 
-When you use Captain’s Orders, you can direct a second eligible ally without spending another use. Each ally chooses its own response. Once per Short Rest.
+Gain one additional use of Captain’s Orders per Long Rest. Once per Short or Long Rest, when you issue an order, choose a second eligible ally at no extra cost. Each ally chooses its own response and can benefit from Rally the Crew.
 
 ### Share the Spoils
 
@@ -214,6 +207,6 @@ Choose a deed witnessed by another crew. In a port where word of it has spread, 
 
 ### King of Pirates
 
-**2 pts** · Requires [[#Infamy|Infamy]] and 4 pts in Captaincy · [[#Skill map|↑ Map]]
+**2 pts** · Requires [[#Infamy|Infamy]] and 5 pts in Captaincy · [[#Skill map|↑ Map]]
 
 In a port where your Infamy is known, call a council. Within 24 hours, each local pirate crew willing to negotiate sends a representative or names its price for attending. You can propose a joint expedition, truce, or rescue. The captains decide whether to commit. Once per port per adventure.

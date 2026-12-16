@@ -18,7 +18,7 @@ cssclasses:
 
 > [!iji-map] The Way of Eileen
 >
-> > [!iji-0] [[#Mnemotechnics|Mnemotechnics]] · 11 pts
+> > [!iji-0] [[#Mnemotechnics|Mnemotechnics]] · 10 pts
 > > - **[[#Delayed Manifestation|Delayed Manifestation]]** · 1
 > >     - [[#Conditional Release|Conditional Release]] · 1
 > >         - [[#Mnemonic Imprint|Mnemonic Imprint]] · 1 (2+)
@@ -26,15 +26,15 @@ cssclasses:
 > >     - [[#Suspended Decision|Suspended Decision]] · 1
 > >         - [[#Parallel Processing|Parallel Processing]] · 1 (4+)
 > > - **[[#Geometric Reconfiguration|Geometric Reconfiguration]]** · 1
-> >     - [[#Magical Palimpsest|Magical Palimpsest]] · 2 (4+)
+> >     - [[#Magical Palimpsest|Magical Palimpsest]] · 1 (5+)
 >
-> > [!iji-1] [[#Psionic Exxet|Psionic Exxet]] · 12 pts
-> > - **[[#Psychokinesis|Psychokinesis]]** · 0
+> > [!iji-1] [[#Psionic Exxet|Psionic Exxet]] · 13 pts
+> > - **[[#Psychokinesis|Psychokinesis]]** · 1
 > >     - [[#Levitation|Levitation]] · 1
-> >         - [[#Flight|Flight]] · 2 (4+)
+> >         - [[#Flight|Flight]] · 1 (5+)
 > >     - [[#Psychic Grip|Psychic Grip]] · 1
 > > - **[[#Telepathy|Telepathy]]** · 0
-> >     - [[#Thought Injection|Thought Injection]] · 0
+> >     - [[#Thought Injection|Thought Injection]] · 1
 > >         - [[#Phantom Sensation|Phantom Sensation]] · 1
 > >     - [[#Mind Link|Mind Link]] · 1
 > >         - [[#Shared Senses|Shared Senses]] · 1 (2+)
@@ -54,7 +54,7 @@ cssclasses:
 
 ## Mnemotechnics
 
-[[#Path map|↑ Map]] · 11 Major Points
+[[#Path map|↑ Map]] · 10 Major Points
 
 ### Delayed Manifestation
 
@@ -119,17 +119,17 @@ When you cast a spell that affects a Sphere, Cone, Cube, or Line, you can reshap
 
 ### Magical Palimpsest
 
-**2 pts** · Major · Requires [[#Geometric Reconfiguration|Geometric Reconfiguration]] + 4 pts in Mnemotechnics · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires [[#Geometric Reconfiguration|Geometric Reconfiguration]] + 5 pts in Mnemotechnics · [[#Path map|↑ Map]]
 
 As a Bonus Action, you can reshape the area of any ongoing spell, including another caster’s, using Geometric Reconfiguration without expending an additional use of that feature. You can reshape each spell only once.
 
 ## Psionic Exxet
 
-[[#Path map|↑ Map]] · 12 Major Points
+[[#Path map|↑ Map]] · 13 Major Points
 
 ### Psychokinesis
 
-**0 pts** · Major · Requires Telekinetic feat · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires Telekinetic feat · [[#Path map|↑ Map]]
 
 Your Telekinetic Mage Hand can carry up to 50 pounds. When you shove a creature with Telekinetic, you can move it up to 10 feet in any horizontal direction.
 
@@ -143,7 +143,7 @@ When you fall, you can use your Reaction to slow your descent to 60 feet per rou
 
 #### Flight
 
-**2 pts** · Major · Requires [[#Levitation|Levitation]] + 4 pts in Psionic Exxet · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires [[#Levitation|Levitation]] + 5 pts in Psionic Exxet · [[#Path map|↑ Map]]
 
 You gain a Fly Speed equal to your Speed and can hover without Concentration or a spell slot. You lose this benefit while Incapacitated.
 
@@ -165,7 +165,7 @@ Use your existing telepathic range unless a skill specifies otherwise. Saving th
 
 #### Thought Injection
 
-**0 pts** · Major · Requires [[#Telepathy|Telepathy]] · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires [[#Telepathy|Telepathy]] · [[#Path map|↑ Map]]
 
 You can transmit images, sounds, emotions, physical sensations, and personal memories through your telepathy. The recipient experiences them from your perspective.
 
