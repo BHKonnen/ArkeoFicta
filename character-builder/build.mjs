@@ -11,7 +11,7 @@ const trees=[
   "The Path of IJI",
   "The Way of Eileen",
   "The Way of Altano",
-  "The Way of Giovanny", "Maneuvers"
+  "The Way of Giovanny", "Maneuvers", "The Way of Fabio"
 ]
 const files=[
   "Common Masteries/Martial Mastery.md",
@@ -21,7 +21,7 @@ const files=[
   "Personal Paths/The Path of IJI.md",
   "Personal Paths/The Way of Eileen.md",
   "Personal Paths/The Way of Altano.md",
-  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md"
+  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md"
 ]
 export function buildCharacterBuilder(input,output){
  const cards=JSON.parse(read(path.join(here,'cards.json')))

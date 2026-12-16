@@ -1699,5 +1699,166 @@
     "image": "https://cards.scryfall.io/art_crop/front/0/8/084748d8-7169-4e86-a69c-631c6d7d3a1e.jpg?1783911807",
     "name": "Full Steam Ahead",
     "key": "Full Steam Ahead"
+  },
+  "The Way of Fabio/Front-Page Shot": {
+    "name": "Case of the Pilfered Proof",
+    "artist": "Joshua Cairos",
+    "image": "https://cards.scryfall.io/art_crop/front/3/2/32927bf2-63c1-4402-99dc-3a0f2f8e0f9c.jpg?1783912927",
+    "url": "https://scryfall.com/card/mkm/9/case-of-the-pilfered-proof",
+    "key": "mkm/9"
+  },
+  "The Way of Fabio/The Telltale Detail": {
+    "name": "Magnifying Glass",
+    "artist": "Paolo Puggioni",
+    "image": "https://cards.scryfall.io/art_crop/front/c/6/c606a71f-8fb0-486b-955f-727ebf436946.jpg?1783912827",
+    "url": "https://scryfall.com/card/mkm/255/magnifying-glass",
+    "key": "mkm/255"
+  },
+  "The Way of Fabio/Poison Pen": {
+    "artist": "Izzy",
+    "url": "https://scryfall.com/card/mkm/121/crime-novelist",
+    "image": "https://cards.scryfall.io/art_crop/front/1/4/14a5cd7c-b0b1-4ffa-a806-bb0e73baffad.jpg?1783912882",
+    "name": "Crime Novelist",
+    "key": "mkm/121"
+  },
+  "The Way of Fabio/Right of Reply": {
+    "name": "Officious Interrogation",
+    "artist": "Borja Pindado",
+    "image": "https://cards.scryfall.io/art_crop/front/a/4/a433ca4c-82d0-4e49-bc8e-98e18dd174e9.jpg?1783912842",
+    "url": "https://scryfall.com/card/mkm/222/officious-interrogation",
+    "key": "mkm/222"
+  },
+  "The Way of Fabio/Contact List": {
+    "name": "Underworld Connections",
+    "artist": "Yeong-Hao Han",
+    "image": "https://cards.scryfall.io/art_crop/front/1/d/1df71add-7bb6-4687-bb69-cf4450adb7dc.jpg?1783924951",
+    "url": "https://scryfall.com/card/voc/138/underworld-connections",
+    "key": "voc/138"
+  },
+  "The Way of Fabio/Contact List ++": {
+    "name": "Secret Rendezvous",
+    "artist": "Manuel Castañón",
+    "image": "https://cards.scryfall.io/art_crop/front/9/b/9be712b3-14ed-4a73-b3d3-5b76b2c5db64.jpg?1783903802",
+    "url": "https://scryfall.com/card/soc/166/secret-rendezvous",
+    "key": "soc/166"
+  },
+  "The Way of Fabio/Off the Record": {
+    "name": "Tamiyo's Journal",
+    "artist": "Chase Stone",
+    "image": "https://cards.scryfall.io/art_crop/front/9/6/9602f893-38ad-4a24-be2a-c11c9b6aaf7f.jpg?1783908061",
+    "url": "https://scryfall.com/card/inr/272/tamiyos-journal",
+    "key": "inr/272"
+  },
+  "The Way of Fabio/Fabio Valeente!": {
+    "name": "Showstopper",
+    "artist": "Steve Prescott",
+    "image": "https://cards.scryfall.io/art_crop/front/2/f/2fd1f68b-3f16-484e-95c9-5cfa8da218c9.jpg?1783940021",
+    "url": "https://scryfall.com/card/dgm/102/showstopper",
+    "key": "dgm/102"
+  },
+  "The Way of Fabio/Enter the Ring": {
+    "name": "Acrobatic Maneuver",
+    "artist": "Winona Nelson",
+    "image": "https://cards.scryfall.io/art_crop/front/7/4/74f92174-f38f-4623-a5f7-f5be7f7dcc9d.jpg?1783937239",
+    "url": "https://scryfall.com/card/kld/1/acrobatic-maneuver",
+    "key": "kld/1"
+  },
+  "The Way of Fabio/High Wire": {
+    "artist": "Justine Cruz",
+    "url": "https://scryfall.com/card/bro/106/kill-zone-acrobat",
+    "image": "https://cards.scryfall.io/art_crop/front/4/8/48f97974-bb65-46b0-a710-12fa4b9343ac.jpg?1783920086",
+    "name": "Kill-Zone Acrobat",
+    "key": "bro/106"
+  },
+  "The Way of Fabio/No Safety Net": {
+    "name": "Rescue",
+    "artist": "Joe Slucher",
+    "image": "https://cards.scryfall.io/art_crop/front/0/8/08050607-b558-4f99-b716-bbbab54e9b68.jpg?1783935025",
+    "url": "https://scryfall.com/card/dom/63/rescue",
+    "key": "dom/63"
+  },
+  "The Way of Fabio/The Great Escape": {
+    "name": "Slip Out the Back",
+    "artist": "Zara Alfonso",
+    "image": "https://cards.scryfall.io/art_crop/front/d/9/d9d9fbbb-ed6c-45f7-a1d8-f9d29ae7930f.jpg?1783912552",
+    "url": "https://scryfall.com/card/clu/99/slip-out-the-back",
+    "key": "clu/99"
+  },
+  "The Way of Fabio/Uncanny Dodge": {
+    "name": "Acrobatic Leap",
+    "artist": "Ionomycin",
+    "image": "https://cards.scryfall.io/art_crop/front/a/8/a8b4bc34-cc8d-41d0-88ee-f40ec95cc0b8.jpg?1783904810",
+    "url": "https://scryfall.com/card/tle/151/acrobatic-leap",
+    "key": "tle/151"
+  },
+  "The Way of Fabio/Pazzo’s Patter": {
+    "name": "Juri, Master of the Revue",
+    "artist": "Dmitry Burmak",
+    "image": "https://cards.scryfall.io/art_crop/front/5/0/5006eae5-3b77-45ab-a907-f5094b2eaf1f.jpg?1783906029",
+    "url": "https://scryfall.com/card/eoc/119/juri-master-of-the-revue",
+    "key": "eoc/119"
+  },
+  "The Way of Fabio/The Vanishing Act": {
+    "name": "Disappearing Act",
+    "artist": "Anthony Palumbo",
+    "image": "https://cards.scryfall.io/art_crop/front/9/a/9a4a6d56-9bed-444c-aae8-383c315779a0.jpg?1783937222",
+    "url": "https://scryfall.com/card/kld/43/disappearing-act",
+    "key": "kld/43"
+  },
+  "The Way of Fabio/The Show Must Go On": {
+    "name": "Dramatic Finale",
+    "artist": "Steve Argyle",
+    "image": "https://cards.scryfall.io/art_crop/front/a/8/a8ec9be6-c8ad-4a82-8253-c49cdb9443ba.jpg?1783927317",
+    "url": "https://scryfall.com/card/stx/180/dramatic-finale",
+    "key": "stx/180"
+  },
+  "The Way of Fabio/Little White Lies": {
+    "name": "Tenuous Truce",
+    "artist": "Kari Christensen",
+    "image": "https://cards.scryfall.io/art_crop/front/f/5/f511555a-09aa-41f8-b240-c21f911a57b4.jpg?1783923346",
+    "url": "https://scryfall.com/card/ncc/87/tenuous-truce",
+    "key": "ncc/87"
+  },
+  "The Way of Fabio/A Word in Your Ear": {
+    "name": "Whispering Wizard",
+    "artist": "E. M. Gist",
+    "image": "https://cards.scryfall.io/art_crop/front/5/4/54fb422d-71f2-44ed-9589-32630ab87050.jpg?1783924876",
+    "url": "https://scryfall.com/card/vow/88/whispering-wizard",
+    "key": "vow/88"
+  },
+  "The Way of Fabio/A Matter of Precedence": {
+    "name": "Court of Grace",
+    "artist": "Denman Rooke",
+    "image": "https://cards.scryfall.io/art_crop/front/0/2/02f0be1b-554e-4b61-b495-6e2a7369cdb1.jpg?1783928885",
+    "url": "https://scryfall.com/card/cmr/16/court-of-grace",
+    "key": "cmr/16"
+  },
+  "The Way of Fabio/On the Guest List": {
+    "artist": "Monztre",
+    "url": "https://scryfall.com/card/mkm/287/assemble-the-players",
+    "image": "https://cards.scryfall.io/art_crop/front/c/8/c88c5959-c033-46d0-94ea-df22988dc923.jpg?1783912815",
+    "name": "Assemble the Players",
+    "key": "mkm/287"
+  },
+  "The Way of Fabio/Royal Correspondence": {
+    "name": "Letter of Acceptance",
+    "artist": "Daniel Ljunggren",
+    "image": "https://cards.scryfall.io/art_crop/front/a/e/ae094ace-1760-4bdd-a513-04616fb0deeb.jpg?1783915596",
+    "url": "https://scryfall.com/card/cmm/397/letter-of-acceptance",
+    "key": "cmm/397"
+  },
+  "The Way of Fabio/May I Have This Dance?": {
+    "name": "Dance of the Manse",
+    "artist": "Yeong-Hao Han",
+    "image": "https://cards.scryfall.io/art_crop/front/4/b/4b32891f-ea17-4543-92ea-54097996a3cb.jpg?1783923947",
+    "url": "https://scryfall.com/card/nec/136/dance-of-the-manse",
+    "key": "nec/136"
+  },
+  "The Way of Fabio/By Royal Appointment": {
+    "name": "Queen Marchesa",
+    "artist": "Kieran Yanner",
+    "image": "https://cards.scryfall.io/art_crop/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
+    "url": "https://scryfall.com/card/otc/239/queen-marchesa",
+    "key": "otc/239"
   }
 }
