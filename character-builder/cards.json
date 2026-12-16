@@ -1664,5 +1664,89 @@
     "image": "https://cards.scryfall.io/art_crop/front/c/8/c853d04c-864b-491c-8c6f-72d2d4874d2f.jpg?1783911861",
     "name": "Archangel of Tithes",
     "key": "otj/2"
+  },
+  "Maneuvers/Oh Yeaaaah!": {
+    "artist": "Cristi Balanescu",
+    "url": "https://scryfall.com/card/mid/156/raze-the-effigy",
+    "image": "https://cards.scryfall.io/art_crop/front/e/0/e0dd378c-5050-48c9-9a16-6d91afa62d21.jpg?1783925591",
+    "name": "Raze the Effigy",
+    "key": "mid/156"
+  },
+  "Maneuvers/Run Through": {
+    "artist": "Brian Valeza",
+    "url": "https://scryfall.com/card/clb/33/martial-impetus",
+    "image": "https://cards.scryfall.io/art_crop/front/e/5/e520fcba-3503-4d7d-aba9-7ed8c064700d.jpg?1783922807",
+    "name": "Martial Impetus",
+    "key": "clb/33"
+  },
+  "Maneuvers/Weeping Willow": {
+    "artist": "Deruchenko Alexander",
+    "url": "https://scryfall.com/card/snc/154/prizefight",
+    "image": "https://cards.scryfall.io/art_crop/front/5/4/544c810b-5f90-4535-aa76-14f8c6b9428a.jpg?1783923100",
+    "name": "Prizefight",
+    "key": "snc/154"
+  },
+  "Maneuvers/Advantage Point": {
+    "artist": "Eric Deschamps",
+    "url": "https://scryfall.com/card/kld/44/dramatic-reversal",
+    "image": "https://cards.scryfall.io/art_crop/front/d/c/dcb59045-2743-48ae-8063-727e551b1c41.jpg?1783937222",
+    "name": "Dramatic Reversal",
+    "key": "kld/44"
+  },
+  "Maneuvers/A Sock Full of Coins": {
+    "artist": "Pete Venters",
+    "url": "https://scryfall.com/card/mh3/110/warren-soultrader",
+    "image": "https://cards.scryfall.io/art_crop/front/b/3/b334e4c6-d316-4141-8889-f95afcc04701.jpg?1784634565",
+    "name": "Warren Soultrader",
+    "key": "mh3/110"
+  },
+  "Maneuvers/Twist the Knife": {
+    "artist": "Tyler Walpole",
+    "url": "https://scryfall.com/card/mid/113/morbid-opportunist",
+    "image": "https://cards.scryfall.io/art_crop/front/5/a/5a53982e-3d66-4808-bcb5-46ff40567872.jpg?1783925612",
+    "name": "Morbid Opportunist",
+    "key": "mid/113"
+  },
+  "Maneuvers/Future Insight": {
+    "key": "Anticipate",
+    "image": "https://cards.scryfall.io/art_crop/front/4/6/46b6dfb2-ffe4-44fb-bfd9-df11bc3193df.jpg?1783931079",
+    "url": "https://scryfall.com/card/iko/40/anticipate",
+    "name": "Anticipate",
+    "artist": "Kieran Yanner"
+  },
+  "Maneuvers/Promise Keeper": {
+    "artist": "Allen Williams",
+    "url": "https://scryfall.com/card/j25/191/divine-favor",
+    "image": "https://cards.scryfall.io/art_crop/front/9/5/95d3d625-614a-4d31-8879-ebf3aed8df89.jpg?1783908810",
+    "name": "Divine Favor",
+    "key": "Divine Favor"
+  },
+  "Maneuvers/Harrowing Blow": {
+    "artist": "Naomi Baker",
+    "url": "https://scryfall.com/card/mid/107/infernal-grasp",
+    "image": "https://cards.scryfall.io/art_crop/front/1/7/17824929-f131-4b8d-addb-66c25323155e.jpg?1783925615",
+    "name": "Infernal Grasp",
+    "key": "mid/107"
+  },
+  "Maneuvers/Elemental Bane": {
+    "key": "kld/93",
+    "image": "https://cards.scryfall.io/art_crop/front/3/3/3317ff1a-9104-44e6-acb9-5ee09648138f.jpg?1783937202",
+    "url": "https://scryfall.com/card/kld/93/mind-rot",
+    "name": "Mind Rot",
+    "artist": "Seb McKinnon"
+  },
+  "Maneuvers/Elemental Barrier": {
+    "key": "Starlit Mantle",
+    "image": "https://cards.scryfall.io/art_crop/front/6/5/655f3f26-9cf6-48b1-863c-257d047e4125.jpg?1783908754",
+    "url": "https://scryfall.com/card/j25/366/starlit-mantle",
+    "name": "Starlit Mantle",
+    "artist": "Chris Rahn"
+  },
+  "Maneuvers/Engulfing Flames": {
+    "artist": "Lars Grant-West",
+    "url": "https://scryfall.com/card/ecl/135/enraged-flamecaster",
+    "image": "https://cards.scryfall.io/art_crop/front/1/0/104baa2c-75c5-44fc-a3b9-b19efcf3d7c2.jpg?1783904448",
+    "name": "Enraged Flamecaster",
+    "key": "ecl/135"
   }
 }

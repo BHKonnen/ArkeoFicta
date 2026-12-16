@@ -97,6 +97,9 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Headbutt|Headbutt]]
 > > - [[#Prone Fighting|Prone Fighting]]
 > > - [[#Pillar of Strength|★ Pillar of Strength]] · Fighter
+> > - [[#Oh Yeaaaah!|Oh Yeaaaah!]]
+> > - [[#Run Through|Run Through]]
+> > - [[#Weeping Willow|Weeping Willow]]
 >
 > > [!iji-1]+ [[#Fieldcraft|Fieldcraft]]
 > > - [[#Tool Grandmaster|Tool Grandmaster]]
@@ -107,6 +110,9 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Pocket Sand|Pocket Sand]]
 > > - [[#Vengeful Strike|Vengeful Strike]]
 > > - [[#Chivalric Insight|Chivalric Insight]]
+> > - [[#Advantage Point|Advantage Point]]
+> > - [[#A Sock Full of Coins|A Sock Full of Coins]]
+> > - [[#Twist the Knife|Twist the Knife]]
 >
 > > [!iji-2]+ [[#Oaths & Magic|Oaths & Magic]]
 > > - [[#White Knight|White Knight]]
@@ -114,6 +120,12 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 > > - [[#Resourceful Strike|Resourceful Strike]]
 > > - [[#Arcane Flare|Arcane Flare]]
 > > - [[#Magic Seal|Magic Seal]]
+> > - [[#Future Insight|Future Insight]]
+> > - [[#Promise Keeper|Promise Keeper]]
+> > - [[#Harrowing Blow|Harrowing Blow]]
+> > - [[#Elemental Bane|Elemental Bane]]
+> > - [[#Elemental Barrier|Elemental Barrier]] · 2 dice
+> > - [[#Engulfing Flames|Engulfing Flames]]
 
 ## Superiority Dice
 
@@ -443,6 +455,30 @@ Requires Fighter and the Second Wind feature. When you use Second Wind, roll one
 
 *Freedom Update Legacy · p. 54 · adapted*
 
+#### Oh Yeaaaah!
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+After moving at least 10 feet in a straight line on your turn, use a Bonus Action to move up to half your Speed along that line. Roll one Superiority Die. Each creature of your size or smaller in your path must succeed on a Strength save or fall Prone. You can pass through their spaces but cannot end there. If you reach a nonmagical object or structure, you can make one Unarmed Strike against it as part of this movement. On a hit, double the strike’s damage, then add the die. If the obstacle remains intact, your Speed becomes 0 until the end of this turn.
+
+*Freedom Update Legacy · p. 57 · adapted*
+
+#### Run Through
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+Immediately after making a melee attack on your turn, expend one Superiority Die. On a hit, add it to the damage. Hit or miss, move up to half your Speed without provoking Opportunity Attacks from the target. You can pass through its space. End in an unoccupied space farther from your starting point than the target was.
+
+*Freedom Update Legacy · p. 57 · adapted*
+
+#### Weeping Willow
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+While grappling a creature, replace one attack of your Attack action to expend one Superiority Die and choose a throw or a sweep. The creature must make a Strength save against your maneuver save DC. On a failure, either push it up to 5 feet plus the die roll and release it (throw), or knock it Prone while maintaining your grapple (sweep).
+
+*Freedom Update Legacy · p. 53 · adapted*
+
 ### Fieldcraft
 
 #### Tool Grandmaster
@@ -509,6 +545,30 @@ Add the die to an Insight check. If you expose a lie, add the same roll to your 
 
 *Freedom Update Legacy · p. 58 · adapted*
 
+#### Advantage Point
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+At the end of your turn, expend one Superiority Die. Next round, take your turn before all other creatures, after any lair actions that open the round. Add the die to your first ability check on that turn. Skip your usual Initiative slot that round, then return to your original Initiative the following round. You cannot use this maneuver in the first round, while surprised, or in consecutive rounds.
+
+*Freedom Update Legacy · p. 55 · adapted*
+
+#### A Sock Full of Coins
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+As a Bonus Action, expend one Superiority Die to turn a mundane object you are holding into an Improvised Weapon for 1 minute. You are proficient with it and can use Strength or Dexterity for its attack and damage rolls. It deals 1d6 Bludgeoning, Piercing, or Slashing damage, as appropriate, plus the chosen modifier. Add the Superiority Die to the damage of your first hit with it during that minute.
+
+*Freedom Update Legacy · p. 61 · adapted*
+
+#### Twist the Knife
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+When you hit a creature already below its Hit Point maximum with a melee attack, expend one Superiority Die. On a failed Constitution save, it suffers a bleeding wound for 1 minute. At the start of each of its turns it takes Necrotic damage equal to the die roll, then repeats the save, ending the wound on a success. The wound also ends if the creature regains Hit Points or it or an adjacent creature uses an action to staunch it. A creature can have only one such wound at a time.
+
+*Freedom Update Legacy · p. 60 · adapted*
+
 ### Oaths & Magic
 
 #### White Knight
@@ -551,6 +611,58 @@ As a Bonus Action, expend one Superiority Die to ward yourself until the start o
 
 *Freedom Update Legacy · p. 62 · adapted*
 
+#### Future Insight
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+When you finish a Short or Long Rest, roll one Superiority Die without expending it and record the result. Before your next rest, when you make a saving throw or are targeted by an attack, use your Reaction and expend one Superiority Die to add the recorded result to the save or to your AC against that attack. Decide before the outcome is announced. Erase the result after use.
+
+*Freedom Update Legacy · p. 54 · adapted*
+
+#### Promise Keeper
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+When a willing creature freely makes a promise to you, you may bear witness to it. You can witness only one active promise at a time. Both options require your Reaction, one Superiority Die, and sight of the creature within 60 feet. Decide before the outcome is announced.
+
+Promise Keeper. Add the die to an ability check or saving throw the creature makes to fulfill its promise. This benefit ends when the promise is fulfilled or broken.
+
+Dealbreaker. If it willingly breaks its promise, you may instead subtract the die from one of its ability checks or saving throws within the next 24 hours. The bond ends after this use, after 24 hours, or when you witness a new promise.
+
+*Freedom Update Legacy · p. 59 · Revisited p. 5 · adapted*
+
+#### Harrowing Blow
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+When you hit with a melee attack, expend one Superiority Die and choose Strength, Dexterity, or Constitution. Before the end of your next turn, the target subtracts the die roll from the first ability check or saving throw it makes using that ability. The penalty applies once and cannot stack with another Harrowing Blow.
+
+*Freedom Update Legacy · p. 59 · adapted*
+
+#### Elemental Bane
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+When you hit with a weapon that deals Acid, Cold, Fire, Lightning, or Thunder damage, expend one Superiority Die. Add the die to the damage as one of those types dealt by the weapon. On a failed Wisdom save, the target subtracts the same roll from its next attack roll or saving throw before the end of your next turn, whichever comes first.
+
+*Freedom Update Legacy · p. 62 · adapted*
+
+#### Elemental Barrier
+
+**● 1 Minor · 4+ spent** · 2 dice · [[#Path map|↑ Map]]
+
+When you attack on your turn with a weapon that deals Acid, Cold, Fire, Lightning, or Thunder damage, expend two Superiority Dice. Create a stationary barrier 15 feet long, 10 feet high, and 1 foot thick, centered immediately in front of you until the start of your next turn. Nonmagical projectiles cannot pass through it. The first time each enemy crosses it or makes a melee attack through it, it must make a Constitution save. On a failure, it takes damage equal to the sum of both dice, of one of those types dealt by the weapon.
+
+*Freedom Update Legacy · p. 62 · adapted*
+
+#### Engulfing Flames
+
+**● 1 Minor · 4+ spent** · 1 die · [[#Path map|↑ Map]]
+
+When you hit with a weapon that deals Fire damage, expend one Superiority Die and add the roll as Fire damage. The target must succeed on a Dexterity save or ignite for 1d4 turns. At the start of each of those turns it takes Fire damage equal to the same roll. The target or an adjacent creature can use an action to extinguish the flames. Multiple uses do not stack.
+
+*Freedom Update Legacy · p. 62 · adapted*
+
 ## Legacy pools
 
 Reference only · Freedom Update Legacy, pp. 52–60. Each cell shows dice / maneuvers known. These are alternative class progressions. Do not add them to the shared draft pool. [[#Path map|↑ Map]]
@@ -563,55 +675,3 @@ Reference only · Freedom Update Legacy, pp. 52–60. Each cell shows dice / man
 | Barbarian | 4d4 / 2 | 6d4 / 4 | 6d6 / 5 | 8d6 / 6 |
 | Paladin | 2d10 / 2 | 3d10 / 2 | 3d12 / 3 | 4d12 / 4 |
 | Rogue | 3d6 / 2 | 4d6 / 2 | 5d6 / 3 | 8d6 / 4 |
-
-## Reserve drafts
-
-Unselected concepts from the previous draft. Not available for purchase.
-
-#### Weeping Willow
-
-While grappling a creature you can expend a superiority die and add it to the check necessary to put them prone or the number of feats you can push them away. [Legacy draft; original class restriction pending review.]
-
-#### Future Insight
-
-after a long or short rest your meditation reveals a future mistake: choose your ac or save dc and roll a superiority die. During the next day you can as a reaction expend a superiority die before you know the outcome of a save or one attack.,. [Legacy draft; original class restriction pending review.]
-
-#### Advantage Point
-
-At the end of your turn you might call an advantage point manuver, the next round your turn goes first regardless of initiative but after layer actions, you can add your superiority die to the next ability check during that turn. After this round your iniatiative goes back to its original place, it does not work in surprise round or in the first round of combat. [Legacy draft; original class restriction pending review.]
-
-#### Oh Yeaaaah
-
-When you move at leat feet in a straight line you can spend a bonus action creatures in that lime must make a strength save DC or be nocked prone if you hit an object with you deal double damage an add superiority die.If you don't break the object your movement is reduced to 0. [Legacy draft; original class restriction pending review.]
-
-#### Run Through
-
-When you make a melee weapon attack on your turn, you may expend one superiority die to charge through your opponent. After making the attack, you can move up to half your speed in any direction but backwards. This movement does not provoke attacks of opportunity from the target of your attack. If the attack hits, you add the superiority die to the attack's damage roll. [Legacy draft; original class restriction pending review.]
-
-#### Promise Keeper
-
-During a conversation with a willing PC or NPCs you can ask them to promise you something. Until the promise is fulfilled or broken you can as a reaction once a day give a superiority die to a save DC or ability check while on line of sight. If the promise is broken you can deduct the same superiority die to saves or ability checks (while in line of sight). [Legacy draft; original class restriction pending review.]
-
-#### Harrowing Blow
-
-before you make an attack declare you might declare an ability check, if you hit the creature reduces ability cheks made with that stats by your superiority die for the next round. [Legacy draft; original class restriction pending review.]
-
-#### Twist The Knife
-
-You may use your action to attempt to wound an enemy below maximum HP. Make a melee attack roll against your enemy with a weapon dealing normal weapon damage. The enemy must then make a CON saving throw vs 8+Athletics modifier or become wounded. Follow wound rules from the sword of wounding. [Legacy draft; original class restriction pending review.]
-
-#### A Sock Full Of Coins
-
-You never fight with just your hands. As a bonus action, you can expend a superiority die when you make an unarmed strike, you are actually hiding an improvised weapon in your hand. When you take this feat you become proficient in improvised weapons and they now deal 1d6+1d4 STR damage. The weapon lasts a minute, if you keep fighting it bursts. [Legacy draft; original class restriction pending review.]
-
-#### Elemental Bane
-
-When you hit a creature with a weapon attack, you may expend one superiority die to attempt to curse the target. Add the superiority die to the attack's damage roll, of the same type as the weapon's elemental damage. The target must make a Wisdom saving throw. On a failure, the target subtracts the number your roll on your superiority die from their next attack roll or saving throw.
-
-#### Elemental Barrier
-
-When you make a weapon attack on your turn, you can expend one superiority die to conjure a magical barrier in front of you. The barrier is 15 feet long and 1 foot thick, and is centered directly in front of you. Nonmagical missiles cannot pass through the barrier. Enemies attempting to move or make a melee attack through the barrier must make a Constitution saving throw, or take damage equal to the number you roll on your superiority die. The type of this damage is the same type as the weapon's elemental damage. The barrier lasts until the start of your next turn.
-
-#### Engulfing Flames
-
-Prerequisite: a weapon that can deal fire damage. When you hit a creature with a weapon attack, you can expend one superiority die to cause the target to be engulfed in flames. The target takes fire damage equal to the number you roll on your superiority die, and must make a Dexterity saving throw. On a failure, the target takes the same amount of damage at the start of each of its turns for 1d4 turns.
