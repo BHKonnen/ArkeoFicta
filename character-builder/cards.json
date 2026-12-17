@@ -1860,5 +1860,221 @@
     "image": "https://cards.scryfall.io/art_crop/front/0/f/0fdae05f-7bdc-45fb-b9b9-e5ec3766f965.jpg?1783911896",
     "url": "https://scryfall.com/card/otc/239/queen-marchesa",
     "key": "otc/239"
+  },
+  "Albedrío Combat Arts/Kickback": {
+    "name": "Reckless Fireweaver",
+    "image": "https://cards.scryfall.io/art_crop/front/6/3/63ffac51-62c4-4170-85b3-a43d7cfae7d7.jpg?1783937190",
+    "url": "https://scryfall.com/card/kld/126/reckless-fireweaver",
+    "artist": "Deruchenko Alexander"
+  },
+  "Albedrío Combat Arts/Boarding Distance": {
+    "name": "Grapeshot",
+    "image": "https://cards.scryfall.io/art_crop/front/e/3/e3e2d90a-3557-49d5-9986-cb50fd31f396.jpg?1783903011",
+    "url": "https://scryfall.com/card/msc/803/grapeshot",
+    "artist": "Irvin Rodriguez"
+  },
+  "Albedrío Combat Arts/Recoil Drive": {
+    "name": "Prophetic Bolt",
+    "image": "https://cards.scryfall.io/art_crop/front/9/4/94b79c31-597f-484b-a684-f1520cae314a.jpg?1783921809",
+    "url": "https://scryfall.com/card/2x2/265/prophetic-bolt",
+    "artist": "Slawomir Maniak"
+  },
+  "Albedrío Combat Arts/Relay Pin": {
+    "name": "Network Disruptor",
+    "image": "https://cards.scryfall.io/art_crop/front/7/f/7f80cfb2-693c-4a84-ad41-9eeb2080d963.jpg?1783908763",
+    "url": "https://scryfall.com/card/j25/334/network-disruptor",
+    "artist": "Viko Menezes"
+  },
+  "Albedrío Combat Arts/Crossfire": {
+    "name": "Shared Discovery",
+    "image": "https://cards.scryfall.io/art_crop/front/e/c/ec0b99f1-d706-4332-a1c2-86d789919069.jpg?1783941991",
+    "url": "https://scryfall.com/card/roe/87/shared-discovery",
+    "artist": "Ryan Pancoast"
+  },
+  "Albedrío Combat Arts/Fire Control": {
+    "name": "Coordinated Assault",
+    "image": "https://cards.scryfall.io/art_crop/front/f/a/fa8a8568-7af1-4c3c-b1f4-142526f9db30.jpg?1783908694",
+    "url": "https://scryfall.com/card/j25/532/coordinated-assault",
+    "artist": "John Severin Brassell"
+  },
+  "Albedrío Combat Arts/Failsafe": {
+    "name": "Built to Last",
+    "image": "https://cards.scryfall.io/art_crop/front/e/f/ef3e09a4-93d0-4ed7-bbee-82108672d5f8.jpg?1783937236",
+    "url": "https://scryfall.com/card/kld/7/built-to-last",
+    "artist": "Svetlin Velinov"
+  },
+  "Albedrío Combat Arts/Full Synchronization": {
+    "name": "Synchronized Strike",
+    "image": "https://cards.scryfall.io/art_crop/front/f/c/fcb09d11-5a6d-498f-9173-3539760b19fb.jpg?1783936466",
+    "url": "https://scryfall.com/card/akh/190/synchronized-strike",
+    "artist": "David Palumbo"
+  },
+  "Albedrío Combat Arts/Bank Shot": {
+    "name": "Ricochet Trap",
+    "image": "https://cards.scryfall.io/art_crop/front/5/d/5d782375-9192-4ed0-bd79-f3404e5a1b01.jpg?1783942048",
+    "url": "https://scryfall.com/card/wwk/87/ricochet-trap",
+    "artist": "Jaime Jones"
+  },
+  "Albedrío Combat Arts/Double Dividend": {
+    "name": "Doublecast",
+    "image": "https://cards.scryfall.io/art_crop/front/5/5/55a3153e-4259-4e03-bf79-8979d3c0db36.jpg?1783930397",
+    "url": "https://scryfall.com/card/jmp/307/doublecast",
+    "artist": "Even Amundsen"
+  },
+  "Albedrío Combat Arts/Return to Sender": {
+    "name": "Deflecting Swat",
+    "image": "https://cards.scryfall.io/art_crop/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656",
+    "url": "https://scryfall.com/card/cmm/214/deflecting-swat",
+    "artist": "Izzy"
+  },
+  "Albedrío Combat Arts/Automatic Relay": {
+    "name": "Thopter Spy Network",
+    "image": "https://cards.scryfall.io/art_crop/front/b/a/babc5799-31f3-452e-a61d-5c11f9f81bf9.jpg?1783917163",
+    "url": "https://scryfall.com/card/moc/241/thopter-spy-network",
+    "artist": "Jung Park"
+  },
+  "Albedrío Combat Arts/Bring Them In": {
+    "name": "Arrest",
+    "image": "https://cards.scryfall.io/art_crop/front/9/f/9fc0be19-e041-4347-a51c-7e93a3d9e712.jpg?1783938429",
+    "url": "https://scryfall.com/card/mm2/9/arrest",
+    "artist": "Daarken"
+  },
+  "Albedrío Combat Arts/Take Custody": {
+    "name": "Take into Custody",
+    "image": "https://cards.scryfall.io/art_crop/front/b/4/b412718a-7bc7-4b16-af60-1b955c820b0f.jpg?1783936769",
+    "url": "https://scryfall.com/card/aer/47/take-into-custody",
+    "artist": "David Palumbo"
+  },
+  "Albedrío Combat Arts/Sacred Bonds": {
+    "name": "Chains of Custody",
+    "image": "https://cards.scryfall.io/art_crop/front/3/4/3484b0bb-f305-404b-b4a9-430296061365.jpg?1783903812",
+    "url": "https://scryfall.com/card/soc/139/chains-of-custody",
+    "artist": "Bruno Biazotto"
+  },
+  "Albedrío Combat Arts/Prisoner Escort": {
+    "name": "Prison Term",
+    "image": "https://cards.scryfall.io/art_crop/front/b/9/b9effd90-c774-4bcd-87b4-6536aff4f825.jpg?1783941247",
+    "url": "https://scryfall.com/card/cmd/27/prison-term",
+    "artist": "Zoltan Boros & Gabor Szikszai"
+  },
+  "Albedrío Combat Arts/Writ of Arrest": {
+    "name": "Detention Sphere",
+    "image": "https://cards.scryfall.io/art_crop/front/a/f/afee5464-83b7-4d7a-b407-9ee7de21535b.jpg?1783940341",
+    "url": "https://scryfall.com/card/rtr/155/detention-sphere",
+    "artist": "Kev Walker"
+  },
+  "Albedrío Combat Arts/Pilgrim’s Escort": {
+    "name": "Guardian of Faith",
+    "image": "https://cards.scryfall.io/art_crop/front/0/3/037739cd-e05c-4aae-9123-f924e420010c.jpg?1783903808",
+    "url": "https://scryfall.com/card/soc/148/guardian-of-faith",
+    "artist": "Brian Valeza"
+  },
+  "Albedrío Combat Arts/Clear the Road": {
+    "name": "Knockout Blow",
+    "image": "https://cards.scryfall.io/art_crop/front/9/b/9b00bbec-61d0-464c-bf82-4ecf5ddb3451.jpg?1783923155",
+    "url": "https://scryfall.com/card/snc/20/knockout-blow",
+    "artist": "Zoltan Boros"
+  },
+  "Albedrío Combat Arts/Cohort of Three": {
+    "name": "Join Forces",
+    "image": "https://cards.scryfall.io/art_crop/front/e/4/e4dce5e7-c864-4239-bab7-af6a3adcb731.jpg?1783921364",
+    "url": "https://scryfall.com/card/dmu/21/join-forces",
+    "artist": "Aurore Folny"
+  },
+  "Albedrío Combat Arts/Safe Conduct": {
+    "name": "Shelter",
+    "image": "https://cards.scryfall.io/art_crop/front/1/f/1f4fedc9-6dd1-4190-a0c9-e9d10fd91315.jpg?1783915712",
+    "url": "https://scryfall.com/card/cmm/56/shelter",
+    "artist": "Alayna Danner"
+  },
+  "Albedrío Combat Arts/First Prayer": {
+    "name": "Cleric Class",
+    "image": "https://cards.scryfall.io/art_crop/front/4/7/47ce8b7e-d8e1-489a-a69e-99089eeb8739.jpg?1783926538",
+    "url": "https://scryfall.com/card/afr/6/cleric-class",
+    "artist": "Alayna Danner"
+  },
+  "Albedrío Combat Arts/Voice of the Magistratus": {
+    "name": "Authority of the Consuls",
+    "image": "https://cards.scryfall.io/art_crop/front/4/2/42ce2d7f-5924-47c0-b5ed-dacf9f9617a0.jpg?1783909087",
+    "url": "https://scryfall.com/card/fdn/137/authority-of-the-consuls",
+    "artist": "Lake Hurwitz"
+  },
+  "Albedrío Combat Arts/Concord of Three Faiths": {
+    "name": "Collective Effort",
+    "image": "https://cards.scryfall.io/art_crop/front/d/9/d9138f86-34dc-46d2-99f4-18eb3b26c253.jpg?1783903250",
+    "url": "https://scryfall.com/card/msc/126/collective-effort",
+    "artist": "Jurijus Chitrovas"
+  },
+  "Albedrío Combat Arts/Voice of the Grove": {
+    "name": "Druid Class",
+    "image": "https://cards.scryfall.io/art_crop/front/0/9/09278e95-eaae-4cd4-a0d8-a2d15b0abb58.jpg?1783926464",
+    "url": "https://scryfall.com/card/afr/180/druid-class",
+    "artist": "Svetlin Velinov"
+  },
+  "Albedrío Combat Arts/Primal Weaving": {
+    "name": "Primal Might",
+    "image": "https://cards.scryfall.io/art_crop/front/6/9/69b3f7b9-9499-4883-b5c5-c5474e470b21.jpg?1787562504",
+    "url": "https://scryfall.com/card/fdn/766/primal-might",
+    "artist": "Randy Vargas"
+  },
+  "Albedrío Combat Arts/Two Voices": {
+    "name": "Harmonize",
+    "image": "https://cards.scryfall.io/art_crop/front/4/e/4e9c9e24-7f41-402c-b346-e553cee90c58.jpg?1793281397",
+    "url": "https://scryfall.com/card/trc/464/harmonize",
+    "artist": "Tony Foti"
+  },
+  "Albedrío Combat Arts/Close Counsel": {
+    "name": "Blizzard Brawl",
+    "image": "https://cards.scryfall.io/art_crop/front/6/3/6318918f-34e4-4bbf-9816-8e88f21ae324.jpg?1783928218",
+    "url": "https://scryfall.com/card/khm/162/blizzard-brawl",
+    "artist": "Manuel Castañón"
+  },
+  "Albedrío Combat Arts/Casting Vote": {
+    "name": "Council's Judgment",
+    "image": "https://cards.scryfall.io/art_crop/front/4/0/4005e82f-0b30-4165-87e2-51250c00adb0.jpg?1783911948",
+    "url": "https://scryfall.com/card/otc/79/councils-judgment",
+    "artist": "Kev Walker"
+  },
+  "Albedrío Combat Arts/Spellbound Steel": {
+    "name": "Runechanter's Pike",
+    "image": "https://cards.scryfall.io/art_crop/front/0/f/0f54e38b-b4a0-4406-a635-7a5ab3722f25.jpg?1783940900",
+    "url": "https://scryfall.com/card/isd/231/runechanters-pike",
+    "artist": "John Avon"
+  },
+  "Albedrío Combat Arts/Spirit Guide": {
+    "name": "Ancestral Mask",
+    "image": "https://cards.scryfall.io/art_crop/front/c/7/c7a19fc5-20f3-48d2-8c12-e012d3b302e7.jpg?1783937570",
+    "url": "https://scryfall.com/card/ema/157/ancestral-mask",
+    "artist": "Magali Villeneuve"
+  },
+  "Albedrío Combat Arts/Trial by Steel": {
+    "name": "Master's Rebuke",
+    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d42ca7c-5b36-45a9-b235-4f90e66f4377.jpg?1783923843",
+    "url": "https://scryfall.com/card/neo/202/masters-rebuke",
+    "artist": "Francisco Miyara"
+  },
+  "Albedrío Combat Arts/Yield the Floor": {
+    "name": "Plea for Power",
+    "image": "https://cards.scryfall.io/art_crop/front/9/f/9f810725-4da0-460f-b50e-a7ff05aa4c00.jpg?1783939301",
+    "url": "https://scryfall.com/card/vma/87/plea-for-power",
+    "artist": "John Severin Brassell"
+  },
+  "Albedrío Combat Arts/Second the Motion": {
+    "name": "Rally the Ranks",
+    "image": "https://cards.scryfall.io/art_crop/front/0/3/03595195-3be2-4d18-b5c0-43b2dcc1c0f5.jpg?1783928282",
+    "url": "https://scryfall.com/card/khm/20/rally-the-ranks",
+    "artist": "Lie Setiawan"
+  },
+  "Albedrío Combat Arts/Dissent": {
+    "name": "Disrupt Decorum",
+    "image": "https://cards.scryfall.io/art_crop/front/7/2/72352edf-72b8-4054-a8d1-d35b304b0db6.jpg?1793197501",
+    "url": "https://scryfall.com/card/trc/452/disrupt-decorum",
+    "artist": "Monztre"
+  },
+  "Albedrío Combat Arts/Vote of Confidence": {
+    "name": "Inspiring Call",
+    "image": "https://cards.scryfall.io/art_crop/front/2/5/2555ec7b-5cc2-4ffd-9344-6368019feff9.jpg?1783904804",
+    "url": "https://scryfall.com/card/tle/168/inspiring-call",
+    "artist": "Alexander Forssberg"
   }
 }

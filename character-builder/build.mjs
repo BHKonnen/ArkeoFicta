@@ -11,7 +11,7 @@ const trees=[
   "The Path of IJI",
   "The Way of Eileen",
   "The Way of Altano",
-  "The Way of Giovanny", "Maneuvers", "The Way of Fabio"
+  "The Way of Giovanny", "Maneuvers", "The Way of Fabio", "Albedrío Combat Arts"
 ]
 const files=[
   "Common Masteries/Martial Mastery.md",
@@ -21,7 +21,7 @@ const files=[
   "Personal Paths/The Path of IJI.md",
   "Personal Paths/The Way of Eileen.md",
   "Personal Paths/The Way of Altano.md",
-  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md"
+  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md", "Albedrío Traditional Combat Arts/Albedrío Combat Arts.md"
 ]
 export function buildCharacterBuilder(input,output){
  const cards=JSON.parse(read(path.join(here,'cards.json')))
@@ -69,7 +69,7 @@ export function buildCharacterBuilder(input,output){
  let body=block.slice(name.length).trim().split('> [!note]')[0].replace(/^> ?/gm,'').trim()
  const meta=body.split('\n')[0],ranks=meta.match(/\d+(?:\/\d+)*/)[0].split('/').map(Number)
  const requires=[...body.matchAll(/^.*?Requires.*$/gm)].flatMap(m=>[...m[0].matchAll(/\[\[#([^|\]]+)(?:\||\]\])/g)].map(v=>v[1])).filter(v=>!['Path map','Skill map'].includes(v))
- const type=t===3?'Art':t>=4?'Major':/training/i.test(meta)?'Training':'Minor'
+ const type=(t===3||t===10)?'Art':t>=4?'Major':/training/i.test(meta)?'Training':'Minor'
  const repeat=meta.includes('repeatable'),per=meta.includes('per rank')
  const gates=ranks.map(()=>[0,0])
  for(let l of body.split('\n').filter(l=>/Requires|Investment|^\*\*\d/.test(l))){
@@ -82,7 +82,7 @@ export function buildCharacterBuilder(input,output){
 
  const card=cards[tree+'/'+name]??Object.entries(cards).find(([key])=>key.startsWith(tree+'/'))?.[1]??Object.values(cards)[0]
  if(data.some(x=>x.t===t&&x.name===name))throw Error(tree+' duplicate '+name)
- data.push({id:data.length,t,branch,name,type,ranks,repeat,per,gates,requires:[...new Set(requires)],text,card,cap:meta.includes('Capstone')})
+ data.push({id:data.length,t,branch,name,type,ranks,repeat,per,gates,requires:[...new Set(requires)],text,card,cap:meta.includes('Capstone')||(t===10&&gates[0][0]===10)})
  }
  }
  })
