@@ -10,23 +10,30 @@ header{padding:18px 0}header p{max-width:640px}h1{font-size:34px}.bar{gap:12px}.
 @media(max-width:790px){.grid.four{grid-template-columns:1fr}.top h2{width:auto}.bar .push{margin-left:0}.bar small{display:none}.bar{gap:4px}.bar button{font-size:11px;padding:5px}.coin{font-size:11px}.wallet{gap:5px}.coin strong{margin-left:2px}.tile{max-width:none}#paths b{width:auto}#paths button{padding:6px 8px;font-size:12px}.row{align-items:end}#character{width:156px}h1{font-size:30px}.head small{display:block}.top .push{margin-left:0}nav{gap:5px}.top{gap:6px}.top button{font-size:12px;padding:6px}#nav button{font-size:11px;padding:6px 8px}.seg button{padding:5px 6px}}
 nav,.top,.row,.bar{flex-wrap:wrap}#branch{max-width:100%}.home{display:inline-block;color:#b8a5fc;margin-bottom:8px;font-size:14px;text-decoration:none}.home:hover{text-decoration:underline}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #75e4c1;outline-offset:2px}.coin{white-space:nowrap}@media(max-width:420px){.coin strong{display:block;margin:0}.coin{font-size:11px}.row{flex-wrap:wrap}}.routes,.mCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0 24px}.poolLine,.poolRoot{padding:12px;background:#1c2030;border-radius:10px;margin:10px 0;line-height:1.55}.poolLine,.owned,.route .owned small{color:#75e4c1}.poolRoot details{white-space:pre-line;font-size:14px}.poolRoot summary{cursor:pointer;color:#c9b8ff}.route{padding:12px;min-width:0}.step{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);gap:4px}.step small{display:block;font-size:12px}.step button{font-size:12px;padding:6px}.passive{font-size:14px;line-height:1.55}.maneuvers .tile{max-width:none}@media(max-width:850px){.routes,.mCards{grid-template-columns:1fr}}.mBand{margin:22px 0}.mTitle,.mGroup summary{padding:12px}.mTitle{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:19px}.mTitle small{font-size:13px}.mCols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}.mCols.solo{grid-template-columns:1fr}.mGroup{min-width:0;background:#141926;border:1px solid #34394a;border-radius:12px}.mGroup summary{cursor:pointer;color:#dbcfff;font-weight:650}.mGroup summary small{float:right}.mRow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:6px;gap:4px;border-top:1px solid #303545}.mRow.owned{background:#12443b42}.mRow button.mName{display:flex;align-items:center;gap:9px;white-space:normal;text-align:left;padding:4px;background:transparent;color:inherit;border:none;font-size:14px;min-width:0;overflow-wrap:anywhere}.mRow button.mName:hover{background:#303549}.mName img{width:44px;height:46px;object-fit:cover;border-radius:7px}.mName small{display:block;color:#aab8cf;margin-top:3px;font-size:12px}.mRow .mBuy{font-size:12px;padding:6px}.mRule,.mRow [role=tooltip]{font-size:14px;line-height:1.55;white-space:pre-line;color:#edeff7;padding:12px}.mRule{grid-column:1/-1}.mRow [role=tooltip]{position:fixed;z-index:150;background:#212638;border:1px solid #9086c9;border-radius:10px;width:min(365px,90vw);box-shadow:0 10px 24px #0007;pointer-events:none}.route .why{font-size:14px;line-height:1.45;min-height:5.8em}.route .passive{padding:10px;border-radius:8px;background:#ffffff09}.route .passive b{display:block;color:#f8ce89;margin-bottom:4px}.route .head{padding:4px 0}.poolLine b{color:#ffdc91}.mGroup summary:focus-visible{outline:2px solid #75e4c1}@media(max-width:950px){.mCols{grid-template-columns:1fr}.route .why{min-height:0}}
 
-#nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:10px;margin:12px 0 18px}
-#nav details{border:1px solid #343b54;border-radius:9px;overflow:hidden;background:#141826}
-#nav summary{display:flex;align-items:center;gap:8px;cursor:pointer;padding:12px;color:#ebe9ff;font-size:14px;font-weight:600;list-style:none}
-#nav summary::-webkit-details-marker{display:none}
-#nav summary:before{content:'▸';color:#b6abff}
-#nav details[open] summary:before{content:'▾'}
-#nav details.current{border-color:#9886eb}
-#nav summary small{margin-left:auto;color:#b6abff;white-space:nowrap}
-#nav .treeLinks{display:grid;gap:4px;padding:0 7px 7px}
-#nav .treeLinks button{display:flex;justify-content:space-between;text-align:left;width:100%;border-radius:5px;font-size:13px;padding:8px 10px}
-#nav button strong{margin-left:8px}
-@media(max-width:790px){#nav{grid-template-columns:1fr;gap:5px}#nav summary{padding:9px 11px}}
+
+#nav{display:flex;align-items:center;gap:0;flex-wrap:wrap;padding:16px 0 9px;border-bottom:1px solid #303748}
+#nav .category{display:flex;align-items:center;gap:7px;padding:0 12px;border-left:1px solid #303748}
+#nav .category:first-child{padding-left:0;border:0}
+.category .kind{display:inline-flex;align-items:center;gap:3px;color:#a6aec2;font-size:11px;font-weight:600}
+.kind .training{color:#ffcb78}.kind .minor{color:#74e4bd}.kind .major{color:#f18ed1}.kind i{font-style:normal;font-size:10px}
+#nav button,#subnav button{font-size:12px;line-height:1.3;font-weight:600;color:#aab4ca}
+#nav button{border:1px solid transparent;background:transparent;border-radius:20px;padding:6px 11px}
+#nav button.on,#nav button:hover{background:#1e2534;color:#edf1fa;border-color:#323b4d}
+#nav button strong,#subnav button strong{color:#74e4bd;margin-left:7px;font-size:11px}
+#poolHint{color:#a7b5ca;margin:12px 0 10px;font-size:12px}
+#subnav{display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0 0 12px;border-bottom:2px solid #37d7d0}
+#subnav button{padding:5px 10px;background:#151b26;border-radius:5px;border:1px solid #30394b}
+#subnav button:hover{color:white;border-color:#37d7d0}
+#subnav button.on{background:#37d7d0;border-color:#37d7d0;color:#06181c}
+#subnav button.on strong{color:#12444a}
+main .top{border-top:none}
+@media(max-width:980px){#nav{row-gap:6px}#nav .category{border:0;padding:0 9px 0 0}}
+@media(max-width:700px){#nav .category{width:100%;padding:0}#nav .kind{min-width:94px}#nav button{font-size:11px;padding:6px 8px}#subnav button{min-height:32px}}
 </style>
 <body><header><div><a class="home" href="./index.html">← ArkeoFicta</a><h1>Character Builder</h1><p>Earn one point of each type per level from level 2. Open a Personal Path to switch saved builds. Test mode lets you plan beyond your current level.</p></div>
 <div class="row"><label>Character / build name<input id="character" maxlength="60"></label><label>Level<select id="level"></select></label></div></header>
 <div class="sticky"><div class="bar"><div class="seg"><button id="build">Build</button><button id="test">Test</button></div><div class="wallet" id="wallet"></div><small id="planned"></small><button class="push" id="log">Picks</button><button id="undo">Undo</button><button id="reset">Reset</button><button id="save">Export</button></div></div>
-<main><nav aria-label="Skill trees" id="nav"></nav><div class="top"><h2 id="heading"></h2><small id="total"></small><select class="push" id="branch" aria-label="Branch"></select><button id="compact">Compact view</button></div>
+<main><nav aria-label="Skill categories" id="nav"></nav><div id="poolHint"></div><nav aria-label="Skill trees" id="subnav"></nav><div class="top"><h2 id="heading"></h2><small id="total"></small><select class="push" id="branch" aria-label="Branch"></select><button id="compact">Compact view</button></div>
 <div class="note" id="note"></div><div class="grid" id="grid"></div>
 <footer>Arkeo Ficta · Build data stays in this browser. Magic: The Gathering artwork © Wizards of the Coast. Credits and <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a> links on each card. Unofficial fan project.</footer></main>
 <dialog id="dialog"><div class="row"><h2>Build summary</h2><button class="push" onclick="this.closest('dialog').close()">Close</button></div><div id="list"></div></dialog>
@@ -253,17 +260,23 @@ function maneuverView(){
 }
 function sGate(x){return x.gates[0][0]}
 
-const folders=[['Common Masteries',[0,1,2,8]],['Albedrío Traditional Combat Arts',[3,10]],['Personal Paths',Object.keys(heroes).map(Number)]]
-function renderFolders(){
- const nav=$('nav'),changed=nav.dataset.active!==String(tree)
- const opened=new Set([...nav.querySelectorAll('details[open]')].map(e=>Number(e.dataset.folder)))
- nav.dataset.active=tree
- nav.innerHTML=folders.map(([title,ids],i)=>{
-  ids=ids.filter(id=>groups[id]?.length)
-  const current=ids.includes(tree),sum=ids.reduce((v,id)=>v+spent(id),0)
-  const open=changed?current:opened.has(i)
-  return '<details data-folder="'+i+'" class="'+(current?'current':'')+'" '+(open?'open':'')+'><summary>'+title+'<small>'+sum+' pts</small></summary><div class="treeLinks">'+ids.map(id=>'<button data-tree="'+id+'" aria-pressed="'+(tree===id)+'" class="'+(tree===id?'on':'')+'">'+esc(trees[id])+'<strong>'+(heroes[id]&&hero!==id?'↗':spent(id))+'</strong></button>').join('')+'</div></details>'
+const categories=[
+ {kind:'Masteries',title:'Common Masteries',ids:[0,1,2,8],types:[0,1],hint:'Learn these with Training or Minor points.'},
+ {kind:'Arts',title:'Albedrío Traditional Combat Arts',ids:[3,10],types:[1,2],hint:'Learn these with Minor or Major points.'},
+ {kind:'Paths',title:'Personal Paths',ids:Object.keys(heroes).map(Number),types:[2],hint:'Learn these with Major points. Each path has its own saved build.'}
+]
+const lastTree=[]
+function renderTabs(){
+ const active=categories.findIndex(c=>c.ids.includes(tree))
+ lastTree[active]=tree
+ const count=n=>n?'<strong>'+n+' pts</strong>':''
+ const symbol=i=>'<i class="'+pools[i].toLowerCase()+'" title="'+pools[i]+'" aria-label="'+pools[i]+'">'+['▲','●','■'][i]+'</i>'
+ $('nav').innerHTML=categories.map((c,i)=>{
+  const sum=c.ids.reduce((s,id)=>s+spent(id),0)
+  return '<div class="category"><span class="kind">'+c.kind+c.types.map(symbol).join('')+'</span><button aria-controls="subnav" data-category="'+i+'" aria-pressed="'+(active===i)+'" class="'+(active===i?'on':'')+'">'+c.title+count(sum)+'</button></div>'
  }).join('')
+ $('poolHint').textContent=categories[active].hint
+ $('subnav').innerHTML=categories[active].ids.filter(id=>groups[id]?.length).map(id=>'<button data-tree="'+id+'" aria-pressed="'+(tree===id)+'" class="'+(tree===id?'on':'')+'">'+esc(trees[id])+count(spent(id))+'</button>').join('')
 }
 function draw(anchor){
  const pos=anchor&&$(anchor)?.getBoundingClientRect().top
@@ -272,12 +285,12 @@ function draw(anchor){
  $('wallet').innerHTML=pools.map((n,j)=>'<div class="coin '+n.toLowerCase()+'">'+mark(n)+' <strong class="'+(a.used[j]>b?'over':'')+'">'+a.used[j]+' / '+b+'</strong><i><em style="width:'+Math.min(100,a.used[j]/Math.max(1,b)*100)+'%"></em></i></div>').join('')
  $('planned').textContent=test?'Level '+L+(L>20?' · over 20':''):'Spent / total'
  $('log').textContent='Picks · '+picks.length;$('undo').disabled=!historyList.length;$('reset').disabled=!picks.length
- renderFolders()
+ renderTabs()
  $('heading').textContent=trees[tree]
  $('total').textContent=[spent(tree)+' pts in tree',...(tree===3?[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')]:[])].filter(Boolean).join(' · ')
  $('branch').innerHTML=['',...groups[tree]].map(n=>'<option value="'+esc(n)+'">'+esc(n||'All branches')+'</option>').join('')
  $('branch').value=filter;$('compact').hidden=tree===8&&filter==='Superiority Dice';$('compact').textContent=tree===8?(groups[8].slice(1).some(n=>(!filter||filter===n)&&!shutGroups.has(n))?'Collapse columns':'Expand columns'):compact?'Full view':'Compact view'
- const hint=tree===9?'Fabio Valente · 32 Major points. Each capstone requires both linked skills and 6 points already spent in its own column.':tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===10?'Spend ● Minor or ■ Major. Requirements count points already spent across all three columns of this tree. Auto uses Minor first.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Personal Paths use Major points. Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
+ const hint=tree===9?'Fabio Valente · 32 Major points. Each capstone requires both linked skills and 6 points already spent in its own column.':tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===10?'Requirements count points already spent across all three columns of this tree. Auto uses Minor first.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
  $('note').textContent=hint+' '+(a.spill?a.spill+' Minor used for Training. ':'')+(test?'Plan requires level '+L+'. ':'')+(local?'Saved locally.':'Local storage unavailable.')
  $('grid').className='grid'+(filter?' single':groups[tree].length===4?' four':'')
  if(tree===8)maneuverView();else $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&!x.req.length).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
@@ -298,7 +311,7 @@ $('compact').onclick=()=>{if(tree===8){const names=groups[8].slice(1).filter(n=>
 $('branch').onchange=e=>{filter=e.target.value;shutGroups.delete(filter);draw()}
 document.addEventListener('change',e=>{let d=e.target.dataset;if(d.control!=null){inputs[d.control][d.k]=e.target.value;draw('s'+d.control)}})
 document.addEventListener('input',e=>{let d=e.target.dataset;if(d.label!=null)inputs[d.label].label=e.target.value})
-document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.rule!=null){hideRule();const id=+d.rule,b=e.target.closest('button'),show=!shownRules.has(id);if(show)shownRules.add(id);else shownRules.delete(id);b.setAttribute('aria-expanded',show);$('s'+id).querySelector('.mRule').hidden=!show;return}if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.tree!=null){const t=+d.tree;if(heroes[t]&&t!==hero){switchTo(t)}else{tree=t;filter='';draw()}}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
+document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.rule!=null){hideRule();const id=+d.rule,b=e.target.closest('button'),show=!shownRules.has(id);if(show)shownRules.add(id);else shownRules.delete(id);b.setAttribute('aria-expanded',show);$('s'+id).querySelector('.mRule').hidden=!show;return}if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.category!=null){const k=+d.category;tree=k===2?hero:(lastTree[k]??categories[k].ids.find(id=>groups[id]?.length));filter='';draw();$('nav').querySelector('[aria-pressed=true]').focus({preventScroll:true})}if(d.tree!=null){const t=+d.tree;if(heroes[t]&&t!==hero){switchTo(t)}else{tree=t;filter='';draw()}}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
 $('save').onclick=()=>{
  const costs=sources(picks,level)
  const text=['# '+$('character').value,heroes[hero]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...(currentPool()?['Superiority Dice · '+currentPool().pool+' · '+currentPool().name]:[]),...[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')].filter(Boolean),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
