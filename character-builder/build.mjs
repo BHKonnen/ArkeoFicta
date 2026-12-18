@@ -11,7 +11,7 @@ const trees=[
   "The Path of IJI",
   "The Way of Eileen",
   "The Way of Altano",
-  "The Way of Giovanny", "Maneuvers", "The Way of Fabio", "Albedrío Combat Arts"
+  "The Way of Giovanny", "Maneuvers", "The Way of Fabio", "Albedrío Combat Arts", "Mejanomagëia"
 ]
 const files=[
   "Common Masteries/Martial Mastery.md",
@@ -21,11 +21,11 @@ const files=[
   "Personal Paths/The Path of IJI.md",
   "Personal Paths/The Way of Eileen.md",
   "Personal Paths/The Way of Altano.md",
-  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md", "Albedrío Traditional Combat Arts/Albedrío Combat Arts.md"
+  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md", "Albedrío Traditional Combat Arts/Albedrío Combat Arts.md", "Paths of Legend/Mejanomagëia — Path of Legend.md"
 ]
 export function buildCharacterBuilder(input,output){
  const cards=JSON.parse(read(path.join(here,'cards.json')))
- const data=[],groups=[]
+ const data=[],groups=[],plans=[]
  trees.forEach((tree,t)=>{
  const file=path.join(input,'Arkeo Skill Trees',files[t])
  groups[t]=[]
@@ -33,6 +33,15 @@ export function buildCharacterBuilder(input,output){
  const md=read(file).replace(/%%[\s\S]*?%%/g,'')
  if(!/^---\n[\s\S]*?\n---/.exec(md)?.[0].match(/^publish: true\s*$/m))return
  groups[t]=[]
+ if(t===11){
+  const workshop=md.split(/^### Workshop *$/m)[1]?.split(/^## /m)[0]||''
+  for(const entry of workshop.split(/^#### /m).slice(1)){
+   const [name,...lines]=entry.trim().split('\n')
+   const match=lines.join('\n').trim().match(/^\*\*(.+?)\*\* · ([\s\S]+)/)
+   if(!match||plans.some(x=>x.name===name))throw Error('Invalid schematic: '+name)
+   plans.push({name,action:match[1],text:match[2],card:cards['Workshop/'+name]||cards['Mejanomagëia/Working Prototype']})
+  }
+ }
  if(t===8){
   let section='',category=''
   for(const chunk of md.split(/^(?=#{2,4} )/m)){
@@ -101,7 +110,7 @@ export function buildCharacterBuilder(input,output){
  done.add(x)
  }
  data.forEach(x=>visit(x))
- const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups}).replaceAll('<','\\u003c'))
+ const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans}).replaceAll('<','\\u003c'))
  fs.mkdirSync(output,{recursive:true})
  fs.writeFileSync(path.join(output,'character-builder.html'),html)
  // Quartz strips .html from internal note links. This page runs outside its SPA.
@@ -111,6 +120,6 @@ export function buildCharacterBuilder(input,output){
  fs.writeFileSync(home,page.replace(/href="\.\/character-builder(?:\.html)?"(?: data-router-ignore="true")*/g,'href="./character-builder.html" data-router-ignore="true"'))
  }
  console.log('Character Builder · '+data.length+' skills')
- return {trees,data,groups}
+ return {trees,data,groups,plans}
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))buildCharacterBuilder(process.argv[2]||'content',process.argv[3]||'public')

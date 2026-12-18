@@ -2076,5 +2076,83 @@
     "image": "https://cards.scryfall.io/art_crop/front/2/5/2555ec7b-5cc2-4ffd-9344-6368019feff9.jpg?1783904804",
     "url": "https://scryfall.com/card/tle/168/inspiring-call",
     "artist": "Alexander Forssberg"
+  },
+  "Mejanomagëia/Working Prototype": {
+    "artist": "Jonas De Ro",
+    "url": "https://scryfall.com/card/kld/247/inventors-fair",
+    "image": "https://cards.scryfall.io/art_crop/front/2/7/275471e3-ded1-40ac-91ef-369dce5764d9.jpg?1783937144",
+    "name": "Inventors' Fair",
+    "key": "kld/247"
+  },
+  "Mejanomagëia/Borrowed Properties": {
+    "artist": "Lindsey Look",
+    "url": "https://scryfall.com/card/sld/1696/sol-ring",
+    "image": "https://cards.scryfall.io/art_crop/front/7/d/7d698bdd-b485-409d-b03e-c7c7d3fe9a92.jpg?1783912448",
+    "name": "Sol Ring",
+    "key": "sld/1696"
+  },
+  "Mejanomagëia/Persuade Object": {
+    "artist": "Joshua Raphael",
+    "url": "https://scryfall.com/card/bro/68/thopter-mechanic",
+    "image": "https://cards.scryfall.io/art_crop/front/7/5/7577b5c7-91ed-4201-bdfd-0919142124eb.jpg?1783920102",
+    "name": "Thopter Mechanic",
+    "key": "bro/68"
+  },
+  "Mejanomagëia/Adaptive Weaponry": {
+    "artist": "Jason A. Engle",
+    "url": "https://scryfall.com/card/kld/215/foundry-inspector",
+    "image": "https://cards.scryfall.io/art_crop/front/9/3/93f827e8-1cc4-4a15-a4be-2e74323963b9.jpg?1783937155",
+    "name": "Foundry Inspector",
+    "key": "kld/215"
+  },
+  "Mejanomagëia/Redefine Purpose": {
+    "artist": "Steven Belledin",
+    "url": "https://scryfall.com/card/bro/12/loran-of-the-third-path",
+    "image": "https://cards.scryfall.io/art_crop/front/5/9/59faa45d-868b-4bc7-934c-0e077642e129.jpg?1783920128",
+    "name": "Loran of the Third Path",
+    "key": "bro/12"
+  },
+  "Mejanomagëia/Advanced Engineering": {
+    "artist": "Julian Kok Joon Wen",
+    "url": "https://scryfall.com/card/neo/243/containment-construct",
+    "image": "https://cards.scryfall.io/art_crop/front/5/2/520e5505-429b-4da0-b25e-14b8d4e81ce3.jpg?1783923826",
+    "name": "Containment Construct",
+    "key": "neo/243"
+  },
+  "Workshop/Spring Boots": {
+    "name": "Swiftfoot Boots",
+    "artist": "Arthur Yuan",
+    "image": "https://cards.scryfall.io/art_crop/front/3/b/3b69b12e-ef29-455c-8939-eacf44c6c3f6.jpg?1793021194",
+    "url": "https://scryfall.com/card/trc/501/swiftfoot-boots"
+  },
+  "Workshop/Smoke Canister": {
+    "name": "Smoke Bomb",
+    "artist": "Borja Pindado",
+    "image": "https://cards.scryfall.io/art_crop/front/4/3/4330d8ce-3b82-4297-ad5f-c63b54b6665a.jpg?1783910965",
+    "url": "https://scryfall.com/card/acr/75/smoke-bomb"
+  },
+  "Workshop/Field Injector": {
+    "name": "Healing Salve",
+    "artist": "Greg Hildebrandt & Tim Hildebrandt",
+    "image": "https://cards.scryfall.io/art_crop/front/0/f/0ff82aba-9022-4eff-a6dc-67365360d646.jpg?1783938786",
+    "url": "https://scryfall.com/card/dvd/14/healing-salve"
+  },
+  "Workshop/Emergency Chute": {
+    "name": "Neurok Hoversail",
+    "artist": "Alan Pollack",
+    "image": "https://cards.scryfall.io/art_crop/front/0/f/0fa5790b-5388-4bf9-9caa-44d8cbb64708.jpg?1783944509",
+    "url": "https://scryfall.com/card/mrd/218/neurok-hoversail"
+  },
+  "Workshop/Grapnel": {
+    "name": "Grappling Hook",
+    "artist": "Philip Straub",
+    "image": "https://cards.scryfall.io/art_crop/front/a/c/acfbfddd-1535-477d-8bf4-5afd2648ac81.jpg?1783935868",
+    "url": "https://scryfall.com/card/c17/212/grappling-hook"
+  },
+  "Workshop/Grease Sprayer": {
+    "artist": "Steven Belledin",
+    "url": "https://scryfall.com/card/nph/62/glistening-oil",
+    "name": "Glistening Oil",
+    "image": "https://cards.scryfall.io/art_crop/front/4/8/483e99fd-7e48-400d-9817-451089089e0c.jpg?1783941313"
   }
 }
