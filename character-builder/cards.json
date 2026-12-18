@@ -2154,5 +2154,71 @@
     "url": "https://scryfall.com/card/nph/62/glistening-oil",
     "name": "Glistening Oil",
     "image": "https://cards.scryfall.io/art_crop/front/4/8/483e99fd-7e48-400d-9817-451089089e0c.jpg?1783941313"
+  },
+  "Elementalism/Chandra's Incinerator": {
+    "artist": "Craig J Spearing",
+    "image": "https://cards.scryfall.io/art_crop/front/e/d/ed875705-b7b6-4464-b16f-61629ffed04f.jpg?1783930694",
+    "name": "Chandra's Incinerator",
+    "url": "https://scryfall.com/card/m21/136/chandras-incinerator"
+  },
+  "Elementalism/Frost Titan": {
+    "artist": "Mike Bierek",
+    "image": "https://cards.scryfall.io/art_crop/front/b/b/bb9eec79-1926-46eb-b9e0-6ba12a441495.jpg?1783938850",
+    "name": "Frost Titan",
+    "url": "https://scryfall.com/card/c14/112/frost-titan"
+  },
+  "Elementalism/Lightning Elemental": {
+    "artist": "Kev Walker",
+    "image": "https://cards.scryfall.io/art_crop/front/5/f/5f2a959e-7c17-4226-afcb-bc0bb5a4492b.jpg?1783930383",
+    "name": "Lightning Elemental",
+    "url": "https://scryfall.com/card/jmp/344/lightning-elemental"
+  },
+  "Elementalism/Earth Elemental": {
+    "artist": "Anthony S. Waters",
+    "image": "https://cards.scryfall.io/art_crop/front/6/5/659eeb25-b79b-4229-9d84-e28f6a636958.jpg?1783934813",
+    "name": "Earth Elemental",
+    "url": "https://scryfall.com/card/bbd/174/earth-elemental"
+  },
+  "Elementalism/Steam Vents": {
+    "artist": "Shahab Alizadeh",
+    "image": "https://cards.scryfall.io/art_crop/front/a/8/a83903c7-fd51-4526-aed2-359e946fea36.jpg?1784036844",
+    "name": "Steam Vents",
+    "url": "https://scryfall.com/card/trk/298/steam-vents"
+  },
+  "Elementalism/Electrolyze": {
+    "artist": "Zoltan Boros & Gabor Szikszai",
+    "image": "https://cards.scryfall.io/art_crop/front/5/1/5112af09-1305-4e00-8273-403eac40786f.jpg?1783935511",
+    "name": "Electrolyze",
+    "url": "https://scryfall.com/card/ima/198/electrolyze"
+  },
+  "Elementalism/Magma Jet": {
+    "artist": "Maciej Kuciara",
+    "image": "https://cards.scryfall.io/art_crop/front/2/9/2975ce11-589a-4da8-a016-854bbaeb869c.jpg?1783930383",
+    "name": "Magma Jet",
+    "url": "https://scryfall.com/card/jmp/346/magma-jet"
+  },
+  "Elementalism/Storm's Wrath": {
+    "artist": "Yeong-Hao Han",
+    "image": "https://cards.scryfall.io/art_crop/front/6/d/6d064aff-711f-4670-b786-a74265bdf44a.jpg?1783907059",
+    "name": "Storm's Wrath",
+    "url": "https://scryfall.com/card/tdc/236/storms-wrath"
+  },
+  "Elementalism/Mudslide": {
+    "artist": "Brian Snõddy",
+    "image": "https://cards.scryfall.io/art_crop/front/0/1/01199046-ea98-4249-85a2-6258195c2be5.jpg?1783942611",
+    "name": "Mudslide",
+    "url": "https://scryfall.com/card/me2/136/mudslide"
+  },
+  "Elementalism/Sandstorm": {
+    "artist": "Grzegorz Rutkowski",
+    "image": "https://cards.scryfall.io/art_crop/front/2/5/25fb3d07-a128-455a-a632-c1aba4a4ceb8.jpg?1783918436",
+    "name": "Sandstorm",
+    "url": "https://scryfall.com/card/dmr/174/sandstorm"
+  },
+  "Elementalism/Omnath, Locus of Creation": {
+    "artist": "Chris Rahn",
+    "image": "https://cards.scryfall.io/art_crop/front/4/e/4e4fb50c-a81f-44d3-93c5-fa9a0b37f617.jpg?1783929320",
+    "name": "Omnath, Locus of Creation",
+    "url": "https://scryfall.com/card/znr/232/omnath-locus-of-creation"
   }
 }

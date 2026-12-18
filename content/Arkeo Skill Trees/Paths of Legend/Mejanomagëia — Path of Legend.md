@@ -28,31 +28,31 @@ cssclasses:
 
 ### Workshop
 
-Choose three schematics when you learn Working Prototype. Each device works once. Its user supplies the action shown.
+Choose three schematics when you learn Working Prototype. Each device has one use. In the descriptions below, “you” means the creature activating the device. Operating a basic device doesn’t count as casting a spell.
 
 #### Spring Boots
 
-**Bonus Action** · For 1 minute, once on each of your turns you can spend 10 feet of movement to jump up to 30 feet.
+**Bonus Action** · Activate the boots while wearing them. For 1 minute, once on each of your turns, you can spend 10 feet of movement to jump up to 30 feet.
 
 #### Smoke Canister
 
-**Utilize** · Choose a point you can see within 30 feet. A 10-foot-radius Sphere of smoke there is Heavily Obscured for 1 minute or until a strong wind disperses it.
+**Utilize** · Throw the canister at a point you can see within 30 feet. Smoke fills a 10-foot-radius Sphere centered there. The area is Heavily Obscured for 1 minute or until a strong wind disperses the smoke.
 
 #### Field Injector
 
-**Utilize** · One creature you touch regains 2d6 + the inventor’s Proficiency Bonus Hit Points.
+**Utilize** · Inject yourself or a creature you touch. The target regains Hit Points equal to 2d6 plus the bonus marked on the injector.
 
 #### Emergency Chute
 
-**Reaction when you fall** · For 1 minute, you descend up to 60 feet per round. If you land during that time, you take no falling damage and land on your feet.
+**Reaction when you start to fall** · Deploy the chute while wearing it. For 1 minute, you fall no more than 60 feet per round. If you land during that time, you take no falling damage and land on your feet.
 
 #### Grapnel
 
-**Bonus Action** · Choose a solid anchor you can see within 30 feet. Pull yourself up to 20 feet straight toward it, stopping before any obstacle. This movement can provoke Opportunity Attacks.
+**Bonus Action** · Hook a fixed point you can see within 30 feet. Pull yourself up to 20 feet straight toward it, stopping at the first obstacle. This movement can provoke Opportunity Attacks.
 
 #### Grease Sprayer
 
-**Utilize** · Coat a 10-foot square of ground within 30 feet for 1 minute. It is Difficult Terrain. Each creature there when the grease appears must succeed on a DC 13 Dexterity saving throw or fall Prone.
+**Utilize** · Spray a 10-foot square of ground you can see within 30 feet. Creatures in the square when you spray it must succeed on a DC 13 Dexterity saving throw or fall Prone. The square is Difficult Terrain for 1 minute.
 
 ## Foundation
 
@@ -62,11 +62,13 @@ Choose three schematics when you learn Working Prototype. Each device works once
 
 **3 pts** · [[#Skill map|↑ Map]]
 
-You gain proficiency with Tinker’s Tools, or Expertise if already proficient. You receive a set of these tools. You can fit your first apparatus and build your first device immediately. When you finish a Long Rest, use them to fit one weapon, shield, or piece of Adventuring Gear with a mechanism. It is your apparatus until you fit another.
+You gain a set of Tinker’s Tools and proficiency with them. If you already have this proficiency when you learn this feature, double your Proficiency Bonus on ability checks using these tools unless it’s already doubled.
 
-**Mechanical Casting.** Learn three basic schematics from the Workshop. At the end of each Long Rest, build one single-use device from a known schematic. Anyone holding it can activate it without casting a spell. Unused devices expire at the end of your next Long Rest.
+**Apparatus.** Use your tools to modify one weapon, Shield, or piece of Adventuring Gear. You can do this when you learn this feature and whenever you finish a Long Rest. Only one item can be your apparatus at a time. When you replace it, its modifications end.
 
-**Material Casting.** Your apparatus is a Spellcasting Focus. While holding it, you can replace either the Verbal or the Somatic component of a spell by operating the apparatus. It flashes and clicks audibly within 60 feet. Magical silence muffles the click but doesn’t stop the mechanism. All other components are still required.
+**Devices.** Learn three basic schematics from the Workshop. Use your tools to build one device immediately and one whenever you finish a Long Rest. Anyone can activate it using the action listed in its schematic. Wear the boots or chute to activate them. Hold any other device in one hand. When you build a Field Injector, mark it with your Proficiency Bonus. Each device expires when used or when you finish your next Long Rest.
+
+**Material Casting.** While holding your apparatus, you can use it as a Spellcasting Focus. When you cast a spell, you can operate the apparatus instead of providing either its Verbal or its Somatic component, but not both. The spell still requires all other components. The apparatus flashes and clicks audibly out to 60 feet. If you replace the Verbal component, you can cast in magical silence. The flash remains, but the click is inaudible.
 
 ## Transubstantiation
 
@@ -76,11 +78,11 @@ You gain proficiency with Tinker’s Tools, or Expertise if already proficient. 
 
 **1 pt** · Requires [[#Working Prototype|Working Prototype]] · [[#Skill map|↑ Map]]
 
-At the end of a Short or Long Rest, touch your apparatus to acid, flame, ice, or venom to infuse it with Acid, Fire, Cold, or Poison, respectively. A new infusion replaces the old one.
+When you finish a Short or Long Rest, touch your apparatus to acid, flame, ice, or venom. It gains the corresponding damage type (Acid, Fire, Cold, or Poison) until you replace the infusion or change apparatus.
 
-**Weapon.** On each hit, you can change the weapon’s base damage to the infused type. Extra damage retains its normal type.
+**Weapon.** If the apparatus is a weapon, you can change its normal damage to the infused type on each hit. Extra damage retains its original type.
 
-**Spell.** When casting a spell through the apparatus, you can change one of its damage types to the infused type for the entire casting, including all targets. You can do this a number of times equal to your Proficiency Bonus per Long Rest.
+**Spell.** When you cast a spell while holding the infused apparatus, you can change one of the spell’s damage types to the infused type for the entire casting, including all targets. You can do this a number of times equal to your Proficiency Bonus per Long Rest.
 
 ## Transpersuasion
 
@@ -90,9 +92,9 @@ At the end of a Short or Long Rest, touch your apparatus to acid, flame, ice, or
 
 **1 pt** · Requires [[#Working Prototype|Working Prototype]] · [[#Skill map|↑ Map]]
 
-As a Bonus Action, use your apparatus to perform one Utilize action on an unattended nonmagical object you can see within 30 feet. You can close a door, pull a lever, or make a loose rope tie itself.
+As a Bonus Action, use your apparatus to operate one unattended nonmagical object you can see within 30 feet. You can close a door, pull a lever, or make a loose rope tie itself. The task must fit within one Utilize action.
 
-If the task calls for a tool you have and are proficient with, you can make the check using Intelligence from that distance. You can’t attack, bind a creature, or activate a magic item this way.
+If the task requires a tool, you must have it and be proficient with it. You can use Intelligence for the check. You can’t attack, bind a creature, or activate a magic item this way.
 
 ## Transmutation
 
@@ -102,9 +104,9 @@ If the task calls for a tool you have and are proficient with, you can make the 
 
 **1 pt** · Requires [[#Working Prototype|Working Prototype]] · [[#Skill map|↑ Map]]
 
-When you fit a Simple or Martial weapon, choose another Simple or Martial weapon type with which you have proficiency.
+When you make a Simple or Martial weapon your apparatus, choose a second Simple or Martial weapon type with which you have proficiency.
 
-Once on each of your turns, before attacking with the apparatus, you can switch between those forms. Use the current form’s statistics, ammunition, and Mastery requirements. In its alternate form, the weapon retains only its flat magical bonus to attack and damage rolls. Attunement requirements and curses still apply.
+Once on each of your turns, just before attacking with the weapon, you can switch between its two forms. Use the current form’s statistics, ammunition, and Mastery requirements. In its alternate form, the only magic weapon benefit it retains is its numerical bonus to attack and damage rolls. Curses and Attunement requirements still apply. The weapon returns to its original form when it ceases to be your apparatus.
 
 ## Transfiguration
 
@@ -114,17 +116,17 @@ Once on each of your turns, before attacking with the apparatus, you can switch 
 
 **1 pt** · Requires [[#Working Prototype|Working Prototype]] · [[#Skill map|↑ Map]]
 
-Each time you fit your apparatus, give it one extra function without changing its appearance.
+When you make an item your apparatus, choose one additional function. Its appearance doesn’t change.
 
-**Key or Workshop.** It doubles as Thieves’ Tools or one set of Artisan’s Tools. You have proficiency while using it for that purpose.
+**Key or Workshop.** Choose Thieves’ Tools or one type of Artisan’s Tools. Your apparatus also serves as those tools, and you have proficiency with them while using it.
 
-**Eye.** As a Magic action, see through it until the start of your next turn. You are blind to your surroundings during that time.
+**Eye.** As a Magic action, see from the apparatus’s position until the start of your next turn. During that time, you can’t see through your own eyes.
 
-**Mouth.** Record up to 25 words. It plays them back once when a creature next touches it. You can record a new message as an action.
+**Mouth.** As an action, record up to 25 words, replacing any previous message. The next time a creature touches the apparatus, it plays the message once and erases it.
 
-**Hand.** As a Bonus Action, make it pick up, carry, or drop an unattended object weighing up to 5 pounds within 5 feet of it. It can’t move itself.
+**Hand.** As a Bonus Action, have the apparatus pick up an unattended object weighing up to 5 pounds within 5 feet of it, move it to another point within that reach, or release it. The apparatus stays in place.
 
-Eye and Hand work within 60 feet of you.
+Eye and Hand work only while the apparatus is within 60 feet of you.
 
 ## Specialization
 
@@ -134,10 +136,10 @@ Eye and Hand work within 60 feet of you.
 
 **1 pt** · Requires [[#Working Prototype|Working Prototype]] and 5 pts in tree · [[#Skill map|↑ Map]]
 
-At the end of each Long Rest, replace your usual device with one of these options.
+When you finish a Long Rest, you can use your tools to build one of the following instead of your usual device.
 
-**Twin Prototypes.** Build two different devices from your known basic schematics. Each works once.
+**Twin Prototypes.** Build two different devices from the basic schematics you know. Each works once.
 
-**Spell Cartridge.** Expend a level 1 or 2 spell slot to store a prepared spell of that level. It must take an action to cast, require no Concentration, and have no costly or consumed components.
+**Spell Cartridge.** Choose a level 1 or 2 spell you have prepared and expend a spell slot of the same level. The spell must have a casting time of an action, require no Concentration, and have no Material component that costs money or is consumed. Record your spell attack modifier and spell save DC on the cartridge.
 
-A creature holding the cartridge can take a Magic action to cast the spell once without components or a spell slot. Use your spell attack modifier and save DC. The user is the caster. The cartridge expires at the end of your next Long Rest.
+The creature holding the cartridge can take a Magic action to cast the stored spell once without components or a spell slot. That creature is the caster. Use the recorded modifier and DC. The cartridge expires when used or when you finish your next Long Rest.

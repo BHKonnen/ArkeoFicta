@@ -23,6 +23,32 @@ const files=[
   "Personal Paths/The Way of Altano.md",
   "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md", "Albedrío Traditional Combat Arts/Albedrío Combat Arts.md", "Paths of Legend/Mejanomagëia — Path of Legend.md"
 ]
+function readElements(input,cards){
+ const f=path.join(input,'Arkeo Skill Trees','Paths of Legend','Elementalism — Path of Legend.md')
+ if(!fs.existsSync(f))return null
+ const md=read(f)
+ if(!/^---\n[\s\S]*?\n---/.exec(md)?.[0].match(/^publish: true\s*$/m))return null
+ const sections=new Map(md.split(/^## /m).slice(1).map(s=>[s.split('\n')[0],s]))
+ const clean=s=>s.trim().replaceAll('**','')
+ const entries=section=>sections.get(section).split(/^### /m).slice(1).map(block=>{
+  const [name,meta,...body]=block.trim().split(/\n\n+/)
+  return [name,clean(body.join('\n\n')),clean(meta)]
+ })
+ const core=sections.get('Elementalism · Core rules')
+ const costs=[core,...core.split(/^### /m).slice(1)].map(s=>Number(s.match(/\*\*(\d+) pt/)[1]))
+ const basic=clean(core.split(/^### /m)[0].split(/\n\n+/).slice(2).join('\n\n'))
+ const art=Object.fromEntries(Object.entries(cards).filter(([k])=>k.startsWith('Elementalism/')).map(([k,v])=>[k.slice(13),v]))
+ const E=[['Fire','Fire','#ff9974',"Chandra's Incinerator"],['Water','Cold','#85daff','Frost Titan'],['Wind','Lightning','#cab0ff','Lightning Elemental'],['Earth','Thunder','#eecd81','Earth Elemental']].map(row=>[...row,...entries(row[0])])
+ const shared=entries('Specialization and Fusion').map(([n,t,m])=>[n,parseInt(m)||0,m,t])
+ const imgs=['Steam Vents','Electrolyze','Magma Jet',"Storm's Wrath",'Mudslide','Sandstorm']
+ const F=entries('Fusion index').map(([n,t,m],i)=>{
+  let [a,b]=m.split(' · ')[0].split(' + ').map(s=>E.findIndex(e=>e[0]===s))
+  return [a,b,n,imgs[i],t]
+ })
+ if(E.some(e=>e.length!==7||!art[e[3]])||shared.length!==4||F.length!==6||F.some(([a,b,n,img])=>a<0||b<0||a===b||!art[img]))throw Error('Check Elementalism headings and card references')
+ return {E,F,basic,shared,art,costs}
+}
+
 export function buildCharacterBuilder(input,output){
  const cards=JSON.parse(read(path.join(here,'cards.json')))
  const data=[],groups=[],plans=[]
@@ -110,7 +136,8 @@ export function buildCharacterBuilder(input,output){
  done.add(x)
  }
  data.forEach(x=>visit(x))
- const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans}).replaceAll('<','\\u003c'))
+ const elements=readElements(input,cards)
+ const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans,elements}).replaceAll('<','\\u003c'))
  fs.mkdirSync(output,{recursive:true})
  fs.writeFileSync(path.join(output,'character-builder.html'),html)
  // Quartz strips .html from internal note links. This page runs outside its SPA.
@@ -120,6 +147,6 @@ export function buildCharacterBuilder(input,output){
  fs.writeFileSync(home,page.replace(/href="\.\/character-builder(?:\.html)?"(?: data-router-ignore="true")*/g,'href="./character-builder.html" data-router-ignore="true"'))
  }
  console.log('Character Builder · '+data.length+' skills')
- return {trees,data,groups,plans}
+ return {trees,data,groups,plans,elements}
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))buildCharacterBuilder(process.argv[2]||'content',process.argv[3]||'public')
