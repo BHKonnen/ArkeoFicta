@@ -43,7 +43,7 @@ main .top{border-top:none}
 <dialog id="dialog"><div class="row"><h2>Build summary</h2><button class="push" onclick="this.closest('dialog').close()">Close</button></div><div id="list"></div></dialog>
 <div id="toast" role="status" hidden></div>
 <script>
-const {trees,data,groups,plans,elements}=CATALOG_JSON
+const {trees,data,groups,plans,elements,blood}=CATALOG_JSON
 const $=id=>document.getElementById(id),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),key='arkeo.wiki.v1.',heroes={4:'IJI',5:'Eileen',6:'Altano',7:'Giovanny',9:'Fabio'},pools=['Training','Minor','Major']
 let bench={known:[],built:[],slot:""}
 let hero=5,tree=5,level=8,picks=[],test=false,historyList=[],filter='',compact=false,closed=new Set,folded=new Set,timer,local=true,inputs={}
@@ -70,7 +70,8 @@ function minLevel(l){let low=1,high=l.reduce((n,p)=>n+p.cost,1);while(low<high){
 const sources=(l,lv)=>{let {artMinor}=allocate(l,lv),training=lv-1;return l.map(p=>{let t=data[p.id].type,c=p.cost;if(t==='Training'){let n=Math.min(training,c);training-=n;return [[n,'Training'],[c-n,'Minor']]}if(t==='Art'){let n=p.pay==='Minor'?c:p.pay==='Major'?0:p.pay==='Split'?1:Math.min(c,artMinor);if(!p.pay||p.pay==='Auto')artMinor-=n;return [[n,'Minor'],[c-n,'Major']]}return [[c,t]]}).map(arr=>arr.filter(a=>a[0]).map(a=>a[0]+' '+mark(a[1])).join(' + ')||'0 pts · Free')}
 const {E,F,shared,basic,art,costs:elCosts}=elements||{E:[],F:[],shared:[]}
 let pure=false,ability='Wisdom',chosenMix=0,mode=0
-if(elements)trees.push('Prima Magëia');if(elements)groups.push(['Fire','Water','Wind','Earth','Fusion'])
+if(blood){trees[13]=blood;groups[13]=['Blood Magic']}
+if(elements){trees[12]='Prima Magëia';groups[12]=['Fire','Water','Wind','Earth','Fusion']}
 function elementItem(n,c,k,el,txt,parent){
  const idx=data.length,branch=E[el]?.[0]||'Fusion'
  data.push({id:idx,name:n,branch,t:12,k,el,type:'Major',ranks:[c],text:txt,req:parent?[parent.id]:[],requires:parent?[parent.name]:[],gates:[[0,0]],card:art[E[el]?.[3]||'Omnath, Locus of Creation']})
@@ -371,7 +372,7 @@ function sGate(x){return x.gates[0][0]}
 const categories=[
  {kind:'Masteries',title:'Common Masteries',ids:[0,1,2,8],types:[0,1],hint:'Learn these with Training or Minor points.'},
  {kind:'Arts',title:'Albedrío Traditional Combat Arts',ids:[3,10],types:[1,2],hint:'Learn these with Minor or Major points.'},
- {kind:'Paths',title:'Paths of Legend',ids:[11,12],types:[2],hint:'Learn this legacy with Major points. No spellcasting required.'},
+ {kind:'Arts',title:'Ars Magëia',ids:[11,12,13],types:[2],hint:'Learn these arts with Major points. No spellcasting required.'},
  {kind:'Paths',title:'Personal Paths',ids:Object.keys(heroes).map(Number),types:[2],hint:'Learn these with Major points. Each path has its own saved build.'}
 ]
 const lastTree=[]
@@ -444,10 +445,10 @@ function draw(anchor){
  $('total').textContent=[spent(tree)+' pts in tree',...(tree===3?[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')]:[])].filter(Boolean).join(' · ')
  $('branch').innerHTML=['',...groups[tree]].map(n=>'<option value="'+esc(n)+'">'+esc(n||'All branches')+'</option>').join('')
  $('branch').value=filter;$('branch').hidden=tree===12;$('compact').hidden=tree===12||tree===8&&filter==='Superiority Dice';$('compact').textContent=tree===8?(groups[8].slice(1).some(n=>(!filter||filter===n)&&!shutGroups.has(n))?'Collapse columns':'Expand columns'):compact?'Full view':'Compact view'
- const hint=tree===12?'First affinity 2 ■ Major · Additional affinities 1 each · One Dominion per character. Click a learned skill to refund it. Open a name for its rules.':tree===11?'8 Major points. Working Prototype unlocks the Workshop and all four processes. Advanced Engineering requires 5 points in this tree.':tree===9?'Fabio Valente · 32 Major points. Each capstone requires both linked skills and 6 points already spent in its own column.':tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===10?'Requirements count points already spent across all three columns of this tree. Auto uses Minor first.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
+ const hint=tree===13?'':tree===12?'First affinity 2 ■ Major · Additional affinities 1 each · One Dominion per character. Click a learned skill to refund it. Open a name for its rules.':tree===11?'8 Major points. Working Prototype unlocks the Workshop and all four processes. Advanced Engineering requires 5 points in this tree.':tree===9?'Fabio Valente · 32 Major points. Each capstone requires both linked skills and 6 points already spent in its own column.':tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===10?'Requirements count points already spent across all three columns of this tree. Auto uses Minor first.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
  $('note').textContent=hint+' '+(a.spill?a.spill+' Minor used for Training. ':'')+(test?'Plan requires level '+L+'. ':'')+(local?'Saved locally.':'Local storage unavailable.')
  $('grid').className='grid'+(filter?' single':tree===11?' four legend':groups[tree].length===4?' four':'')
- if(tree===12)renderElements();else if(tree===8)maneuverView();else $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&(!x.req.length||tree===11&&data[x.req[0]].branch!==br)).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
+ if(tree===13){$('grid').innerHTML='';$('branch').hidden=true;$('compact').hidden=true;$('total').textContent='';$('poolHint').textContent=''}else if(tree===12)renderElements();else if(tree===8)maneuverView();else $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&(!x.req.length||tree===11&&data[x.req[0]].branch!==br)).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
  if(pos!=null&&$(anchor))scrollBy(0,$(anchor).getBoundingClientRect().top-pos)
 }
 function ledger(){
@@ -465,7 +466,7 @@ $('compact').onclick=()=>{if(tree===8){const names=groups[8].slice(1).filter(n=>
 $('branch').onchange=e=>{filter=e.target.value;shutGroups.delete(filter);draw()}
 document.addEventListener('change',e=>{let d=e.target.dataset;if(d.control!=null){inputs[d.control][d.k]=e.target.value;draw('s'+d.control)}})
 document.addEventListener('input',e=>{let d=e.target.dataset;if(d.label!=null)inputs[d.label].label=e.target.value})
-document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.rule!=null){hideRule();const id=+d.rule,b=e.target.closest('button'),show=!shownRules.has(id);if(show)shownRules.add(id);else shownRules.delete(id);b.setAttribute('aria-expanded',show);$('s'+id).querySelector('.mRule').hidden=!show;return}if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.category!=null){const k=+d.category;tree=k===3?hero:(lastTree[k]??categories[k].ids.find(id=>groups[id]?.length));filter='';draw();$('nav').querySelector('[aria-pressed=true]').focus({preventScroll:true})}if(d.tree!=null){const t=+d.tree;if(heroes[t]&&t!==hero){switchTo(t)}else{tree=t;filter='';draw()}}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
+document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.rule!=null){hideRule();const id=+d.rule,b=e.target.closest('button'),show=!shownRules.has(id);if(show)shownRules.add(id);else shownRules.delete(id);b.setAttribute('aria-expanded',show);$('s'+id).querySelector('.mRule').hidden=!show;return}if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null&&d.jump!=="" ){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.category!=null){const k=+d.category;tree=k===3?hero:(lastTree[k]??categories[k].ids.find(id=>groups[id]?.length));filter='';draw();$('nav').querySelector('[aria-pressed=true]').focus({preventScroll:true})}if(d.tree!=null){const t=+d.tree;if(heroes[t]&&t!==hero){switchTo(t)}else{tree=t;filter='';draw()}}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
 $('save').onclick=()=>{
  const costs=sources(picks,level)
  const text=['# '+$('character').value,heroes[hero]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...(currentPool()?['Superiority Dice · '+currentPool().pool+' · '+currentPool().name]:[]),...[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')].filter(Boolean),...benchExport(),...elExport(),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
@@ -476,7 +477,8 @@ const requestedHero=new URLSearchParams(location.search).get('character')
 if(requestedHero){const id=Object.keys(heroes).find(k=>heroes[k]===requestedHero&&groups[k]?.length);if(id)initial=+id}
 switchTo(initial)
 const selectedTree=new URLSearchParams(location.search).get('tree')
-if(selectedTree==='legend'&&items(11).length){tree=11;draw()}
+if(selectedTree==='blood-magic'&&blood){tree=13;draw()}
+if(['legend','ars-mageia','mejanomageia'].includes(selectedTree)&&items(11).length){tree=11;draw()}
 if(['prima-mageia','elementalism'].includes(selectedTree)&&elements){tree=12;draw()}
 if(selectedTree==='arts'&&items(10).length){tree=10;draw()}
 </script></body></html>

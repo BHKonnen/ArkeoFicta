@@ -21,10 +21,10 @@ const files=[
   "Personal Paths/The Path of IJI.md",
   "Personal Paths/The Way of Eileen.md",
   "Personal Paths/The Way of Altano.md",
-  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md", "Albedrío Traditional Combat Arts/Albedrío Combat Arts.md", "Paths of Legend/Mejanomagëia — Path of Legend.md"
+  "Personal Paths/The Way of Giovanny.md", "Common Masteries/Maneuvers.md", "Personal Paths/The Way of Fabio.md", "Albedrío Traditional Combat Arts/Albedrío Combat Arts.md", "Arts/Ars Magëia/Mejanomagëia.md"
 ]
 function readElements(input,cards){
- const f=path.join(input,'Arkeo Skill Trees','Paths of Legend','Elementalism — Path of Legend.md')
+ const f=path.join(input,'Arkeo Skill Trees','Arts','Ars Magëia','Prima Magëia.md')
  if(!fs.existsSync(f))return null
  const md=read(f)
  if(!/^---\n[\s\S]*?\n---/.exec(md)?.[0].match(/^publish: true\s*$/m))return null
@@ -46,7 +46,7 @@ function readElements(input,cards){
   let [a,b]=m.split(' · ')[0].split(' + ').map(s=>E.findIndex(e=>e[0]===s))
   return [a,b,n,imgs[i],t]
  })
- if(E.some(e=>e.length!==7||!art[e[3]])||shared.length!==4||F.length!==6||F.some(([a,b,n,img])=>a<0||b<0||a===b||!art[img]))throw Error('Check Elementalism headings and card references')
+ if(E.some(e=>e.length!==7||!art[e[3]])||shared.length!==4||F.length!==6||F.some(([a,b,n,img])=>a<0||b<0||a===b||!art[img]))throw Error('Check Prima Magëia headings and card references')
  return {E,F,basic,shared,art,costs}
 }
 
@@ -138,7 +138,9 @@ export function buildCharacterBuilder(input,output){
  }
  data.forEach(x=>visit(x))
  const elements=readElements(input,cards)
- const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans,elements}).replaceAll('<','\\u003c'))
+ const bloodFile=path.join(input,'Arkeo Skill Trees','Arts','Ars Magëia','Blood Magic.md')
+ const blood=fs.existsSync(bloodFile)&&/^---\n[^]*?\n---/.exec(read(bloodFile))?.[0].match(/^publish: true\s*$/m)?read(bloodFile).match(/^# (.+)$/m)?.[1]:null
+ const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans,elements,blood}).replaceAll('<','\\u003c'))
  fs.mkdirSync(output,{recursive:true})
  fs.writeFileSync(path.join(output,'character-builder.html'),html)
  // Quartz strips .html from internal note links. This page runs outside its SPA.

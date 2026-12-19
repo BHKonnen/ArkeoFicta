@@ -1,12 +1,13 @@
 ---
 publish: true
+title: Mejanomagëia
 cssclasses:
   - arkeo-skills
   - iji-pilot
 ---
 # Mejanomagëia
 
-[[Arkeo Skill Trees#Paths of Legend|← Paths of Legend]] · [[Rules and Progression|Rules]] · [[Mejanomageia|Lore]] · [[Ámel Pantagarga]] · [[Tratado Sobre la Mejanomagëia en Ellea|Treatise]]
+[[Ars Magëia|← Ars Magëia]] · [[Rules and Progression|Rules]] · [[Mejanomageia|Lore]] · [[Ámel Pantagarga]] · [[Tratado Sobre la Mejanomagëia en Ellea|Treatise]]
 
 ## Skill map
 

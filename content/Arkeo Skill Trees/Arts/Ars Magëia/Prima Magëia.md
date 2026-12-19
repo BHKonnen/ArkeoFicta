@@ -1,14 +1,13 @@
 ---
 publish: true
 title: Prima Magëia
-aliases: [Prima Magëia]
 cssclasses:
   - arkeo-skills
   - iji-pilot
 ---
 # Prima Magëia
 
-[[Arkeo Skill Trees#Paths of Legend|← Paths of Legend]] · [[Rules and Progression|Rules]] · [[Ars Magëia]]
+[[Ars Magëia|← Ars Magëia]] · [[Rules and Progression|Rules]]
 
 ## Skill map
 
