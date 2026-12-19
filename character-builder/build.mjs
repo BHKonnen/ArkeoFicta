@@ -34,11 +34,12 @@ function readElements(input,cards){
   const [name,meta,...body]=block.trim().split(/\n\n+/)
   return [name,clean(body.join('\n\n')),clean(meta)]
  })
- const core=sections.get('Elementalism · Core rules')
+ const core=sections.get('Prima Magëia · Core rules')
  const costs=[core,...core.split(/^### /m).slice(1)].map(s=>Number(s.match(/\*\*(\d+) pt/)[1]))
  const basic=clean(core.split(/^### /m)[0].split(/\n\n+/).slice(2).join('\n\n'))
  const art=Object.fromEntries(Object.entries(cards).filter(([k])=>k.startsWith('Elementalism/')).map(([k,v])=>[k.slice(13),v]))
  const E=[['Fire','Fire','#ff9974',"Chandra's Incinerator"],['Water','Cold','#85daff','Frost Titan'],['Wind','Lightning','#cab0ff','Lightning Elemental'],['Earth','Thunder','#eecd81','Earth Elemental']].map(row=>[...row,...entries(row[0])])
+ for(const row of E)row[4][3]=row[4][1].split('\n\n').slice(1).join('\n\n').split('\n\nWaterborne.')[0]
  const shared=entries('Specialization and Fusion').map(([n,t,m])=>[n,parseInt(m)||0,m,t])
  const imgs=['Steam Vents','Electrolyze','Magma Jet',"Storm's Wrath",'Mudslide','Sandstorm']
  const F=entries('Fusion index').map(([n,t,m],i)=>{
