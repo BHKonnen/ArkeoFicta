@@ -70,7 +70,7 @@ function minLevel(l){let low=1,high=l.reduce((n,p)=>n+p.cost,1);while(low<high){
 const sources=(l,lv)=>{let {artMinor}=allocate(l,lv),training=lv-1;return l.map(p=>{let t=data[p.id].type,c=p.cost;if(t==='Training'){let n=Math.min(training,c);training-=n;return [[n,'Training'],[c-n,'Minor']]}if(t==='Art'){let n=p.pay==='Minor'?c:p.pay==='Major'?0:p.pay==='Split'?1:Math.min(c,artMinor);if(!p.pay||p.pay==='Auto')artMinor-=n;return [[n,'Minor'],[c-n,'Major']]}return [[c,t]]}).map(arr=>arr.filter(a=>a[0]).map(a=>a[0]+' '+mark(a[1])).join(' + ')||'0 pts · Free')}
 const {E,F,shared,basic,art,costs:elCosts}=elements||{E:[],F:[],shared:[]}
 let pure=false,ability='Wisdom',chosenMix=0,mode=0
-if(blood){trees[13]=blood;groups[13]=['Blood Magic']}
+if(blood){trees[13]=blood;groups[13]=['Haemomagéia']}
 if(elements){trees[12]='Prima Magëia';groups[12]=['Fire','Water','Wind','Earth','Fusion']}
 function elementItem(n,c,k,el,txt,parent){
  const idx=data.length,branch=E[el]?.[0]||'Fusion'
@@ -477,7 +477,7 @@ const requestedHero=new URLSearchParams(location.search).get('character')
 if(requestedHero){const id=Object.keys(heroes).find(k=>heroes[k]===requestedHero&&groups[k]?.length);if(id)initial=+id}
 switchTo(initial)
 const selectedTree=new URLSearchParams(location.search).get('tree')
-if(selectedTree==='blood-magic'&&blood){tree=13;draw()}
+if(['blood-magic','haemomageia'].includes(selectedTree)&&blood){tree=13;draw()}
 if(['legend','ars-mageia','mejanomageia'].includes(selectedTree)&&items(11).length){tree=11;draw()}
 if(['prima-mageia','elementalism'].includes(selectedTree)&&elements){tree=12;draw()}
 if(selectedTree==='arts'&&items(10).length){tree=10;draw()}

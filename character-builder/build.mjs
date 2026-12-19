@@ -138,7 +138,7 @@ export function buildCharacterBuilder(input,output){
  }
  data.forEach(x=>visit(x))
  const elements=readElements(input,cards)
- const bloodFile=path.join(input,'Arkeo Skill Trees','Arts','Ars Magëia','Blood Magic.md')
+ const bloodFile=path.join(input,'Arkeo Skill Trees','Arts','Ars Magëia','Haemomagéia.md')
  const blood=fs.existsSync(bloodFile)&&/^---\n[^]*?\n---/.exec(read(bloodFile))?.[0].match(/^publish: true\s*$/m)?read(bloodFile).match(/^# (.+)$/m)?.[1]:null
  const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans,elements,blood}).replaceAll('<','\\u003c'))
  fs.mkdirSync(output,{recursive:true})
