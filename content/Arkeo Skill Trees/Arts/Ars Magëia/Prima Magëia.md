@@ -58,11 +58,11 @@ cssclasses:
 
 **Attacks.** On a weapon hit or damaging Unarmed Strike, you may convert the attack’s normal damage, including your ability modifier, to an active affinity’s type. Extra damage with its own type stays unchanged.
 
-**Spells.** When casting a spell, replace one Acid, Cold, Fire, Lightning, Poison or Thunder damage type with an active affinity’s type for all targets for that casting. You can do this PB times per Long Rest. Spells already dealing a matching type need no conversion.
+**Spells.** When casting a spell, replace one Acid, Cold, Fire, Lightning, Poison or Thunder damage type with the type of an active affinity whose Mastery you know for all targets for that casting. You can do this PB times per Long Rest across all elements. Spells already dealing a matching type need no conversion.
 
 **Elemental Manifestation.** Once on each of your turns when an attack or spell damages a creature, choose one damaged creature and one active affinity matching damage dealt to it. Apply its basic effect or one learned alternative. On that attack, choose between a weapon’s Mastery property and Prima Magëia, including Fusion. Conversion alone is allowed with either. Damage from this tree cannot trigger this tree.
 
-**Intensity.** Check the situation before resolving your effect. No counters are needed. Techniques and Dominion powers replace your basic effect unless they modify it. Never combine both on one turn.
+**Intensity.** Check the situation before resolving your effect. For a Fusion, remember only your previous turn’s Manifestation and its primary target. Techniques and Dominion powers replace your basic effect unless they modify it. Never combine both on one turn.
 
 **Dominion.** Choose only one. Its combat power has PB uses per Long Rest, separate from Fusion and spell conversion. Its exploration benefit is always available while active. No Dominion automatically grants or bypasses Resistance.
 
@@ -72,7 +72,7 @@ cssclasses:
 
 ### Elemental Mastery
 
-**1 pt** · Requires the matching affinity. Learn an alternative Manifestation.
+**1 pt** · Requires the matching affinity. Learn an alternative Manifestation and unlock spell conversion into this element.
 
 ### Elemental Technique
 
@@ -84,7 +84,9 @@ cssclasses:
 
 ## Intensity
 
-Intensity depends on the situation. Fire and Water reward returning to a target you prepared. Wind needs a chain of creatures. Earth needs an obstacle. Check the requirement when you use the effect. Extra hits never create extra Manifestations. Techniques and Dominion powers replace the normal effect unless they explicitly modify it. You cannot combine a Technique and a Dominion power on the same turn.
+To intensify a Fusion, you must have used a non-Fusion Manifestation of either element on the same primary target on your immediately preceding turn. Choosing the target counts even if it saved or you used Gale. Secondary targets, conversion alone, Reactions and Fusion Mastery never prepare a Fusion. Resolve the base effect, then its intensified benefit at no extra cost. A Fusion never prepares the next one.
+
+Intensity depends on the situation. Fire and Water reward returning to a target you prepared. Wind rewards nearby enemies. Earth rewards positioning around obstacles. Check the requirement when you use the effect. Extra hits never create extra Manifestations. Techniques and Dominion powers replace the normal effect unless they explicitly modify it. You cannot combine a Technique and a Dominion power on the same turn.
 
 ## Fire
 
@@ -102,7 +104,7 @@ The target takes 1d4 Fire damage at the start of its next turn. Reapplying Scorc
 
 **1 pt** · Requires [[#Scorch]]
 
-Instead of Scorch, force a Dexterity save. On a failure, the target burns until the end of your next turn, taking 1d4 Fire damage at the start of each of its turns. Dousing or submerging it ends the fire, as does a Utilize action by the target or a creature within 5 feet. Reapplication refreshes the duration.
+Instead of Scorch, force a Dexterity save. On a failure, the target burns until the end of your second turn after this one, taking 1d4 Fire damage at the start of each of its turns. Dousing or submerging it ends the fire, as does a Utilize action by the target or a creature within 5 feet. Reapplication refreshes the duration.
 
 ### Wildfire
 
@@ -128,7 +130,7 @@ Cold damage · [[#Skill map|↑ Map]]
 
 Use your Manifestation on the damaged creature.
 
-Reduce its Speed by 10 feet, to a minimum of 0, until the end of your next turn. Multiple applications do not stack.
+Reduce its Speed by 10 feet, to a minimum of 0, until the end of your next turn. Frostbite does not stack with itself, the Slow weapon property or other flat Speed reductions such as Ray of Frost. Use the largest reduction. Difficult Terrain still applies.
 
 ### Frozen Ground
 
@@ -142,11 +144,13 @@ Instead of Frostbite, freeze a 10-foot square of ground beneath the target until
 
 If the target was standing on your Frozen Ground before the triggering damage, shatter the ice. The square disappears and the target must succeed on a Dexterity save or fall Prone.
 
+Alternatively, when a creature on that ice willingly attempts to move off it using its Speed, you can use your Reaction to shatter it immediately before the creature leaves. Apply the same save and effect. The creature can then continue if able. This Reaction is not a Manifestation.
+
 ### Deep Freeze
 
 **2 pts** · Requires [[#Slippery Ice]] and level 8 · Dominion
 
-If your Frostbite was slowing the target before the triggering damage, spend one Dominion use and end that Frostbite. The target must succeed on a Constitution save or its Speed becomes 0 until the end of its next turn.
+If your Frostbite was slowing the target before the triggering damage, spend one Dominion use to force a Constitution save. On a failure, end Frostbite and set its Speed to 0 until the end of its next turn. On a success, Frostbite continues for its remaining duration.
 
 **Icewalker.** You have a Swim Speed equal to your Speed. You can walk on liquids by freezing the surface beneath you. The ice melts as you leave each space.
 
@@ -172,13 +176,13 @@ Instead of Gale, deal Lightning damage equal to your PB to one other creature wi
 
 **1 pt** · Requires [[#Arc]]
 
-When you use Arc, you may extend the chain to a third distinct creature within 10 feet of the second. Split the discharge. The second and third creatures each take 1d4 Lightning damage instead of Arc’s normal damage.
+When you use Arc, you may extend the chain to a third distinct creature within 10 feet of the second. The second creature takes normal Arc damage. The third takes 1d4 Lightning damage.
 
 ### Living Current
 
 **2 pts** · Requires [[#Overcharge]] and level 8 · Dominion
 
-When you use Arc, spend one Dominion use to teleport up to 15 feet to an unoccupied space you can see within 5 feet of either creature in the chain. Resolve Arc normally.
+When you use Gale or Arc, spend one Dominion use to teleport up to 15 feet to an unoccupied space you can see within 5 feet of the primary target or, with Arc, the secondary target. This replaces Gale’s movement. Arc deals its normal damage.
 
 **Light Step.** Double your jump distance. You take no damage from falls of 30 feet or less.
 
@@ -192,25 +196,25 @@ Thunder damage · [[#Skill map|↑ Map]]
 
 Use your Manifestation on a Large or smaller damaged creature.
 
-Push it 5 feet without a save. Push in a straight line away from you or from the origin of an area effect. If it occupies the origin, choose the direction. Stop at the first solid obstacle.
+Push it 5 feet without a save, either directly away from you or sideways, perpendicular to that line. For an area effect, measure from its origin. If it occupies the origin, choose the direction. Stop at the first solid obstacle.
 
 ### Blast
 
 **1 pt** · Requires [[#Concussion]]
 
-Instead of Concussion, force the same eligible target to make a Strength save. On a failure, push it 15 feet using Concussion’s direction and stopping rules. On a success it stays put.
+Instead of Concussion, force the same eligible target to make a Strength save. On a failure, push it 15 feet directly away using Concussion’s origin and stopping rules (never sideways). On a success it stays put.
 
 ### Shatterpoint
 
 **1 pt** · Requires [[#Blast]]
 
-When your Concussion or Blast would push a creature into a solid obstacle, it stops there and takes 1d6 Thunder damage. Other creatures do not count as obstacles.
+When your Concussion or Blast would push a creature into a solid obstacle after moving at least 5 feet during that push, it stops there and takes 1d6 Thunder damage. Other creatures do not count as obstacles.
 
 ### Earthshaper
 
 **2 pts** · Requires [[#Shatterpoint]] and level 8 · Dominion
 
-After your Concussion or Blast moves the target, spend one Dominion use to raise a stone barrier on an unoccupied solid surface you can see within 30 feet. It cannot lift or trap a creature. It provides Half Cover, measures 5 feet wide, 3 feet high and 1 foot thick, and lasts until the end of your next turn or until replaced. It has AC 17, 15 HP and Immunity to Poison and Psychic damage. It crumbles at 0 HP. A later push can trigger Shatterpoint against it.
+After resolving Concussion or Blast, even if the target saved or did not move, spend one Dominion use to raise a stone barrier on an unoccupied solid surface you can see within 30 feet. It cannot lift or trap a creature. It provides Half Cover, measures 5 feet wide, 3 feet high and 1 foot thick, and lasts until the end of your next turn or until replaced. It has AC 17, 15 HP and Immunity to Poison and Psychic damage. It crumbles at 0 HP. A later push can trigger Shatterpoint against it.
 
 **Stonecraft.** As a Magic action, carve or erase a shallow mark on a 1-foot square of nonmagical stone within reach.
 
@@ -220,13 +224,23 @@ After your Concussion or Blast moves the target, spend one Dominion use to raise
 
 **1 pt** · Requires your Dominion
 
-After a Long Rest you may dedicate yourself to your Dominion until your next Long Rest. Other affinities, Fusion and Quintessence are inactive. During this time you have one additional Dominion use. You still need the usual setup.
+After a Long Rest you may dedicate yourself to your Dominion until your next Long Rest. Other affinities, Fusion and Quintessence are inactive. During this time you have one additional Dominion use. You still need the usual setup. Your element also improves its Dominion power.
+
+**Fire.** Reroll one Incineration damage die once. Use the new result.
+
+**Water.** On a failed Deep Freeze save, the target cannot take Reactions while frozen by that use.
+
+**Wind.** Living Current can teleport you up to 20 feet instead of 15.
+
+**Earth.** Your Earthshaper barrier has 25 HP instead of 15.
 
 ### Elemental Fusion
 
 **1 pt** · Requires two affinities and at least one Elemental Mastery
 
 Instead of a Manifestation, spend one Fusion use to combine two active affinities. You must have Mastery in at least one of the pair. The triggering damage must match either element. Apply only the Fusion effect to the chosen target as described below. All Fusions share PB uses per Long Rest.
+
+To intensify a Fusion, you must have used a non-Fusion Manifestation of either element on the same primary target on your immediately preceding turn. Choosing the target counts even if it saved or you used Gale. Secondary targets, conversion alone, Reactions and Fusion Mastery never prepare a Fusion. Resolve the base effect, then its intensified benefit at no extra cost. A Fusion never prepares the next one.
 
 ### Fusion Mastery
 
@@ -237,6 +251,8 @@ After a two-element Fusion, apply either element’s basic Manifestation to the 
 ### Quintessence
 
 **2 pts** · Requires all four affinities, Fusion Mastery, two Elemental Masteries and level 12 · Minimum 12 Major, normally level 13
+
+On two earlier turns of this combat, you must have used non-Fusion Manifestations of two different elements. They can target different creatures. Conversion alone and Fusion Mastery do not count.
 
 Instead of your Manifestation, spend one Fusion use when you deal Cold, Fire, Lightning or Thunder damage with an attack or spell on your turn. Choose any creatures within 15 feet of the triggering creature, including that creature if you wish. Each makes a Constitution save. On a failure it takes 8d6 Force damage and falls Prone. On a success it takes half damage and stays upright. Once per Long Rest.
 
@@ -257,7 +273,9 @@ Fire + Water · 1 Fusion use · [[#Fusion index|↑ Index]]
 
 **Trigger.** You deal Fire or Cold damage to a creature with an attack or a spell on your turn.
 
-Choose yourself or the target. A 5-foot-radius Sphere of steam appears centered on the chosen creature’s space. The area is Heavily Obscured until the start of your next turn. You can see through the steam.
+Choose yourself or the target. A 5-foot-radius Sphere of steam appears centered on the chosen creature’s space. The area is Heavily Obscured until the start of your next turn.
+
+**Intensified.** You can see through this steam.
 
 ### Plasma
 
@@ -265,7 +283,9 @@ Fire + Wind · 1 Fusion use · [[#Fusion index|↑ Index]]
 
 **Trigger.** You deal Fire or Lightning damage to a creature with an attack or a spell on your turn.
 
-Choose Fire or Lightning. The target makes a Constitution saving throw. On a failed save, it takes 2d6 damage of the chosen type and can’t take Reactions until the start of your next turn. On a successful save, it takes half as much damage and can still take Reactions.
+Choose Fire or Lightning. The target makes a Constitution save, taking 2d6 damage of that type on a failure or half on a success.
+
+**Intensified.** On a failure on that same save, the target also cannot take Reactions until the start of your next turn.
 
 ### Magma
 
@@ -275,7 +295,7 @@ Fire + Earth · 1 Fusion use · [[#Fusion index|↑ Index]]
 
 Choose a 10-foot square of ground that overlaps any part of the target’s space. The square is Difficult Terrain until the end of your next turn or until you create another such square, whichever comes first.
 
-A creature takes 2d6 Fire damage when it starts its turn in the square or enters it for the first time on a turn. A creature can take this damage only once per turn. Creating the square under a creature doesn’t count as entering it.
+**Intensified.** A creature takes 2d6 Fire damage when it starts its turn in the square or enters it for the first time on a turn. A creature can take this damage only once per round from your Magma, even if the square is replaced. Creating the square under a creature doesn’t count as entering it.
 
 ### Conductive Storm
 
@@ -285,7 +305,7 @@ Water + Wind · 1 Fusion use · [[#Fusion index|↑ Index]]
 
 Choose up to two other creatures within 15 feet of the target. Each takes 1d6 Lightning damage.
 
-The next time you deal Cold or Lightning damage to the original target with an attack or a spell before the start of your next turn, it takes an extra 1d6 Lightning damage.
+**Intensified.** The next time you deal Cold or Lightning damage to the original target with an attack or a spell before the start of your next turn, it takes an extra 1d6 Lightning damage.
 
 ### Mud
 
@@ -293,7 +313,9 @@ Water + Earth · 1 Fusion use · [[#Fusion index|↑ Index]]
 
 **Trigger.** You deal Cold or Thunder damage to a Large or smaller creature standing on a solid surface with an attack or a spell on your turn.
 
-The target must succeed on a Strength saving throw or have the Restrained condition until the start of your next turn.
+Reduce the target’s Speed by 10 feet until the start of your next turn, to a minimum of 0. Use only the largest flat Speed reduction.
+
+**Intensified.** On a failed Strength save, the target is Restrained instead for the same duration. On a success, keep the base reduction.
 
 ### Dust
 
@@ -301,5 +323,7 @@ Wind + Earth · 1 Fusion use · [[#Fusion index|↑ Index]]
 
 **Trigger.** You deal Lightning or Thunder damage to a creature with an attack or a spell on your turn.
 
-A burst of abrasive dust surrounds the target. The target must succeed on a Constitution saving throw or have the Blinded condition until the start of your next turn.
+The target has Disadvantage on its next attack roll before the start of your next turn.
+
+**Intensified.** On a failed Constitution save, the target is Blinded instead until the start of your next turn. On a success, keep the base effect.
 

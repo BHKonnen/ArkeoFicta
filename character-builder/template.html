@@ -124,7 +124,7 @@ function renderElements(){
  const button=(x,label)=>{
  let own=has(x),v=status(x),why=elLock(x)||(!test&&level<levelGate([v.p])?'Requires level '+levelGate([v.p]):''),poor=!test&&!own&&!allocate([...picks,v.p],level).ok
  const price=own?taken(x)[0].cost:v.cost
- return '<div class="elpick" tabindex="-1" id="s'+x.id+'"><button class="'+(own?'acquired':'')+'" '+(own?'data-refund="'+picks.findIndex(z=>z.id===x.id)+'" title="Refund"':'data-buy="'+x.id+'" '+(v.lock||poor?'disabled':''))+'><span>'+(own?'✓ ':'')+esc(label)+'</span><b>'+price+' ■</b></button>'+(!own&&(why||poor)?'<small>'+esc(why||'Over budget')+'</small>':'')+(x.k==='quint'?'<div class="pmperk">Capstone · Level 12+ · 4 affinities + Fusion Mastery · 12 Major minimum · 8d6 Force</div>':'')+'<details><summary title="'+esc(x.text)+'">'+esc(x.name.split(' · ').pop())+'</summary><p>'+esc(x.text)+'</p></details></div>'
+ return '<div class="elpick" tabindex="-1" id="s'+x.id+'"><button class="'+(own?'acquired':'')+'" '+(own?'data-refund="'+picks.findIndex(z=>z.id===x.id)+'" title="Refund"':'data-buy="'+x.id+'" '+(v.lock||poor?'disabled':''))+'><span>'+(own?'✓ ':'')+esc(label)+'</span><b>'+price+' ■</b></button>'+(!own&&(why||poor)?'<small>'+esc(why||'Over budget')+'</small>':'')+(x.k==='quint'?'<div class="pmperk">Two prior elements in combat · Level 12+ · 4 affinities + Fusion Mastery · 12 Major minimum · 8d6 Force</div>':'')+'<details><summary title="'+esc(x.text)+'">'+esc(x.name.split(' · ').pop())+'</summary><p>'+esc(x.text)+'</p></details></div>'
  }
  const image=c=>'<a class="elart" href="'+esc(c.url)+'" target="_blank" rel="noopener"><img src="'+esc(c.image)+'" alt="'+esc(c.name)+'"><small>'+esc(c.name)+' · '+esc(c.artist)+'</small></a>'
  const row=E.map(([name,type,col],i)=>{
@@ -132,16 +132,19 @@ function renderElements(){
  return '<section style="--elt:'+col+'" class="elcard '+(pure&&dom!==i?'paused':'')+'">'+image(r[0].card)+'<header>'+name+'<small>'+type+'</small></header><div class="elrank">'+('◆'.repeat(k)+'◇'.repeat(4-k))+' · '+(pure&&dom!==i?'Dormant':['Untrained','Attuned','Mastered','Technique','Dominion'][k])+'</div>'+r.map((x,j)=>button(x,[n?'Attunement':'First affinity','Mastery','Technique','Dominion · Lv 8'][j])).join('')+'</section>'
  }).join('')
  let panel='<section class="pmcommon"><strong>Elemental Manifestation</strong><p>'+esc(basic.split('Elemental Manifestation. ')[1])+'</p></section><div class="elintro"><details><summary>Core Rules · Attacks, Spells & Save DC</summary><p>'+esc(basic.split('Elemental Manifestation.')[0].trim())+'</p></details><label>Elemental Ability <select id="elability">'+['Strength','Dexterity','Intelligence','Wisdom','Charisma'].map(a=>'<option '+(a===ability?'selected':'')+'>'+a+'</option>').join('')+'</select></label></div>'
+ const conversion=E.filter((e,i)=>has(ranks[i][1])&&(!pure||dom===i)).map(e=>e[1])
+ panel+='<p class="pmperk">Spell conversion · '+(conversion.length?conversion.join(' / ')+' · '+(2+Math.floor((level-1)/4))+' shared uses / Long Rest':'Requires the matching Mastery')+'</p>'
  const badge=dom<0?'':'<aside class="pmowned"><strong>◆ '+E[dom][0]+' Dominion</strong> '+(2+Math.floor((level-1)/4)+(pure?1:0))+' uses / Long Rest</aside>'
  const upgradesHtml='<div class="elup pmchoices">'+upgrades.map((x,i)=>button(x,['Purity','Fusion','Fusion Mastery','Quintessence'][i])).join('')+'</div>'
  const toggle=has(upgrades[0])?'<label class="elday"><input type="checkbox" id="purity" '+(pure?'checked':'')+'> After a Long Rest · Focus on '+E[dom][0]+' until your next Long Rest. Other affinities and Fusions are unavailable.</label>':''
 const head=(a,b)=>`<div class="pmhead"><h3>${a}</h3><span>${b}</span></div>`
 const total=pairs.filter(Boolean).length
-const quick={'Steam':'5-ft. radius · You or the target · Heavily Obscured','Plasma':'Constitution save · 2d6 Fire or Lightning · No Reactions on a failure','Magma':'10-ft. square · Difficult Terrain · 2d6 Fire on entry or at turn start','Conductive Storm':'1d6 Lightning to up to 2 others · 1d6 on a follow-up hit','Mud':'Strength save · Restrained on a failure','Dust':'Constitution save · Blinded on a failure','Quintessence':'15-ft. radius · Constitution save · 8d6 Force and Prone on a failure'}
-const item=(name,sub,img,txt,extra='')=>`<details class="pmentry" data-pmcard="${name}"><summary><img src="${esc(art[img].image)}" alt="" onerror="this.hidden=true"><span><strong>${esc(name)}</strong><small>${esc(sub)}</small><em>${esc(quick[name])}</em></span><i>⌄</i></summary><div><p>${esc(txt)}</p>${extra}<a target="_blank" rel="noopener" href="${esc(art[img].url)}">${esc(img+' · '+art[img].artist)}</a></div></details>`
+const quick={'Steam':'Heavy obscurement → see through steam','Plasma':'2d6 · CON → no Reactions on failure','Magma':'Difficult Terrain → 2d6 once per round per creature','Conductive Storm':'1d6 to up to two others → 1d6 follow-up','Mud':'−10 ft. Speed → STR or Restrained','Dust':'Disadvantage on next attack → CON or Blinded','Quintessence':'Two different elements on earlier turns · 8d6 Force · CON'}
+const item=(name,sub,img,txt,extra='')=>`<details class="pmentry" data-pmcard="${name}"><summary><img src="${esc(art[img].image)}" alt="" onerror="this.hidden=true"><span><strong>${esc(name)}</strong><small>${esc(sub)}</small><em>${esc(quick[name])}</em></span><i>⌄</i></summary><div><p>${esc(txt).replace('Intensified.', '</p><p><strong>Intensified.</strong>')}</p>${extra}<a target="_blank" rel="noopener" href="${esc(art[img].url)}">${esc(img+' · '+art[img].artist)}</a></div></details>`
 let mix='<section id="composer">'+head('Your Fusions',total?(2+Math.floor((level-1)/4))+' uses / Long Rest':'')
 if(!total)mix+='<p>'+(pure?'Purity is active. End your dedication after a Long Rest to use your fusions again.':n<2?'Learn '+(n?'one more affinity':'two affinities')+', then unlock Fusion above.':'Unlock Fusion above to combine your affinities.')+'</p>'
 else{
+mix+='<div class="pmcommon"><strong>Fusion intensity</strong><p>'+esc(shared[1][3].split('\n\n').at(-1))+'</p><label>Last turn on this target <select id="lastAffinity"><option value="-1">None / Fusion</option>'+E.map(([el],i)=>has(ranks[i][0])?'<option value="'+i+'">'+el+'</option>':'').join('')+'</select></label><p id="preparedPairs" aria-live="polite">Base effects only</p></div>'
 mix+='<p>When you would use your Manifestation, you can spend 1 Fusion use instead. Choose a pair that includes the triggering damage type. At least one element in each pair needs Mastery. All Fusions share the same pool.</p>'
 const active=E.map((_,i)=>i).filter(i=>has(ranks[i][0]))
 const axis=(i,scope)=>`<th scope="${scope}" style="color:${E[i][2]}">${E[i][0]}<small>${E[i][1]}</small></th>`
@@ -168,6 +171,11 @@ mix+='</section>'
  g.innerHTML=head('Elemental Affinities','<button data-jump>Your Fusions ↓</button>')+badge+panel+'<div class="elcols">'+row+'</div>'+head('Specialization & Fusion','■ Major points')+upgradesHtml+toggle+mix
  g.querySelectorAll('details').forEach(e=>{e.open=opened.includes(e.querySelector('summary').textContent)})
  g.querySelectorAll('[data-fuse]').forEach(btn=>btn.onclick=()=>{const el=g.querySelector('[data-pmcard="'+btn.dataset.fuse+'"]');el.open=true;el.querySelectorAll('[data-addon]').forEach(d=>d.open=d.dataset.addon===btn.dataset.boost);const dest=el.querySelector('[data-addon][open]')||el;dest.querySelector('summary').focus({preventScroll:true});dest.scrollIntoView({block:'center'})});g.querySelector('[data-jump]').onclick=()=>$('composer').scrollIntoView();$('elability').onchange=e=>{ability=e.target.value;storeBuild()}
+ const last=$('lastAffinity')
+ if(last)last.onchange=()=>{
+ const ready=F.filter(([a,b],i)=>pairs[i]&&[a,b].includes(+last.value)).map(f=>f[2])
+ $('preparedPairs').textContent=ready.length?'Intensified if the trigger is met · '+ready.join(' · '):'Base effects only'
+ }
  if($('purity'))$('purity').onchange=e=>{snap();pure=e.target.checked;draw()}
 
 }
