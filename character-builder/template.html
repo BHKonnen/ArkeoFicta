@@ -64,9 +64,10 @@ function allocate(l,lv){
  }}
  let spill=Math.max(0,tr-z);mi+=spill
  let artMinor=Math.min(auto,Math.max(0,z-mi));mi+=artMinor;ma+=auto-artMinor
- return {used:[Math.min(tr,z),mi,ma],ok:mi<=z&&ma<=z,spill,artMinor}
+ return {used:[Math.min(tr,z),mi,ma],ok:mi<=z&&ma<=z&&lv>=levelGate(l),spill,artMinor}
 }
-function minLevel(l){let low=1,high=l.reduce((n,p)=>n+p.cost,1);while(low<high){let m=Math.floor((high+low)/2);if(allocate(l,m).ok)high=m;else low=m+1}return low}
+function levelGate(l){return Math.max(1,...l.map(p=>({dom:8,quint:12}[data[p.id].k]||1)))}
+function minLevel(l){let low=1,high=l.reduce((n,p)=>n+p.cost,levelGate(l));while(low<high){let m=Math.floor((high+low)/2);if(allocate(l,m).ok)high=m;else low=m+1}return low}
 const sources=(l,lv)=>{let {artMinor}=allocate(l,lv),training=lv-1;return l.map(p=>{let t=data[p.id].type,c=p.cost;if(t==='Training'){let n=Math.min(training,c);training-=n;return [[n,'Training'],[c-n,'Minor']]}if(t==='Art'){let n=p.pay==='Minor'?c:p.pay==='Major'?0:p.pay==='Split'?1:Math.min(c,artMinor);if(!p.pay||p.pay==='Auto')artMinor-=n;return [[n,'Minor'],[c-n,'Major']]}return [[c,t]]}).map(arr=>arr.filter(a=>a[0]).map(a=>a[0]+' '+mark(a[1])).join(' + ')||'0 pts · Free')}
 const {E,F,shared,basic,art,costs:elCosts}=elements||{E:[],F:[],shared:[]}
 let pure=false,ability='Wisdom',chosenMix=0,mode=0
@@ -77,24 +78,27 @@ function elementItem(n,c,k,el,txt,parent){
  data.push({id:idx,name:n,branch,t:12,k,el,type:'Major',ranks:[c],text:txt,req:parent?[parent.id]:[],requires:parent?[parent.name]:[],gates:[[0,0]],card:art[E[el]?.[3]||'Omnath, Locus of Creation']})
  return data[idx]
 }
-const ranks=E.map(([n,t,col,img,a,b,c],i)=>{
+const ranks=E.map(([n,t,col,img,a,b,d,c],i)=>{
  const att=elementItem(n+' · '+a[0],elCosts[0],'att',i,a[1])
  const m=elementItem(n+' Mastery · '+b[0],elCosts[2],'master',i,b[1],att)
- return [att,m,elementItem(n+' Dominion · '+c[0],elCosts[3],'dom',i,c[1],m)]
+ const tech=elementItem(n+' Technique · '+d[0],elCosts[3],'tech',i,d[1],m)
+ return [att,m,tech,elementItem(n+' Dominion · '+c[0],elCosts[4],'dom',i,c[1],tech)]
 })
 const upgrades=shared.map(([n,c,r,t],i)=>elementItem(n,c,['pure','fusion','fm','quint'][i],-1,t))
 if(elements)for(const x of upgrades.slice(2)){x.req=[upgrades[1].id];x.requires=['Elemental Fusion']}
 const attuned=(l=picks)=>ranks.filter(a=>has(a[0],l)).length
 function elLock(x,l=picks){
- const n=attuned(l),dom=ranks.find(a=>has(a[2],l))
- if(x.k==='dom'&&dom&&dom[2]!==x)return 'Only one Dominion'
+ const n=attuned(l),dom=ranks.find(a=>has(a[3],l))
+ if(x.k==='dom'&&dom&&dom[3]!==x)return 'Only one Dominion'
  if(x.k==='pure'&&!dom)return 'Requires a Dominion'
- if(x.k==='fusion'&&n<2)return 'Requires 2 affinities'
- if(x.k==='quint'&&(n<4||!has(upgrades[1],l)||spent(12,'',l.filter(p=>p.id!==x.id))<7))return 'Requires all 4 affinities, Fusion and 7 points in Prima Magëia'
+ const masters=ranks.filter(r=>has(r[1],l)).length
+ if(x.k==='fusion'&&(n<2||masters<1))return 'Requires two affinities and one Mastery'
+ if(x.k==='fm'&&masters<2)return 'Requires two Masteries and Fusion'
+ if(x.k==='quint'&&(n<4||!has(upgrades[2],l)||masters<2))return 'Requires all four affinities and Fusion Mastery'
  return x.req.filter(id=>!has(data[id],l)).map(id=>'Requires '+data[id].name).join(', ')
 }
 function elReprice(list){
- const order=['att','master','dom','pure','fusion','fm','quint']
+ const order=['att','master','tech','dom','pure','fusion','fm','quint']
  let count=0
  const sorted=list.filter(p=>data[p.id].t===12).sort((a,b)=>order.indexOf(data[a.id].k)-order.indexOf(data[b.id].k))
  return list.map(old=>{
@@ -105,7 +109,7 @@ function elReprice(list){
 }
 function comboList(){
  const active=i=>!pure&&has(ranks[i][0])
- const pairs=F.map(([a,b])=>!!(has(upgrades[1])&&active(a)&&active(b)))
+ const pairs=F.map(([a,b])=>!!(has(upgrades[1])&&active(a)&&active(b)&&(has(ranks[a][1])||has(ranks[b][1]))))
  const boosts=pairs.map((ok,i)=>E.map((_,j)=>!!(ok&&has(upgrades[2])&&active(j)&&F[i].slice(0,2).includes(j))))
  return {pairs,boosts,all:!!(has(upgrades[3])&&attuned()===4&&!pure)}
 }
@@ -116,19 +120,19 @@ function elExport(){
  return ['### Prima Magëia · '+ability+(pure?' · Purity active':''),basic,...pairs.flatMap((ok,i)=>ok?[F[i][2]+' ('+pairName(i)+'): '+F[i][4]+(boosts[i].some(Boolean)?' Fusion Mastery (choose one): '+E.filter((e,j)=>boosts[i][j]).map(e=>e[0]).join(' / '):'')]:[])]
 }
 function renderElements(){
- let {pairs,boosts,all}=comboList(),n=attuned(),dom=ranks.findIndex(row=>has(row[2]))
+ let {pairs,boosts,all}=comboList(),n=attuned(),dom=ranks.findIndex(row=>has(row[3]))
  const button=(x,label)=>{
- let own=has(x),v=status(x),why=elLock(x),poor=!test&&!own&&!allocate([...picks,v.p],level).ok
+ let own=has(x),v=status(x),why=elLock(x)||(!test&&level<levelGate([v.p])?'Requires level '+levelGate([v.p]):''),poor=!test&&!own&&!allocate([...picks,v.p],level).ok
  const price=own?taken(x)[0].cost:v.cost
- return '<div class="elpick" tabindex="-1" id="s'+x.id+'"><button class="'+(own?'acquired':'')+'" '+(own?'data-refund="'+picks.findIndex(z=>z.id===x.id)+'" title="Refund"':'data-buy="'+x.id+'" '+(v.lock||poor?'disabled':''))+'><span>'+(own?'✓ ':'')+esc(label)+'</span><b>'+price+' ■</b></button>'+(!own&&(why||poor)?'<small>'+esc(why||'Over budget')+'</small>':'')+(x.k==='quint'?'<div class="pmperk">Capstone · 4 affinities + Fusion + 7 pts · 8d6 Force</div>':'')+'<details><summary title="'+esc(x.text)+'">'+esc(x.name.split(' · ').pop())+'</summary><p>'+esc(x.text)+'</p></details></div>'
+ return '<div class="elpick" tabindex="-1" id="s'+x.id+'"><button class="'+(own?'acquired':'')+'" '+(own?'data-refund="'+picks.findIndex(z=>z.id===x.id)+'" title="Refund"':'data-buy="'+x.id+'" '+(v.lock||poor?'disabled':''))+'><span>'+(own?'✓ ':'')+esc(label)+'</span><b>'+price+' ■</b></button>'+(!own&&(why||poor)?'<small>'+esc(why||'Over budget')+'</small>':'')+(x.k==='quint'?'<div class="pmperk">Capstone · Level 12+ · 4 affinities + Fusion Mastery · 12 Major minimum · 8d6 Force</div>':'')+'<details><summary title="'+esc(x.text)+'">'+esc(x.name.split(' · ').pop())+'</summary><p>'+esc(x.text)+'</p></details></div>'
  }
  const image=c=>'<a class="elart" href="'+esc(c.url)+'" target="_blank" rel="noopener"><img src="'+esc(c.image)+'" alt="'+esc(c.name)+'"><small>'+esc(c.name)+' · '+esc(c.artist)+'</small></a>'
  const row=E.map(([name,type,col],i)=>{
  let r=ranks[i],k=r.filter(x=>has(x)).length
- return '<section style="--elt:'+col+'" class="elcard '+(pure&&dom!==i?'paused':'')+'">'+image(r[0].card)+'<header>'+name+'<small>'+type+'</small></header><div class="elrank">'+('◆'.repeat(k)+'◇'.repeat(3-k))+' · '+(pure&&dom!==i?'Dormant':['Untrained','Attuned','Mastered','Dominion'][k])+'</div>'+r.map((x,j)=>button(x,[n?'Attunement':'First affinity','Mastery','Dominion'][j])+(j===2?(k===3?'<div class="pmwon"><strong>◆ Dominion active</strong><br>✓ '+type+' Resistance<br>✓ Ignore '+type+' Resistance<small>Applies to your attacks and spells. Immunity still applies.</small></div>':'<div class="pmperk">Grants '+type+' Resistance and lets your attacks and spells ignore it.</div>'):j===0&&i===1?'<div class="pmperk">Swim Speed equal to your Speed</div>':'')).join('')+'</section>'
+ return '<section style="--elt:'+col+'" class="elcard '+(pure&&dom!==i?'paused':'')+'">'+image(r[0].card)+'<header>'+name+'<small>'+type+'</small></header><div class="elrank">'+('◆'.repeat(k)+'◇'.repeat(4-k))+' · '+(pure&&dom!==i?'Dormant':['Untrained','Attuned','Mastered','Technique','Dominion'][k])+'</div>'+r.map((x,j)=>button(x,[n?'Attunement':'First affinity','Mastery','Technique','Dominion · Lv 8'][j])).join('')+'</section>'
  }).join('')
- let panel='<section class="pmcommon"><strong>Elemental Manifestation</strong><p>'+esc(basic.split('Elemental Manifestation. ')[1].split('\n\nDominion.')[0])+'</p></section><div class="elintro"><details><summary>Core Rules · Attacks, Spells & Save DC</summary><p>'+esc(basic.split('Elemental Manifestation.')[0].trim())+'</p></details><label>Elemental Ability <select id="elability">'+['Strength','Dexterity','Intelligence','Wisdom','Charisma'].map(a=>'<option '+(a===ability?'selected':'')+'>'+a+'</option>').join('')+'</select></label></div>'
- const badge=dom<0?'':'<aside class="pmowned" role="status" style="--elt:'+E[dom][2]+'"><strong>◆ '+E[dom][0]+' Dominion</strong><span>✓ You have <b>Resistance to '+E[dom][1]+' damage</b>.</span><span>✓ Your attacks and spells <b>ignore Resistance to '+E[dom][1]+' damage</b>.</span><small>Immunity still applies.</small></aside>'
+ let panel='<section class="pmcommon"><strong>Elemental Manifestation</strong><p>'+esc(basic.split('Elemental Manifestation. ')[1])+'</p></section><div class="elintro"><details><summary>Core Rules · Attacks, Spells & Save DC</summary><p>'+esc(basic.split('Elemental Manifestation.')[0].trim())+'</p></details><label>Elemental Ability <select id="elability">'+['Strength','Dexterity','Intelligence','Wisdom','Charisma'].map(a=>'<option '+(a===ability?'selected':'')+'>'+a+'</option>').join('')+'</select></label></div>'
+ const badge=dom<0?'':'<aside class="pmowned"><strong>◆ '+E[dom][0]+' Dominion</strong> '+(2+Math.floor((level-1)/4)+(pure?1:0))+' uses / Long Rest</aside>'
  const upgradesHtml='<div class="elup pmchoices">'+upgrades.map((x,i)=>button(x,['Purity','Fusion','Fusion Mastery','Quintessence'][i])).join('')+'</div>'
  const toggle=has(upgrades[0])?'<label class="elday"><input type="checkbox" id="purity" '+(pure?'checked':'')+'> After a Long Rest · Focus on '+E[dom][0]+' until your next Long Rest. Other affinities and Fusions are unavailable.</label>':''
 const head=(a,b)=>`<div class="pmhead"><h3>${a}</h3><span>${b}</span></div>`
@@ -138,20 +142,21 @@ const item=(name,sub,img,txt,extra='')=>`<details class="pmentry" data-pmcard="$
 let mix='<section id="composer">'+head('Your Fusions',total?(2+Math.floor((level-1)/4))+' uses / Long Rest':'')
 if(!total)mix+='<p>'+(pure?'Purity is active. End your dedication after a Long Rest to use your fusions again.':n<2?'Learn '+(n?'one more affinity':'two affinities')+', then unlock Fusion above.':'Unlock Fusion above to combine your affinities.')+'</p>'
 else{
-mix+='<p>When you would use your Manifestation, you can spend 1 Fusion use instead. Choose a pair that includes the triggering damage type. All Fusions share the same pool.</p>'
+mix+='<p>When you would use your Manifestation, you can spend 1 Fusion use instead. Choose a pair that includes the triggering damage type. At least one element in each pair needs Mastery. All Fusions share the same pool.</p>'
 const active=E.map((_,i)=>i).filter(i=>has(ranks[i][0]))
 const axis=(i,scope)=>`<th scope="${scope}" style="color:${E[i][2]}">${E[i][0]}<small>${E[i][1]}</small></th>`
 const jump=(name,label,boost='',cls='')=>`<button type="button" class="${cls}" data-fuse="${name}" data-boost="${boost}" aria-label="Open ${name}${boost?' with '+boost:''}">${label}</button>`
 mix+=`<div class="pmchart"><table><caption>Fusion chart <span>Select a Fusion to read its rules.${has(upgrades[2])?' Choose + to see either element’s basic effect.':''}</span></caption><thead><tr><th>+</th>${active.slice(1).map(i=>axis(i,'col')).join('')}</tr></thead><tbody>${active.slice(0,-1).map(a=>`<tr>${axis(a,'row')}${active.slice(1).map(b=>{
 if(a>=b)return '<td class="skip"></td>'
 const i=F.findIndex(f=>f.slice(0,2).includes(a)&&f.slice(0,2).includes(b)),name=F[i][2]
+if(!pairs[i])return '<td>Requires Mastery in either element</td>'
 return `<td>${jump(name,name)}<div>${active.map(j=>boosts[i][j]?jump(name,'+ '+E[j][0],E[j][0],'boost'): '').join('')}</div></td>`
 }).join('')}</tr>`).join('')}</tbody></table>${all?jump('Quintessence','All four elements · Quintessence','', 'pmgold'):''}</div><div class="pmlist">`
 
 F.forEach(([a,b,name,img,txt],i)=>{
 if(!pairs[i])return
 const options=E.map(([el,type,color,art,base],j)=>boosts[i][j]?`<details data-addon="${el}"><summary style="color:${color}">+ ${el} · ${esc(base[0])}</summary><p>${esc(base[3])}</p></details>`:'').join('')
-mix+=item(name,pairName(i)+' · 1 Fusion use',img,txt,options?'<div class="pmextra"><b>Fusion Mastery · Choose one</b><p>After resolving the Fusion, apply one basic effect below to the same target at no extra cost. No Mastery or Dominion benefits apply.</p>'+options+'</div>':'')
+mix+=item(name,pairName(i)+' · 1 Fusion use',img,txt,options?'<div class="pmextra"><b>Fusion Mastery · Choose one</b><p>After resolving the Fusion, apply one basic effect below to the same target at no extra cost. No Mastery, Technique or Dominion benefits apply.</p>'+options+'</div>':'')
 })
 if(all)mix+=item('Quintessence','All four elements · 1 Fusion use · 1 / Long Rest','Omnath, Locus of Creation',shared[3][3])
 mix+='</div>'
@@ -213,6 +218,8 @@ function switchTo(h){
    for(const p of pending){
     if(p.skill?.startsWith('Elementalism/'))p.skill='Prima Magëia/'+p.skill.slice(13)
     if(p.skill==='Prima Magëia/Greater Fusion')p.skill='Prima Magëia/Fusion Mastery'
+    const renamed={'Fire · Combustion':'Fire · Scorch','Fire Mastery · Wildfire':'Fire Mastery · Combustion','Water Mastery · Frozen Ground':'Water Mastery · Frozen Ground','Wind · Conduction':'Wind · Gale','Wind Mastery · Overcharge':'Wind Mastery · Arc','Earth Mastery · Shatterpoint':'Earth Mastery · Blast'}
+    if(p.skill?.startsWith('Prima Magëia/')&&renamed[p.skill.split('/')[1]])p={...p,skill:'Prima Magëia/'+renamed[p.skill.split('/')[1]]}
     const x=data.find(a=>trees[a.t]+'/'+a.name===p.skill)
     if(!x)continue
     const s=status(x,updated,p)

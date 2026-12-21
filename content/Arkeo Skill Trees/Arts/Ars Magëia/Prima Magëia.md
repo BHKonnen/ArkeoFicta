@@ -7,105 +7,116 @@ cssclasses:
 ---
 # Prima Magëia
 
-[[Ars Magëia|← Ars Magëia]] · [[Rules and Progression|Rules]]
+[[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]
 
 ## Skill map
 
-**■ Major · 2 to start · 17 maximum.** No Spellcasting required. First affinity 2, each additional affinity 1. Each Mastery costs 1. Only one Dominion per character.
+**■ Major · 2 to start · 21 maximum · 1 Dominion.** No Spellcasting required. A basic Manifestation works immediately. A Mastery gives you a second option. A Technique rewards setup. Only your Dominion unlocks the final effect.
+
+## Consulta rápida
+
+- [[#Prima Magëia · Core rules|When can I use a Manifestation?]]
+- [[#Intensity|How do I build intensity?]]
+- [[#Specialization and Fusion|Which elements can I combine?]]
+- [[#Fusion index|What does each Fusion do?]]
 
 > [!iji-map]+ Prima Magëia
 >
-> > [!iji-0]+ [[#Fire|Fire]] · Fire
-> > - [[#Combustion|Combustion]] · 2 / 1
+> > [!iji-0] [[#Fire|Fire]]
+> > - [[#Scorch|Scorch]] · 2 / 1
+> >   - [[#Combustion|Combustion]] · 1
 > >     - [[#Wildfire|Wildfire]] · 1
-> >         - [[#Incineration|Incineration]] · 2
+> >       - [[#Incineration|Incineration]] · 2 · Lv 8
 >
-> > [!iji-1]+ [[#Water|Water]] · Cold
+> > [!iji-1] [[#Water|Water]]
 > > - [[#Frostbite|Frostbite]] · 2 / 1
-> >     - [[#Frozen Ground|Frozen Ground]] · 1
-> >         - [[#Deep Freeze|Deep Freeze]] · 2
+> >   - [[#Frozen Ground|Frozen Ground]] · 1
+> >     - [[#Slippery Ice|Slippery Ice]] · 1
+> >       - [[#Deep Freeze|Deep Freeze]] · 2 · Lv 8
 >
-> > [!iji-2]+ [[#Wind|Wind]] · Lightning
-> > - [[#Conduction|Conduction]] · 2 / 1
+> > [!iji-2] [[#Wind|Wind]]
+> > - [[#Gale|Gale]] · 2 / 1
+> >   - [[#Arc|Arc]] · 1
 > >     - [[#Overcharge|Overcharge]] · 1
-> >         - [[#Living Current|Living Current]] · 2
+> >       - [[#Living Current|Living Current]] · 2 · Lv 8
 >
-> > [!iji-3]+ [[#Earth|Earth]] · Thunder
+> > [!iji-3] [[#Earth|Earth]]
 > > - [[#Concussion|Concussion]] · 2 / 1
+> >   - [[#Blast|Blast]] · 1
 > >     - [[#Shatterpoint|Shatterpoint]] · 1
-> >         - [[#Earthshaper|Earthshaper]] · 2
+> >       - [[#Earthshaper|Earthshaper]] · 2 · Lv 8
 
-[[#Elemental Purity|Elemental Purity]] · 1 · [[#Elemental Fusion|Elemental Fusion]] · 1 · [[#Fusion Mastery|Fusion Mastery]] · 2 · [[#Quintessence|Quintessence]] · 2
+[[#Elemental Purity|Purity]] · 1 · [[#Elemental Fusion|Fusion]] · 1 · [[#Fusion Mastery|Fusion Mastery]] · 2 · [[#Quintessence|Quintessence]] · 2
 
 ## Prima Magëia · Core rules
 
-**2 pts** · Choose your first affinity.
+**2 pts** · Choose your first affinity and learn its basic Manifestation.
 
-**Elemental Ability.** Choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. You learn the Elementalism cantrip and use the chosen ability as your spellcasting ability for it. This choice doesn’t affect your weapon attacks or other spells.
+**Elemental Ability.** Choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. Learn Elementalism using that ability. Your elemental save DC equals 8 + your Proficiency Bonus (PB) + that ability modifier. Your attacks and other spells keep their usual ability.
 
-Elemental save DC = 8 + your Proficiency Bonus + the chosen ability’s modifier. Use this DC for all saving throws required by this path.
+**Affinities.** Fire deals Fire damage, Water deals Cold, Wind deals Lightning and Earth deals Thunder. All learned affinities are active unless you use Purity.
 
-**Affinities.** Fire deals Fire damage, Water deals Cold damage, Wind deals Lightning damage, and Earth deals Thunder damage. All your affinities are active unless you use Elemental Purity.
+**Attacks.** On a weapon hit or damaging Unarmed Strike, you may convert the attack’s normal damage, including your ability modifier, to an active affinity’s type. Extra damage with its own type stays unchanged.
 
-**Weapon Attacks and Unarmed Strikes.** When you hit with a weapon or deal damage with an Unarmed Strike, you can change the damage type of the attack to that of an active affinity. This includes the damage from your ability modifier but excludes extra damage that has its own damage type.
+**Spells.** When casting a spell, replace one Acid, Cold, Fire, Lightning, Poison or Thunder damage type with an active affinity’s type for all targets for that casting. You can do this PB times per Long Rest. Spells already dealing a matching type need no conversion.
 
-**Spells.** When you cast a spell that deals Acid, Cold, Fire, Lightning, Poison, or Thunder damage, you can replace one of those damage types with the damage type of an active affinity. The change applies to all targets for the duration of that casting.
+**Elemental Manifestation.** Once on each of your turns when an attack or spell damages a creature, choose one damaged creature and one active affinity matching damage dealt to it. Apply its basic effect or one learned alternative. On that attack, choose between a weapon’s Mastery property and Prima Magëia, including Fusion. Conversion alone is allowed with either. Damage from this tree cannot trigger this tree.
 
-**Elemental Manifestation.** Once on each of your turns, when you deal damage to a creature with an attack or a spell, you can use the Manifestation of one active affinity that matches the damage type. If you damage several creatures at once, choose one of them.
+**Intensity.** Check the situation before resolving your effect. No counters are needed. Techniques and Dominion powers replace your basic effect unless they modify it. Never combine both on one turn.
 
-**All affinities share this use.** You can replace it with a Fusion. Damage from this path can’t trigger another feature of this path unless a feature specifically allows it.
-
-**Dominion.** You can have only one Dominion. Its benefits apply only while its affinity is active.
+**Dominion.** Choose only one. Its combat power has PB uses per Long Rest, separate from Fusion and spell conversion. Its exploration benefit is always available while active. No Dominion automatically grants or bypasses Resistance.
 
 ### Additional Attunement
 
-**1 pt** · Learn one other affinity.
+**1 pt** · Requires a first affinity. Learn another affinity and its basic effect. Repeat once per remaining element.
 
 ### Elemental Mastery
 
-**1 pt** · Requires the matching affinity.
+**1 pt** · Requires the matching affinity. Learn an alternative Manifestation.
+
+### Elemental Technique
+
+**1 pt** · Requires the matching Mastery. Learn to exploit intensity.
 
 ### Elemental Dominion
 
-**2 pts** · Requires the matching Mastery. Choose only one Dominion.
+**2 pts** · Requires the matching Technique and level 8. Choose only one.
+
+## Intensity
+
+Intensity depends on the situation. Fire and Water reward returning to a target you prepared. Wind needs a chain of creatures. Earth needs an obstacle. Check the requirement when you use the effect. Extra hits never create extra Manifestations. Techniques and Dominion powers replace the normal effect unless they explicitly modify it. You cannot combine a Technique and a Dominion power on the same turn.
 
 ## Fire
 
 Fire damage · [[#Skill map|↑ Map]]
 
-### Combustion
+### Scorch
 
 **Affinity** · 2 pts first / 1 pt additional
 
-When you deal Fire damage to a creature with an attack or a spell on your turn, you can use your Manifestation on that creature.
+Use your Manifestation on the damaged creature.
 
-The target starts Burning for 1 minute. At the start of each of its turns, it takes 1d4 Fire damage. If you use Combustion on it again, the duration resets, but the damage doesn’t stack.
+The target takes 1d4 Fire damage at the start of its next turn. Reapplying Scorch before then does not stack.
 
-The flames go out if doused, submerged, or smothered. The target can take an action to drop Prone and roll on the ground to extinguish them. A creature within 5 feet of the target can also take the Utilize action to extinguish them.
+### Combustion
+
+**1 pt** · Requires [[#Scorch]]
+
+Instead of Scorch, force a Dexterity save. On a failure, the target burns until the end of your next turn, taking 1d4 Fire damage at the start of each of its turns. Dousing or submerging it ends the fire, as does a Utilize action by the target or a creature within 5 feet. Reapplication refreshes the duration.
 
 ### Wildfire
 
 **1 pt** · Requires [[#Combustion]]
 
-A creature Burning from your Combustion takes 1d6 Fire damage instead of 1d4 at the start of each of its turns.
-
-Once on each of your turns, you can expend one use of Wildfire in one of the following ways.
-
-**Area.** When you use Combustion on a creature damaged by an area of effect, ignite other creatures of your choice that took Fire damage from that effect. The total number ignited, including the first, can’t exceed your Proficiency Bonus.
-
-**Spread.** When you deal Fire damage to a different creature with an attack or a spell later on the same turn you use Combustion, ignite that creature too.
-
-Each creature ignited this way suffers the effects of Combustion. You have a number of uses equal to your Proficiency Bonus and regain all expended uses when you finish a Long Rest.
+If the target was burning from your Combustion or Wildfire before the hit or spell damage, transfer the flames to another creature within 10 feet of it. The original fire ends. The second creature takes 1d6 Fire damage and burns as under Combustion without a save until the end of your next turn.
 
 ### Incineration
 
-**2 pts** · Requires [[#Wildfire]]
+**2 pts** · Requires [[#Wildfire]] and level 8 · Dominion
 
-**You have Resistance to Fire damage. Your attacks and spells ignore Resistance to Fire damage, but not Immunity.**
+If the target was burning from your Combustion or Wildfire before the triggering damage, spend one Dominion use to consume the flames. The target takes 3d6 Fire damage and the fire ends.
 
-**Incineration.** Once on each of your turns, when you deal Fire damage to a creature with an attack or a spell, you can deal an extra 1d8 Fire damage to it if it was Burning immediately before it took that damage.
-
-**Flamekeeper.** As a Magic action, you can extinguish nonmagical flames in a 5-foot Cube you can see within 30 feet of yourself.
+**Flamekeeper.** As a Magic action, extinguish nonmagical flames in a 5-foot Cube within 30 feet that you can see.
 
 ## Water
 
@@ -115,67 +126,61 @@ Cold damage · [[#Skill map|↑ Map]]
 
 **Affinity** · 2 pts first / 1 pt additional
 
-When you deal Cold damage to a creature with an attack or a spell on your turn, you can use your Manifestation on that creature.
+Use your Manifestation on the damaged creature.
 
-The target’s Speed decreases by 10 feet until the start of your next turn, to a minimum of 0 feet. Multiple uses of Frostbite don’t stack.
-
-**Waterborne.** While Water is active, you have a Swim Speed equal to your Speed.
+Reduce its Speed by 10 feet, to a minimum of 0, until the end of your next turn. Multiple applications do not stack.
 
 ### Frozen Ground
 
 **1 pt** · Requires [[#Frostbite]]
 
-When you use Frostbite, you can freeze the ground within 10 feet of the target until the start of your next turn. The ice is Difficult Terrain for creatures other than you.
+Instead of Frostbite, freeze a 10-foot square of ground beneath the target until the end of your next turn. It is Difficult Terrain for everyone. Only your newest square persists.
 
-**Slippery Ice.** When you create the ice, you can expend one use of Slippery Ice to increase the radius to 20 feet. Each creature of your choice standing on that ice must succeed on a Dexterity saving throw or have the Prone condition.
+### Slippery Ice
 
-You have a number of uses equal to your Proficiency Bonus and regain all expended uses when you finish a Long Rest.
+**1 pt** · Requires [[#Frozen Ground]]
+
+If the target was standing on your Frozen Ground before the triggering damage, shatter the ice. The square disappears and the target must succeed on a Dexterity save or fall Prone.
 
 ### Deep Freeze
 
-**2 pts** · Requires [[#Frozen Ground]]
+**2 pts** · Requires [[#Slippery Ice]] and level 8 · Dominion
 
-**You have Resistance to Cold damage. Your attacks and spells ignore Resistance to Cold damage, but not Immunity.**
+If your Frostbite was slowing the target before the triggering damage, spend one Dominion use and end that Frostbite. The target must succeed on a Constitution save or its Speed becomes 0 until the end of its next turn.
 
-**Deep Freeze.** Once on each of your turns, when a creature fails its saving throw against Slippery Ice, you can reduce its Speed to 0 feet until the end of its next turn.
-
-**Icewalker.** You can walk on liquids by freezing them beneath your feet. The ice in each space melts when you leave it.
+**Icewalker.** You have a Swim Speed equal to your Speed. You can walk on liquids by freezing the surface beneath you. The ice melts as you leave each space.
 
 ## Wind
 
 Lightning damage · [[#Skill map|↑ Map]]
 
-### Conduction
+### Gale
 
 **Affinity** · 2 pts first / 1 pt additional
 
-When you deal Lightning damage to a creature with an attack or a spell on your turn, you can use your Manifestation on that creature.
+Use your Manifestation on the damaged creature.
 
-Choose one of the following options.
+Immediately move up to 5 feet without spending movement or provoking Opportunity Attacks from that creature. You cannot move this way if your Speed is 0.
 
-**Arc.** One other creature of your choice within 10 feet of the target takes Lightning damage equal to your Proficiency Bonus.
+### Arc
 
-**Gale.** Your Speed increases by 10 feet until the end of the current turn.
+**1 pt** · Requires [[#Gale]]
+
+Instead of Gale, deal Lightning damage equal to your PB to one other creature within 10 feet of the target.
 
 ### Overcharge
 
-**1 pt** · Requires [[#Conduction]]
+**1 pt** · Requires [[#Arc]]
 
-When you use Conduction, the option you choose gains the following benefit.
-
-**Arc.** The lightning can strike up to two other creatures in succession. Each must be within 15 feet of the previous creature. Each takes Lightning damage equal to your Proficiency Bonus. The arc can’t strike the original target or hit a creature twice.
-
-**Gale.** Your Speed increases by 15 feet instead of 10 feet. Your movement doesn’t provoke Opportunity Attacks from the target for the rest of the turn.
+When you use Arc, you may extend the chain to a third distinct creature within 10 feet of the second. Split the discharge. The second and third creatures each take 1d4 Lightning damage instead of Arc’s normal damage.
 
 ### Living Current
 
-**2 pts** · Requires [[#Overcharge]]
+**2 pts** · Requires [[#Overcharge]] and level 8 · Dominion
 
-**You have Resistance to Lightning damage. Your attacks and spells ignore Resistance to Lightning damage, but not Immunity.**
+When you use Arc, spend one Dominion use to teleport up to 15 feet to an unoccupied space you can see within 5 feet of either creature in the chain. Resolve Arc normally.
 
-**Living Current.** Once on each of your turns, immediately after you use either option of Conduction, you can teleport up to 15 feet to an unoccupied space you can see within 10 feet of the original target or a creature damaged by Arc.
-
-**Light Step.** Your jump distance doubles, and you take no damage from a fall of 30 feet or less.
+**Light Step.** Double your jump distance. You take no damage from falls of 30 feet or less.
 
 ## Earth
 
@@ -185,37 +190,29 @@ Thunder damage · [[#Skill map|↑ Map]]
 
 **Affinity** · 2 pts first / 1 pt additional
 
-When you deal Thunder damage to a Large or smaller creature with an attack or a spell on your turn, you can use your Manifestation on that creature.
+Use your Manifestation on a Large or smaller damaged creature.
 
-If the target is Large or smaller, choose one of the following options.
+Push it 5 feet without a save. Push in a straight line away from you or from the origin of an area effect. If it occupies the origin, choose the direction. Stop at the first solid obstacle.
 
-**Push.** Push the target 5 feet. No saving throw is required.
-
-**Blast.** The target makes a Strength saving throw. On a failed save, you push it 15 feet. On a successful save, it doesn’t move.
-
-The push stops at a solid obstacle. Push the target in a straight line away from you or, for an area of effect, away from the effect’s point of origin. If the target is at that point, you choose the direction.
-
-### Shatterpoint
+### Blast
 
 **1 pt** · Requires [[#Concussion]]
 
-Once on each of your turns, when you push a creature with Concussion or a weapon attack that deals Thunder damage, you can stop it at the first obstacle it would collide with. Apply the corresponding effect.
+Instead of Concussion, force the same eligible target to make a Strength save. On a failure, push it 15 feet using Concussion’s direction and stopping rules. On a success it stays put.
 
-**Solid Surface.** The pushed creature takes 1d8 Thunder damage and must succeed on a Strength saving throw or have the Prone condition. It has Disadvantage on the save if it hits a barrier you created this turn with Earthshaper.
+### Shatterpoint
 
-**Another Creature.** Both creatures take 1d6 Thunder damage instead.
+**1 pt** · Requires [[#Blast]]
+
+When your Concussion or Blast would push a creature into a solid obstacle, it stops there and takes 1d6 Thunder damage. Other creatures do not count as obstacles.
 
 ### Earthshaper
 
-**2 pts** · Requires [[#Shatterpoint]]
+**2 pts** · Requires [[#Shatterpoint]] and level 8 · Dominion
 
-**You have Resistance to Thunder damage. Your attacks and spells ignore Resistance to Thunder damage, but not Immunity.**
+After your Concussion or Blast moves the target, spend one Dominion use to raise a stone barrier on an unoccupied solid surface you can see within 30 feet. It cannot lift or trap a creature. It provides Half Cover, measures 5 feet wide, 3 feet high and 1 foot thick, and lasts until the end of your next turn or until replaced. It has AC 17, 15 HP and Immunity to Poison and Psychic damage. It crumbles at 0 HP. A later push can trigger Shatterpoint against it.
 
-**Earthshaper.** Once on each of your turns when you use Concussion, you can raise a stone barrier before or after resolving the push. Choose an unoccupied space on a solid surface you can see within 30 feet of yourself.
-
-The barrier is 5 feet wide, 3 feet high, and 1 foot thick. It provides Half Cover and lasts until the start of your next turn or until you create another barrier. It can’t lift or trap a creature.
-
-The barrier has AC 17, 15 Hit Points, and Immunity to Poison and Psychic damage. It crumbles at 0 Hit Points.
+**Stonecraft.** As a Magic action, carve or erase a shallow mark on a 1-foot square of nonmagical stone within reach.
 
 ## Specialization and Fusion
 
@@ -223,52 +220,36 @@ The barrier has AC 17, 15 Hit Points, and Immunity to Poison and Psychic damage.
 
 **1 pt** · Requires your Dominion
 
-When you finish a Long Rest, you can dedicate yourself to the element of your Dominion until you finish your next Long Rest. While dedicated, your other affinities are inactive, and you can’t use Elemental Fusion or Quintessence.
-
-Once on each of your turns, when you use your Manifestation, choose one of the following benefits.
-
-**Empower.** The target takes extra damage of your affinity’s type equal to your Proficiency Bonus.
-
-**Expand.** Apply the same basic Manifestation to one other creature that takes damage of that type from your attack or spell on the same turn. You can choose a creature damaged by the same effect or one you damage later that turn. This additional use gains no Mastery or Dominion benefits.
+After a Long Rest you may dedicate yourself to your Dominion until your next Long Rest. Other affinities, Fusion and Quintessence are inactive. During this time you have one additional Dominion use. You still need the usual setup.
 
 ### Elemental Fusion
 
-**1 pt** · Requires 2 affinities
+**1 pt** · Requires two affinities and at least one Elemental Mastery
 
-Once on each of your turns, when you deal damage of an active affinity’s type to a creature with an attack or a spell, you can expend one use of Elemental Fusion instead of using your Manifestation.
-
-Choose a second active affinity. Apply the pair’s Fusion effect to that creature. The triggering damage stays the same, and you don’t apply either affinity’s Manifestation.
-
-You have a number of uses equal to your Proficiency Bonus, shared by all your Fusions. You regain all expended uses when you finish a Long Rest.
+Instead of a Manifestation, spend one Fusion use to combine two active affinities. You must have Mastery in at least one of the pair. The triggering damage must match either element. Apply only the Fusion effect to the chosen target as described below. All Fusions share PB uses per Long Rest.
 
 ### Fusion Mastery
 
-**2 pts** · Requires Elemental Fusion
+**2 pts** · Requires Elemental Fusion and two Elemental Masteries
 
-Once on each of your turns, when you use a two-element Fusion, you can also apply the basic Manifestation of either affinity in that pair to the same target. Resolve the Fusion first.
-
-The target must meet the Manifestation’s requirements, but you needn’t deal its damage type. This costs no additional use and grants no Mastery or Dominion benefits. You can’t use this feature with Quintessence.
+After a two-element Fusion, apply either element’s basic Manifestation to the same eligible target without spending another use or dealing its damage type. No Mastery, Technique or Dominion applies. This cannot enhance Quintessence.
 
 ### Quintessence
 
-**2 pts** · Requires all four affinities, Elemental Fusion, and 7 points in Prima Magëia
+**2 pts** · Requires all four affinities, Fusion Mastery, two Elemental Masteries and level 12 · Minimum 12 Major, normally level 13
 
-When you deal Cold, Fire, Lightning, or Thunder damage to a creature with an attack or a spell on your turn, you can expend one use of Elemental Fusion in place of your Manifestation to unleash all four elements as a burst of pure force.
-
-Choose any number of creatures within 15 feet of the triggering creature. You can include that creature. Each chosen creature makes a Constitution saving throw. On a failed save, it takes 8d6 Force damage and has the Prone condition. On a successful save, it takes half as much damage and doesn’t fall Prone.
-
-Once you use Quintessence, you can’t use it again until you finish a Long Rest.
+Instead of your Manifestation, spend one Fusion use when you deal Cold, Fire, Lightning or Thunder damage with an attack or spell on your turn. Choose any creatures within 15 feet of the triggering creature, including that creature if you wish. Each makes a Constitution save. On a failure it takes 8d6 Force damage and falls Prone. On a success it takes half damage and stays upright. Once per Long Rest.
 
 ## Fusion index
 
 | Affinities | Fusion | Fusion Mastery · choose one |
 |---|---|---|
-| Fire + Water | [[#Steam]] | [[#Combustion]] or [[#Frostbite]] |
-| Fire + Wind | [[#Plasma]] | [[#Combustion]] or [[#Conduction]] |
-| Fire + Earth | [[#Magma]] | [[#Combustion]] or [[#Concussion]] |
-| Water + Wind | [[#Conductive Storm]] | [[#Frostbite]] or [[#Conduction]] |
+| Fire + Water | [[#Steam]] | [[#Scorch]] or [[#Frostbite]] |
+| Fire + Wind | [[#Plasma]] | [[#Scorch]] or [[#Gale]] |
+| Fire + Earth | [[#Magma]] | [[#Scorch]] or [[#Concussion]] |
+| Water + Wind | [[#Conductive Storm]] | [[#Frostbite]] or [[#Gale]] |
 | Water + Earth | [[#Mud]] | [[#Frostbite]] or [[#Concussion]] |
-| Wind + Earth | [[#Dust]] | [[#Conduction]] or [[#Concussion]] |
+| Wind + Earth | [[#Dust]] | [[#Gale]] or [[#Concussion]] |
 
 ### Steam
 

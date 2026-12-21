@@ -46,7 +46,7 @@ function readElements(input,cards){
   let [a,b]=m.split(' · ')[0].split(' + ').map(s=>E.findIndex(e=>e[0]===s))
   return [a,b,n,imgs[i],t]
  })
- if(E.some(e=>e.length!==7||!art[e[3]])||shared.length!==4||F.length!==6||F.some(([a,b,n,img])=>a<0||b<0||a===b||!art[img]))throw Error('Check Prima Magëia headings and card references')
+ if(E.some(e=>e.length!==8||!art[e[3]])||shared.length!==4||F.length!==6||F.some(([a,b,n,img])=>a<0||b<0||a===b||!art[img]))throw Error('Check Prima Magëia headings and card references')
  return {E,F,basic,shared,art,costs}
 }
 
@@ -97,14 +97,14 @@ export function buildCharacterBuilder(input,output){
 
  for(const sec of md.split(/^## /m).slice(1)){
  let branch=sec.split('\n')[0].trim()
- if(['Path map','Skill map'].includes(branch))continue
+ if(['Path map','Skill map','Consulta rápida'].includes(branch))continue
  groups[t].push(branch)
  for(const block of sec.split(t===5?/^#{3,4} /m:/^### /m).slice(1)){
  const name=block.split('\n')[0].trim()
  if(['Battle Master Initiate','Die Progression','Learn Maneuver'].includes(name))continue
  let body=block.slice(name.length).trim().split('> [!note]')[0].replace(/^> ?/gm,'').trim()
  const meta=body.split('\n')[0],ranks=meta.match(/\d+(?:\/\d+)*/)[0].split('/').map(Number)
- const requires=[...body.matchAll(/^.*?Requires.*$/gm)].flatMap(m=>[...m[0].matchAll(/\[\[#([^|\]]+)(?:\||\]\])/g)].map(v=>v[1])).filter(v=>!['Path map','Skill map'].includes(v))
+ const requires=[...body.matchAll(/^.*?Requires.*$/gm)].flatMap(m=>[...m[0].matchAll(/\[\[#([^|\]]+)(?:\||\]\])/g)].map(v=>v[1])).filter(v=>!['Path map','Skill map','Consulta rápida'].includes(v))
  const type=(t===3||t===10)?'Art':t>=4?'Major':/training/i.test(meta)?'Training':'Minor'
  const repeat=meta.includes('repeatable'),per=meta.includes('per rank')
  const gates=ranks.map(()=>[0,0])

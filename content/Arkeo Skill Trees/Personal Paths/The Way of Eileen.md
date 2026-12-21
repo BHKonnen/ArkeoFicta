@@ -10,6 +10,12 @@ cssclasses:
 
 **Personal Paths**
 
+## Consulta rápida
+
+- [[#Mnemonic Echos|How do I delay a spell?]]
+- [[#Psionic Exxet|Which psionic skills can I learn?]]
+- [[#Magëi Shojo|What does Magëi Shojo unlock?]]
+
 ## Path map
 
 **32 Major Points** across all three columns. A number in parentheses is the minimum already spent in that column. Prerequisites count toward it. Free skills grant no points.
@@ -18,7 +24,7 @@ cssclasses:
 
 > [!iji-map] The Way of Eileen
 >
-> > [!iji-0] [[#Mnemotechnics|Mnemotechnics]] · 10 pts
+> > [!iji-0] [[#Mnemonic Echos|Mnemonic Echos]] · 10 pts
 > > - **[[#Delayed Manifestation|Delayed Manifestation]]** · 1
 > >     - [[#Conditional Release|Conditional Release]] · 1
 > >         - [[#Mnemonic Imprint|Mnemonic Imprint]] · 1 (2+)
@@ -52,7 +58,7 @@ cssclasses:
 > >     - [[#A Hero Arrives!|A Hero Arrives!]] · 1
 > >             - ★ [[#We Are Both Eileen|We Are Both Eileen]] · 3 (6+)
 
-## Mnemotechnics
+## Mnemonic Echos
 
 [[#Path map|↑ Map]] · 10 Major Points
 
@@ -72,7 +78,7 @@ Set up to two perceptible triggers for a dormant spell. The first one to occur r
 
 ### Mnemonic Imprint
 
-**1 pt** · Major · Requires [[#Conditional Release|Conditional Release]] + 2 pts in Mnemotechnics · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires [[#Conditional Release|Conditional Release]] + 2 pts in Mnemonic Echos · [[#Path map|↑ Map]]
 
 You can imprint a dormant spell of level 3 or lower onto a nonmagical object. It remains dormant for up to 24 hours without Concentration and originates from the object when either of its chosen triggers occurs.
 
@@ -80,7 +86,7 @@ You can imprint a dormant spell of level 3 or lower onto a nonmagical object. It
 
 ### Colapse Echo
 
-**3 pts** · ★ Capstone · Requires [[#Mnemonic Imprint|Mnemonic Imprint]] + 6 pts in Mnemotechnics · [[#Path map|↑ Map]]
+**3 pts** · ★ Capstone · Requires [[#Mnemonic Imprint|Mnemonic Imprint]] + 6 pts in Mnemonic Echos · [[#Path map|↑ Map]]
 
 When an enemy you can see within 60 feet finishes casting an instantaneous spell of level 4 or lower, use your Reaction before it takes effect. If you have no dormant spell, force the caster to make an Intelligence save against your spell save DC.
 
@@ -98,7 +104,7 @@ When you delay a spell, you can wait until it manifests to choose its targets, d
 
 ### Parallel Processing
 
-**1 pt** · Major · Requires [[#Suspended Decision|Suspended Decision]] + 4 pts in Mnemotechnics · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires [[#Suspended Decision|Suspended Decision]] + 4 pts in Mnemonic Echos · [[#Path map|↑ Map]]
 
 When you create a dormant spell, you can prepare two different spells of the same level using a single spell slot, one of which can be unprepared. When the spell manifests, choose which spell takes effect. 
 
@@ -119,7 +125,7 @@ When you cast a spell that affects a Sphere, Cone, Cube, or Line, you can reshap
 
 ### Magical Palimpsest
 
-**1 pt** · Major · Requires [[#Geometric Reconfiguration|Geometric Reconfiguration]] + 5 pts in Mnemotechnics · [[#Path map|↑ Map]]
+**1 pt** · Major · Requires [[#Geometric Reconfiguration|Geometric Reconfiguration]] + 5 pts in Mnemonic Echos · [[#Path map|↑ Map]]
 
 As a Bonus Action, you can reshape the area of any ongoing spell, including another caster’s, using Geometric Reconfiguration without expending an additional use of that feature. You can reshape each spell only once.
 
