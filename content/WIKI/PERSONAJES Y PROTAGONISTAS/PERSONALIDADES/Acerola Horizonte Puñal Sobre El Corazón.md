@@ -70,7 +70,7 @@ Acerola se desplaza acompañada por una pequeña corte de acólitos y sirvientes
 
 ### **Cargos y delitos del Acueducto**
 
-En los carteles de anuncios emitidos en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]] y [[El Acueducto]], se le atribuyen los siguientes cargos penales\[3]\[5]:
+En los carteles de anuncios emitidos en Sorgente Prima y [[El Acueducto]], se le atribuyen los siguientes cargos penales\[3]\[5]:
 
 - **Piratería y saqueo**.
 - **Múltiples cargos de asesinatos y secuestros**.

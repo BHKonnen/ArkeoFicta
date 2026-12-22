@@ -24,7 +24,7 @@ campana:
 | [[Puerto Esmeralda]]   | [[Princesa Olruth Esmeralda Waripe]]                                                           | Principado integrante del [[Wën Wïtan Wämot]] | Norte del Albedrío, en las crestas de la Gran Antibahía. 750 000 habitantes.                             | Barcos, mapas, pieles, telas y maderas del norte.              | Antigua Wën-Waripe y gran puerto astillero del norte, conocido como la Ciudad del Guardián del Norte.             |
 | [[Wen-Waipo]]          | [[Princesa Amarantha Alabastro Espiral]]                                                       | Principado integrante del [[Wën Wïtan Wämot]] | Península de las Brujas, en la Alta Costa. Aproximadamente 150.000 habitantes. | Sin precisar. | Ciudad de las Brujas y sede del [[Círculo de la Luna]]. Sus menhires de jade y la [[Universidad de la Luna Llena]] son dos de sus referentes. |
 | [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]     | Junta Directiva de la [[Compañía Del Canal Occidental (C.C.O.)]]; CEO Duxe D4-V-1D de Sorgente | Compañía-Estado                               | Suroeste del Albedrío, al comienzo del Acueducto. Alrededor de 1 millón de habitantes.                   | Maquinaria pesada, autómatas, herramientas y armamento.        | Puerto clave entre la Bahía de las Repúblicas y el Albedrío, y capital de la C.C.O.                               |
-| [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]]     | El Duxe, Axel / A13-X                                                                          | Administración ejecutiva de la C.C.O.         | Extremo occidental del Acueducto. Población sin precisar.                                                | Industria mecanizada, transporte y manufactura.                | Co-capital terrestre e industrial de la C.C.O., levantada alrededor de una catarata que mueve su infraestructura. |
+| Sorgente Prima     | El Duxe, Axel / A13-X                                                                          | Administración ejecutiva de la C.C.O.         | Extremo occidental del Acueducto. Población sin precisar.                                                | Industria mecanizada, transporte y manufactura.                | Co-capital terrestre e industrial de la C.C.O., levantada alrededor de una catarata que mueve su infraestructura. |
 | [[Pekkia]]             | Autoridad pirata no especificada                                                               | República pirata del Libre Albedrío           | Suroeste del Albedrío, en el estuario del río Pekkia. Unos 200.000 habitantes.                            | Piratería, alcohol, contrabando, historias e ideas peligrosas. | Puerto fluvial y centro de la piratería del Mar Extraño.                                                          |
 
 ## Puertos menores
@@ -58,7 +58,7 @@ campana:
 - [[Puerto Esmeralda]]
 - [[Wen-Waipo]]
 - [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]
-- [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]]
+- Sorgente Prima
 - [[Pekkia]]
 
 ### Puertos menores

@@ -20,9 +20,9 @@ related_characters:
 related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
 related_entries:
-  - "[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]]"
+  - "Sorgente Prima"
   - "[[Fortaleza Prisión de Iserlohn]]"
-  - "[[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino]]"
+  - "[[WIKI/HANDOUTS/Escriba del peregrino (ENTRADAS)]]"
 ---
 
 # I.P.A.
@@ -33,7 +33,7 @@ related_entries:
 | --------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------- |
 | **Nombre oficial**                | Industrias Pesadas Acueducto (I.P.A.)                            |                                                      |
 | **Matriz corporativa**            | [[Compañía Del Canal Occidental (C.C.O.)                         \| Compañía del Canal Occidental (C.C.O.)]] / La Fuente |
-| **Sede principal**                | El Bastión, puerta suroeste de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]]                |                                                      |
+| **Sede principal**                | El Bastión, puerta suroeste de Sorgente Prima                |                                                      |
 | **Especialización**               | Metalurgia avanzada, fabricación de autómatas y armada sintética |                                                      |
 | **Comandante de flota destacado** | Almirante-sintético VOR-89                                       |                                                      |
 | **Estatus ejecutivo reciente**    | Activos fusionados con los del Duxe de Sorgente en 3033 C.S.     |                                                      |
@@ -77,4 +77,4 @@ Los Papeles de Mediamejilla, documentos secretos filtrados del antiguo alcaide d
 - **[[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]]:** matriz corporativa y estructura que sostiene La Fuente.
 - **[[Mercucho Arjenso]]:** antiguo accionista mayoritario desplazado durante la OPA de 3033 C.S.
 - **[[Fortaleza Prisión de Iserlohn|Iserlohn]]:** institución penitenciaria vinculada a los registros que comprometen a la I.P.A.
-- **[[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino]]:** publicación relevante para la investigación de los acontecimientos de 3033 C.S.
+- **[[WIKI/HANDOUTS/Escriba del peregrino (ENTRADAS)]]:** publicación relevante para la investigación de los acontecimientos de 3033 C.S.

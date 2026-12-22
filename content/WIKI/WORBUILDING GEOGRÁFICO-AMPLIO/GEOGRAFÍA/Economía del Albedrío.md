@@ -35,7 +35,7 @@ El comercio del [[El Mar del Albedrío|Mar del Albedrío]] se concentra en el in
 | [[Puerto Esmeralda]] | Astilleros, barcos y productos del norte, en especial pieles. | La construcción naval genera una fuerte demanda de madera. Los barcos y las pieles figuran entre sus exportaciones. |
 | [[Wen-Waipo\|Waipo]] | Estudios de magia, magos, objetos mágicos y orfebrería. | La Ciudad de las Brujas atrae estudiantes y otros puertos obtienen allí objetos mágicos y servicios de magos. Su producción de alimentos le da una autosuficiencia relativa. |
 | [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] | Mercancías llegadas del este y constructos. | Gran puerto comercial del extremo albedriano del Acueducto. Recibe mercancías y peregrinos procedentes de la Bahía de las Repúblicas y exporta constructos. |
-| [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA\|Sorgente Prima]] | Constructos, manufacturas y servicios de transporte. | Su actividad industrial y comercial está ligada al Acueducto. Es la puerta del corredor en la Bahía de las Repúblicas. |
+| Sorgente Prima | Constructos, manufacturas y servicios de transporte. | Su actividad industrial y comercial está ligada al Acueducto. Es la puerta del corredor en la Bahía de las Repúblicas. |
 | [[Pekkia]] | Ron, otras bebidas alcohólicas y mercancías de contrabando. | La piratería aporta bienes capturados que vuelven a circular a través del puerto. |
 | [[Wën-Wareni]] | Artículos de oro. | La Ciudad de los Puentes obtiene ingresos del pontazgo, el cobro por cruzar sus puentes. |
 | [[Wën Wabät\|Wën Wäbat]] | Venenos. | La Ciudad de los Venenos es un centro de producción. Parte de ese comercio circula por vías ilícitas. |

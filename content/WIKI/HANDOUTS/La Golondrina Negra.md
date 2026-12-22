@@ -15,18 +15,17 @@ related_characters:
   - "[[Altano]]"
   - "[[Obo]]"
   - "[[Stardust]]"
-  - "[[Notion/Arkeo Ficta/Player Characters/Characters/Giovanny]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Giovanny]]"
   - "[[Krovvalu]]"
-  - "[[Notion/Arkeo Ficta/Player Characters/Characters/Thurs]]"
-  - "[[Notion/Arkeo Ficta/Player Characters/Characters/Komali]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Thurs]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Komali]]"
   - "[[Myk Ill]]"
   - "[[Ulfur]]"
   - "[[Dartil El Viejo]]"
   - "[[Cayetano Mediamejilla]]"
 related_groups:
   - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
-related_entries:
-  - "[[Notion/Arkeo Ficta/Catálogo de Barcos y Mejoras|Catálogo de Barcos y Mejoras]]"
+related_entries: []
 ---
 
 # La Golondrina Negra

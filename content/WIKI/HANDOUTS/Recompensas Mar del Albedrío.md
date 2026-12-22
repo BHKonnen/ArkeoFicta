@@ -11,7 +11,6 @@ tags:
 handout_type: registro-de-recompensas
 campana:
   - albedrio
-source_note: "[[Notion/Arkeo Ficta/Recompensas|Recompensas]]"
 ---
 
 # Recompensas Mar del Albedrío

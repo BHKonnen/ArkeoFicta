@@ -22,7 +22,7 @@ Parte de [[Wen-Waipo|Waipó]] y cruza el estrecho en barco. Se conecta con la Tr
 
 ## Travesía Solar
 
-La Travesía Solar nace en la bahía de las Repúblicas y conserva el trazado de la antigua conexión entre Primordia y Carth. Parte de Bloburgo, recorre el sur hasta Maravela, cruza la bahía hacia [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA|Sorgente Prima]] y sigue el canal hasta [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima|Brotante]]. Desde allí se navega por el sur del Mar del Albedrío hasta Iserb.
+La Travesía Solar nace en la bahía de las Repúblicas y conserva el trazado de la antigua conexión entre Primordia y Carth. Parte de Bloburgo, recorre el sur hasta Maravela, cruza la bahía hacia Sorgente Prima y sigue el canal hasta [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima|Brotante]]. Desde allí se navega por el sur del Mar del Albedrío hasta Iserb.
 
 ## Travesía de las Espinas
 

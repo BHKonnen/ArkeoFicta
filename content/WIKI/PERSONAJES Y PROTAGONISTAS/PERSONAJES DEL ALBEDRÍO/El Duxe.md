@@ -22,7 +22,7 @@ related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
   - "[[I.P.A.]]"
 related_entries:
-  - "[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]]"
+  - "Sorgente Prima"
   - "[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]"
 related_events: []
 ---
@@ -42,11 +42,11 @@ related_events: []
 > | **Alias** | Axel; Unidad A.13.X; Duxe de Sorgente |
 > | **Ocupación** | CEO y máxima autoridad ejecutiva de la C.C.O. |
 > | **Naturaleza** | Constructo |
-> | **Última ubicación conocida** | [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]] |
+> | **Última ubicación conocida** | Sorgente Prima |
 > | **Vínculos** | [[I.P.A.]]; [[Mercucho Arjenso]]; [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] |
 
 # El Duxe
 
-**El Duxe**, también conocido como **Axel**, **Unidad A.13.X** o **A13-X**, es la máxima autoridad ejecutiva de la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] y el dirigente de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA|Sorgente Prima]]. Tras la reestructuración corporativa de 3033, asumió el cargo de CEO y principal accionista de la compañía.
+**El Duxe**, también conocido como **Axel**, **Unidad A.13.X** o **A13-X**, es la máxima autoridad ejecutiva de la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] y el dirigente de Sorgente Prima. Tras la reestructuración corporativa de 3033, asumió el cargo de CEO y principal accionista de la compañía.
 
 La fusión entre la infraestructura privada de A13-X y los activos de la [[I.P.A.]] permitió una OPA hostil que desplazó a [[Mercucho Arjenso]] y a la Sociedad Wattan de la dirección efectiva de la C.C.O. Desde entonces controla la administración ejecutiva del Acueducto y la movilización de su infraestructura industrial.

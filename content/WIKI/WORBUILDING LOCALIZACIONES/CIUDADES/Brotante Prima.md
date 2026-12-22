@@ -36,7 +36,7 @@ location_type: city
 
 ## Resumen
 
-Brotante Prima es una ciudad portuaria e industrial de la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] y una de sus dos capitales, junto a [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA|Sorgente Prima]]. Se alza en el extremo oriental de [[El Acueducto]], junto a la Costa Estancada, y sirve de puerta de entrada al [[El Mar del Albedrío|Mar del Albedrío]].
+Brotante Prima es una ciudad portuaria e industrial de la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] y una de sus dos capitales, junto a Sorgente Prima. Se alza en el extremo oriental de [[El Acueducto]], junto a la Costa Estancada, y sirve de puerta de entrada al [[El Mar del Albedrío|Mar del Albedrío]].
 
 ## Mapa
 
