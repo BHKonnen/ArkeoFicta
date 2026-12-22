@@ -1,0 +1,56 @@
+// Run in a fresh checkout. The input directory is never modified.
+import fs from 'node:fs'
+import path from 'node:path'
+import assert from 'node:assert/strict'
+import { createRequire } from 'node:module'
+const root=process.cwd()
+const yaml=createRequire(path.join(root,'package.json'))('yaml')
+const config=yaml.parse(fs.readFileSync('quartz.config.yaml','utf8'))
+assert(config.configuration.ignorePatterns.includes('Arkeo Skill Trees/**'),'Falta la exclusión de Skill Trees')
+const routes=JSON.parse(fs.readFileSync(new URL('./rutas-ellea.json',import.meta.url)))
+const source=process.argv[2]||'content', out=process.argv[3]||'ellea-mapped'
+const key=s=>s.normalize('NFC').toLowerCase()
+const old=new Set(Object.values(routes)), seen=new Set(), jobs=[]
+function map(s){
+ if(Object.hasOwn(routes,s))return routes[s]
+ if(old.has(s))return s
+ if(/^WIKI\/HANDOUTS\//.test(s))return s.replace(/^WIKI\/HANDOUTS\//,'handouts/')
+ if(/^WIKI\//.test(s))return s.slice(5)
+ if(/^attachments\/(TEMPLATES|Excalidraw)\//.test(s))return s.slice(12)
+ return s
+}
+function walk(dir,base=''){
+ for(const f of fs.readdirSync(dir,{withFileTypes:true})){
+  const rel=base+f.name, file=path.join(dir,f.name)
+  assert(!f.isSymbolicLink(),rel)
+  if(f.isDirectory()){walk(file,rel+'/');continue}
+  const dest=map(rel)
+  assert(!/(^|\/)privadas(\/|$)/i.test(dest),'Ruta privada: '+rel)
+  if(/\.base$/i.test(dest))assert(dest==='DATABASES/ARKEOFICTA ENTRADAS.base','Base no autorizada: '+rel)
+  assert(!/\.excalidraw(?:\.md)?$/i.test(dest),'Dibujo sin revisar: '+rel)
+  assert(!/[\\:]/.test(dest)&&!dest.split('/').some(x=>['','.','..'].includes(x)),dest)
+  assert(!seen.has(key(dest)),'Colisión, revisar las dos versiones de '+dest)
+  seen.add(key(dest))
+  if(/\.md$/i.test(rel)&&!old.has(dest))throw Error('Nota sin aprobar en rutas-ellea.json: '+rel)
+  if(/skill trees/i.test(dest))assert(dest.startsWith('Arkeo Skill Trees/'),dest)
+  jobs.push({file,dest})
+ }
+}
+walk(source)
+for(const name of ['index.md','DATABASES/ARKEOFICTA ENTRADAS.base',...Object.values(routes).filter(x=>x.startsWith('Arkeo Skill Trees/'))])
+ assert(jobs.some(j=>j.dest===name),'Falta '+name)
+fs.mkdirSync(out)
+for(const {file,dest} of jobs){
+ const to=path.join(out,dest)
+ fs.mkdirSync(path.dirname(to),{recursive:true})
+ if(!dest.endsWith('.md')){fs.copyFileSync(file,to);continue}
+ const md=fs.readFileSync(file,'utf8')
+ const mapped=md.replace(/(\[\[)([^\]|#\n]+?)(\\?)(?=[|#\]])/g,(all,start,target,esc)=>{
+  if(!target.includes('/'))return all
+  const ext=target.endsWith('.md')?'':'.md'
+  const result=Object.hasOwn(routes,target+ext)?routes[target+ext].slice(0,ext?-3:undefined):map(target)
+  return start+result+esc
+ })
+ fs.writeFileSync(to,mapped)
+}
+console.log('Ellea: '+jobs.length+' archivos preparados en '+out)
