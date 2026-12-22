@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-18T12:49:25.429Z
-modified: 2026-11-18T12:49:25.429Z
-published: 2026-11-18T12:49:25.429Z
+modified: 2026-12-22T11:39:46.445Z
+published: 2026-12-22T11:39:46.445Z
 resumen: Las cinco rutas principales de peregrinación hacia Iserb a través del Mar del Albedrío.
 topic: geobiologia
 multi_tag:
@@ -22,7 +22,7 @@ Parte de [[Wen-Waipo|Waipó]] y cruza el estrecho en barco. Se conecta con la Tr
 
 ## Travesía Solar
 
-La Travesía Solar nace en la bahía de las Repúblicas y conserva el trazado de la antigua conexión entre Primordia y Carth. Parte de Bloburgo, recorre el sur hasta Maravela, cruza la bahía hacia [[SORGENTE PRIMA|Sorgente Prima]] y sigue el canal hasta [[Brotante Prima|Brotante]]. Desde allí se navega por el sur del Mar del Albedrío hasta Iserb.
+La Travesía Solar nace en la bahía de las Repúblicas y conserva el trazado de la antigua conexión entre Primordia y Carth. Parte de Bloburgo, recorre el sur hasta Maravela, cruza la bahía hacia [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA|Sorgente Prima]] y sigue el canal hasta [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima|Brotante]]. Desde allí se navega por el sur del Mar del Albedrío hasta Iserb.
 
 ## Travesía de las Espinas
 

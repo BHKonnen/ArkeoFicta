@@ -14,7 +14,7 @@ publish: true
 >
 > # Giovanny Giorgio
 >
-> ![[TEMPLATES/SAVE FOLDER/12582a5c-106f-4354-bc36-a92c524d539c.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/12582a5c-106f-4354-bc36-a92c524d539c.png|240]]]
 >
 > ###### Identidad
 >

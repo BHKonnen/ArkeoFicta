@@ -3,15 +3,15 @@ publish: true
 aliases:
   - Belbin "El Bardo"
 created: 2026-09-21T21:31:10.750Z
-modified: 2026-12-04T19:17:23.227Z
-published: 2026-12-04T19:17:23.227Z
+modified: 2026-12-22T11:39:53.169Z
+published: 2026-12-22T11:39:53.169Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
   - "[[Belbin El Libre]]"
-  - "[[Arlequín]]"
+  - "[[WIKI/LORENA CONJUNTA/9 Corazones/Arlequín]]"
   - "[[Reineri]]"
 related_groups:
   - "[[Piratas Morados]]"
@@ -23,7 +23,7 @@ related_groups:
 >
 > # Belbin "El Bardo"
 >
-> ![[TEMPLATES/SAVE FOLDER/111afa5a-3cc2-46cf-a7a1-33163dd295e2.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/111afa5a-3cc2-46cf-a7a1-33163dd295e2.png|240]]
 >
 > ###### Identidad
 >
@@ -48,10 +48,10 @@ Es una mediana de complexión ágil, cabello rubio, que suele llevar recogido en
 
 Nació en 3001 CS. Recibió su nombre de su tío, [[Belbin El Libre|Belbin el Libre]].
 
-También mantiene una estrecha relación familiar con el **Duxe Axel (A13-X)**, máxima autoridad  de [[Sorgente Prima]]. Ambos compartieron  viajes y aventuras en el pasado antes de que Axel asumiera el mando ejecutivo de la C.C.O.
+También mantiene una estrecha relación familiar con el **Duxe Axel (A13-X)**, máxima autoridad  de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]]. Ambos compartieron  viajes y aventuras en el pasado antes de que Axel asumiera el mando ejecutivo de la C.C.O.
 
 ## La mujer del pelo rosa
 
 Belbin busca a una mujer de extraordinaria belleza que aparece repetidamente en sus ilusiones. La figura tiene el cabello rosa y unas larguísimas orejas élficas.
 
-La mujer es **[[Reineri]] Komnene**, con quien mantenía una relacción que desapareció tras caer en manos de la C.C.O. Durante su estancia en [[Sorgente Prima]], Belbin llegó a un acuerdo con [[Obo]] y [[los Peregrinos Sordos]] para que investigaran la identidad y el paradero de la elfa mientras recorrían [[el Mar del Albedrío]].
+La mujer es **[[Reineri]] Komnene**, con quien mantenía una relacción que desapareció tras caer en manos de la C.C.O. Durante su estancia en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]], Belbin llegó a un acuerdo con [[Obo]] y [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] para que investigaran la identidad y el paradero de la elfa mientras recorrían [[El Mar del Albedrío]].

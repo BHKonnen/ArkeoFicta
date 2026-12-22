@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:13.056Z
-modified: 2026-11-30T07:43:37.953Z
-published: 2026-11-30T07:43:37.953Z
+modified: 2026-12-22T11:37:54.019Z
+published: 2026-12-22T11:37:54.019Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -21,7 +21,7 @@ related_entries: []
 >
 > # Chef
 >
-> ![[TEMPLATES/SAVE FOLDER/1640ac7a-f43e-49b7-a15e-16d98ece1fdc.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/1640ac7a-f43e-49b7-a15e-16d98ece1fdc.png|240]]]
 >
 > ###### Identidad
 >

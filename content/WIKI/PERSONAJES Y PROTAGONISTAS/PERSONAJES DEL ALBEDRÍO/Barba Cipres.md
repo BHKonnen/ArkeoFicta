@@ -14,7 +14,7 @@ publish: true
 >
 > # Barba Cipres
 >
-> ![[TEMPLATES/SAVE FOLDER/b7f1fbc9-cbe7-4ffb-a9ad-47c60f7bbad0.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/b7f1fbc9-cbe7-4ffb-a9ad-47c60f7bbad0.png|240]]]
 >
 > ###### Identidad
 >

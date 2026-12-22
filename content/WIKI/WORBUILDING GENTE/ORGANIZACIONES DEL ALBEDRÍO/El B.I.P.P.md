@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:29.259Z
-modified: 2026-11-13T10:44:01.277Z
-published: 2026-11-13T10:44:01.277Z
+modified: 2026-12-22T11:39:45.980Z
+published: 2026-12-22T11:39:45.980Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -25,7 +25,7 @@ related_groups:
 | **Tipo** | Organización o barco de préstamos piratas |
 | **Figura conocida** | [[Tiskarr el Masticadientes]] |
 | **Entidad asociada** | [[Piratas Amarillos]] |
-| **Presencia conocida** | La Curva, [[Brotante Prima]] |
+| **Presencia conocida** | La Curva, [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] |
 
 ---
 
@@ -55,7 +55,7 @@ Un artículo del _Escriba del Peregrino_ registra el colapso de las finanzas del
 
 - [[Piratas Amarillos]]
 - [[Tiskarr el Masticadientes]]
-- [[Brotante Prima]]
+- [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]
 
 ## Papel entre los Piratas Amarillos
 

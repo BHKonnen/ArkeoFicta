@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Olga Oro Oloid
 created: 2026-11-23T11:58:33.261Z
-modified: 2026-12-04T18:35:09.567Z
-published: 2026-12-04T18:35:09.567Z
+modified: 2026-12-22T11:38:41.872Z
+published: 2026-12-22T11:38:41.872Z
 character_type: minor
 estado_vital: vivo
 campana:

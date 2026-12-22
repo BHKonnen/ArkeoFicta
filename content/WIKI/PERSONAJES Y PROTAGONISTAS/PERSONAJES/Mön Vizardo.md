@@ -4,14 +4,14 @@ aliases:
   - Mön Wizardo
   - Món Vizardo
 created: 2026-02-08T17:05:38.327Z
-modified: 2026-11-30T07:37:37.242Z
-published: 2026-11-30T07:37:37.242Z
+modified: 2026-12-22T11:39:45.292Z
+published: 2026-12-22T11:39:45.292Z
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - "[[Giovanny Giorgio]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Giovanny Giorgio]]"
   - "[[Ariskka Vizardo]]"
   - "[[Mercucho Arjenso]]"
   - "[[Selune Enneangeli]]"
@@ -29,7 +29,7 @@ related_entries:
 >
 > # Mön Vizardo
 >
-> ![[TEMPLATES/SAVE FOLDER/57b43afa-855e-47a8-9ef9-61e212ea5599.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/57b43afa-855e-47a8-9ef9-61e212ea5599.png|240]]
 >
 > ###### Identidad
 >
@@ -42,7 +42,7 @@ related_entries:
 > | **Edad** | Alrededor de 1 700 años |
 > | **Actividad conocida** | Trueque de objetos mágicos y curiosidades |
 > | **Última ubicación conocida** | No documentada todavía |
-> | **Relaciones** | [[Giovanny Giorgio]]; [[Ariskka Vizardo]]; [[Mercucho Arjenso]] |
+> | **Relaciones** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Giovanny Giorgio]]; [[Ariskka Vizardo]]; [[Mercucho Arjenso]] |
 > | **Afiliación** | [[Magia El Aquelarre]] (Comité para la Administración de la Copa del Anfitrión) |
 > | **Función en el comité** | Maldiciones y seguridad |
 > | **Actividad en el Aquelarre** | Voluntario de identificación gratuita de objetos malditos |
@@ -61,13 +61,13 @@ Es alto, de ojos y cabello largos de un amarillo pajizo. Viste una túnica blanc
 
 Mön forma parte del Comité para la Administración de la Copa del Anfitrión de [[Magia El Aquelarre]], donde se encarga de **maldiciones y seguridad**. Es bicampeón de la Copa del Anfitrión.
 
-Su establecimiento, antes conocido como [[Selune Sivilant Secrets]], opera actualmente de forma permanente en [[Brotante Prima]] bajo el nombre de Mön Monsterous Maledictions.
+Su establecimiento, antes conocido como [[Selune Sivilant Secrets]], opera actualmente de forma permanente en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] bajo el nombre de Mön Monsterous Maledictions.
 
 ---
 
 ### Relaciones conocidas
 
-Mön conoce a [[Giovanny Giorgio]] a través de Adaresa, hermana de Giovanny y cuñada de Mön.
+Mön conoce a [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Giovanny Giorgio]] a través de Adaresa, hermana de Giovanny y cuñada de Mön.
 
 - [[Ariskka Vizardo]]: Actual pareja
 - [[Mercucho Arjenso]]: Actual mecenas

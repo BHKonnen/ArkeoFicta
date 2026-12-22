@@ -1,10 +1,10 @@
 ---
 publish: true
 created: 2026-12-01T15:37:06.939Z
-modified: 2026-12-01T15:40:15.103Z
-published: 2026-12-01T15:40:15.103Z
+modified: 2026-12-22T11:39:12.906Z
+published: 2026-12-22T11:39:12.906Z
 tags:
-  - handouts
+  - "#handouts"
 resumen: Poemas y rimas de Pazzo el Payaso, agrupados por las personas a quienes se dirigen o mencionan.
 handout_type: poema
 campana:
@@ -14,16 +14,16 @@ related_groups: []
 related_events: []
 related_entries: []
 related_characters:
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Pazzo El Payaso]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Altano]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Mik-Yll]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Thurs]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Mercucho Arjenso]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Anatar Li Stalhi]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Lady Isbel Bellona]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Gonsalo Ponto - El Segundo Rey de los Piratas]]"
-  - "[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/El Profeta]]"
+  - "[[Pazzo El Payaso]]"
+  - "[[Altano]]"
+  - "[[Mik-Yll]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Thurs]]"
+  - "[[Mercucho Arjenso]]"
+  - "[[Anatar Li Stalhi]]"
+  - "[[Lady Isbel Bellona]]"
+  - "[[Gonsalo Ponto - El Segundo Rey de los Piratas]]"
+  - "[[El Profeta]]"
 ---
 
 # Los Poemas de Pazzo

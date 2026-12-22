@@ -38,8 +38,8 @@ location_type: city
 > | **Región** | Archipiélago de cuatro islas del Albedrío |
 > | **Gobernante** | Kanthan Hen-Zansen y el Clan Hen-Zansen |
 > | **Tipo de gobierno** | Archiardunado asociado a [[Iserb]] y observador del [[Wën Wïtan Wämot]] |
-> | **Grupos relacionados** | [[WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]],[[WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md|Wën Wïtan Wämot]] |
-> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Kanthan Hen-Zansen.md|Kanthan Hen-Zansen]] |
+> | **Grupos relacionados** | [[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]],[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md|Wën Wïtan Wämot]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Kanthan Hen-Zansen.md|Kanthan Hen-Zansen]] |
 
 ## Resumen
 

@@ -8,8 +8,8 @@ aliases:
   - Ciudad de los Venenos
   - Ciudad del Veneno del Sur
 created: 2026-11-23T11:26:14.824Z
-modified: 2026-12-04T19:25:34.243Z
-published: 2026-12-04T19:25:34.243Z
+modified: 2026-12-22T11:39:44.477Z
+published: 2026-12-22T11:39:44.477Z
 resumen: Ciudad de las Orillas Ponzoñosas construida sobre los bancos e islas de la desembocadura del río Atrábilis.
 topic: geobiologia
 location_type: city
@@ -54,7 +54,7 @@ El Atrábilis desciende de forma serpenteante desde los montes de Pantarota. Sus
 
 La toxicidad del agua no actúa de inmediato: sus efectos se manifiestan con una exposición prolongada. El río es también una vía de comunicación cotidiana. Muchos desplazamientos se hacen en barcazas o pontones tirados por distintas clases de seres anfibios.
 
-Buena parte de Wabät está construida en madera. Las casas se levantan sobre pilotes para mantenerlas por encima de las aguas del río y de sus crecidas. En algunas islas también hay construcciones de arcilla y ladrillo, entre ellas el palacio y edificaciones del Barrio del Puente. Entre la arena sobresalen ruinas semihundidas, parecidas a las de [[Brotante Prima]]. Algunas sirven de base para asentamientos más recientes.
+Buena parte de Wabät está construida en madera. Las casas se levantan sobre pilotes para mantenerlas por encima de las aguas del río y de sus crecidas. En algunas islas también hay construcciones de arcilla y ladrillo, entre ellas el palacio y edificaciones del Barrio del Puente. Entre la arena sobresalen ruinas semihundidas, parecidas a las de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]. Algunas sirven de base para asentamientos más recientes.
 
 ## Barrios y habitantes
 
@@ -92,12 +92,12 @@ Agripina mantiene además una relación complicada, con [[Agaraphon Rrrôn]], mi
 
 ### El ataque a la asamblea del Wämot
 
-Durante una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en Wabät, un ataque interrumpió la reunión. La noticia [«Las princesas embarradas»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-las-princesas-embarradas) relata que se sospechaba que [[Las Gamakas]] habían servido de distracción antes de que grupos de [[Los Piratas Verdes|Piratas Verdes]], entre ellos Amilwa, atacaran a los asistentes. Tras lo sucedido, el Wämot y el [[Templus Magistratus]] intercambiaron acusaciones y se reclamó una investigación.
+Durante una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en Wabät, un ataque interrumpió la reunión. La noticia [«Las princesas embarradas»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas) relata que se sospechaba que [[Las Gamakas]] habían servido de distracción antes de que grupos de [[Los Piratas Verdes|Piratas Verdes]], entre ellos Amilwa, atacaran a los asistentes. Tras lo sucedido, el Wämot y el [[Templus Magistratus]] intercambiaron acusaciones y se reclamó una investigación.
 
 El artículo también recoge la precaria situación económica de la princesa anfitriona, el rescate previo del Wämot y rumores sobre tráfico de esclavos y sus relaciones con Agaraphon y Mijxael.
 
 ### Acontecimientos posteriores
 
-La noticia [«Barba Ciprés vive: la lucha sigue»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-barba-cipres-vive-la-lucha-sigue) informa del regreso de Barba Ciprés al mando de los Verdes y de la muerte del [[Comodoro Mijxael]] durante una disputa interna en Tarrade. Por su parte, [«Todas las miradas en Waipo»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-todas-las-miradas-en-waipo-el-wamot-ante-su-prueba-mas-dificil) sitúa a Agripina entre las aliadas de Amarantha y Olruth antes de la siguiente reunión del Wämot.
+La noticia [«Barba Ciprés vive: la lucha sigue»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-barba-cipres-vive-la-lucha-sigue) informa del regreso de Barba Ciprés al mando de los Verdes y de la muerte del [[Comodoro Mijxael]] durante una disputa interna en Tarrade. Por su parte, [«Todas las miradas en Waipo»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-todas-las-miradas-en-waipo-el-wamot-ante-su-prueba-mas-dificil) sitúa a Agripina entre las aliadas de Amarantha y Olruth antes de la siguiente reunión del Wämot.
 
 Los ataques recientes de piratas rojos también dejaron barrios de las orillas quemados; queda por documentar su alcance.

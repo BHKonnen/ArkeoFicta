@@ -4,10 +4,10 @@ aliases:
   - Golondrina Negra
   - Hoja de barco de los Peregrinos Sordos
 created: 2026-11-30T08:13:29.833Z
-modified: 2026-11-30T09:28:10.303Z
-published: 2026-11-30T09:28:10.303Z
+modified: 2026-12-22T11:39:33.795Z
+published: 2026-12-22T11:39:33.795Z
 tags:
-  - handouts
+  - "#handouts"
 handout_type: ficha-de-barco
 campana:
   - albedrio
@@ -15,23 +15,23 @@ related_characters:
   - "[[Altano]]"
   - "[[Obo]]"
   - "[[Stardust]]"
-  - "[[Giovanny]]"
+  - "[[Notion/Arkeo Ficta/Player Characters/Characters/Giovanny]]"
   - "[[Krovvalu]]"
-  - "[[Thurs]]"
-  - "[[Komali]]"
+  - "[[Notion/Arkeo Ficta/Player Characters/Characters/Thurs]]"
+  - "[[Notion/Arkeo Ficta/Player Characters/Characters/Komali]]"
   - "[[Myk Ill]]"
   - "[[Ulfur]]"
   - "[[Dartil El Viejo]]"
   - "[[Cayetano Mediamejilla]]"
 related_groups:
-  - "[[Los Peregrinos Sordos]]"
+  - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 related_entries:
   - "[[Notion/Arkeo Ficta/Catálogo de Barcos y Mejoras|Catálogo de Barcos y Mejoras]]"
 ---
 
 # La Golondrina Negra
 
-> [!info] Navío de los [[Los Peregrinos Sordos]]
+> [!info] Navío de los [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]
 > **Tipo:** Navío corsario · **Precio de catálogo:** 35 000 pp
 >
 > **Perfil:** Ágil, peligroso y con amplio arsenal. El catálogo lo describe como el corsario prototípico de un capitán pirata; ha sembrado el terror en tres mares y se vendía con tripulación incluida.
@@ -52,7 +52,7 @@ related_entries:
 
 ## Tripulación
 
-- [[Los Peregrinos Sordos]]: 7 integrantes.
+- [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]: 7 integrantes.
 - Valerian Gael.
 - [[Dartil El Viejo]]: borracho oficial y personal de la taberna.
 - Joven con cangrejismo: grumete.

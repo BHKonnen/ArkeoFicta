@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.931Z
-modified: 2026-11-30T07:44:13.601Z
-published: 2026-11-30T07:44:13.601Z
+modified: 2026-12-22T11:39:11.369Z
+published: 2026-12-22T11:39:11.369Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -21,7 +21,7 @@ related_characters:
 >
 > # Ámel Pantagarga
 >
-> ![[TEMPLATES/SAVE FOLDER/2e412a9a-3ad5-4a72-9242-5b8ef412769b.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/2e412a9a-3ad5-4a72-9242-5b8ef412769b.png|240]]]
 >
 > ###### Identidad
 >
@@ -66,7 +66,7 @@ A lo largo de su vida ha acumulado un extenso legado de descubrimientos, aprend�
 
 Durante la **745.ª edición de M4GÍ4S EL AQUELARRE**, imparte una clase magistral dedicada a la Mejanomagëia y la Transmutación. La convención se celebra en el pecio de _La Niña_ durante la tercera semana del primer mes del año, y reúne a algunas de las figuras más reconocidas del panorama mágico de Primordia.
 
-En esta edición comparte cartel con otros destacados eruditos y especialistas arcanos, entre ellos [[Ergonomía Sincera]], [[Soplillo el Encantador]], [[Mirha y Margoth]], [[Aranceli]] y [[Menos-0]]
+En esta edición comparte cartel con otros destacados eruditos y especialistas arcanos, entre ellos [[Ergonomía Sincera]],[[Soplillo el encantador]]], [[Mirha y Margoth]], [[Aranceli]] y [[Menos-0]]
 
 ## Legado y Aportaciones
 

@@ -5,8 +5,8 @@ aliases:
   - Acerola Horizonte Espada Sobre El Corazón
   - La Cazapiratas
 created: 2026-02-08T17:05:38.615Z
-modified: 2026-11-30T07:53:37.158Z
-published: 2026-11-30T07:53:37.158Z
+modified: 2026-12-22T11:41:06.171Z
+published: 2026-12-22T11:41:06.171Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -28,7 +28,7 @@ related_entries: []
 >
 > # Acerola Horizonte Puñal Sobre el Corazón
 >
-> ![[TEMPLATES/SAVE FOLDER/8fedabb8-a6f7-462d-9dbc-d05b68fce27d.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/8fedabb8-a6f7-462d-9dbc-d05b68fce27d.png|240]]
 >
 > ###### Identidad
 >
@@ -70,7 +70,7 @@ Acerola se desplaza acompañada por una pequeña corte de acólitos y sirvientes
 
 ### **Cargos y delitos del Acueducto**
 
-En los carteles de anuncios emitidos en [[Sorgente Prima]] y [[el Acueducto]], se le atribuyen los siguientes cargos penales\[3]\[5]:
+En los carteles de anuncios emitidos en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA]] y [[El Acueducto]], se le atribuyen los siguientes cargos penales\[3]\[5]:
 
 - **Piratería y saqueo**.
 - **Múltiples cargos de asesinatos y secuestros**.
@@ -83,13 +83,13 @@ En los carteles de anuncios emitidos en [[Sorgente Prima]] y [[el Acueducto]], s
 
 #### **Operación en la Fortaleza de Peralte del Lago**
 
-Durante los sucesos en la fortaleza de Peralte, tras la inundación del primer piso del ascensor, [[los peregrinos sordos]] se toparon con [[Eritzabez]] emergiendo del agua portando la cabeza de un vampiro decapitado. [[Eritzabez]] presentó formalmente a su señora, Acerola, al grupo. Se reveló que Acerola se había desplazado hasta la fortaleza debido a que miembros disidentes de **[[La Perdición del Amanecer]]** (una facción de piratas [[vampiros]]) se habían ocultado allí y acudió personalmente para eliminarlos.
+Durante los sucesos en la fortaleza de Peralte, tras la inundación del primer piso del ascensor, [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] se toparon con [[Eritzabez]] emergiendo del agua portando la cabeza de un vampiro decapitado. [[Eritzabez]] presentó formalmente a su señora, Acerola, al grupo. Se reveló que Acerola se había desplazado hasta la fortaleza debido a que miembros disidentes de **[[La Perdición del Amanecer]]** (una facción de piratas [[Vampiros]]) se habían ocultado allí y acudió personalmente para eliminarlos.
 
 #### **Tupak**
 
-Acerola es la madre biológica de Tupak el genási, junto con un carretero de la ciudad de Sorgente. Al que conoció durante su tiempo en [[la banda del segundo Rey]] De los piratas. Acerola conoce [[la Balada del Reloj Derrocado]], e insistió a su hijo que los que la saben solo pueden ser [[vampiros]] o payasos.
+Acerola es la madre biológica de Tupak el genási, junto con un carretero de la ciudad de Sorgente. Al que conoció durante su tiempo en [[La Banda del Segundo Rey]] De los piratas. Acerola conoce [[La Balada del Reloj Derrocado]], e insistió a su hijo que los que la saben solo pueden ser [[Vampiros]] o payasos.
 
 #### **Relaciones diplomáticas y de poder**
 
 - **Santa Fortuna:** En los bajos fondos y pecios de Santa Fortuna, Madam MM (gerente del local _Quilla Contra Quilla_) mantiene relaciones estables e incluso se lleva bien tanto con con Acerola.
-- **El Templus Magistratus:** En las reuniones secretas de alta seguridad de [[Iserb]], las altas autoridades como el Alto Vigilio (Urbino Gonzzola) admiten la dificultad de lidiar con las repercusiones e interacciones de agentes como _Espada_ en [[el Mar del Albedrío]].
+- **El Templus Magistratus:** En las reuniones secretas de alta seguridad de [[Iserb]], las altas autoridades como el Alto Vigilio (Urbino Gonzzola) admiten la dificultad de lidiar con las repercusiones e interacciones de agentes como _Espada_ en [[El Mar del Albedrío]].

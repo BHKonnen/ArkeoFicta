@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Kiara Pelegrino
 created: 2026-11-19T13:52:17.985Z
-modified: 2026-11-30T07:52:06.496Z
-published: 2026-11-30T07:52:06.496Z
+modified: 2026-12-22T11:37:55.919Z
+published: 2026-12-22T11:37:55.919Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -22,7 +22,7 @@ related_groups: []
 >
 > # Quiara Pelegrino
 >
-> ![[TEMPLATES/SAVE FOLDER/64dc7259-0b1e-4fdf-b4a0-bb8ff0b74ba1.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/64dc7259-0b1e-4fdf-b4a0-bb8ff0b74ba1.png|240]]
 >
 > ###### Identidad
 >

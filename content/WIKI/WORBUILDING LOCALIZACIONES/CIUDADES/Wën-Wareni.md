@@ -34,10 +34,10 @@ location_type: city
 > | **Tipo de ciudad** | Principado |
 > | **Población** | Aproximadamente 90.000 habitantes |
 > | **Región** | Suroeste del Mar del Albedrío, cañón del río El-oyd |
-> | **Gobernante** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md|Princesa Olga Oro Oloid]] |
+> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md|Princesa Olga Oro Oloid]] |
 > | **Tipo de gobierno** | Principado de la dinastía Oro Oloid, integrante del [[Wën Wïtan Wämot]] |
-> | **Grupos relacionados** | [[WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md|Wën Wïtan Wämot]] |
-> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md|Princesa Olga Oro Oloid]] |
+> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md|Wën Wïtan Wämot]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md|Princesa Olga Oro Oloid]] |
 
 # Wën-Wareni
 

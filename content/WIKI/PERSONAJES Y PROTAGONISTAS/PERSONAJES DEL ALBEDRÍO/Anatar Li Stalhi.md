@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Anatar Li "Stalhi"
 created: 2026-09-21T21:31:32.410Z
-modified: 2026-11-30T07:56:03.836Z
-published: 2026-11-30T07:56:03.836Z
+modified: 2026-12-22T11:37:53.528Z
+published: 2026-12-22T11:37:53.528Z
 resumen: Fundador y estratega de los Recaderos, veterano del submundo del Albedrío y operador desde Iserlohn.
 character_type: Mayor
 estado_vital: desconocido
@@ -29,7 +29,7 @@ related_entries: []
 >
 > # Anatar Li "Stalhi"
 >
-> ![[TEMPLATES/SAVE FOLDER/87315a58-7816-4fea-bbc8-f943c4fccf73.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/87315a58-7816-4fea-bbc8-f943c4fccf73.png|240]]
 >
 > ###### Identidad
 >

@@ -27,7 +27,7 @@ related_groups: []
 
 ### Descripción general
 
-![[TEMPLATES/SAVE FOLDER/clowns-are-funny-v0-egaerd5qm78d1.gif]]
+![[attachments/TEMPLATES/SAVE FOLDER/clowns-are-funny-v0-egaerd5qm78d1.gif]]
 
 ---
 

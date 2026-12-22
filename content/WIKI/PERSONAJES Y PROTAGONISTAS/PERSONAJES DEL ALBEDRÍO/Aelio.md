@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:18.448Z
-modified: 2026-11-30T07:43:37.858Z
-published: 2026-11-30T07:43:37.858Z
+modified: 2026-12-22T11:37:53.065Z
+published: 2026-12-22T11:37:53.065Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -21,7 +21,7 @@ related_entries: []
 >
 > # Aelio
 >
-> ![[TEMPLATES/SAVE FOLDER/b0a22f29-5d91-4a81-88d5-65220a4402c1.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/b0a22f29-5d91-4a81-88d5-65220a4402c1.png|240]]]
 >
 > ###### Identidad
 >

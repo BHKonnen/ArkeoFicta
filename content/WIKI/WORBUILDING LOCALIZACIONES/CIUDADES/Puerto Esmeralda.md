@@ -34,10 +34,10 @@ location_type: city
 > | **Tipo de ciudad** | Puerto mayor y astillero |
 > | **Población** | 750 000 habitantes |
 > | **Región** | Norte del Albedrío, crestas de la Gran Antibahía |
-> | **Gobernante** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
+> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
 > | **Tipo de gobierno** | Principado del [[Wën Wïtan Wämot]] |
 > | **Grupos relacionados** |  |
-> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
 
 # Puerto Esmeralda
 

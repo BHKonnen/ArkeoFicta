@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:12.538Z
-modified: 2026-12-04T19:07:09.117Z
-published: 2026-12-04T19:07:09.117Z
+modified: 2026-12-22T11:39:46.025Z
+published: 2026-12-22T11:39:46.025Z
 resumen: Red insurgente vinculada al culto de Jernu y aliada de los Piratas Verdes en el Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -12,7 +12,7 @@ campana:
 group_type: other
 related_characters:
   - "[[Netty]]"
-  - "[[Amilwa]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]]"
   - "[[Reocardo de Mäp]]"
 related_groups:
   - "[[C.C.0]]"
@@ -46,7 +46,7 @@ La relación no supone una cadena de mando única: los artículos y la correspon
 
 Desde al menos 3026 DE, el enfrentamiento entre la C.C.O. y el Segmento ha contribuido al deterioro de las relaciones entre la compañía y el [[Wën Wïtan Wämot|Wämot]]. El conflicto gira en parte en torno a territorios de las selvas occidentales: la C.C.O. sostiene haberlos adquirido legalmente de miembros del Wämot, mientras que el Segmento cuestiona que el consejo tuviera autoridad para disponer de ellos.
 
-En 3033 DE, el Wämot actuó como mediador de unas negociaciones de paz entre ambas partes. El atentado de [[Amilwa]] contra el puerto de [[Brotante Prima]] con [[Manglar Homicida]] precipitó el final de las conversaciones y agravó la crisis regional.
+En 3033 DE, el Wämot actuó como mediador de unas negociaciones de paz entre ambas partes. El atentado de [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]] contra el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] con [[Manglar Homicida]] precipitó el final de las conversaciones y agravó la crisis regional.
 
 ## Operaciones documentadas
 

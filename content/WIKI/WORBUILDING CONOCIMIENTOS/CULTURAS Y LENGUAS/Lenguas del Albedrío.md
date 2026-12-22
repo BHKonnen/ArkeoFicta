@@ -2,8 +2,8 @@
 publish: true
 title: Lenguas del Albedrío
 created: 2026-12-01T15:13:56.401Z
-modified: 2026-12-01T15:31:08.797Z
-published: 2026-12-01T15:31:08.797Z
+modified: 2026-12-22T11:39:34.568Z
+published: 2026-12-22T11:39:34.568Z
 resumen: Lenguas documentadas y distribución lingüística en el Mar del Albedrío.
 topic: conocimientos
 multi_tag:
@@ -20,7 +20,7 @@ Las rutas de comercio, guerra y peregrinación del [[El Mar del Albedrío|Mar de
 
 El Albedrío es una región lingüísticamente diversa. La lengua principal del mar es el **primario**, una koiné formada por multitud de dialectos locales utilizados en [[Primordia]]. Su base histórica es el **primordial**, aunque ambas lenguas cumplen funciones distintas: el primario permite la comunicación entre regiones, mientras que el primordial se asocia con tradiciones elementales y es el idioma oficial de las [[Las Mahans|Mahans]]
 
-El **común** mantiene una presencia notable, especialmente en [[Mäp]] y en las zonas controladas por la [[Compañía del Canal Occidental (C.C.O.)|C.C.O.]]. También son importantes, aunque más minoritarios, la **fuente base** de los constructos sentientes, el **sylvano** de numerosas comunidades donari y el **habla profunda** de las personas que viven bajo el Mar del Albedrío.
+El **común** mantiene una presencia notable, especialmente en [[Mäp]] y en las zonas controladas por la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]]. También son importantes, aunque más minoritarios, la **fuente base** de los constructos sentientes, el **sylvano** de numerosas comunidades donari y el **habla profunda** de las personas que viven bajo el Mar del Albedrío.
 
 | Lengua | Uso y presencia documentada |
 | --- | --- |

@@ -5,8 +5,8 @@ aliases:
   - Djavati
   - Davati
 created: 2026-06-23T10:29:13.212Z
-modified: 2026-11-18T12:58:47.737Z
-published: 2026-11-18T12:58:47.737Z
+modified: 2026-12-22T11:39:37.931Z
+published: 2026-12-22T11:39:37.931Z
 resumen: Especie sentiente de Ellea cuyos individuos existen por pares unidos por una misma mente.
 topic: sociedad
 multi_tag:
@@ -19,7 +19,7 @@ timeline:
 
 # Los Djvati
 
-Los djvati, también llamados dvati, davati o duvati, son una especie sentiente de [[Ellea]]. Casi siempre existen en pares: dos cuerpos de la misma especie comparten una sola mente, aunque cada cuerpo puede expresar una personalidad propia.
+Los djvati, también llamados dvati, davati o duvati, son una especie sentiente de [[ELLEA]]. Casi siempre existen en pares: dos cuerpos de la misma especie comparten una sola mente, aunque cada cuerpo puede expresar una personalidad propia.
 
 ## Fisiología y vínculo
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:23.481Z
-modified: 2026-11-30T07:43:38.190Z
-published: 2026-11-30T07:43:38.190Z
+modified: 2026-12-22T11:37:55.437Z
+published: 2026-12-22T11:37:55.437Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -20,7 +20,7 @@ related_entries: []
 >
 > # Morrogondo
 >
-> ![[TEMPLATES/SAVE FOLDER/417d7601-524a-4971-b140-94917870f60a.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/417d7601-524a-4971-b140-94917870f60a.png|240]]]
 >
 > ###### Identidad
 >

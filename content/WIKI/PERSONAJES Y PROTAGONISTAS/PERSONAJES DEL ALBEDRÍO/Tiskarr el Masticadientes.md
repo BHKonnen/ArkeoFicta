@@ -22,7 +22,7 @@ publish: true
 >
 > # Tiskarr el Masticadientes
 >
-> ![[TEMPLATES/SAVE FOLDER/52c1f76f-4987-4222-85eb-f84bbe31594a.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/52c1f76f-4987-4222-85eb-f84bbe31594a.png|240]]
 >
 > ###### Identidad
 >
@@ -35,6 +35,6 @@ publish: true
 
 # Tiskarr el Masticadientes
 
-**Tiskarr el Masticadientes** es una figura de [[Brotante Prima]] vinculada al [[El B.I.P.P|Barco Internacional de Préstamos Piratas]] y a los [[Piratas Amarillos]]. También figura entre los integrantes o antiguos integrantes de [[La Banda del Segundo Rey]].
+**Tiskarr el Masticadientes** es una figura de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] vinculada al [[El B.I.P.P|Barco Internacional de Préstamos Piratas]] y a los [[Piratas Amarillos]]. También figura entre los integrantes o antiguos integrantes de [[La Banda del Segundo Rey]].
 
 En la correspondencia recuperada tras el asedio de [[Fortaleza de Peralte del Lago|Peralte del Lago]], [[Netty]] lo considera una figura de importancia estratégica en Brotante. Esa mención aparece entre los planes del [[El Segmento de Sangre|Segmento de Sangre]] para ejercer presión sobre él.

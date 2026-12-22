@@ -4,8 +4,8 @@ aliases:
   - Capitán Menos 0
   - Sub Cero
 created: 2026-09-21T21:31:10.233Z
-modified: 2026-11-30T07:43:38.263Z
-published: 2026-11-30T07:43:38.263Z
+modified: 2026-12-22T11:37:56.207Z
+published: 2026-12-22T11:37:56.207Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -24,7 +24,7 @@ related_entries: []
 >
 > # Sub Zero
 >
-> ![[TEMPLATES/SAVE FOLDER/f5f4368f-be51-4992-9e31-c6b4f4b4bb13.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/f5f4368f-be51-4992-9e31-c6b4f4b4bb13.png|240]]]
 >
 > ###### Identidad
 >

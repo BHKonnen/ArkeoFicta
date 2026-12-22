@@ -3,14 +3,14 @@ publish: true
 aliases:
   - Cigarrito
 created: 2026-09-21T21:31:19.657Z
-modified: 2026-11-29T11:10:02.467Z
-published: 2026-11-29T11:10:02.467Z
+modified: 2026-12-22T11:39:11.157Z
+published: 2026-12-22T11:39:11.157Z
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - "[[Amilwa]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]]"
   - "[[Anna Komnene Arjenso]]"
   - "[[Netty]]"
 related_groups:
@@ -23,7 +23,7 @@ related_groups:
 >
 > # Cigarreto
 >
-> ![[TEMPLATES/SAVE FOLDER/c4ecf957-86d0-4b05-aec6-b0838c0f6451.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/c4ecf957-86d0-4b05-aec6-b0838c0f6451.png|240]]
 >
 > ###### Identidad
 >
@@ -35,9 +35,9 @@ related_groups:
 > | **Tipo** | minor |
 > | **Especie** | Semielfo |
 > | **Afiliación** | [[Los Piratas Verdes]] |
-> | **Cargo** | Vicecapitán de la banda de [[Amilwa]] |
+> | **Cargo** | Vicecapitán de la banda de [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]] |
 > | **Ámbito de actuación** | El Mar del Albedrío y [[Wën-Waipo]] |
-> | **Asociados conocidos** | [[Amilwa]], [[Anna Komnene Arjenso]] y [[Netty]] |
+> | **Asociados conocidos** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]], [[Anna Komnene Arjenso]] y [[Netty]] |
 
 # Cigarreto
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:24.271Z
-modified: 2026-11-30T07:43:37.891Z
-published: 2026-11-30T07:43:37.891Z
+modified: 2026-12-22T11:37:53.671Z
+published: 2026-12-22T11:37:53.671Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -21,7 +21,7 @@ related_entries: []
 >
 > # Ariskka Vizardo
 >
-> ![[TEMPLATES/SAVE FOLDER/7fecafb6-c389-48a4-892a-1cf68c0369ab.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/7fecafb6-c389-48a4-892a-1cf68c0369ab.png|240]]]
 >
 > ###### Identidad
 >

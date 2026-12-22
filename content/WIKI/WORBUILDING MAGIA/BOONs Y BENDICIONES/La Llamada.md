@@ -4,8 +4,8 @@ aliases:
   - Peregrinación a Iserb
   - Gran Peregrinación
 created: 2026-02-08T17:05:38.463Z
-modified: 2026-11-24T10:27:21.346Z
-published: 2026-11-24T10:27:21.346Z
+modified: 2026-12-22T11:39:37.474Z
+published: 2026-12-22T11:39:37.474Z
 resumen: Movimiento religioso y experiencia espiritual que conduce a peregrinos de toda Ellea hacia Iserb.
 topic: sociedad
 multi_tag:
@@ -21,7 +21,7 @@ related_entries:
 
 # La Llamada
 
-La Llamada, también conocida como la Gran Peregrinación, es un movimiento religioso que recorre toda [[Ellea]] y conduce a miles de personas hacia [[Iserb]]. Sus motivos son diversos: buscar el favor de una deidad, pedir perdón, sanar una enfermedad, cumplir una aspiración personal, establecerse en la ciudad sagrada o participar de las oportunidades económicas que genera el camino.
+La Llamada, también conocida como la Gran Peregrinación, es un movimiento religioso que recorre toda [[ELLEA]] y conduce a miles de personas hacia [[Iserb]]. Sus motivos son diversos: buscar el favor de una deidad, pedir perdón, sanar una enfermedad, cumplir una aspiración personal, establecerse en la ciudad sagrada o participar de las oportunidades económicas que genera el camino.
 
 Para algunos peregrinos, la Llamada es una experiencia espiritual más intensa. Aseguran percibir durante el viaje una luz procedente de Iserb en la distancia, como un faro que "los llama" "de forma literal. La experiencia puede aparecer y desaparecer a mitad del trayecto; puede ignorarse, pero pocos de quienes la sienten lo hacen.
 

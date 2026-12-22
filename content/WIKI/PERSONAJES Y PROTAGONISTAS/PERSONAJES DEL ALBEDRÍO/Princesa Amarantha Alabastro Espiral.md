@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Amarantha Alabastro Espiral
 created: 2026-09-21T21:31:22.316Z
-modified: 2026-11-30T07:30:27.279Z
-published: 2026-11-30T07:30:27.279Z
+modified: 2026-12-22T11:37:55.789Z
+published: 2026-12-22T11:37:55.789Z
 resumen: Princesa Primera de Wen-Waipo y presidenta nacionalista del Wën Wïtan Wämot.
 character_type: Mayor
 estado_vital: desconocido
@@ -31,7 +31,7 @@ related_groups:
 >
 > # Princesa Amarantha Alabastro Espiral
 >
-> ![[TEMPLATES/SAVE FOLDER/3d23aa86-d6b5-4084-9cd7-db15e9991977.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/3d23aa86-d6b5-4084-9cd7-db15e9991977.png|240]]
 >
 > ###### Identidad
 >

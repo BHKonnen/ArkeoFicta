@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:15.482Z
-modified: 2026-11-30T07:43:37.994Z
-published: 2026-11-30T07:43:37.994Z
+modified: 2026-12-22T11:37:54.356Z
+published: 2026-12-22T11:37:54.356Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -24,7 +24,7 @@ related_entries: []
 >
 > # Eileen D. Betrincia
 >
-> ![[TEMPLATES/SAVE FOLDER/fca29242-6bc3-4094-83a7-80b7887609de.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/fca29242-6bc3-4094-83a7-80b7887609de.png|240]]]
 >
 > ###### Identidad
 >

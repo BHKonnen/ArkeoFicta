@@ -4,8 +4,8 @@ aliases:
   - Estado de Iserb
   - El Estado de Iserb
 created: 2026-11-13T10:37:12.457Z
-modified: 2026-11-28T11:16:20.418Z
-published: 2026-11-28T11:16:20.418Z
+modified: 2026-12-22T11:39:33.457Z
+published: 2026-12-22T11:39:33.457Z
 resumen: Estado de Iserb y sus instituciones religiosas y políticas, con sede en la ciudad sagrada de Iserb.
 topic: geobiologia
 multi_tag:
@@ -31,7 +31,7 @@ En la ciudad se encuentra [[La ciudadela Infinita]].
 > **Iserb**
 >
 > **Tipo:** Estado de Iserb\
-> **Gobierno:** [[Dodecadrón]] y [[Círculo de la Ciudad de Iserb]]\
+> **Gobierno:** [[Dodecadrón]] y[[Círculo de La Ciudad de Iserb]]]\
 > **Religión:** [[Templo Unificado del Camino de Iserb]]\
 > **Seguridad:** [[Templos Magistratus]]\
 > **Centro religioso:** [[Dodecadrón]]\
@@ -41,7 +41,7 @@ En la ciudad se encuentra [[La ciudadela Infinita]].
 
 El nombre procede de la contracción de la expresión en antiguo dialecto _«Yo sirvo»_ (_I-SERB_). En la tradición religiosa recibe numerosos títulos, entre ellos la **Ciudadela Infinita**, la **Torre de los Mil Nombres**, el **Faro del Mundo** y la **Puerta del Universo**.
 
-Iserb no pertenece a ningún Estado. Su administración depende de dos instituciones diferentes: el **[[Dodecadrón]]**, responsable del marco religioso y de las normas que rigen la ciudad y las religiones asociadas en su exterior y el **[[Círculo de la Ciudad de Iserb]]**, que desempeña las funciones administrativas propias de un gobierno municipal.
+Iserb no pertenece a ningún Estado. Su administración depende de dos instituciones diferentes: el **[[Dodecadrón]]**, responsable del marco religioso y de las normas que rigen la ciudad y las religiones asociadas en su exterior y el \*[[Círculo de La Ciudad de Iserb]]]\*\*, que desempeña las funciones administrativas propias de un gobierno municipal.
 
 ## El Dodecadrón y el Templo Unificado
 

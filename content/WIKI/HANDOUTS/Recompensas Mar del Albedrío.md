@@ -4,10 +4,10 @@ aliases:
   - Recompensas del Mar del Albedrío
   - Lista de recompensas
 created: 2026-11-30T08:06:44.415Z
-modified: 2026-12-01T15:15:21.750Z
-published: 2026-12-01T15:15:21.750Z
+modified: 2026-12-22T11:39:12.969Z
+published: 2026-12-22T11:39:12.969Z
 tags:
-  - handouts
+  - "#handouts"
 handout_type: registro-de-recompensas
 campana:
   - albedrio
@@ -56,7 +56,7 @@ source_note: "[[Notion/Arkeo Ficta/Recompensas|Recompensas]]"
 - **Banda:** Los Piratas Verdes.
 - **Estado de la recompensa:** Cancelada.
 
-### [[Amilwa]] · Mano Muerta
+### [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]] · Mano Muerta
 
 - **Banda:** Piratas Verdes.
 - **Recompensa:** 650 000 SP de Iserb / CCO.
@@ -150,7 +150,7 @@ source_note: "[[Notion/Arkeo Ficta/Recompensas|Recompensas]]"
 - **Recompensa:** 110 000 SP, vivo o muerto.
 - **Cargos:** Piratería, secuestro, robo, atentado contra la autoridad y tortura.
 
-### [[Cigarreto]] · El Cigarreto
+### [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]] · El Cigarreto
 
 - **Banda:** Banda de Amilwa.
 - **Recompensa:** Especial — 99 000 SP de las Princesas, solo vivo.
@@ -182,7 +182,7 @@ source_note: "[[Notion/Arkeo Ficta/Recompensas|Recompensas]]"
 - **Recompensa:** 313 131 SP de Iserb.
 - **Cargos:** Piratería, robo y crímenes contra la magia.
 
-### [[Marat Tazzer]] · El Periodista
+### [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Marat Tazzer]] · El Periodista
 
 - **Banda:** Los Piratas de Tazzer.
 - **Recompensa:** 79 000 SP de Iserb.

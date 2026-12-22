@@ -2,8 +2,8 @@
 publish: true
 title: Economía del Albedrío
 created: 2026-12-02T10:52:45.173Z
-modified: 2026-12-02T11:56:52.112Z
-published: 2026-12-02T11:56:52.112Z
+modified: 2026-12-22T11:39:46.410Z
+published: 2026-12-22T11:39:46.410Z
 resumen: Especialización de las ciudades, rutas comerciales y dependencias de abastecimiento en el Mar del Albedrío.
 topic: sociedad
 campana:
@@ -34,8 +34,8 @@ El comercio del [[El Mar del Albedrío|Mar del Albedrío]] se concentra en el in
 | [[La Ciudad de Iserb]] | Reliquias, objetos sagrados, alimentos y servicios para peregrinos. | Centro cultural y religioso de Ellea. La peregrinación atrae a gran parte de sus visitantes. Su fuerte demanda absorbe recursos y buena parte de lo que se vende allí llega de fuera. Exporta poco para su tamaño. |
 | [[Puerto Esmeralda]] | Astilleros, barcos y productos del norte, en especial pieles. | La construcción naval genera una fuerte demanda de madera. Los barcos y las pieles figuran entre sus exportaciones. |
 | [[Wen-Waipo\|Waipo]] | Estudios de magia, magos, objetos mágicos y orfebrería. | La Ciudad de las Brujas atrae estudiantes y otros puertos obtienen allí objetos mágicos y servicios de magos. Su producción de alimentos le da una autosuficiencia relativa. |
-| [[Brotante Prima]] | Mercancías llegadas del este y constructos. | Gran puerto comercial del extremo albedriano del Acueducto. Recibe mercancías y peregrinos procedentes de la Bahía de las Repúblicas y exporta constructos. |
-| [[SORGENTE PRIMA\|Sorgente Prima]] | Constructos, manufacturas y servicios de transporte. | Su actividad industrial y comercial está ligada al Acueducto. Es la puerta del corredor en la Bahía de las Repúblicas. |
+| [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] | Mercancías llegadas del este y constructos. | Gran puerto comercial del extremo albedriano del Acueducto. Recibe mercancías y peregrinos procedentes de la Bahía de las Repúblicas y exporta constructos. |
+| [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA\|Sorgente Prima]] | Constructos, manufacturas y servicios de transporte. | Su actividad industrial y comercial está ligada al Acueducto. Es la puerta del corredor en la Bahía de las Repúblicas. |
 | [[Pekkia]] | Ron, otras bebidas alcohólicas y mercancías de contrabando. | La piratería aporta bienes capturados que vuelven a circular a través del puerto. |
 | [[Wën-Wareni]] | Artículos de oro. | La Ciudad de los Puentes obtiene ingresos del pontazgo, el cobro por cruzar sus puentes. |
 | [[Wën Wabät\|Wën Wäbat]] | Venenos. | La Ciudad de los Venenos es un centro de producción. Parte de ese comercio circula por vías ilícitas. |
@@ -49,7 +49,7 @@ Las subregiones costeras se presentan en el orden de la ficha [[El Mar del Albed
 | **Golfo de Pikunpalde**             | Madera, piedra y pieles del norte.                                                               | La madera del norte abastece, entre otros compradores, a los astilleros de [[Puerto Esmeralda]].                                                                                       |
 | **Alta Costa Norte**                | Seda, otros textiles, criaturas y maderas exóticas.                                              | Tiene poca población y carece de puertos principales.                                                                                                                                  |
 | **Península de las Brujas**         | Objetos mágicos, artículos de lujo, papel y formación de magos.                                  | [[Wen-Waipo\|Waipo]] concentra la oferta de productos mágicos de la que dependen otros puertos. La fabricación de papel es una de sus principales industrias.                          |
-| **Alta Costa Sur**                  | Constructos y cultivos en las grandes extensiones agrícolas de la C.C.O. cercanas al Acueducto.  | La Compañía del Canal Occidental controla este tramo costero. [[Brotante Prima]] recibe mercancías del exterior y exporta constructos por el corredor del [[El Acueducto\|Acueducto]]. |
+| **Alta Costa Sur**                  | Constructos y cultivos en las grandes extensiones agrícolas de la C.C.O. cercanas al Acueducto.  | La Compañía del Canal Occidental controla este tramo costero. [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] recibe mercancías del exterior y exporta constructos por el corredor del [[El Acueducto\|Acueducto]]. |
 | **Costa de Pantarrota**             | Metales y piedras preciosas, y buenas aguas para la pesca.                                       | Es una costa casi deshabitada, con ruinas y sin puertos. Pocas expediciones se aventuran en ella.                                                                                      |
 | **Orillas Ponzoñosas**              | Venenos, perfumes esclavos, bienes esotéricos y especias del sur.                                | También circulan mercancías ilícitas. [[Wën Wabät\|Wën Wäbat]] destaca por la producción de venenos.                                                                                   |
 | **Verde Bahía**                     | Pesca abundante en una región de escasos recursos económicos.                                    | Por la bahía salen los alimentos de [[Mäp]] y entran la plata de las Tikar y mercancías de la bahía Añil. [[Wën-Wareni]], la Ciudad de los Puentes, es el nexo de esos flujos.         |
@@ -105,7 +105,7 @@ Si vende los perfumes en Waipo, la tripulación puede comprar **varitas o papel 
 
 ## Transporte de peregrinos
 
-El paso de peregrinos de [[Brotante Prima]] a [[La Ciudad de Iserb|Iserb]] es regular y puede generar ingresos considerables por pasajes. Es el tramo marítimo final de la [[Las Travesías del Albedrío#Travesía Solar|Travesía Solar]]. Los peregrinos procedentes de la Bahía de las Repúblicas pasan por Sorgente Prima y atraviesan el Acueducto hasta Brotante, donde embarcan hacia Iserb por el sur del Albedrío.
+El paso de peregrinos de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] a [[La Ciudad de Iserb|Iserb]] es regular y puede generar ingresos considerables por pasajes. Es el tramo marítimo final de la [[Las Travesías del Albedrío#Travesía Solar|Travesía Solar]]. Los peregrinos procedentes de la Bahía de las Repúblicas pasan por Sorgente Prima y atraviesan el Acueducto hasta Brotante, donde embarcan hacia Iserb por el sur del Albedrío.
 
 ## Instituciones comerciales
 

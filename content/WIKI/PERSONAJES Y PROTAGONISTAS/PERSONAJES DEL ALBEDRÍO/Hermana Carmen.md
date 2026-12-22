@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:23.141Z
-modified: 2026-11-30T07:43:38.055Z
-published: 2026-11-30T07:43:38.055Z
+modified: 2026-12-22T11:37:54.888Z
+published: 2026-12-22T11:37:54.888Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -23,7 +23,7 @@ related_entries: []
 >
 > # Hermana Carmen
 >
-> ![[TEMPLATES/SAVE FOLDER/28dffba0-2c6e-4787-9261-d2a4e2e2c2ec.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/28dffba0-2c6e-4787-9261-d2a4e2e2c2ec.png|240]]]
 >
 > ###### Identidad
 >

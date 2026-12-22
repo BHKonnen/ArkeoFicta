@@ -38,8 +38,8 @@ location_type: city
 > | **Región** | Costa de la Península de Iserb |
 > | **Gobernante** | Etna Komneme |
 > | **Tipo de gobierno** | Archiardunado asociado a Iserb |
-> | **Grupos relacionados** | [[Templos Magistratus|Templos Magistratus]],[[WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]] |
-> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Etna Komneme.md|Etna Komneme]] |
+> | **Grupos relacionados** | [[Templos Magistratus|Templos Magistratus]],[[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Etna Komneme.md|Etna Komneme]] |
 
 ## Resumen
 

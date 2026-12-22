@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:14.079Z
-modified: 2026-11-30T07:43:38.128Z
-published: 2026-11-30T07:43:38.128Z
+modified: 2026-12-22T11:37:55.181Z
+published: 2026-12-22T11:37:55.181Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -24,7 +24,7 @@ related_entries: []
 >
 > # Marril Dedadana
 >
-> ![[TEMPLATES/SAVE FOLDER/8b73d3ac-7ad2-4cd1-92bb-86697d1b2aea.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/8b73d3ac-7ad2-4cd1-92bb-86697d1b2aea.jpg|240]]]
 >
 > ###### Identidad
 >

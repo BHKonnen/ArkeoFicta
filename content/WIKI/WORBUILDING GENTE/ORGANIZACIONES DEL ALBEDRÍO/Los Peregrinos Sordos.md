@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:20.999Z
-modified: 2026-11-17T17:46:38.478Z
-published: 2026-11-17T17:46:38.478Z
+modified: 2026-12-22T12:52:44.676Z
+published: 2026-12-22T12:52:44.676Z
 resumen: Compañía de aventureros y peregrinos que recorre el Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -14,10 +14,10 @@ related_characters:
   - "[[Altano]]"
   - "[[Obo]]"
   - "[[Stardust]]"
-  - "[[Giovanny]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Giovanny]]"
   - "[[Krovvalu]]"
-  - "[[Thurs]]"
-  - "[[Komali]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Thurs]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Komali]]"
   - "[[Myk Ill]]"
   - "[[Ulfur]]"
 ---
@@ -25,7 +25,7 @@ related_characters:
 # Los Peregrinos Sordos
 
 > [!info] Fichas de protagonistas
-> [[Altano]], [[Obo]], [[Stardust]], [[Giovanny]], [[Krovvalu]], [[Thurs]], [[Komali]], [[Myk Ill]] y [[Ulfur]].
+> [[Altano]], [[Obo]], [[Stardust]], [[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Giovanny]], [[Krovvalu]], [[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Thurs]], [[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Komali]], [[Myk Ill]] y [[Ulfur]].
 
 | Atributo | Información |
 | --- | --- |
@@ -46,10 +46,10 @@ Los **Peregrinos Sordos** son una compañía itinerante de aventureros que viaja
 - [[Altano]]
 - [[Obo]]
 - [[Stardust]]
-- [[Giovanny]]
+- [[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Giovanny]]
 - [[Krovvalu]]
-- [[Thurs]]
-- [[Komali]]
+- [[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Thurs]]
+- [[WIKI/PERSONAJES Y PROTAGONISTAS/PROTAGONISTAS/PROTAGONISTAS 2/Komali]]
 - [[Myk Ill]]
 - [[Ulfur]]
 

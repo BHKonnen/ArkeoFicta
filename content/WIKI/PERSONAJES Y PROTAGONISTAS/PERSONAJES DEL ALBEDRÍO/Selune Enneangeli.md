@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.659Z
-modified: 2026-11-30T07:23:31.163Z
-published: 2026-11-30T07:23:31.163Z
+modified: 2026-12-22T11:39:45.849Z
+published: 2026-12-22T11:39:45.849Z
 character_type: minor
 estado_vital: vivo
 campana:
@@ -24,7 +24,7 @@ related_groups:
 >
 > # Selune Enneangeli
 >
-> ![[TEMPLATES/SAVE FOLDER/0baae071-1890-4d53-afc0-ec43f5ce1a2f.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/0baae071-1890-4d53-afc0-ec43f5ce1a2f.jpg|240]]
 >
 > ###### Identidad
 >
@@ -50,7 +50,7 @@ Fue alumna de [[Ámel Pantagarga]] y [[Self el Astral]], los dos últimos mágos
 
 ## Selune Sivilant Secrets
 
-La actividad más conocida de Selune era regentar su establecimiento , [[Selune Sivilant Secrets]], una tienda accesible desde multitud de lugares del mundo. Bajo la apariencia de un negocio discreto, ofrece servicios de transporte  prácticamente instantáneo y discreto. En la actualidad la tienda ha cesado estos servicios y se encuentra establecida de forma permanente en [[Brotante Prima]] bajo el nombre Mön Monsterous Maledictions.
+La actividad más conocida de Selune era regentar su establecimiento , [[Selune Sivilant Secrets]], una tienda accesible desde multitud de lugares del mundo. Bajo la apariencia de un negocio discreto, ofrece servicios de transporte  prácticamente instantáneo y discreto. En la actualidad la tienda ha cesado estos servicios y se encuentra establecida de forma permanente en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] bajo el nombre Mön Monsterous Maledictions.
 
 ## Acontecimientos relevantes
 

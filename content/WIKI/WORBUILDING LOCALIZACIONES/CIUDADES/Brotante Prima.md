@@ -3,8 +3,8 @@ publish: true
 aliases:
   - El Principio del Final
 created: 2026-02-08T17:05:38.563Z
-modified: 2026-12-04T19:25:34.422Z
-published: 2026-12-04T19:25:34.422Z
+modified: 2026-12-22T11:39:43.343Z
+published: 2026-12-22T11:39:43.343Z
 resumen: Puerto industrial de la C.C.O. y puerta de entrada al Mar del Albedrío, marcado por el atentado de Manglar Homicida.
 city_type: Ciudad grande y puerto industrial
 population: Alrededor de 1 millón de habitantes
@@ -36,11 +36,11 @@ location_type: city
 
 ## Resumen
 
-Brotante Prima es una ciudad portuaria e industrial de la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] y una de sus dos capitales, junto a [[SORGENTE PRIMA|Sorgente Prima]]. Se alza en el extremo oriental de [[El Acueducto]], junto a la Costa Estancada, y sirve de puerta de entrada al [[El Mar del Albedrío|Mar del Albedrío]].
+Brotante Prima es una ciudad portuaria e industrial de la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] y una de sus dos capitales, junto a [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/SORGENTE PRIMA|Sorgente Prima]]. Se alza en el extremo oriental de [[El Acueducto]], junto a la Costa Estancada, y sirve de puerta de entrada al [[El Mar del Albedrío|Mar del Albedrío]].
 
 ## Mapa
 
-![[Excalidraw/TEMPLATES/SAVE FOLDER/mapa brotante.png]]
+![[attachments/Excalidraw/TEMPLATES/SAVE FOLDER/mapa brotante.png]]
 
 _Mapa de Brotante Prima._
 
@@ -80,9 +80,9 @@ Ruinas de Wen-Wattan
 
 Las conversaciones de paz entre la C.C.O. y el Segmento de Sangre se celebraban en Brotante cuando un ataque con [[Manglar Homicida]], atribuido a [[Mano Muerta Amilwa]], dañó gravemente el puerto. Los desperfectos afectaron al tránsito de mercancías y peregrinos y las negociaciones llegaron a su fin. Más tarde, un incendio atribuido a los [[Piratas Rojos|Piropiratas]] devastó parte de la ciudad.
 
-El [Escriba del Peregrino](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-saboteados-los-acuerdos-de-paz) recogió el ataque al puerto y sus consecuencias para las conversaciones.
+El [Escriba del Peregrino](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-saboteados-los-acuerdos-de-paz) recogió el ataque al puerto y sus consecuencias para las conversaciones.
 
 ## Fuentes
 
 - [Bitácora de Viaje - Albedrio: barrios y visita a Brotante](https://docs.google.com/document/d/1OkHNyeiiJ9lOgz2RbNmzChIawYKYsJUWxS8YqdZjhCc/edit).
-- [[Ciudades del Mar del Albedrío]] y [«Saboteados los acuerdos de paz»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-saboteados-los-acuerdos-de-paz).
+- [[Ciudades del Mar del Albedrío]] y [«Saboteados los acuerdos de paz»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-saboteados-los-acuerdos-de-paz).

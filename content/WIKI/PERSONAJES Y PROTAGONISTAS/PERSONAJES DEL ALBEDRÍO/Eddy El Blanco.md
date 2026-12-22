@@ -24,7 +24,7 @@ publish: true
 >
 > # Eddy "El Blanco"
 >
-> ![[TEMPLATES/SAVE FOLDER/7e4c2b61-3382-4ad2-9336-c172826e118e.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/7e4c2b61-3382-4ad2-9336-c172826e118e.png|240]]
 >
 > ###### Identidad
 >

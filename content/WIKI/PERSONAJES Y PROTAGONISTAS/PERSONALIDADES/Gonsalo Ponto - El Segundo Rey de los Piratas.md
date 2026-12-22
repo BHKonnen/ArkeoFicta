@@ -7,8 +7,8 @@ aliases:
   - Gonsalo "El Rey Amarillo"
   - Gonsalo -El Rey Amarillo-
 created: 2026-02-08T17:05:38.528Z
-modified: 2026-11-30T07:53:08.385Z
-published: 2026-11-30T07:53:08.385Z
+modified: 2026-12-22T11:37:56.610Z
+published: 2026-12-22T11:37:56.610Z
 resumen: Capitán pirata que unificó temporalmente las facciones de Pekkia antes de desaparecer en 3000 DE.
 character_type: major
 estado_vital: desaparecido
@@ -33,7 +33,7 @@ related_events: []
 >
 > # Gonsalo Ponto
 >
-> ![[TEMPLATES/SAVE FOLDER/5f1271dc-cb71-4ab4-ab00-3b07554ca66c.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/5f1271dc-cb71-4ab4-ab00-3b07554ca66c.jpg|240]]
 >
 > ###### Identidad
 >

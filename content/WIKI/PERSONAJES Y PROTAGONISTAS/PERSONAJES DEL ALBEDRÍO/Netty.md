@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:16.096Z
-modified: 2026-11-28T12:35:54.282Z
-published: 2026-11-28T12:35:54.282Z
+modified: 2026-12-22T11:39:45.680Z
+published: 2026-12-22T11:39:45.680Z
 resumen: Bruja y chamana del Segmento de Sangre, vinculada al asedio de Peralte del Lago y a operaciones contra Brotante.
 character_type: minor
 estado_vital: vivo
@@ -23,7 +23,7 @@ related_groups:
 >
 > # Netty
 >
-> ![[TEMPLATES/SAVE FOLDER/799ed4b1-36b5-4e14-93d4-bd2baa4fd296.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/799ed4b1-36b5-4e14-93d4-bd2baa4fd296.png|240]]]
 >
 > ###### Identidad
 >
@@ -58,7 +58,7 @@ Entre las figuras relacionadas con [[Netty]] se encuentran varios miembros desta
 
 En los niveles inferiores del complejo, los tres líderes llevaron a cabo un ritual de extracción sobre una estructura monolítica. La naturaleza exacta del ritual y aquello que pretendían extraer permanecen vinculados a los objetivos más profundos del [[Segmento de Sangre]].
 
-La operación terminó con un enfrentamiento contra los [[Los Peregrinos Sordos]]. [[Netty]] consiguió completar su misión y escapar de la fortaleza junto con otras chamanas. Durante la huida, todas ellas adoptaron la forma de **aves de dos cabezas**.
+La operación terminó con un enfrentamiento contra los[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]]. [[Netty]] consiguió completar su misión y escapar de la fortaleza junto con otras chamanas. Durante la huida, todas ellas adoptaron la forma de **aves de dos cabezas**.
 
 ## Los documentos de Peralte
 
@@ -66,7 +66,7 @@ Tras la huida de [[Netty]] quedaron atrás una caja de galletas y varios documen
 
 ### El cheque de Brotante
 
-Entre los documentos había un cheque al portador por valor de **14.000 U-PP**, emitido en **[[Brotante Prima]]**.
+Entre los documentos había un cheque al portador por valor de **14.000 U-PP**, emitido en \*[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]]\*\*.
 En el reverso del cheque aparecía una amenaza relacionada con la extracción llevada a cabo en Peralte:
 
 > «No lo olvides, una vez termine la extracción y estén muertos, quiero sus cabezas, o dejaremos de ser tan amables con los tuyos…»
@@ -80,7 +80,7 @@ También apareció una invitación dirigida a Netti para asistir a la **745.ª e
 Entre los documentos se encontraban además varias cartas procedentes de la cúpula del [[Segmento de Sangre]].
 
 **Carta A**\
-La carta habla de visiones obtenidas mediante el **Mollfün** y contiene advertencias sobre posibles emboscadas de [[vampiros]].
+La carta habla de visiones obtenidas mediante el **Mollfün** y contiene advertencias sobre posibles emboscadas de[[Vampiros]]].
 
 **Carta B**\
 Hace referencia al linaje **Pahualtí**, a los ataques contra la llamada _manada de metal_, **Lauquen Kalafo**, y a la recuperación de **Eluney**, considerada la tierra ancestral del grupo.
@@ -92,4 +92,4 @@ La carta también señala la necesidad de eliminar a sus enemigos y ejercer pres
 
 ### Terrade
 
-[[Netty]] jugó también un papel importante en un complot en la isla de Tarrade base de [[los piratas verdes]], aparentemente siendo responsable de resucitar y experimentar con Amilwa, y de supuestamente encantar a [[Gran Capitán Barba Ciprés|Barba Cipres]], entre sus pertenencias apareció un Libro Negro.
+[[Netty]] jugó también un papel importante en un complot en la isla de Tarrade base de[[Los Piratas Verdes]]], aparentemente siendo responsable de resucitar y experimentar con Amilwa, y de supuestamente encantar a [[Gran Capitán Barba Ciprés|Barba Cipres]], entre sus pertenencias apareció un Libro Negro.

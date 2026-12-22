@@ -1,15 +1,15 @@
 ---
 publish: true
 created: 2026-09-21T21:31:15.223Z
-modified: 2026-11-29T10:57:47.787Z
-published: 2026-11-29T10:57:47.787Z
+modified: 2026-12-22T11:39:11.086Z
+published: 2026-12-22T11:39:11.086Z
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
   - "[[Cayetano Mediamejilla]]"
-  - "[[Cigarreto]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]]"
   - "[[Reineri]]"
 ---
 
@@ -19,7 +19,7 @@ related_characters:
 >
 > # Anna Komnene Arjenso
 >
-> ![[TEMPLATES/SAVE FOLDER/8ef375b7-a5fa-459c-a965-66a7e56aa4aa.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/8ef375b7-a5fa-459c-a965-66a7e56aa4aa.jpg|240]]
 >
 > ###### Identidad
 >
@@ -40,6 +40,6 @@ related_characters:
 
 Anna Komnene, también conocida como Sphaîra, pertenece a la familia Komnene, uno de los linajes nobiliarios más distinguidos e influyentes de [[Iserb]]. Sin embargo, la antigua familia lleva tiempo en decadencia y hoy sobrevive únicamente a través de una rama secundaria: la dinastía Komnene-Arjenso.
 
-Es hermana menor de [[Reineri]], con quien busca reunirse después de escapar. Anna acabó en prisión acusada de diversos delitos relacionados con la piratería, en parte debido a su relación sentimental con [[Cigarreto|Cigarrito]], un pirata de los [[Piratas Verdes]]. Su matrimonio con [[Cayetano Mediamejilla]] se produjo, al menos en parte, bajo coacción y chantaje.
+Es hermana menor de [[Reineri]], con quien busca reunirse después de escapar. Anna acabó en prisión acusada de diversos delitos relacionados con la piratería, en parte debido a su relación sentimental con [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto|Cigarrito]], un pirata de los [[Piratas Verdes]]. Su matrimonio con [[Cayetano Mediamejilla]] se produjo, al menos en parte, bajo coacción y chantaje.
 
 Ahora Anna ha conseguido escapar de Iserlohn. Libre de su cautiverio, busca reunirse con su hermana mayor, [[Reineri]].

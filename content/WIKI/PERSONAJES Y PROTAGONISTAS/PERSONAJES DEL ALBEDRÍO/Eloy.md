@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:25.338Z
-modified: 2026-11-30T07:43:38.015Z
-published: 2026-11-30T07:43:38.015Z
+modified: 2026-12-22T11:37:54.622Z
+published: 2026-12-22T11:37:54.622Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -20,7 +20,7 @@ related_entries: []
 >
 > # Eloy
 >
-> ![[TEMPLATES/SAVE FOLDER/fcbb6e8e-84b4-44fa-83f8-4590a09caff2.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/fcbb6e8e-84b4-44fa-83f8-4590a09caff2.jpg|240]]]
 >
 > ###### Identidad
 >

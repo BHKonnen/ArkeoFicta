@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:17.688Z
-modified: 2026-12-04T19:25:34.308Z
-published: 2026-12-04T19:25:34.308Z
+modified: 2026-12-22T11:32:48.196Z
+published: 2026-12-22T11:32:48.196Z
 resumen: Banda descentralizada de ladrones vestidos de lima que opera por el Mar del Albedrío mediante robos, distracciones y golpes oportunistas.
 topic: sociedad
 multi_tag:
@@ -42,7 +42,7 @@ No se conoce una causa política permanente detrás de sus golpes. Pueden acepta
 
 ## La asamblea de Wën Wabät
 
-El [Escriba del Peregrino](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-las-princesas-embarradas) informó de que las Gamakas fueron utilizadas como distracción durante el sabotaje de la asamblea extraordinaria de [[Wën Wabät]]. Sus hurtos y canciones desviaron a los guardias justo antes de que los verdaderos agresores, entre ellos infiltrados de los Piratas Verdes, atacaran a los asistentes.
+El [Escriba del Peregrino](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas) informó de que las Gamakas fueron utilizadas como distracción durante el sabotaje de la asamblea extraordinaria de [[Wën Wabät]]. Sus hurtos y canciones desviaron a los guardias justo antes de que los verdaderos agresores, entre ellos infiltrados de los Piratas Verdes, atacaran a los asistentes.
 
 La información disponible no permite determinar quién contrató a la banda ni si conocían el alcance completo de la operación.
 

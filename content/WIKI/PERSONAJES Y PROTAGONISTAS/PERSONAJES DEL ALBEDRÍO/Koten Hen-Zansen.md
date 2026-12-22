@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:08.840Z
-modified: 2026-11-19T13:54:45.650Z
-published: 2026-11-19T13:54:45.650Z
+modified: 2026-12-22T11:37:54.995Z
+published: 2026-12-22T11:37:54.995Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -19,7 +19,7 @@ related_groups:
 >
 > # Koten Hen-Zansen
 >
-> ![[TEMPLATES/SAVE FOLDER/5159fb12-61cd-43a2-adee-041468d7cefd.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/5159fb12-61cd-43a2-adee-041468d7cefd.jpg|240]]]
 >
 > ###### Identidad
 >

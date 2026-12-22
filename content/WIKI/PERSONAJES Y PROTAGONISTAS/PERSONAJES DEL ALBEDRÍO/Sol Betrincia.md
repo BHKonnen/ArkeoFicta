@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:24.805Z
-modified: 2026-11-30T07:43:38.248Z
-published: 2026-11-30T07:43:38.248Z
+modified: 2026-12-22T11:37:56.157Z
+published: 2026-12-22T11:37:56.157Z
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -23,7 +23,7 @@ related_entries: []
 >
 > # Sol Betrincia
 >
-> ![[TEMPLATES/SAVE FOLDER/25bfe242-cb2c-4f02-8dc6-98d55a228a03.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/25bfe242-cb2c-4f02-8dc6-98d55a228a03.jpg|240]]]
 >
 > ###### Identidad
 >

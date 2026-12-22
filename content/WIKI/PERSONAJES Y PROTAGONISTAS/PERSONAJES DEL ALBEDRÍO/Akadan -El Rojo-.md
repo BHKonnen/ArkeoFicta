@@ -14,7 +14,7 @@ publish: true
 >
 > # Akadan "El Rojo"
 >
-> ![[TEMPLATES/SAVE FOLDER/9240eb5c-cd01-4f0a-8984-4627d958fab1.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/9240eb5c-cd01-4f0a-8984-4627d958fab1.png|240]]]
 >
 > ###### Identidad
 >

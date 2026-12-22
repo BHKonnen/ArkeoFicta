@@ -4,8 +4,8 @@ aliases:
   - Myk Ill
   - Mik-Yll
 created: 2026-09-21T21:31:31.906Z
-modified: 2026-11-17T17:11:55.510Z
-published: 2026-11-17T17:11:55.510Z
+modified: 2026-12-22T11:39:33.980Z
+published: 2026-12-22T11:39:33.980Z
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -15,7 +15,7 @@ related_characters:
   - "[[Obo]]"
   - '[[Urbino Gonzzola "El Azote"]]'
 related_groups:
-  - "[[Los Peregrinos Sordos]]"
+  - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 ---
 
 # Myk Ill
@@ -25,7 +25,7 @@ related_groups:
 | Atributo | Detalle |
 | --- | --- |
 | **Tipo de personaje** | Personaje jugador |
-| **Compañía** | [[Los Peregrinos Sordos]] |
+| **Compañía** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] |
 | **Presencia en campaña** | Integrante adicional de la compañía |
 
 ### Presencia en la campaña

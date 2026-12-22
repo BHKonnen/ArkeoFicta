@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:20.733Z
-modified: 2026-11-30T07:43:38.236Z
-published: 2026-11-30T07:43:38.236Z
+modified: 2026-12-22T11:37:56.051Z
+published: 2026-12-22T11:37:56.051Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -21,7 +21,7 @@ related_entries: []
 >
 > # Salud
 >
-> ![[TEMPLATES/SAVE FOLDER/aae0b62a-8bd3-4501-b87e-c8df62cc6257.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/aae0b62a-8bd3-4501-b87e-c8df62cc6257.png|240]]]
 >
 > ###### Identidad
 >

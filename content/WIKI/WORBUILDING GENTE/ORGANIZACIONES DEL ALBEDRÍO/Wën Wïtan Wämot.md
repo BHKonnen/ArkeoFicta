@@ -5,8 +5,8 @@ aliases:
   - WënWïtanWämot
   - Wamot
 created: 2026-09-21T21:31:10.501Z
-modified: 2026-12-04T19:07:09.022Z
-published: 2026-12-04T19:07:09.022Z
+modified: 2026-12-22T11:39:46.212Z
+published: 2026-12-22T11:39:46.212Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -132,7 +132,7 @@ El núcleo histórico del Wämot está compuesto por las cuatro ciudades cardina
 | **[[Wën-Wabat]]** _(Veneno del Sur)_         | Jade Cruz           | [[Princesa Agripina Jade de la Cruz]]    | Enclave estratégico del sur.                                                            |
 
 > [!info] Enclaves Históricos\
-> Otras ciudades originales del sistema imperial del Wämot, como  Wën-Wawïuska y _Wën-Wapeka_  y (actual [[Brotante Prima]]), pasaron a control directo de la C.C.O. tras la caída de las dinastías Ámbar Ángulo y Arjenso.
+> Otras ciudades originales del sistema imperial del Wämot, como  Wën-Wawïuska y _Wën-Wapeka_  y (actual [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]), pasaron a control directo de la C.C.O. tras la caída de las dinastías Ámbar Ángulo y Arjenso.
 
 ### Estados observadores
 
@@ -158,7 +158,7 @@ Actualmente existen tres estados observadores:
 
 El Wämot actuaba como mediador oficial en las negociaciones de paz entre la C.C.O. y las guerrillas del [[Segmento de Sangre]]. Sin embargo, la posición neutral del consejo se vio seriamente comprometida tras el robo de material militar de la C.C.O. perpetrado por las princesas brujas gemelas **Boboi y Bosbos**, primas de la princesa Amarantha.
 
-El posterior atentado con [[Manglar Homicida]] en el puerto de [[Brotante Prima]], ejecutado por la capitana rebelde **Amilwä**, destruyó la infraestructura del canal y puso fin a las conversaciones.
+El posterior atentado con [[Manglar Homicida]] en el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]], ejecutado por la capitana rebelde **Amilwä**, destruyó la infraestructura del canal y puso fin a las conversaciones.
 
 > [!warning] Declaración de ruptura\
 > Ante la negativa de la C.C.O. de conceder amnistía a las princesas gemelas, el Wämot abandonó de forma unánime las charlas de paz. La presidenta Amarantha Alabastro declaró públicamente:
@@ -181,4 +181,4 @@ Posteriormente, tras descubrirse que Reocardo financiaba al [[Segmento de Sangre
 
 - Contexto regional: [[Ciudades del Mar del Albedrío]]
 - Contraparte corporativa: [[Compañía Del Canal Occidental (C.C.O.)]]
-- Cobertura periodística de las sesiones: [[El Escriba del Peregrino]]
+- Cobertura periodística de las sesiones: [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/El Escriba del Peregrino]]

@@ -37,7 +37,7 @@ location_type: city
 > | **Gobernante** | No documentado todavía |
 > | **Tipo de gobierno** | Autoridad pirata no centralizada |
 > | **Grupos relacionados** | Piratas y redes criminales |
-> | **PNJ relacionados** | [[Elga Tazzer|Elga Tazzer]],[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Madam M M.md|Madam M M]] |
+> | **PNJ relacionados** | [[Elga Tazzer|Elga Tazzer]],[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Madam M M.md|Madam M M]] |
 
 # Santa Fortuna
 

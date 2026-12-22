@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:27.826Z
-modified: 2026-11-30T07:43:38.061Z
-published: 2026-11-30T07:43:38.061Z
+modified: 2026-12-22T11:37:54.940Z
+published: 2026-12-22T11:37:54.940Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -22,7 +22,7 @@ related_entries: []
 >
 > # Julio Elailin
 >
-> ![[TEMPLATES/SAVE FOLDER/b3fc637e-1bbe-46ff-8712-85527104c66a.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/b3fc637e-1bbe-46ff-8712-85527104c66a.jpg|240]]]
 >
 > ###### Identidad
 >

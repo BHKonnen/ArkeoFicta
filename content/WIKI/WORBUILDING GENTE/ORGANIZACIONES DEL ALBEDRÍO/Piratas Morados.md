@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:12.207Z
-modified: 2026-11-28T11:39:27.132Z
-published: 2026-11-28T11:39:27.132Z
+modified: 2026-12-22T11:39:11.936Z
+published: 2026-12-22T11:39:11.936Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -114,7 +114,7 @@ Los secuestradores exigieron un rescate de 250.000 piezas de plata. La noticia r
 
 - [[Iserlohn]]
 
-- [[Fabio Valente]]
+-[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente]]]
 
 - [[Piratas Verdes]]
 

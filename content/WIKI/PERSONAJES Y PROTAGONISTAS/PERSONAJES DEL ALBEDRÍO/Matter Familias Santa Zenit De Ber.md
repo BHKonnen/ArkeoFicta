@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:19.349Z
-modified: 2026-11-30T07:43:38.149Z
-published: 2026-11-30T07:43:38.149Z
+modified: 2026-12-22T11:37:55.282Z
+published: 2026-12-22T11:37:55.282Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -23,7 +23,7 @@ related_entries: []
 >
 > # Matter Familias Santa Zenit De Ber
 >
-> ![[TEMPLATES/SAVE FOLDER/f3942815-ee02-4537-a7e1-7b0a48b7b2c3.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/f3942815-ee02-4537-a7e1-7b0a48b7b2c3.jpg|240]]]
 >
 > ###### Identidad
 >

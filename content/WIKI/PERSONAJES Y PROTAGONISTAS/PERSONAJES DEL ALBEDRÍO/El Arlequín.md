@@ -14,7 +14,7 @@ publish: true
 >
 > # El Arlequín
 >
-> ![[TEMPLATES/SAVE FOLDER/7243544b-2fb1-47d8-8a8f-e674a3af1cee.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/7243544b-2fb1-47d8-8a8f-e674a3af1cee.png|240]]]
 >
 > ###### Identidad
 >

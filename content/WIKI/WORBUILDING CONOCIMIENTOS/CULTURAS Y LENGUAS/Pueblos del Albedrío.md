@@ -4,8 +4,8 @@ aliases:
   - Pueblos del Albedrío
 title: Pueblos del Albedrío
 created: 2026-11-24T12:38:43.016Z
-modified: 2026-12-02T10:35:50.766Z
-published: 2026-12-02T10:35:50.766Z
+modified: 2026-12-22T11:39:23.539Z
+published: 2026-12-22T11:39:23.539Z
 resumen: Culturas e identidades étnicas del Mar del Albedrío, desde la cultura compartida de Iserb hasta las comunidades donaris.
 topic: sociedad
 multi_tag:
@@ -58,4 +58,4 @@ La mayor parte de la población a la que se aplica el término vive en comunidad
 ## Véase también
 
 - [[Especies del Albedrío]]
-- [[WORBUILDING CONOCIMIENTOS/CULTURAS Y LENGUAS/Lenguas del Albedrío|Lenguas del Albedrío]]
+- [[Lenguas del Albedrío|Lenguas del Albedrío]]

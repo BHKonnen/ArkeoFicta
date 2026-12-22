@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-08T12:04:29.058Z
-modified: 2026-12-01T15:11:02.966Z
-published: 2026-12-01T15:11:02.966Z
+modified: 2026-12-22T11:40:16.026Z
+published: 2026-12-22T11:40:16.026Z
 topic: historia
 multi_tag:
   - Cronología
@@ -21,7 +21,7 @@ Cronología de referencia de [[Primordia]] y de la Segunda Campaña. El presente
 > [!tip] Cómo buscar en la cronología
 > **Si sabes la edad**, abre el índice de abajo y salta a su resumen. Desde ahí puedes abrir la ficha con todos los acontecimientos de esa edad.
 >
-> **Si sabes el año**, abre el [[DATABASES/ARKEOFICTA ENTRADAS.base|Directorio de ArkeoFicta]] y elige **Eventos**. Las fichas se ordenan por año imperial y muestran también el año iserbita.
+> **Si sabes el año**, abre el [[ARKEOFICTA ENTRADAS.base|Directorio de ArkeoFicta]] y elige **Eventos**. Las fichas se ordenan por año imperial y muestran también el año iserbita.
 
 La cronología sitúa el presente de la campaña en **3033 del Calendario Imperial / 3215 del Calendario Iserbita**.
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:24.002Z
-modified: 2026-11-30T07:43:38.027Z
-published: 2026-11-30T07:43:38.027Z
+modified: 2026-12-22T11:37:54.673Z
+published: 2026-12-22T11:37:54.673Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -20,7 +20,7 @@ related_entries: []
 >
 > # Eritzabez
 >
-> ![[TEMPLATES/SAVE FOLDER/d63370f2-239a-4f2e-808b-64b1029148c1.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/d63370f2-239a-4f2e-808b-64b1029148c1.png|240]]]
 >
 > ###### Identidad
 >

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:08.582Z
-modified: 2026-11-30T07:43:38.306Z
-published: 2026-11-30T07:43:38.306Z
+modified: 2026-12-22T11:37:56.404Z
+published: 2026-12-22T11:37:56.404Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -23,7 +23,7 @@ related_entries: []
 >
 > # Vivisector
 >
-> ![[TEMPLATES/SAVE FOLDER/0b85fda8-b4b7-4e06-9605-756e4a8df5ad.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/0b85fda8-b4b7-4e06-9605-756e4a8df5ad.png|240]]]
 >
 > ###### Identidad
 >

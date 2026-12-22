@@ -5,8 +5,8 @@ aliases:
   - Mano Muerta Amilwa
   - Capitana Mano Izquierda
 created: 2026-09-21T21:31:14.943Z
-modified: 2026-12-04T19:25:34.262Z
-published: 2026-12-04T19:25:34.262Z
+modified: 2026-12-22T11:39:45.407Z
+published: 2026-12-22T11:39:45.407Z
 resumen: Capitana elfa de los Piratas Verdes, vinculada a los atentados de Wën Wabät y Brotante en 3033 DE.
 character_type: minor
 estado_vital: desconocido
@@ -14,7 +14,7 @@ campana:
   - albedrio
 related_characters:
   - "[[Gran Capitán Barba Ciprés]]"
-  - "[[Cigarreto]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]]"
   - "[[Comodoro Mijxael]]"
   - "[[Giovanni]]"
 related_groups:
@@ -33,7 +33,7 @@ related_entries:
 >
 > # Amilwa
 >
-> ![[TEMPLATES/SAVE FOLDER/df621c00-354c-4503-9bf6-7a90887bc7a1.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/df621c00-354c-4503-9bf6-7a90887bc7a1.png|240]]
 >
 > ###### Identidad
 >
@@ -46,7 +46,7 @@ related_entries:
 > | **Especie** | Elfa |
 > | **Afiliación** | [[Los Piratas Verdes]] |
 > | **Cargo** | Capitana; segunda al mando durante la convalecencia de [[Gran Capitán Barba Ciprés]] |
-> | **Vicecapitán** | [[Cigarreto]] |
+> | **Vicecapitán** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]] |
 > | **Ámbito de actuación** | [[Mar del Albedrío]], [[Tarrade]] y [[Wën Wabät]] |
 
 # Amilwa
@@ -57,7 +57,7 @@ related_entries:
 
 Durante la convalecencia de Barba Ciprés, Amilwa ejerció como su segunda al mando. Cuando el capitán reapareció en [[Tarrade]], la prensa informó de que Amilwa se negó a entregar el control de la escuadra a [[Comodoro Mijxael]]. La disputa, inicialmente política, derivó en violencia y coincidió con la muerte de Mijxael y el regreso de Barba Ciprés al mando de los Verdes.
 
-Su banda cuenta con [[Cigarreto]] como vicecapitán y un total de tres navíos a su servicio.
+Su banda cuenta con [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]] como vicecapitán y un total de tres navíos a su servicio.
 
 ## Operaciones atribuidas
 
@@ -67,7 +67,7 @@ En una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en [[Wën Wabät]], 
 
 ### El sabotaje de Brotante
 
-En 3033 DE, la prensa atribuyó a Amilwa una serie de atentados contra el puerto de [[Brotante Prima]] mediante el uso de  [[Manglar Homicida]], una planta prohibida en la guerra mágica. El ataque dañó la infraestructura portuaria, limitó temporalmente el tránsito de mercancías y peregrinos y precipitó el fin de las negociaciones de paz entre la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] y el [[El Segmento de Sangre|Segmento de Sangre]].
+En 3033 DE, la prensa atribuyó a Amilwa una serie de atentados contra el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] mediante el uso de  [[Manglar Homicida]], una planta prohibida en la guerra mágica. El ataque dañó la infraestructura portuaria, limitó temporalmente el tránsito de mercancías y peregrinos y precipitó el fin de las negociaciones de paz entre la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] y el [[El Segmento de Sangre|Segmento de Sangre]].
 
 ## Situación incierta
 
@@ -75,6 +75,6 @@ La documentación relacionada con Netty describe un complot en Tarrade y afirma 
 
 ## Fuentes disponibles
 
-- [«Barba Ciprés vive: la lucha sigue»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-barba-cipres-vive-la-lucha-sigue).
-- [«Las princesas embarradas»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-las-princesas-embarradas).
-- [«Saboteados los acuerdos de paz»](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-saboteados-los-acuerdos-de-paz).
+- [«Barba Ciprés vive: la lucha sigue»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-barba-cipres-vive-la-lucha-sigue).
+- [«Las princesas embarradas»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas).
+- [«Saboteados los acuerdos de paz»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-saboteados-los-acuerdos-de-paz).

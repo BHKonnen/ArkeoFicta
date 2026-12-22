@@ -34,10 +34,10 @@ location_type: city
 > | **Tipo de ciudad** | Isla y base pirata |
 > | **Población** | No documentada todavía |
 > | **Región** | Bahía Verde, sur del Albedrío |
-> | **Gobernante** | [[PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Gran Capitán Barba Ciprés.md|Gran Capitán Barba Ciprés]] |
+> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Gran Capitán Barba Ciprés.md|Gran Capitán Barba Ciprés]] |
 > | **Tipo de gobierno** | Base bajo control pirata |
-> | **Grupos relacionados** | [[WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Piratas Verdes.md|Los Piratas Verdes]] |
-> | **PNJ relacionados** | [[PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Gran Capitán Barba Ciprés.md|Gran Capitán Barba Ciprés]],[[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Netty.md|Netty]] |
+> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Piratas Verdes.md|Los Piratas Verdes]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Gran Capitán Barba Ciprés.md|Gran Capitán Barba Ciprés]],[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Netty.md|Netty]] |
 
 # Tarrade
 

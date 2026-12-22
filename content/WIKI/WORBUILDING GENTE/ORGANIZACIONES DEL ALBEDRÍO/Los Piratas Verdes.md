@@ -4,8 +4,8 @@ aliases:
   - Piratas Verdes
   - Los Verdes
 created: 2026-09-21T21:31:12.814Z
-modified: 2026-11-28T11:01:11.626Z
-published: 2026-11-28T11:01:11.626Z
+modified: 2026-12-22T11:39:46.109Z
+published: 2026-12-22T11:39:46.109Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -16,7 +16,7 @@ group_type: other
 related_characters:
   - "[[Mano Muerta Amilwa]]"
   - "[[Marconte Viento raíz]]"
-  - "[[Cigarreto]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]]"
   - "[[Comodoro Mijxael]]"
 related_groups:
   - "[[El Segmento de Sangre]]"
@@ -47,7 +47,7 @@ Los **Piratas Verdes** son una banda corsaria más grande en el [[Mar del Albedr
 | --- | --- |
 | [[Mano Muerta Amilwa]] | Capitana vinculada a la banda y figura de mando durante la convalecencia de Barba Ciprés. |
 | [[Comodoro Mijxael]] | Figura de mando asociada a la reorganización de la escuadra. |
-| [[Cigarreto]] | Vicecapitán de la banda de Amilwa. |
+| [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]] | Vicecapitán de la banda de Amilwa. |
 | [[Marconte Viento raíz]] | Miembro vinculado a la organización. |
 
 ## Relaciones y alianzas
@@ -68,7 +68,7 @@ Los artículos del _Escriba del Peregrino_ describen un conflicto abierto entre 
 
 ### Ataque de Brotante
 
-La prensa atribuye a Amilwa, presentada como miembro de los Verdes, el atentado con [[Manglar Homicida]] que dañó el puerto de [[Brotante Prima]] y precipitó el final de las conversaciones de paz entre la C.C.O. y el [[El Segmento de Sangre|Segmento de Sangre]].
+La prensa atribuye a Amilwa, presentada como miembro de los Verdes, el atentado con [[Manglar Homicida]] que dañó el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] y precipitó el final de las conversaciones de paz entre la C.C.O. y el [[El Segmento de Sangre|Segmento de Sangre]].
 
 ### Bandas notorias
 

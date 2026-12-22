@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-19T13:06:54.673Z
-modified: 2026-11-19T13:15:16.712Z
-published: 2026-11-19T13:15:16.712Z
+modified: 2026-12-22T11:39:46.065Z
+published: 2026-12-22T11:39:46.065Z
 resumen: Troupe ambulante de artistas escépticos nacida de la huida de la esclavitud y dedicada a llevar teatro, libros e ideas revolucionarias por el Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -17,7 +17,7 @@ related_groups: []
 
 # La Barraca
 
-**La Barraca** fue una troupe ambulante de artistas de circo y teatro, escépticos por vocación, fundada en [[Brotante Prima|Brotante]] hacia el año 2992. Su primer director fue [[Pazzo El Payaso|Pazzo]], y sus representaciones tuvieron una importancia decisiva en el desarrollo y posterior caída de la monarquía de [[Pekkia]].
+**La Barraca** fue una troupe ambulante de artistas de circo y teatro, escépticos por vocación, fundada en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima|Brotante]] hacia el año 2992. Su primer director fue [[Pazzo El Payaso|Pazzo]], y sus representaciones tuvieron una importancia decisiva en el desarrollo y posterior caída de la monarquía de [[Pekkia]].
 
 ## Origen
 
@@ -25,7 +25,7 @@ El nombre procede del apodo afectuoso del barco que llevó a la liberación a va
 
 ## Arte y política
 
-La Barraca se fundó para llevar clásicos de la literatura y el teatro a las zonas más pobres del [[El Mar del Albedrío|Mar del Albedrío]]. Sus funciones transportaban también libros, alfabetización y un vocabulario cargado de crítica social. Esa mezcla de espectáculo y educación hizo que las autoridades la considerasen una compañía incómoda. Sin embargo, la ciudad de [[Brotante Prima]] siempre les ofreció un sitio seguro al que regresar.
+La Barraca se fundó para llevar clásicos de la literatura y el teatro a las zonas más pobres del [[El Mar del Albedrío|Mar del Albedrío]]. Sus funciones transportaban también libros, alfabetización y un vocabulario cargado de crítica social. Esa mezcla de espectáculo y educación hizo que las autoridades la considerasen una compañía incómoda. Sin embargo, la ciudad de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] siempre les ofreció un sitio seguro al que regresar.
 
 La troupe no era de ningrún gurpo político ni de ningún ejército. Su influencia en el Albedrío y particularmente en Pekkia procedió de dar forma pública a un malestar ya existente, de crear redes entre puertos y de demostrar que el acceso a la cultura podía escapar del control de palacios, cleros y comerciantes.
 

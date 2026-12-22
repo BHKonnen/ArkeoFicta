@@ -4,8 +4,8 @@ aliases:
   - Barba Cipres
   - Barba Ciprés
 created: 2026-02-08T17:05:38.496Z
-modified: 2026-11-28T11:58:32.841Z
-published: 2026-11-28T11:58:32.841Z
+modified: 2026-12-22T11:39:11.665Z
+published: 2026-12-22T11:39:11.665Z
 resumen: Gran capitán de los Piratas Verdes y autoridad de Tarrade, recuperado el mando de su flota en 3033 DE.
 character_type: major
 estado_vital: desconocido
@@ -14,7 +14,7 @@ campana:
 related_characters:
   - "[[Mano Muerta Amilwa]]"
   - "[[Comodoro Mijxael]]"
-  - "[[Cigarreto]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]]"
   - "[[Gonsalo Ponto - El Segundo Rey de los Piratas]]"
 related_groups:
   - "[[Los Piratas Verdes]]"
@@ -30,7 +30,7 @@ related_events: []
 >
 > # Gran Capitán Barba Ciprés
 >
-> ![[TEMPLATES/SAVE FOLDER/b7f1fbc9-cbe7-4ffb-a9ad-47c60f7bbad0.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/b7f1fbc9-cbe7-4ffb-a9ad-47c60f7bbad0.png|240]]
 >
 > ###### Identidad
 >
@@ -60,6 +60,6 @@ Durante su convalecencia, [[Mano Muerta Amilwa]] y [[Comodoro Mijxael]] desempe�
 | --- | --- |
 | [[Mano Muerta Amilwa]] | Capitana Verde que asumió funciones de mando durante su convalecencia. |
 | [[Comodoro Mijxael]] | Figura de mando de los Verdes; murió durante la disputa interna de Tarrade. |
-| [[Cigarreto]] | Vicecapitán de la banda de Amilwa dentro de los Piratas Verdes. |
+| [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Cigarreto]] | Vicecapitán de la banda de Amilwa dentro de los Piratas Verdes. |
 | [[Gonsalo Ponto - El Segundo Rey de los Piratas]] | Figura central de la antigua banda con la que Barba Ciprés estuvo vinculado. |
 | Lady Bellona | Rival histórica de Barba Ciprés desde la disolución de la Banda del Segundo Rey. |

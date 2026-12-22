@@ -4,8 +4,8 @@ aliases:
   - Elga Tazzer
   - Eelga Tazzer
 created: 2026-06-23T10:29:13.222Z
-modified: 2026-12-04T19:17:23.078Z
-published: 2026-12-04T19:17:23.078Z
+modified: 2026-12-22T11:39:11.520Z
+published: 2026-12-22T11:39:11.520Z
 resumen: Operadora de los Recaderos en Santa Fortuna y figura influyente de las redes clandestinas del Albedrío.
 character_type: minor
 estado_vital: desconocido
@@ -18,7 +18,7 @@ related_groups:
 related_characters:
   - "[[Anatar Li Stalhi]]"
   - "[[Federico J. Los Mato]]"
-  - "[[Marat Tazzer]]"
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Marat Tazzer]]"
 related_entries:
   - "[[Santa Fortuna]]"
   - "[[Fortaleza Prisión de Iserlohn]]"
@@ -43,7 +43,7 @@ related_events: []
 > | **Ocupación** | Operadora de los Recaderos en Santa Fortuna |
 > | **Naturaleza** | Psíquica |
 > | **Última ubicación conocida** | [[Santa Fortuna]] |
-> | **Vínculos** | [[Los Recaderos]], [[Anatar Li Stalhi|Stalih]] y [[Marat Tazzer]] |
+> | **Vínculos** | [[Los Recaderos]], [[Anatar Li Stalhi|Stalih]] y [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Marat Tazzer]] |
 > | **Nombre** | Elga Tazzer |
 > | **Ocupación / rol** | Dirige a los Recaderos desde Santa Fortuna |
 > | **Edad aproximada** | Casi 40 años |

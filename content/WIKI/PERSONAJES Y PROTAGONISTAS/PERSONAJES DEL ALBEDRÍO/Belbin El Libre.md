@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Belbin "El Libre"
 created: 2026-09-21T21:31:13.567Z
-modified: 2026-12-04T19:17:23.113Z
-published: 2026-12-04T19:17:23.113Z
+modified: 2026-12-22T11:37:53.890Z
+published: 2026-12-22T11:37:53.890Z
 resumen: Tío de Belbin el Bardo, que recibió su nombre de él.
 character_type: PC
 estado_vital: desconocido
@@ -24,7 +24,7 @@ related_entries: []
 >
 > # Belbin "El Libre"
 >
-> ![[TEMPLATES/SAVE FOLDER/1dd71919-1f13-4563-907e-77165ec3c0d7.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/1dd71919-1f13-4563-907e-77165ec3c0d7.jpg|240]]
 >
 > ###### Identidad
 >

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Magia La Concurrencia
 created: 2026-02-08T17:05:38.364Z
-modified: 2026-11-18T13:06:48.789Z
-published: 2026-11-18T13:06:48.789Z
+modified: 2026-12-22T11:39:37.813Z
+published: 2026-12-22T11:39:37.813Z
 resumen: Convención quinquenal de arcanistas y practicantes, organizada alrededor de la Copa del Anfitrión.
 topic: magia
 multi_tag:
@@ -20,7 +20,7 @@ related_entries:
 
 # Magia El Aquelarre
 
-**Magia El Aquelarre**, también conocida como Magia La Concurrencia, es la mayor convención de arcanistas y practicantes libres de [[Ellea]]. Se celebra cada cinco años, con ajustes marcados por el [[Tiempo De Mago]], en una localización distinta de Ellea según el ganador de la última Copa del Anfitrión. Combina intercambio de conocimientos, comercio de artefactos, búsqueda de aprendices, paneles y competiciones.
+**Magia El Aquelarre**, también conocida como Magia La Concurrencia, es la mayor convención de arcanistas y practicantes libres de [[ELLEA]]. Se celebra cada cinco años, con ajustes marcados por el [[Tiempo De Mago]], en una localización distinta de Ellea según el ganador de la última Copa del Anfitrión. Combina intercambio de conocimientos, comercio de artefactos, búsqueda de aprendices, paneles y competiciones.
 
 La convención, de origenes antiquísimo fue fundada antes del tratado de la [[CHISPA]] y ayudó a inspirar su aspiración de hacer el conocimiento mágico más seguro mediante el intercambio y la revisión entre pares. Con el tiempo, su función comercial y social ha ganado peso, aunque aún se celebran debates y demostraciones arcanas.
 

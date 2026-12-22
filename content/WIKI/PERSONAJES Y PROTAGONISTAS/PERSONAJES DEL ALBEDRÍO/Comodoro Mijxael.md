@@ -5,15 +5,15 @@ estado_vital: fallecido
 campana:
   - albedrio
 related_characters:
-  - '[[Amilwa]]'
-  - '[[Agaraphon Rrrôn]]'
-  - '[[Gran Capitán Barba Ciprés]]'
-  - '[[Princesa Agripina Jade de la Cruz]]'
+  - "[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]]"
+  - "[[Agaraphon Rrrôn]]"
+  - "[[Gran Capitán Barba Ciprés]]"
+  - "[[Princesa Agripina Jade de la Cruz]]"
 related_groups:
-  - '[[Los Piratas Verdes]]'
+  - "[[Los Piratas Verdes]]"
 related_events: []
 related_entries:
-  - '[[Escriba del peregrino (ENTRADAS)]]'
+  - "[[Escriba del peregrino (ENTRADAS)]]"
 publish: true
 ---
 
@@ -23,7 +23,7 @@ publish: true
 >
 > # Comodoro Mijxael
 >
-> ![[TEMPLATES/SAVE FOLDER/a76a7b59-3eaf-4001-a154-9f1fe3a81d62.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/a76a7b59-3eaf-4001-a154-9f1fe3a81d62.png|240]]
 >
 > ###### Identidad
 >
@@ -38,7 +38,7 @@ publish: true
 
 # Comodoro Mijxael
 
-El **comodoro Mijxael** fue una figura de mando de los [[Los Piratas Verdes|Piratas Verdes]] y jefe de los **Empecinados**. Durante la convalecencia de [[Gran Capitán Barba Ciprés|Barba Ciprés]], compartió funciones de dirección de la escuadra verde con [[Amilwa]].
+El **comodoro Mijxael** fue una figura de mando de los [[Los Piratas Verdes|Piratas Verdes]] y jefe de los **Empecinados**. Durante la convalecencia de [[Gran Capitán Barba Ciprés|Barba Ciprés]], compartió funciones de dirección de la escuadra verde con [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]].
 
 ## La disputa de Tarrade
 
@@ -48,6 +48,6 @@ Las fuentes sitúan la pugna en un contexto de tensiones con sectores del [[El S
 
 ## Relaciones documentadas
 
-- [[Amilwa]]: rival por el control de la escuadra durante la crisis de Tarrade.
+- [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]]: rival por el control de la escuadra durante la crisis de Tarrade.
 - [[Gran Capitán Barba Ciprés]]: comandante bajo cuya convalecencia ejerció funciones de mando.
 - [[Los Piratas Verdes]]: organización a la que pertenecía y dentro de la cual dirigía a los Empecinados.

@@ -4,8 +4,8 @@ aliases:
   - Reineri
   - Reineri Komnene
 created: 2026-09-21T21:31:23.739Z
-modified: 2026-11-30T07:16:20.097Z
-published: 2026-11-30T07:16:20.097Z
+modified: 2026-12-22T11:39:45.723Z
+published: 2026-12-22T11:39:45.723Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -24,7 +24,7 @@ related_groups:
 >
 > # Reineri Komnene Arjenso
 >
-> ![[TEMPLATES/SAVE FOLDER/770278a5-a948-4e10-acab-52d114601811.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/770278a5-a948-4e10-acab-52d114601811.png|240]]
 >
 > ###### Identidad
 >
@@ -34,7 +34,7 @@ related_groups:
 > | **Familia** | Komnene-Arjenso |
 > | **Estado vital** | Desconocido |
 > | **Situación actual** | Cautiva de la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] |
-> | **Última ubicación conocida** | [[Brotante Prima]] |
+> | **Última ubicación conocida** | [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] |
 > | **Pareja** | [[Belbin El Bardo|Belbin "El Bardo"]] |
 > | **Hermana** | [[Anna Komnene Arjenso]] (hermana menor) |
 
@@ -42,8 +42,8 @@ related_groups:
 
 Reineri Komnene Arjenso pertenece a la noble Casa Komnene-Arjenso. Lleva años en manos de la C.C.O., tras desaparecer en circunstancias que todavía no se han esclarecido. Es hermana mayor de [[Anna Komnene Arjenso]] y pareja de [[Belbin El Bardo|Belbin "El Bardo"]].
 
-Tiene el cabello rosa y unas larguísimas orejas élficas. Su paradero, aparentemente en [[Brotante Prima]], es uno de los misterios que rodean a la familia Komnene-Arjenso.
+Tiene el cabello rosa y unas larguísimas orejas élficas. Su paradero, aparentemente en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]], es uno de los misterios que rodean a la familia Komnene-Arjenso.
 
 ## Desaparición y cautiverio
 
-La desaparición de Reineri separó a la pareja. Belbin continúa buscándola y su imagen reaparece con frecuencia en sus ilusiones. La búsqueda de su identidad y paradero llevó a Belbin a pedir ayuda a [[Obo]] y a [[Los Peregrinos Sordos]] durante sus viajes por [[El Mar del Albedrío|el Mar del Albedrío]].
+La desaparición de Reineri separó a la pareja. Belbin continúa buscándola y su imagen reaparece con frecuencia en sus ilusiones. La búsqueda de su identidad y paradero llevó a Belbin a pedir ayuda a [[Obo]] y a [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] durante sus viajes por [[El Mar del Albedrío|el Mar del Albedrío]].

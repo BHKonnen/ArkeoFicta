@@ -6,8 +6,8 @@ aliases:
   - Pyropiratas
   - Píropiratas
 created: 2026-09-21T21:31:26.722Z
-modified: 2026-11-23T13:24:26.308Z
-published: 2026-11-23T13:24:26.308Z
+modified: 2026-12-22T11:39:46.164Z
+published: 2026-12-22T11:39:46.164Z
 resumen: Grupo de violentos piratas del mar del albedrío
 topic: sociedad
 multi_tag:
@@ -60,7 +60,7 @@ La capitana Isbel Bellona permanece desaparecida u oculta. Akkadan el Rojo fué 
 
 ### Incendio de Brotante
 
-La descripción regional de [[Brotante Prima]] atribuye a los Pyropiratas de Lady Isbel Bellona y Akkadan el Rojo un incendio masivo posterior al atentado con _Manglar Homicida_.
+La descripción regional de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] atribuye a los Pyropiratas de Lady Isbel Bellona y Akkadan el Rojo un incendio masivo posterior al atentado con _Manglar Homicida_.
 
 ## Flota y métodos
 

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:30.938Z
-modified: 2026-11-30T07:43:38.138Z
-published: 2026-11-30T07:43:38.138Z
+modified: 2026-12-22T11:37:55.227Z
+published: 2026-12-22T11:37:55.227Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -20,7 +20,7 @@ related_entries: []
 >
 > # Martha Carabelle
 >
-> ![[TEMPLATES/SAVE FOLDER/61eedea7-0022-410a-886b-66bd693342e2.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/61eedea7-0022-410a-886b-66bd693342e2.jpg|240]]]
 >
 > ###### Identidad
 >

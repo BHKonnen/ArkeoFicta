@@ -34,9 +34,9 @@ location_type: city
 > | **Tipo de ciudad** | Ciudad fortificada e independiente |
 > | **Población** | Casi 11 millones de habitantes |
 > | **Región** | [[Primordia]], [[El Mar del Albedrío]] |
-> | **Gobernante** | [[WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md|Círculo de La Ciudad de Iserb]] |
+> | **Gobernante** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md|Círculo de La Ciudad de Iserb]] |
 > | **Tipo de gobierno** | Gobierno civil municipal con autoridad religiosa de [[Iserb]] |
-> | **Grupos relacionados** | [[WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md|Círculo de La Ciudad de Iserb]],[[WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]] |
+> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md|Círculo de La Ciudad de Iserb]],[[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]] |
 > | **PNJ relacionados** |  |
 
 # La Ciudad de Iserb

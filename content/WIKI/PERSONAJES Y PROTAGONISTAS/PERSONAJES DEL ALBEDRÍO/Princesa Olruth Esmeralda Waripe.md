@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:30.640Z
-modified: 2026-12-04T19:25:34.284Z
-published: 2026-12-04T19:25:34.284Z
+modified: 2026-12-22T11:37:55.855Z
+published: 2026-12-22T11:37:55.855Z
 resumen: Joven princesa de Puerto Esmeralda, experta en mejanomagëia y renovadora de su industria naval.
 character_type: minor
 estado_vital: vivo
@@ -24,7 +24,7 @@ related_entries:
 >
 > # Princesa Olruth Esmeralda Waripe
 >
-> ![[TEMPLATES/SAVE FOLDER/55cd62bf-9456-4e2f-8027-751b6b71d06f.png|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/55cd62bf-9456-4e2f-8027-751b6b71d06f.png|240]]
 >
 > ###### Identidad
 >
@@ -68,4 +68,4 @@ Tras la caída de la autoridad presburriana, la familia Esmeralda Elipse fue rei
 
 Las relaciones de Olruth con el antiguo Archiardunado de Mäp se tensaron durante el gobierno de Reocardo, el Despeñador. Mäp era el principal exportador de grano de la región y, tras el rechazo de Reocardo a ampliar las competencias del Wämot, se temía que empleara su poder comercial para presionar a los principados.
 
-Olruth respondió advirtiendo de que, si volvía a subir el precio del grano, reanudaría los controles tarifarios en los astilleros de [[Puerto Esmeralda]]. El [Escriba del Peregrino](../../Escriba%20del%20peregrino%20%28ENTRADAS%29.md#noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot) interpretó la declaración como una llamada a que las demás potencias, especialmente Iserb, intervinieran. La caída posterior de Reocardo y la aparición de una república revolucionaria alteraron la situación política de Mäp.
+Olruth respondió advirtiendo de que, si volvía a subir el precio del grano, reanudaría los controles tarifarios en los astilleros de [[Puerto Esmeralda]]. El [Escriba del Peregrino](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot) interpretó la declaración como una llamada a que las demás potencias, especialmente Iserb, intervinieran. La caída posterior de Reocardo y la aparición de una república revolucionaria alteraron la situación política de Mäp.

@@ -5,8 +5,8 @@ aliases:
   - Guía de Ellea
 title: ArkeoFicta
 created: 2026-11-23T15:13:58.824Z
-modified: 2026-12-04T19:25:34.379Z
-published: 2026-12-04T19:25:34.379Z
+modified: 2026-12-22T11:40:15.914Z
+published: 2026-12-22T11:40:15.914Z
 resumen: Índice público para explorar el mundo, la historia, las sociedades y la magia de Ellea.
 ---
 
@@ -20,7 +20,7 @@ _Quaerite et invenietis._
 >
 > ArkeoFicta es el archivo público de ese mundo. Puedes empezar por cualquiera de los recorridos y seguir los enlaces hacia lugares, personajes y conceptos de Ellea.
 >
-> **[[DATABASES/ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]** · Consulta personajes, lugares, eventos, handouts y reglas de juego.
+> **[[ARKEOFICTA ENTRADAS.base|Abrir el Directorio de ArkeoFicta]]** · Consulta personajes, lugares, eventos, handouts y reglas de juego.
 >
 > **[[ELLEA|Conocer Ellea]]** · [Durante la partida](#durante-la-partida) · <a href="./character-builder.html" data-no-spa="true" data-no-popover="true">Character Builder</a>
 
@@ -34,7 +34,7 @@ _Quaerite et invenietis._
 > >
 > > - [[El Mar del Albedrío|Mar del Albedrío]] · Costas, puertos y rutas de campaña.
 > > - [[Pueblos del Albedrío]] · Pueblos, identidad wen e influencias culturales.
-> > - [[Especies del Albedrío]] y [[WORBUILDING CONOCIMIENTOS/CULTURAS Y LENGUAS/Lenguas del Albedrío|Lenguas del Albedrío]] · Comunidades, especies inteligentes e idiomas de la región.
+> > - [[Especies del Albedrío]] y [[Lenguas del Albedrío|Lenguas del Albedrío]] · Comunidades, especies inteligentes e idiomas de la región.
 > > - [[Iserb]] y [[La Ciudad de Iserb|la Ciudad de Iserb]] · El Estado y la ciudad, con sus instituciones y su vida urbana.
 >
 > > [!arkeoficta-route] Historia, tiempo y memoria

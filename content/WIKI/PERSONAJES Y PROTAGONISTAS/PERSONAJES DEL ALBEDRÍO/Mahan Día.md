@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:11.902Z
-modified: 2026-12-04T19:22:23.815Z
-published: 2026-12-04T19:22:23.815Z
+modified: 2026-12-22T11:37:55.123Z
+published: 2026-12-22T11:37:55.123Z
 resumen: Dríade de fuego y tripulante del Príncipe Púrpura.
 character_type: minor
 estado_vital: desconocido
@@ -23,7 +23,7 @@ related_entries:
 >
 > # Mahan Día
 >
-> ![[TEMPLATES/SAVE FOLDER/fc66ce7c-3960-42f6-b347-dcaed1eb6292.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/fc66ce7c-3960-42f6-b347-dcaed1eb6292.jpg|240]]
 >
 > ###### Identidad
 >

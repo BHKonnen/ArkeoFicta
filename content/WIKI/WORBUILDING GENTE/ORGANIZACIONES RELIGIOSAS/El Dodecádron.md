@@ -4,8 +4,8 @@ aliases:
   - Dodecadrón
   - El Dodecadrón
 created: 2026-09-21T19:16:48.638Z
-modified: 2026-11-28T11:16:21.073Z
-published: 2026-11-28T11:16:21.073Z
+modified: 2026-12-22T11:39:33.330Z
+published: 2026-12-22T11:39:33.330Z
 resumen: Consejo de doce asientos religiosos que gestiona y protege el Camino de Iserb.
 topic: sociedad
 multi_tag:
@@ -75,7 +75,7 @@ Un precedente es el de [[Reocardo de Mäp]]: tras descubrirse su financiación d
 
 ## Relación con [[Iserb]]
 
-El Dodecadrón no administra directamente [[La Ciudad de Iserb]] ni controla sus templos, que dependen de sus respectivas órdenes. La administración civil corresponde al [[Círculo de la Ciudad de Iserb]], que ejerce las funciones de gobierno local.
+El Dodecadrón no administra directamente [[La Ciudad de Iserb]] ni controla sus templos, que dependen de sus respectivas órdenes. La administración civil corresponde al [[Círculo de La Ciudad de Iserb]], que ejerce las funciones de gobierno local.
 
 > [!info] Instituciones relacionadas
 >
@@ -87,7 +87,7 @@ El Dodecadrón no administra directamente [[La Ciudad de Iserb]] ni controla sus
 >
 > - [[Archiardunados]]
 >
-> - [[Círculo de la Ciudad de Iserb]]
+> - [[Círculo de La Ciudad de Iserb]]
 >
 > - [[Nueva República de Mäp]]
 >

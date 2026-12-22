@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:17.170Z
-modified: 2026-11-30T07:43:38.208Z
-published: 2026-11-30T07:43:38.208Z
+modified: 2026-12-22T11:37:55.620Z
+published: 2026-12-22T11:37:55.620Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -20,7 +20,7 @@ related_entries: []
 >
 > # Parches
 >
-> ![[TEMPLATES/SAVE FOLDER/1602909c-2430-46bd-943f-8ad8155fced6.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/1602909c-2430-46bd-943f-8ad8155fced6.jpg|240]]]
 >
 > ###### Identidad
 >

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-28T11:01:11.618Z
-modified: 2026-11-28T11:16:20.091Z
-published: 2026-11-28T11:16:20.091Z
+modified: 2026-12-22T11:39:44.665Z
+published: 2026-12-22T11:39:44.665Z
 resumen: Planta prohibida empleada como arma de sabotaje y objeto de comercio clandestino en el Albedrío.
 topic: magia
 multi_tag:
@@ -18,7 +18,7 @@ related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
   - "[[Segmento de Sangre]]"
 related_entries:
-  - "[[Brotante Prima]]"
+  - "[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]"
 ---
 
 # Manglar Homicida
@@ -31,12 +31,12 @@ La planta está prohibida por los acuerdos internacionales sobre práctica arcan
 
 ## El atentado de Brotante
 
-Su uso más documentado es el atentado contra el puerto de [[Brotante Prima]]. La acción se atribuye a [[Mano Muerta Amilwa|Amilwa]], capitana asociada a [[Los Piratas Verdes]], y dañó severamente la infraestructura portuaria. El ataque precipitó el fin de las negociaciones de paz entre la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] y el Segmento de Sangre.
+Su uso más documentado es el atentado contra el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]. La acción se atribuye a [[Mano Muerta Amilwa|Amilwa]], capitana asociada a [[Los Piratas Verdes]], y dañó severamente la infraestructura portuaria. El ataque precipitó el fin de las negociaciones de paz entre la [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]] y el Segmento de Sangre.
 
 ## Relacionado
 
 - [[Materiales, objetos y sustancias prohibidas]]
-- [[Brotante Prima]]
+- [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]
 - [[Reocardo de Mäp]]
 - [[Los Piratas Verdes]]
 - [[Wën Wïtan Wämot]]

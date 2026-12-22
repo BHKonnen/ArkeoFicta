@@ -22,7 +22,7 @@ publish: true
 >
 > # Cayetano Mediamejilla
 >
-> ![[TEMPLATES/SAVE FOLDER/1788a71c-9f6a-4c53-adc6-32620594d3c2.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/1788a71c-9f6a-4c53-adc6-32620594d3c2.jpg|240]]
 >
 > ###### Identidad
 >

@@ -2,8 +2,8 @@
 publish: true
 title: Especies del Albedrío
 created: 2026-12-01T15:13:56.380Z
-modified: 2026-12-01T15:19:37.381Z
-published: 2026-12-01T15:19:37.381Z
+modified: 2026-12-22T11:39:23.313Z
+published: 2026-12-22T11:39:23.313Z
 resumen: Especies y formas de vida inteligentes documentadas en el Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -37,5 +37,5 @@ Las personas **tocadas por los Engen** pueden pertenecer a distintos grupos de o
 
 ## Véase también
 
-- [[Pueblos del Albedrío]] y [[WORBUILDING CONOCIMIENTOS/CULTURAS Y LENGUAS/Lenguas del Albedrío|Lenguas del Albedrío]].
+- [[Pueblos del Albedrío]] y [[Lenguas del Albedrío|Lenguas del Albedrío]].
 - [[Los Djvati]] y [[Adeptus Mekanicus]].

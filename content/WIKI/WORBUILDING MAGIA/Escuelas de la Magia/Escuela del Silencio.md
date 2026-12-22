@@ -4,8 +4,8 @@ aliases:
   - Hipótesis del Silencio
   - Hipótesis del Vacío
 created: 2026-11-25T17:33:51.893Z
-modified: 2026-11-25T18:58:51.626Z
-published: 2026-11-25T18:58:51.626Z
+modified: 2026-12-22T11:39:37.759Z
+published: 2026-12-22T11:39:37.759Z
 resumen: Corriente que sitúa el origen de la magia más allá de los límites de la realidad.
 topic: conocimientos
 multi_tag:
@@ -31,7 +31,7 @@ Sus defensores sostienen que la realidad en la que existimos podría constituir 
 
 ## La cuestión del origen
 
-La Escuela del Silencio parte de una antigua formulación de la filosofía de [[Ellea]], considerada por sus seguidores uno de los principios fundamentales de la existencia:
+La Escuela del Silencio parte de una antigua formulación de la filosofía de [[ELLEA]], considerada por sus seguidores uno de los principios fundamentales de la existencia:
 
 _"**De la nada, nada puede salir.**"_
 

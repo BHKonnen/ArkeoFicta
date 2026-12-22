@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:26.022Z
-modified: 2026-11-30T07:43:38.176Z
-published: 2026-11-30T07:43:38.176Z
+modified: 2026-12-22T11:37:55.392Z
+published: 2026-12-22T11:37:55.392Z
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -20,7 +20,7 @@ related_entries: []
 >
 > # Matter Scutta
 >
-> ![[TEMPLATES/SAVE FOLDER/9991f077-c979-4574-8193-cd5d480431d8.jpg|240]]
+> ![[attachments/TEMPLATES/SAVE FOLDER/9991f077-c979-4574-8193-cd5d480431d8.jpg|240]]]
 >
 > ###### Identidad
 >

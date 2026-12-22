@@ -3,8 +3,8 @@ publish: true
 aliases:
   - El Diario Del Peregrino
 created: 2026-12-01T11:36:35.898Z
-modified: 2026-12-01T11:58:37.465Z
-published: 2026-12-01T11:58:37.465Z
+modified: 2026-12-22T11:39:31.721Z
+published: 2026-12-22T11:39:31.721Z
 resumen: Periódico semanal de actualidad que informa sobre la política, los conflictos y la vida pública del Albedrío.
 topic: sociedad
 multi_tag:
@@ -47,6 +47,6 @@ Los apuntes de la familia identifican a Kiara como editora jefa y especialista e
 
 El periódico se publica cada Cógitum mediante un sistema de correo especializado. Sus noticias se adaptan a las zonas donde circulan: habitualmente una aborda un asunto de interés para todo el mar y las demás se centran en hechos locales.
 
-Cubre asuntos de gran repercusión: la crisis alimentaria, las disputas del [[Wón Wótan Wómot]], la situación en [[Iserb]], las operaciones de la [[Compañía del Canal Occidental (C.C.O.)]] y los conflictos de las rutas marítimas. Sus artículos también recogen acusaciones, declaraciones y rumores, por lo que deben leerse como prensa del mundo y no como una voz neutral o definitiva.
+Cubre asuntos de gran repercusión: la crisis alimentaria, las disputas del [[Wón Wótan Wómot]], la situación en [[Iserb]], las operaciones de la [[Compañía Del Canal Occidental (C.C.O.)]] y los conflictos de las rutas marítimas. Sus artículos también recogen acusaciones, declaraciones y rumores, por lo que deben leerse como prensa del mundo y no como una voz neutral o definitiva.
 
 ## Historia del periódico
