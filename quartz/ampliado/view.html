@@ -911,14 +911,102 @@
         <label><input id="hover" type="checkbox" checked />Resaltar al pasar el cursor</label>
         <label><input id="theme" type="checkbox" />Tema claro</label>
       </details>
-      <details>
-        <summary>Visibilidad por categoría</summary>
-        <div id="visibility"></div>
-      </details>
+
+      <button class="wide" id="goCats">Abrir categorías</button>
       <button class="wide" id="reset">Restablecer vista y filtros</button
       ><small>Conserva favoritos, colores personales y posiciones fijadas.</small>
       <p id="storageWarning"></p>
     </dialog>
+    <style>
+      #toolbar #menu {
+        width: min(374px, 94vw);
+        padding: 10px;
+        max-height: calc(100dvh - 152px);
+        overflow: auto;
+      }
+      #menu .catrow {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 48px 52px 38px;
+        align-items: center;
+        min-height: 40px;
+      }
+      #menu .catrow > span:first-child {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 15px;
+      }
+      #menu .catrow small {
+        color: var(--soft);
+        font-size: 13px;
+      }
+      #menu .legend {
+        border-bottom: 1px solid var(--line);
+        margin-bottom: 5px;
+        color: var(--soft);
+        text-align: center;
+        min-height: 30px;
+        font-size: 12px;
+      }
+      #menu .legend span:first-child {
+        font-size: 13px;
+      }
+      #toolbar #menu button {
+        background: transparent;
+        justify-content: center;
+        padding: 6px 3px;
+        min-height: 35px;
+        color: var(--soft);
+      }
+      #toolbar #menu button:hover {
+        background: var(--active);
+        color: var(--link);
+      }
+      #toolbar #menu .fade {
+        font-size: 18px;
+      }
+      #toolbar #menu .fade[aria-pressed="true"],
+      #toolbar #menu .eye[aria-pressed="true"] {
+        color: var(--blue);
+      }
+      #toolbar #menu .fade[aria-pressed="true"] {
+        background: var(--active);
+      }
+      #menu .eye[aria-pressed="true"] .slash {
+        display: none;
+      }
+      #menu [data-state="2"] > span {
+        opacity: 0.5;
+        text-decoration: line-through;
+      }
+      #menu [data-state="1"] > span {
+        opacity: 0.7;
+      }
+      #toolbar #menu .allCats {
+        border-top: 1px solid var(--line);
+        margin-top: 5px;
+        border-radius: 0;
+        color: var(--link);
+      }
+      .dot.shape7 {
+        border-radius: 0;
+        transform: rotate(45deg);
+        width: 9px;
+        height: 9px;
+      }
+      .dot.shape8 {
+        border-radius: 1px;
+      }
+      @media (max-width: 415px) {
+        #menu .catrow {
+          grid-template-columns: minmax(0, 1fr) 43px 45px 32px;
+        }
+        #menu .catrow > span:first-child {
+          font-size: 13px;
+          gap: 5px;
+        }
+      }
+    </style>
     <div id="stage">
       <canvas aria-label="Red de entradas de Ellea"></canvas>
       <div id="toolbar">
@@ -956,6 +1044,8 @@
           "Historia y tiempo",
           "Religiones",
           "Otras entradas",
+          "Handouts",
+          "Homebrew",
         ],
         palette = ["#80baff", "#70d4ae", "#bba0fc", "#ffa567", "#ed808e", "#f4d576", "#a4b2cb"],
         ids = N.map((_, i) => i),
@@ -968,6 +1058,8 @@
       palette[1] = "#ffaf69"
       palette[3] = "#f17da6"
       palette[6] = "#dce1ec"
+      palette.push("#54dce5", "#ff914d")
+      palette[1] = "#efc1a8"
       for (let n of N) if (["Economía del Albedrío", "Las Travesías del Albedrío"].includes(n[0])) n[1] = 6
       let sel = -1,
         over = -1,
@@ -990,7 +1082,11 @@
       }
       const title = (i) => N[i][0],
         cat = (i) => N[i][1],
-        color = (i) => custom.get(key(i)) || N[i][2] || (enabled.has(cat(i)) ? palette[cat(i)] : "#91baff")
+        groups = ids.map((i) => (N[i][5] ? [7, 8] : [cat(i)])),
+        highlighted = (i) => groups[i].some((k) => enabled.has(k)),
+        visibility = (i) => Math.max(...groups[i].map((k) => states[k])),
+        color = (i) =>
+          custom.get(key(i)) || N[i][2] || palette[groups[i].find((k) => enabled.has(k))] || "#91baff"
       function btn(parent, txt, fn, cl = "entry") {
         let b = document.createElement("button")
         b.textContent = txt
@@ -999,9 +1095,9 @@
         parent.append(b)
         return b
       }
-      function dot(b, c) {
+      function dot(b, c, k) {
         let el = document.createElement("i")
-        el.className = "dot"
+        el.className = "dot shape" + k
         el.style.setProperty("--c", c)
         b.prepend(el)
       }
@@ -1011,35 +1107,116 @@
           dot(
             btn($(id), title(i), () => choose(i, true)),
             color(i),
+            cat(i),
           )
       }
 
       function summary() {
-        let count = view.filter((i) => enabled.has(cat(i))).length
+        syncRows()
+        let count = view.filter((i) => highlighted(i)).length
         $("summary").textContent = enabled.size
           ? count + " de " + view.length + " destacados"
           : view.length + " entradas · " + lines.length + " enlaces"
-        $("more").textContent = "Categorías" + (enabled.size ? " (" + enabled.size + ")" : "") + " ▾"
+        const changes = states.filter(Boolean).length + enabled.size
+        $("more").textContent = "Categorías" + (changes ? " (" + changes + ")" : "") + " ▾"
       }
-      names.forEach((s, k) => {
-        let b = btn(
-          $("menu"),
-          s,
+
+      const eye =
+        '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M3 3L21 21"/></svg>'
+      const labels = document.createElement("div")
+      labels.className = "catrow legend"
+      for (const txt of ["Categoría", "Color", "Atenuar", "Ver"]) {
+        let t = document.createElement("span")
+        t.textContent = txt
+        labels.append(t)
+      }
+      $("menu").append(labels)
+      const rows = names.map((name, k) => {
+        const row = document.createElement("div")
+        row.className = "catrow"
+        row.style.setProperty("--c", palette[k])
+        $("menu").append(row)
+        const label = document.createElement("span")
+        label.textContent = name
+        dot(label, palette[k], k)
+        const count = document.createElement("small")
+        count.textContent = groups.filter((g) => g.includes(k)).length
+        label.append(count)
+        row.append(label)
+        const toggle = btn(
+          row,
+          "",
           () => {
             if (enabled.has(k)) enabled.delete(k)
             else enabled.add(k)
-            b.setAttribute("aria-pressed", enabled.has(k))
-            summary()
-            draw()
+            if (states[k] !== 0) {
+              states[k] = 0
+              show(local)
+            } else {
+              summary()
+              draw()
+            }
           },
-          "",
+          "tint",
         )
-        b.style.setProperty("--c", palette[k])
-        b.setAttribute("aria-pressed", "false")
-        let sw = document.createElement("span")
-        sw.className = "switch"
-        b.append(sw)
+        toggle.innerHTML = '<span class="switch"></span>'
+        const fade = btn(
+          row,
+          "◐",
+          () => {
+            const wasHidden = states[k] === 2
+            states[k] = states[k] === 1 ? 0 : 1
+            if (states[k]) enabled.delete(k)
+            if (wasHidden) show(local)
+            else {
+              summary()
+              draw()
+            }
+          },
+          "fade",
+        )
+        const visible = btn(
+          row,
+          "",
+          () => {
+            states[k] = states[k] === 2 ? 0 : 2
+            if (states[k] === 2) enabled.delete(k)
+            show(local)
+          },
+          "eye",
+        )
+        visible.innerHTML = eye
+        return { row, toggle, fade, visible }
       })
+      const allBtn = btn(
+        $("menu"),
+        "Mostrar todas las categorías",
+        () => {
+          states.fill(0)
+          show(local)
+        },
+        "allCats",
+      )
+      function syncRows() {
+        rows.forEach(({ row, toggle, fade, visible }, k) => {
+          row.dataset.state = states[k]
+          for (const [b, on, txt] of [
+            [toggle, enabled.has(k), "Destacar"],
+            [fade, states[k] === 1, "Atenuar"],
+            [visible, states[k] !== 2, states[k] === 2 ? "Mostrar" : "Ocultar"],
+          ]) {
+            b.setAttribute("aria-pressed", on)
+            b.title = txt + " " + names[k]
+            b.setAttribute("aria-label", b.title)
+          }
+        })
+        allBtn.disabled = states.every((x) => x === 0)
+      }
+      $("goCats").onclick = () => {
+        $("options").close()
+        menu(true)
+        rows[0].toggle.focus()
+      }
       function menu(v) {
         $("menu").hidden = !v
         $("more").setAttribute("aria-expanded", v)
@@ -1056,7 +1233,7 @@
           $("current").textContent = title(sel)
           $("degree").textContent = route.length
             ? route.length - 1 + " saltos hasta " + title(route.at(-1))
-            : names[cat(sel)] + " · " + adj[sel].length + " conexiones"
+            : groups[sel].map((k) => names[k]).join(" / ") + " · " + adj[sel].length + " conexiones"
           $("action").textContent = local ? "Ver todo" : "Ver conexiones"
           $("action").disabled = !local && !adj[sel].length
         }
@@ -1065,10 +1242,7 @@
       function choose(i, center = false) {
         $("options").close()
         route = []
-        if (states[cat(i)] === 2) {
-          states[cat(i)] = 0
-          $("visibility").querySelectorAll("select")[cat(i)].selectedIndex = 0
-        }
+        for (const k of groups[i]) if (states[k] === 2) states[k] = 0
         if (!fav.has(key(i))) $("only").checked = false
         if (!adj[i].length) $("orphans").checked = true
         graph()
@@ -1117,7 +1291,7 @@
         for (let i of ids) if (pins.has(key(i))) pos[i] = [...pins.get(key(i))]
       }
       function graph() {
-        let ok = (i) => states[cat(i)] !== 2 && (!$("only").checked || fav.has(key(i)))
+        let ok = (i) => visibility(i) !== 2 && (!$("only").checked || fav.has(key(i)))
         adj = ids.map(() => [])
         lines = E.filter(([a, b, r]) => {
           if (!ok(a) || !ok(b) || (r && !$("relations").checked)) return false
@@ -1283,19 +1457,7 @@
         $("options").close()
         frame(route)
       }
-      names.forEach((s, k) => {
-        let l = document.createElement("label"),
-          el = document.createElement("select")
-        l.textContent = s
-        el.className = "push"
-        ;["Visible", "Atenuar", "Ocultar"].forEach((t, i) => el.add(new Option(t, i)))
-        el.onchange = () => {
-          states[k] = +el.value
-          show(local)
-        }
-        l.append(el)
-        $("visibility").append(l)
-      })
+
       for (let id of ["only", "relations", "orphans", "depth", "radial"])
         $(id).onchange = () => show(local || (["depth", "radial"].includes(id) && sel >= 0))
       for (let id of ["labels", "hover", "theme"])
@@ -1307,7 +1469,7 @@
       $("reset").onclick = () => {
         for (let el of document.querySelectorAll("#options input[type=checkbox]"))
           el.checked = el.defaultChecked
-        for (let el of document.querySelectorAll("#visibility select,#depth")) el.selectedIndex = 0
+        for (let el of document.querySelectorAll("#depth")) el.selectedIndex = 0
         states.fill(0)
         highlight = true
         light = false
@@ -1460,9 +1622,9 @@
           coords = pos.map((_, i) => xy(i)),
           gold = "#ffda81"
         let dim = (i) =>
-          states[cat(i)] === 1
+          visibility(i) === 1
             ? 0.18
-            : enabled.has(cat(i))
+            : highlighted(i)
               ? 1
               : near.size && !near.has(i)
                 ? 0.27
@@ -1492,7 +1654,7 @@
             (i === over ? 2000 : 0) +
             (i === sel ? 1000 : 0) +
             (near.has(i) ? 500 : 0) +
-            (enabled.has(cat(i)) ? 150 : 0) +
+            (highlighted(i) ? 150 : 0) +
             adj[i].length
           )
         }
@@ -1501,12 +1663,27 @@
             s = size(i)
           c.globalAlpha = dim(i)
           c.beginPath()
-          c.arc(a, b, s, 0, 7)
+          if (cat(i) === 7) {
+            const r = Math.max(5, s * 1.14)
+            c.moveTo(a, b - r)
+            c.lineTo(a + r, b)
+            c.lineTo(a, b + r)
+            c.lineTo(a - r, b)
+            c.closePath()
+          } else if (cat(i) === 8) {
+            const r = Math.max(4, s * 0.92)
+            c.roundRect(a - r, b - r, r * 2, r * 2, 1.3)
+          } else c.arc(a, b, s, 0, 7)
           c.fillStyle = color(i)
           c.fill()
           c.strokeStyle = light ? "#526785" : "#090d14"
           c.lineWidth = 1.2
           c.stroke()
+          if (N[i][5]) {
+            c.fillStyle = enabled.has(8) ? palette[8] : light ? "#fff" : "#101622"
+            const h = Math.max(1.7, s * 0.36)
+            c.fillRect(a - h, b - h, h * 2, h * 2)
+          }
           if (i === sel || i === over || route.includes(i)) {
             c.beginPath()
             c.arc(a, b, s + 3, 0, 7)

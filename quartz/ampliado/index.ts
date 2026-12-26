@@ -19,7 +19,10 @@ export const ExpandedGraph: QuartzEmitterPlugin = () => ({
         contentType: "inline",
         spaPreserve: true,
         // Version the iframe, but keep its pathname stable for saved pins and favorites.
-        script: read("open.js").replace("__GRAPH_BUILD__", encodeURIComponent(process.env.GITHUB_SHA || ctx.buildId)),
+        script: read("open.js").replace(
+          "__GRAPH_BUILD__",
+          encodeURIComponent(process.env.GITHUB_SHA || ctx.buildId),
+        ),
       },
     ],
   }),
@@ -66,12 +69,18 @@ export const ExpandedGraph: QuartzEmitterPlugin = () => ({
                   : /CALENDARIOS|HISTORIA/i.test(f) || p.topic === "historia"
                     ? 4
                     : 6
+      // Mirror the Handouts and Homebrew views in ARKEOFICTA ENTRADAS.base.
+      const handout = Object.hasOwn(p, "handout_type")
+      const homebrew =
+        p.handout_type === "ficha-de-barco" ||
+        [p.tags].flat().some((tag) => /^#?homebrew$/i.test(String(tag)))
       return [
         name,
-        c,
+        handout ? 7 : homebrew ? 8 : c,
         /^#[a-f0-9]{6}$/i.test(String(p.graph_color)) ? p.graph_color : null,
         slug,
         Math.max(0, Math.min(5, Number(p.graph_importance) || 0)),
+        handout && homebrew,
       ]
     })
     const pairs = new Map<string, number[]>()
