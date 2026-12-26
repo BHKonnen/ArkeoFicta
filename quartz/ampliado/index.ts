@@ -12,8 +12,16 @@ const norm = (s: string) =>
     .replace(/\/index$/, "")
 export const ExpandedGraph: QuartzEmitterPlugin = () => ({
   name: "ArkeoExpandedGraph",
-  externalResources: () => ({
-    js: [{ loadTime: "afterDOMReady", contentType: "inline", spaPreserve: true, script: read("open.js") }],
+  externalResources: (ctx) => ({
+    js: [
+      {
+        loadTime: "afterDOMReady",
+        contentType: "inline",
+        spaPreserve: true,
+        // Version the iframe, but keep its pathname stable for saved pins and favorites.
+        script: read("open.js").replace("__GRAPH_BUILD__", encodeURIComponent(process.env.GITHUB_SHA || ctx.buildId)),
+      },
+    ],
   }),
   async emit(ctx, content) {
     const pages = content

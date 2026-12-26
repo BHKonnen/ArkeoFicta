@@ -14,7 +14,7 @@
     frame.title = "Vista gráfica de Arkeo Ficta"
     frame.style.cssText = "width:100%;height:100%;border:0;display:block"
     const root = (document.body.dataset.basepath || "").replace(/\/$/, "")
-    frame.src = root + "/static/arkeoficta-graph.html"
+    frame.src = root + "/static/arkeoficta-graph.html?v=__GRAPH_BUILD__"
     const close = document.createElement("button")
     close.textContent = "×"
     close.title = "Cerrar grafo (Esc)"
