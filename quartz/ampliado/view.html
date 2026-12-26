@@ -1014,7 +1014,7 @@
         <div id="menu" hidden></div>
       </div>
       <div id="summary"></div>
-      <div id="hint">Selecciona un nodo para explorar sus conexiones</div>
+      <div id="hint">Un clic para seleccionar · Doble clic para leer</div>
       <div id="zoom">
         <button id="minus" aria-label="Alejar">−</button><button id="fit">Ajustar</button
         ><button id="plus" aria-label="Acercar">+</button>
@@ -1075,6 +1075,7 @@
         H,
         light = false,
         local = false,
+        localRoot = -1,
         enabled = new Set()
       for (let [a, b] of E) {
         adj[a].push(b)
@@ -1234,7 +1235,7 @@
           $("degree").textContent = route.length
             ? route.length - 1 + " saltos hasta " + title(route.at(-1))
             : groups[sel].map((k) => names[k]).join(" / ") + " · " + adj[sel].length + " conexiones"
-          $("action").textContent = local ? "Ver todo" : "Ver conexiones"
+          $("action").textContent = localRoot === sel ? "Ver todo" : "Ver conexiones"
           $("action").disabled = !local && !adj[sel].length
         }
         summary()
@@ -1319,6 +1320,7 @@
         graph()
         if (!view.includes(sel)) sel = -1
         local = v && sel >= 0
+        localRoot = local ? sel : -1
         over = -1
         $("tip").textContent = ""
         pos = P.map((p) => [...p])
@@ -1480,7 +1482,7 @@
         show(false)
         $("options").close()
       }
-      $("action").onclick = () => show(!local)
+      $("action").onclick = () => show(localRoot !== sel)
       $("close").onclick = () => {
         sel = -1
         show(false)
@@ -1539,7 +1541,7 @@
           return
         }
         lastTick = now
-        const fixed = (i) => pins.has(key(i)) || drag?.i === i || i === over || (local && i === sel)
+        const fixed = (i) => pins.has(key(i)) || drag?.i === i || i === over || (local && i === localRoot)
         const gap = (i) => radii[i] / Math.max(0.58, base) + 4
         // Short-range repulsion prevents hubs from covering their neighbours.
         const cells = new Map(),
@@ -1602,7 +1604,7 @@
         stir(true)
         if (animation)
           for (const i of view) {
-            if (pins.has(key(i)) || (local && i === sel)) continue
+            if (pins.has(key(i)) || (local && i === localRoot)) continue
             pos[i][0] *= 0.86
             pos[i][1] *= 0.86
           }
@@ -1872,7 +1874,12 @@
         t.style.left = Math.max(0, Math.min(W - t.offsetWidth - 5, a + 14)) + "px"
         t.style.top = Math.max(5, b - t.offsetHeight - 14) + "px"
       }
+      // The canvas is one DOM target even when two different notes are clicked.
+      let lastClick = -1, sameNode = false
       can.onpointerup = (e) => {
+        const clicked = drag && !drag.moved && e.button === 0 ? drag.i : -1
+        sameNode = clicked >= 0 && lastClick === clicked
+        lastClick = clicked
         if (drag?.moved && drag.i >= 0) {
           if (pins.has(key(drag.i))) save()
           else home[drag.i] = [...pos[drag.i]]
@@ -1885,8 +1892,13 @@
           }
         }
         pointers.delete(e.pointerId)
-        if (drag && !drag.moved && drag.i >= 0) choose(drag.i)
-        else if (drag && !drag.moved && sel >= 0) $("close").click()
+        if (clicked >= 0) {
+          // Keep the layout still between clicks, including in the connections view.
+          sel = clicked
+          route = []
+          details()
+          draw()
+        } else if (drag && !drag.moved && e.button === 0 && sel >= 0) $("close").click()
         drag = null
       }
       can.onpointercancel = (e) => {
@@ -1900,11 +1912,9 @@
       }
 
       can.ondblclick = (e) => {
-        let i = hit(...point(e))
-        if (i >= 0) {
-          sel = i
-          show(true)
-        }
+        if (!sameNode || lastClick !== sel || e.button !== 0 || $("goto").hidden) return
+        e.preventDefault()
+        $("goto").click()
       }
       function resize() {
         let d = Math.min(2, devicePixelRatio)
