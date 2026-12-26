@@ -18,6 +18,15 @@ export const ExpandedGraph: QuartzEmitterPlugin = () => ({
         loadTime: "afterDOMReady",
         contentType: "inline",
         spaPreserve: true,
+        script: read("home.js").replace(
+          "__HOME_VERSION__",
+          encodeURIComponent(process.env.GITHUB_SHA || ctx.buildId),
+        ),
+      },
+      {
+        loadTime: "afterDOMReady",
+        contentType: "inline",
+        spaPreserve: true,
         // Version the iframe, but keep its pathname stable for saved pins and favorites.
         script: read("open.js").replace(
           "__GRAPH_BUILD__",
@@ -112,7 +121,14 @@ export const ExpandedGraph: QuartzEmitterPlugin = () => ({
         JSON.stringify({ nodes, edges, positions }).replaceAll("<", "\\u003c"),
       ),
     )
-    return [output as FilePath]
+    const home = path.join(ctx.argv.output, "static", "arkeo-inicio.json")
+    const entries = (type: number) =>
+      nodes
+        .filter((n) => n[1] === type || n[5])
+        .map((n) => [n[0], n[3]])
+        .sort((a, b) => String(a[0]).localeCompare(String(b[0]), "es"))
+    await writeFile(home, JSON.stringify({ Handouts: entries(7), Homebrew: entries(8) }))
+    return [output as FilePath, home as FilePath]
   },
 })
 function layout(categories: number[], edges: number[][]) {
