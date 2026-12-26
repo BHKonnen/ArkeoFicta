@@ -1,0 +1,1653 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+    Vista Gráfica · Arkeo Ficta
+  </title>
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=Source+Sans+Pro:wght@400;600&display=swap"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      --bg: #080b12;
+      --panel: #0d1017;
+      --line: #232d3d;
+      --blue: #a8c6f5;
+      --link: #88b9ff;
+      --text: #d6deec;
+      --soft: #a0aec8;
+      --active: #19283e;
+      --gold: #ffda81;
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font:
+        16px/1.4 "Source Sans Pro",
+        "Segoe UI",
+        sans-serif;
+      color-scheme: dark;
+      overflow: hidden;
+    }
+    body.light {
+      --bg: #f6f9fe;
+      --panel: #fff;
+      --line: #d3ddec;
+      --blue: #264c85;
+      --link: #245da2;
+      --text: #223149;
+      --soft: #51627a;
+      --active: #dfebfb;
+      --gold: #a87000;
+      color-scheme: light;
+    }
+    header,
+    main,
+    .row,
+    .tools,
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    header {
+      height: 70px;
+      border-bottom: 1px solid var(--line);
+      padding: 0 22px;
+      background: var(--panel);
+      gap: 20px;
+    }
+    h1,
+    h2,
+    h3 {
+      font-family: "Schibsted Grotesk", "Segoe UI", sans-serif;
+      color: var(--blue);
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    h1 {
+      font-size: 25px;
+      white-space: nowrap;
+    }
+    h2 {
+      font-size: 19px;
+    }
+    h3 {
+      font-size: 16px;
+      margin: 0 0 12px;
+    }
+    header h2 {
+      border-left: 1px solid var(--line);
+      padding-left: 20px;
+    }
+    small,
+    .sub {
+      color: var(--soft);
+      font-size: 14px;
+    }
+    button,
+    input,
+    select {
+      font: inherit;
+      color: inherit;
+    }
+    button,
+    select {
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 6px 10px;
+      cursor: pointer;
+      line-height: 1.35;
+    }
+    button:hover,
+    button.on,
+    select:hover {
+      background: var(--active);
+      color: var(--link);
+      border-color: #5174a2;
+    }
+    button:disabled {
+      opacity: 0.42;
+      cursor: default;
+    }
+    button:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--link);
+    }
+    input[type="checkbox"] {
+      accent-color: var(--link);
+    }
+    input[type="color"] {
+      height: 25px;
+      width: 28px;
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+    select {
+      font-size: 14px;
+      background: var(--panel);
+    }
+    .push {
+      margin-left: auto;
+    }
+    main {
+      height: calc(100dvh - 70px);
+      gap: 0;
+      align-items: stretch;
+    }
+    aside {
+      width: 242px;
+      background: var(--panel);
+      padding: 22px 18px;
+      overflow: auto;
+      scrollbar-width: thin;
+    }
+    #left {
+      border-right: 1px solid var(--line);
+    }
+    #right {
+      width: 281px;
+      border-left: 1px solid var(--line);
+    }
+    kbd {
+      white-space: nowrap;
+    }
+    aside > section {
+      border-top: 1px solid var(--line);
+      margin-top: 19px;
+      padding-top: 19px;
+    }
+    #stage {
+      flex: 1;
+      position: relative;
+      min-width: 0;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+      touch-action: none;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+    }
+    #top,
+    #bottom {
+      position: absolute;
+      left: 15px;
+      right: 15px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+    }
+    #top {
+      top: 14px;
+    }
+    #bottom {
+      bottom: 14px;
+    }
+    #top > *,
+    #bottom > * {
+      pointer-events: auto;
+      background: var(--panel);
+      border-radius: 6px;
+    }
+    .tools {
+      gap: 0;
+      border: 1px solid var(--line);
+    }
+    .tools button {
+      border: 0;
+      border-radius: 4px;
+      padding: 7px 11px;
+      font-size: 15px;
+    }
+    .tools button.on {
+      background: var(--active);
+    }
+    #stats {
+      padding: 6px 9px;
+      font-size: 14px;
+      color: var(--soft);
+    }
+    .flat {
+      border: none;
+      padding: 4px;
+      color: var(--link);
+      background: none;
+    }
+    .category,
+    .entry {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      gap: 9px;
+      border: none;
+      padding: 7px 4px;
+      text-align: left;
+      font-size: 15px;
+    }
+    .entry {
+      color: var(--link);
+      overflow-wrap: anywhere;
+    }
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex: none;
+      background: var(--c);
+    }
+    .category.dim {
+      opacity: 0.55;
+    }
+    .category.hide {
+      text-decoration: line-through;
+      opacity: 0.5;
+    }
+    .category small {
+      margin-left: auto;
+    }
+    .category span:last-child {
+      font-size: 13px;
+      width: 14px;
+      color: var(--soft);
+    }
+    label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin: 9px 0;
+      font-size: 15px;
+    }
+    #selection {
+      font-size: 23px;
+      line-height: 1.2;
+      overflow-wrap: anywhere;
+      margin: 10px 0 14px;
+    }
+    #star {
+      font-size: 24px;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin: 14px 0;
+    }
+    .grid button {
+      font-size: 15px;
+      padding: 7px 2px;
+    }
+    .wide {
+      width: 100%;
+      margin-top: 8px;
+      font-size: 15px;
+    }
+    .search {
+      position: relative;
+      width: min(34vw, 440px);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border: 1px solid #354354;
+      border-radius: 5px;
+      padding: 8px 12px;
+      background: var(--bg);
+    }
+    .search input {
+      width: 100%;
+      min-width: 0;
+      background: none;
+      border: none;
+      outline: none;
+      color: var(--text);
+    }
+    .search:focus-within {
+      border-color: var(--link);
+    }
+    #matches {
+      position: absolute;
+      top: 110%;
+      left: 0;
+      min-width: 100%;
+      width: min(420px, 90vw);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 30px #0005;
+      padding: 8px;
+      max-height: 55vh;
+      overflow: auto;
+      z-index: 10;
+    }
+    #matches:empty {
+      display: none;
+    }
+    #tip,
+    #notice {
+      position: absolute;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      pointer-events: none;
+      padding: 7px 12px;
+      max-width: 240px;
+      font-size: 15px;
+    }
+    #notice {
+      bottom: 64px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: max-content;
+      max-width: 84%;
+      text-align: center;
+    }
+    #tip:empty,
+    #notice:empty {
+      display: none;
+    }
+    .mobile {
+      display: none;
+    }
+    .sub {
+      margin-top: 10px;
+    }
+    #path {
+      margin-top: 10px;
+    }
+    #path button {
+      padding: 4px 0;
+    }
+    .muted {
+      color: var(--soft);
+    }
+    #target {
+      width: 100%;
+      margin: 7px 0;
+    }
+    #reset {
+      font-size: 14px;
+    }
+    #help {
+      max-width: min(500px, 92vw);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 24px;
+    }
+    #help::backdrop {
+      background: #0008;
+    }
+    #help p {
+      line-height: 1.55;
+    }
+    @media (max-width: 1100px) {
+      aside {
+        width: 215px;
+        padding: 16px 12px;
+      }
+      #right {
+        width: 235px;
+      }
+      header {
+        gap: 10px;
+        padding: 0 14px;
+      }
+      header h2 {
+        padding-left: 10px;
+      }
+    }
+    @media (max-width: 900px) {
+      .mobile {
+        display: block;
+      }
+      aside {
+        display: none;
+        position: absolute;
+        top: 62px;
+        bottom: 0;
+        z-index: 5;
+        width: min(295px, 89vw) !important;
+        padding: 20px;
+        box-shadow: 0 10px 25px #0006;
+      }
+      #right {
+        right: 0;
+      }
+      aside.open {
+        display: block;
+      }
+      header {
+        height: 62px;
+      }
+      main {
+        height: calc(100dvh - 62px);
+      }
+      header h2,
+      kbd,
+      #reset {
+        display: none;
+      }
+      h1 {
+        font-size: 19px;
+      }
+      .search {
+        flex: 1;
+        padding: 6px;
+      }
+      #matches {
+        position: fixed;
+        left: 4vw;
+        top: 60px;
+        width: 92vw;
+        min-width: 0;
+      }
+      #top,
+      #bottom {
+        left: 6px;
+        right: 6px;
+        gap: 4px;
+      }
+      .tools button,
+      #top button {
+        font-size: 13px;
+        padding: 7px;
+      }
+      #stats {
+        font-size: 12px;
+      }
+      header {
+        padding: 0 8px;
+        gap: 6px;
+      }
+      #top .mobile {
+        background: var(--panel);
+      }
+    }
+  </style>
+
+  <style>
+    header {
+      height: 68px;
+      gap: 16px;
+      padding: 0 3vw;
+    }
+    header h1 {
+      font-size: 23px;
+    }
+    header h2 {
+      font-size: 17px;
+      font-weight: 500;
+    }
+    .search {
+      width: min(28vw, 370px);
+      padding: 6px 12px;
+    }
+    .search input {
+      font-size: 16px;
+    }
+    #stage {
+      height: calc(100dvh - 68px);
+    }
+    #toolbar {
+      position: absolute;
+      top: 18px;
+      left: 3vw;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      z-index: 3;
+    }
+    #toolbar button,
+    #zoom,
+    #selectionBar,
+    #menu {
+      background: #101622;
+      border: 1px solid #293549;
+      border-radius: 7px;
+    }
+    #toolbar button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      padding: 8px 13px;
+    }
+    #toolbar button:hover,
+    #zoom button:hover {
+      background: #1b273b;
+    }
+    .switch {
+      width: 30px;
+      height: 17px;
+      border-radius: 12px;
+      background: #465269;
+      padding: 3px;
+      display: inline-block;
+    }
+    .switch:before {
+      content: "";
+      display: block;
+      width: 11px;
+      height: 11px;
+      background: #edf3ff;
+      border-radius: 100%;
+      transition: transform 0.15s;
+    }
+    [aria-pressed="true"] .switch {
+      background: var(--c);
+    }
+    [aria-pressed="true"] .switch:before {
+      transform: translateX(13px);
+      background: #091521;
+    }
+    #toolbar button[aria-pressed="true"] {
+      color: var(--c);
+      border-color: var(--c);
+    }
+    #menu {
+      position: absolute;
+      top: 48px;
+      left: 0;
+      padding: 6px;
+      width: 255px;
+      box-shadow: 0 10px 24px #0006;
+    }
+    #menu button {
+      width: 100%;
+      justify-content: space-between;
+      border: 0;
+      margin: 1px 0;
+    }
+    #zoom {
+      position: absolute;
+      bottom: 22px;
+      right: 3vw;
+      display: flex;
+      padding: 2px;
+    }
+    #zoom button {
+      border: 0;
+      font-size: 18px;
+      padding: 4px 11px;
+    }
+    #zoom #fit {
+      font-size: 14px;
+    }
+    #summary {
+      position: absolute;
+      bottom: 30px;
+      left: 3vw;
+      color: #a6b8d5;
+      font-size: 15px;
+      pointer-events: none;
+    }
+    #selectionBar {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      align-items: center;
+      gap: 15px;
+      padding: 10px 14px;
+      max-width: 65vw;
+      box-shadow: 0 6px 25px #0006;
+    }
+    #selectionBar:not([hidden]) {
+      display: flex;
+    }
+    #current {
+      font-weight: 600;
+      color: var(--blue);
+    }
+    #action {
+      white-space: nowrap;
+      color: var(--link);
+      background: #18263c;
+    }
+    #hint {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--soft);
+      font-size: 15px;
+      pointer-events: none;
+    }
+    #tip {
+      z-index: 4;
+    }
+    #matches {
+      z-index: 9;
+    }
+    #matches:not(:empty) {
+      max-height: 48vh;
+    }
+    body.picked #summary,
+    body.picked #hint {
+      display: none;
+    }
+    @media (max-width: 950px) {
+      #hint {
+        display: none;
+      }
+      #selectionBar {
+        left: 12px;
+        transform: none;
+        max-width: calc(100vw - 175px);
+      }
+    }
+    @media (max-width: 650px) {
+      header {
+        height: 58px;
+        gap: 10px;
+      }
+      header h1 {
+        font-size: 18px;
+      }
+      .search {
+        width: 47vw;
+        flex: 0 1 auto;
+        padding: 6px;
+      }
+      .search input {
+        font-size: 15px;
+      }
+      #stage {
+        height: calc(100dvh - 58px);
+      }
+      #toolbar {
+        top: 12px;
+      }
+      #toolbar button {
+        font-size: 14px;
+        padding: 7px 10px;
+      }
+      #summary {
+        font-size: 13px;
+        bottom: 20px;
+      }
+      #zoom {
+        bottom: 12px;
+      }
+      body.picked #zoom {
+        bottom: 102px;
+      }
+      #selectionBar {
+        bottom: 10px;
+        max-width: none;
+        width: 94vw;
+        left: 3vw;
+        gap: 7px;
+        font-size: 14px;
+        padding: 9px;
+      }
+      #selectionBar div {
+        flex: 1;
+      }
+      #current {
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      #selectionBar small {
+        font-size: 12px;
+      }
+      #action {
+        padding: 7px;
+      }
+      #tip {
+        display: none;
+      }
+    }
+  </style>
+  <body>
+    <header>
+      <h1>Arkeo Ficta</h1>
+      <h2>Vista Gráfica</h2>
+      <div class="search push">
+        <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="8" cy="8" r="6" />
+          <path d="M13 13L19 19" /></svg
+        ><input
+          id="query"
+          placeholder="Buscar entrada…"
+          autocomplete="off"
+          aria-label="Buscar entrada"
+        /><small><kbd>Ctrl K</kbd></small>
+        <div id="matches"></div>
+      </div>
+    </header>
+    <style>
+      header {
+        padding-right: 56px;
+      }
+      #options {
+        background: var(--panel);
+        color: var(--text);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        width: min(410px, 94vw);
+        max-height: 85dvh;
+        padding: 20px;
+      }
+      #options::backdrop {
+        background: #02060a77;
+      }
+      #options summary {
+        cursor: pointer;
+        color: var(--blue);
+        font-weight: 600;
+        padding: 11px 0;
+      }
+      #options details {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 5px;
+      }
+      #options label {
+        margin: 8px 0;
+      }
+      #options select {
+        max-width: 100%;
+      }
+      #options .row {
+        flex-wrap: wrap;
+      }
+      #selectionBar {
+        max-width: 85vw;
+        gap: 10px;
+      }
+      #selectionBar button {
+        white-space: nowrap;
+      }
+      #selectionBar #current {
+        display: block;
+        max-width: 260px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #goto {
+        color: var(--link);
+        font-size: 15px;
+      }
+      #favorite {
+        font-size: 21px;
+        color: #ffda81;
+        padding: 2px 8px;
+      }
+      #options .entry {
+        padding-block: 3px;
+      }
+      #routeList {
+        max-height: 28vh;
+        overflow: auto;
+      }
+      #feedback {
+        color: var(--gold);
+      }
+      #toolbar #settings {
+        padding: 8px 12px;
+      }
+      @media (max-width: 1050px) {
+        body.picked #zoom {
+          bottom: 105px;
+        }
+        #selectionBar {
+          max-width: 95vw;
+        }
+      }
+      @media (max-width: 740px) {
+        #selectionBar {
+          flex-wrap: wrap;
+          gap: 6px;
+          max-width: 95vw;
+          bottom: 8px;
+          left: 2.5vw;
+          transform: none;
+          width: 95vw;
+        }
+        #selectionBar div {
+          flex-basis: 70%;
+          min-width: 0;
+        }
+        #selectionBar button {
+          font-size: 14px;
+          padding: 5px 8px;
+        }
+        #close {
+          position: absolute;
+          top: 7px;
+          right: 6px;
+        }
+        #favorite {
+          margin-right: 38px;
+        }
+        #toolbar {
+          gap: 4px;
+        }
+        #toolbar button,
+        #toolbar #settings {
+          font-size: 13px;
+          padding: 7px;
+        }
+        body.picked #zoom {
+          bottom: 128px;
+        }
+        #toolbar #more {
+          max-width: 136px;
+        }
+        header {
+          padding-right: 50px;
+        }
+        #hint {
+          display: none;
+        }
+      }
+      body.light :is(#toolbar button, #menu, #selectionBar, #zoom) {
+        background: var(--panel);
+      }
+    </style>
+    <dialog id="options">
+      <div class="row">
+        <h2>Opciones del grafo</h2>
+        <button class="push" id="done">Listo</button>
+      </div>
+      <details id="nodeOptions">
+        <summary>Entrada seleccionada</summary>
+        <div id="nodeInfo"></div>
+        <div class="row">
+          <button id="center">Centrar</button><button id="highlight">Resaltar</button
+          ><input id="paint" type="color" aria-label="Color personal" /><button id="restore">
+            Quitar color
+          </button>
+        </div>
+        <p class="sub">
+          Arrastra para mover. Fijar conserva esa posición al cambiar de vista y al volver a abrir el grafo.
+        </p>
+        <h3>Camino más corto</h3>
+        <select id="target" aria-label="Entrada de destino"></select
+        ><button id="find" class="wide">Ver camino</button>
+        <div id="feedback"></div>
+        <div id="routeList"></div>
+        <details>
+          <summary>Conexiones directas</summary>
+          <div id="neighbors"></div>
+        </details>
+      </details>
+      <details id="saved">
+        <summary id="savedCount">Favoritos</summary>
+        <label><input id="only" type="checkbox" />Solo favoritos</label>
+        <div id="favorites"></div>
+        <h3>Nodos fijados</h3>
+        <div id="pinned"></div>
+      </details>
+      <details>
+        <summary>Vista y conexiones</summary>
+        <label
+          >Distancia
+          <select id="depth">
+            <option value="1">1 salto</option>
+            <option value="2">2 saltos</option>
+            <option value="3">3 saltos</option>
+            <option value="999">Todos</option>
+          </select></label
+        >
+        <label><input id="radial" type="checkbox" />Ordenar en círculos por distancia</label>
+        <label><input id="relations" type="checkbox" checked />Incluir enlaces de propiedades</label>
+        <label><input id="orphans" type="checkbox" checked />Mostrar nodos aislados</label>
+        <label><input id="labels" type="checkbox" checked />Mostrar nombres</label>
+        <label><input id="hover" type="checkbox" checked />Resaltar al pasar el cursor</label>
+        <label><input id="theme" type="checkbox" />Tema claro</label>
+      </details>
+      <details>
+        <summary>Visibilidad por categoría</summary>
+        <div id="visibility"></div>
+      </details>
+      <button class="wide" id="reset">Restablecer vista y filtros</button
+      ><small>Conserva favoritos, colores personales y posiciones fijadas.</small>
+      <p id="storageWarning"></p>
+    </dialog>
+    <div id="stage">
+      <canvas aria-label="Red de entradas de Ellea"></canvas>
+      <div id="toolbar">
+        <div id="geo"></div>
+        <button id="more" aria-expanded="false">Más categorías ▾</button
+        ><button id="settings">Opciones</button>
+        <div id="menu" hidden></div>
+      </div>
+      <div id="summary"></div>
+      <div id="hint">Selecciona un nodo para explorar sus conexiones</div>
+      <div id="zoom">
+        <button id="minus" aria-label="Alejar">−</button><button id="fit">Ajustar</button
+        ><button id="plus" aria-label="Acercar">+</button>
+      </div>
+      <div id="selectionBar" hidden>
+        <div>
+          <div id="current"></div>
+          <small id="degree"></small>
+        </div>
+        <button id="favorite">☆</button><button id="pin">Fijar</button
+        ><button id="action">Ver conexiones</button><a id="goto" target="_top">Leer</a
+        ><button id="advanced" aria-label="Opciones de la entrada">•••</button
+        ><button class="flat" id="close" aria-label="Cerrar selección">✕</button>
+      </div>
+      <div id="tip"></div>
+    </div>
+    <script>
+      const { nodes: N, edges: E, positions: P } = /*GRAPH_DATA*/
+      const $ = (s) => document.getElementById(s),
+        can = document.querySelector("canvas"),
+        ctx = can.getContext("2d"),
+        names = [
+          "Geografía",
+          "Personajes",
+          "Magia y saberes",
+          "Organizaciones",
+          "Historia y tiempo",
+          "Religiones",
+          "Otras entradas",
+        ],
+        palette = ["#80baff", "#70d4ae", "#bba0fc", "#ffa567", "#ed808e", "#f4d576", "#a4b2cb"],
+        ids = N.map((_, i) => i),
+        byName = (a, b) => N[a][0].localeCompare(N[b][0], "es"),
+        ordered = ids.slice().sort(byName),
+        iserb = N.findIndex((n) => n[0] == "Iserb"),
+        unusedKey = "arkeoficta.grafo.1"
+
+      palette[0] = "#57e69c"
+      palette[1] = "#ffaf69"
+      palette[3] = "#f17da6"
+      palette[6] = "#dce1ec"
+      for (let n of N) if (["Economía del Albedrío", "Las Travesías del Albedrío"].includes(n[0])) n[1] = 6
+      let sel = -1,
+        over = -1,
+        view = ids,
+        lines = E,
+        adj = ids.map(() => []),
+        pos = P.map((p) => [...p]),
+        zoom = 1,
+        base = 1,
+        x = 0,
+        y = 0,
+        W,
+        H,
+        light = false,
+        local = false,
+        enabled = new Set()
+      for (let [a, b] of E) {
+        adj[a].push(b)
+        adj[b].push(a)
+      }
+      const title = (i) => N[i][0],
+        cat = (i) => N[i][1],
+        color = (i) => custom.get(key(i)) || N[i][2] || (enabled.has(cat(i)) ? palette[cat(i)] : "#91baff")
+      function btn(parent, txt, fn, cl = "entry") {
+        let b = document.createElement("button")
+        b.textContent = txt
+        b.className = cl
+        b.onclick = fn
+        parent.append(b)
+        return b
+      }
+      function dot(b, c) {
+        let el = document.createElement("i")
+        el.className = "dot"
+        el.style.setProperty("--c", c)
+        b.prepend(el)
+      }
+      function entries(id, arr) {
+        $(id).replaceChildren()
+        for (let i of arr)
+          dot(
+            btn($(id), title(i), () => choose(i, true)),
+            color(i),
+          )
+      }
+
+      function summary() {
+        let count = view.filter((i) => enabled.has(cat(i))).length
+        $("summary").textContent = enabled.size
+          ? count + " de " + view.length + " destacados"
+          : view.length + " entradas · " + lines.length + " enlaces"
+        $("more").textContent =
+          "Más categorías" +
+          (enabled.size - enabled.has(0) ? " (" + (enabled.size - enabled.has(0)) + ")" : "") +
+          " ▾"
+      }
+      names.forEach((s, k) => {
+        let b = btn(
+          $(k ? "menu" : "geo"),
+          s,
+          () => {
+            if (enabled.has(k)) enabled.delete(k)
+            else enabled.add(k)
+            b.setAttribute("aria-pressed", enabled.has(k))
+            summary()
+            draw()
+          },
+          "",
+        )
+        b.style.setProperty("--c", palette[k])
+        b.setAttribute("aria-pressed", "false")
+        let sw = document.createElement("span")
+        sw.className = "switch"
+        b.append(sw)
+      })
+      function menu(v) {
+        $("menu").hidden = !v
+        $("more").setAttribute("aria-expanded", v)
+      }
+      $("more").onclick = () => menu($("menu").hidden)
+      document.addEventListener("pointerdown", (e) => {
+        if (!e.target.closest("#toolbar")) menu(false)
+      })
+      function details() {
+        controls()
+        $("selectionBar").hidden = sel < 0
+        document.body.classList.toggle("picked", sel >= 0)
+        if (sel >= 0) {
+          $("current").textContent = title(sel)
+          $("degree").textContent = route.length
+            ? route.length - 1 + " saltos hasta " + title(route.at(-1))
+            : names[cat(sel)] + " · " + adj[sel].length + " conexiones"
+          $("action").textContent = local ? "Ver todo" : "Ver conexiones"
+          $("action").disabled = !local && !adj[sel].length
+        }
+        summary()
+      }
+      function choose(i, center = false) {
+        $("options").close()
+        route = []
+        if (states[cat(i)] === 2) {
+          states[cat(i)] = 0
+          $("visibility").querySelectorAll("select")[cat(i)].selectedIndex = 0
+        }
+        if (!fav.has(key(i))) $("only").checked = false
+        if (!adj[i].length) $("orphans").checked = true
+        graph()
+        sel = i
+        over = -1
+        $("tip").textContent = ""
+        $("query").value = ""
+        $("matches").replaceChildren()
+        $("query").blur()
+        menu(false)
+        if (local) {
+          show(true)
+          return
+        }
+        details()
+        if (center) {
+          zoom = Math.max(base * 1.6, zoom)
+          x = W / 2 - pos[i][0] * zoom
+          y = H / 2 - pos[i][1] * zoom
+        }
+        draw()
+      }
+      let mem = {},
+        route = [],
+        highlight = true,
+        states = names.map(() => 0)
+      const storeKey = "arkeo.graph.v2." + location.pathname
+      try {
+        mem = JSON.parse(localStorage.getItem(storeKey) || "{}") || {}
+      } catch {}
+      const fav = new Set(mem.fav || []),
+        pins = new Map(mem.pins || []),
+        custom = new Map(mem.colors || [])
+      const key = (i) => N[i][3] ?? N[i][0]
+      function save() {
+        try {
+          localStorage.setItem(
+            storeKey,
+            JSON.stringify({ fav: [...fav], pins: [...pins], colors: [...custom] }),
+          )
+        } catch {
+          $("storageWarning").textContent = "El navegador no permite guardar estos cambios entre sesiones."
+        }
+      }
+      function applyPins() {
+        for (let i of ids) if (pins.has(key(i))) pos[i] = [...pins.get(key(i))]
+      }
+      function graph() {
+        let ok = (i) => states[cat(i)] !== 2 && (!$("only").checked || fav.has(key(i)))
+        adj = ids.map(() => [])
+        lines = E.filter(([a, b, r]) => {
+          if (!ok(a) || !ok(b) || (r && !$("relations").checked)) return false
+          adj[a].push(b)
+          adj[b].push(a)
+          return true
+        })
+        view = ids.filter((i) => ok(i) && ($("orphans").checked || adj[i].length))
+      }
+      function bfs(start) {
+        let prev = new Map(),
+          dist = new Map([[start, 0]]),
+          q = [start]
+        for (let i of q)
+          for (let j of adj[i])
+            if (!dist.has(j)) {
+              dist.set(j, dist.get(i) + 1)
+              prev.set(j, i)
+              q.push(j)
+            }
+        return { prev, dist }
+      }
+      function show(v, keep = false) {
+        if (!keep) route = []
+        graph()
+        if (!view.includes(sel)) sel = -1
+        local = v && sel >= 0
+        over = -1
+        $("tip").textContent = ""
+        pos = P.map((p) => [...p])
+        if (local) {
+          const { dist } = bfs(sel),
+            depth = +$("depth").value
+          view = view.filter((i) => dist.get(i) <= depth)
+          let shown = new Set(view)
+          lines = lines.filter(([a, b]) => shown.has(a) && shown.has(b))
+          let rings = new Map()
+          for (let i of view) {
+            let d = dist.get(i)
+            if (!rings.has(d)) rings.set(d, [])
+            rings.get(d).push(i)
+          }
+          let r = 0
+          for (let d of [...rings.keys()].sort((a, b) => a - b)) {
+            const g = rings.get(d).sort((a, b) => cat(a) - cat(b) || byName(a, b))
+            if (d) r = Math.max(r + 135, g.length * 4)
+            g.forEach((i, j) => {
+              let a = (j * 6.283) / g.length,
+                rr = r * ($("radial").checked ? 1 : 0.8 + (0.4 * ((j * 7) % 13)) / 13)
+              pos[i] = [rr * Math.cos(a), rr * Math.sin(a)]
+            })
+          }
+        }
+        applyPins()
+        details()
+        frame()
+      }
+      function controls() {
+        $("nodeOptions").hidden = sel < 0
+        $("savedCount").textContent =
+          "Favoritos y fijados · " + ids.filter((i) => fav.has(key(i)) || pins.has(key(i))).length
+        entries(
+          "favorites",
+          ordered.filter((i) => fav.has(key(i))),
+        )
+        entries(
+          "pinned",
+          ordered.filter((i) => pins.has(key(i))),
+        )
+        $("routeList").replaceChildren()
+        $("feedback").textContent = ""
+        if (sel < 0) return
+        let f = fav.has(key(sel)),
+          p = pins.has(key(sel))
+        $("favorite").textContent = f ? "★" : "☆"
+        $("favorite").title = f ? "Quitar de favoritos" : "Añadir a favoritos"
+        $("pin").textContent = p ? "Soltar" : "Fijar"
+        $("pin").classList.toggle("on", p)
+        $("highlight").classList.toggle("on", highlight)
+        $("nodeInfo").textContent = title(sel)
+        $("paint").value = color(sel)
+        $("goto").hidden = !N[sel][3]
+        if (N[sel][3]) $("goto").href = "../" + N[sel][3].split("/").map(encodeURIComponent).join("/")
+        entries("neighbors", adj[sel].slice().sort(byName))
+        for (let o of $("target").options) o.disabled = +o.value === sel
+        if (+$("target").value === sel) $("target").value = adj[sel][0] ?? ids.find((i) => i !== sel)
+        $("find").textContent = route.length ? "Quitar camino" : "Ver camino"
+        if (route.length) {
+          entries("routeList", route)
+          $("feedback").textContent = route.length - 1 + " saltos"
+          $("degree").textContent = title(sel) + " → " + title(route.at(-1))
+        }
+      }
+      function openOptions(node = false) {
+        menu(false)
+        $("nodeOptions").open = node
+        $("options").showModal()
+      }
+      $("settings").onclick = () => openOptions()
+      $("advanced").onclick = () => openOptions(true)
+      $("done").onclick = () => $("options").close()
+      $("favorite").onclick = () => {
+        let k = key(sel)
+        if (fav.has(k)) fav.delete(k)
+        else fav.add(k)
+        save()
+        if ($("only").checked) show(local)
+        else {
+          controls()
+          draw()
+        }
+      }
+      $("pin").onclick = () => {
+        let k = key(sel)
+        if (pins.has(k)) pins.delete(k)
+        else pins.set(k, [...pos[sel]])
+        save()
+        controls()
+        draw()
+      }
+      $("highlight").onclick = () => {
+        highlight = !highlight
+        controls()
+        draw()
+      }
+      $("center").onclick = () => {
+        $("options").close()
+        x = W / 2 - pos[sel][0] * zoom
+        y = H / 2 - pos[sel][1] * zoom
+        draw()
+      }
+      $("paint").oninput = (e) => {
+        custom.set(key(sel), e.target.value)
+        save()
+        draw()
+      }
+      $("restore").onclick = () => {
+        custom.delete(key(sel))
+        save()
+        controls()
+        draw()
+      }
+      for (let i of ordered) $("target").add(new Option(title(i), i))
+      $("target").onchange = () => {
+        if (route.length) show(false)
+      }
+      $("find").onclick = () => {
+        if (route.length) {
+          show(false)
+          return
+        }
+        let end = +$("target").value,
+          { dist, prev } = bfs(sel)
+        if (!dist.has(end)) {
+          $("feedback").textContent = "Sin camino con los filtros actuales."
+          return
+        }
+        for (let j = end; j !== undefined; j = prev.get(j)) route.unshift(j)
+        show(false, true)
+        $("options").close()
+        frame(route)
+      }
+      names.forEach((s, k) => {
+        let l = document.createElement("label"),
+          el = document.createElement("select")
+        l.textContent = s
+        el.className = "push"
+        ;["Visible", "Atenuar", "Ocultar"].forEach((t, i) => el.add(new Option(t, i)))
+        el.onchange = () => {
+          states[k] = +el.value
+          show(local)
+        }
+        l.append(el)
+        $("visibility").append(l)
+      })
+      for (let id of ["only", "relations", "orphans", "depth", "radial"])
+        $(id).onchange = () => show(local || (["depth", "radial"].includes(id) && sel >= 0))
+      for (let id of ["labels", "hover", "theme"])
+        $(id).onchange = () => {
+          light = $("theme").checked
+          document.body.classList.toggle("light", light)
+          draw()
+        }
+      $("reset").onclick = () => {
+        for (let el of document.querySelectorAll("#options input[type=checkbox]"))
+          el.checked = el.defaultChecked
+        for (let el of document.querySelectorAll("#visibility select,#depth")) el.selectedIndex = 0
+        states.fill(0)
+        highlight = true
+        light = false
+        document.body.classList.remove("light")
+        enabled.clear()
+        document.querySelectorAll("[aria-pressed]").forEach((b) => b.setAttribute("aria-pressed", "false"))
+        sel = -1
+        show(false)
+        $("options").close()
+      }
+      $("action").onclick = () => show(!local)
+      $("close").onclick = () => {
+        sel = -1
+        show(false)
+      }
+      function frame(arr = view) {
+        if (!arr.length) {
+          draw()
+          return
+        }
+        let xx = arr.map((i) => pos[i][0]),
+          yy = arr.map((i) => pos[i][1]),
+          l = Math.min(...xx),
+          r = Math.max(...xx),
+          t = Math.min(...yy),
+          b = Math.max(...yy)
+        zoom = Math.min((W - 105) / Math.max(180, r - l), (H - 219) / Math.max(160, b - t), 2.3)
+        zoom = Math.max(0.08, zoom)
+        if (arr === view) base = zoom
+        x = (W - (r + l) * zoom) / 2
+        y = (H - (t + b) * zoom) / 2 - 5
+        draw()
+      }
+      const xy = (i) => [pos[i][0] * zoom + x, pos[i][1] * zoom + y],
+        size = (i) =>
+          Math.max(
+            3,
+            Math.min(
+              14,
+              (3.7 + Math.sqrt(adj[i].length) * 0.95 + (N[i][4] || 0)) * Math.pow(zoom / base, 0.34),
+            ),
+          ) + (i === sel ? 2 : 0)
+      function draw() {
+        let c = ctx
+        c.clearRect(0, 0, W, H)
+        if (!view.length) {
+          c.textAlign = "center"
+          c.fillStyle = "#92a9cb"
+          c.font = "16px Segoe UI"
+          c.fillText("Sin resultados. Revisa los filtros.", W / 2, H / 2)
+          return
+        }
+        let active = over >= 0 && $("hover").checked ? over : highlight ? sel : -1,
+          near = new Set(route.length ? route : active >= 0 ? [active, ...adj[active]] : []),
+          coords = pos.map((_, i) => xy(i)),
+          gold = "#ffda81"
+        let dim = (i) =>
+          states[cat(i)] === 1
+            ? 0.18
+            : enabled.has(cat(i))
+              ? 1
+              : near.size && !near.has(i)
+                ? 0.27
+                : enabled.size
+                  ? 0.58
+                  : 1
+        for (let pass of [0, 1])
+          for (let [a, b, r] of lines) {
+            let strong = route.length
+              ? near.has(a) && near.has(b) && Math.abs(route.indexOf(a) - route.indexOf(b)) === 1
+              : a === active || b === active
+            if (+strong !== pass) continue
+            c.strokeStyle = strong ? (route.length ? gold : "#8ec2ff") : light ? "#6c86ac" : "#7394bf"
+            c.globalAlpha = strong ? 0.94 : (near.size ? 0.08 : 0.29) * Math.min(dim(a), dim(b))
+            c.lineWidth = strong ? 2.3 : 0.85
+            c.setLineDash(r ? [3, 4] : [])
+            c.beginPath()
+            c.moveTo(...coords[a])
+            c.lineTo(...coords[b])
+            c.stroke()
+          }
+        c.setLineDash([])
+        let ranks = view.slice().sort((a, b) => score(b) - score(a))
+        function score(i) {
+          return (
+            (i === over ? 2000 : 0) +
+            (i === sel ? 1000 : 0) +
+            (near.has(i) ? 500 : 0) +
+            (enabled.has(cat(i)) ? 150 : 0) +
+            adj[i].length
+          )
+        }
+        for (let i of ranks.slice().reverse()) {
+          let [a, b] = coords[i],
+            s = size(i)
+          c.globalAlpha = dim(i)
+          c.beginPath()
+          c.arc(a, b, s, 0, 7)
+          c.fillStyle = color(i)
+          c.fill()
+          c.strokeStyle = light ? "#526785" : "#090d14"
+          c.lineWidth = 1.2
+          c.stroke()
+          if (i === sel || i === over || route.includes(i)) {
+            c.beginPath()
+            c.arc(a, b, s + 3, 0, 7)
+            c.strokeStyle = light ? "#1a4e95" : "#f0f7ff"
+            c.lineWidth = 1.8
+            c.stroke()
+          }
+          if (fav.has(key(i))) {
+            c.beginPath()
+            c.arc(a, b, s + 5, 0, 7)
+            c.strokeStyle = gold
+            c.lineWidth = 1.8
+            c.stroke()
+          }
+          if (pins.has(key(i))) {
+            c.fillStyle = "#0c1522"
+            c.fillRect(a - 2, b - 2, 4, 4)
+          }
+        }
+        c.globalAlpha = 1
+        c.textAlign = "center"
+        c.textBaseline = "middle"
+        let boxes = [],
+          count = 0
+        for (let i of ranks) {
+          if ((!$("labels").checked && i !== over) || dim(i) < 0.3) continue
+          let [a, b] = coords[i],
+            important = i === sel || i === over || route.includes(i)
+          if (!important && count > (Math.max(9, (W * H) / 80000) * zoom) / base && view.length > 25) break
+          let txt = title(i)
+          if (txt.length > 32 && !important) txt = txt.slice(0, 29) + "…"
+          c.font = (important ? "600 15" : "13") + 'px "Source Sans Pro",Segoe UI,sans-serif'
+          let w = c.measureText(txt).width + 8,
+            h = 19
+          a = Math.max(w / 2 + 2, Math.min(W - w / 2 - 2, a))
+          b += size(i) + 15
+          if (b < 72 || b > H - 85 || coords[i][0] < 0 || coords[i][0] > W) continue
+          if (
+            !important &&
+            coords.some(
+              ([u, v], j) =>
+                j !== i &&
+                Math.abs(u - a) < w / 2 + 3 &&
+                Math.abs(v - b) < 10 &&
+                view.includes(j) &&
+                size(j) > 7,
+            )
+          )
+            continue
+          if (
+            !important &&
+            boxes.some(([u, v, z]) => Math.abs(u - a) < (z + w) / 2 + 5 && Math.abs(v - b) < 23)
+          )
+            continue
+          boxes.push([a, b, w])
+          count++
+          c.lineWidth = 4
+          c.lineJoin = "round"
+          c.strokeStyle = light ? "#f6f9fe" : "#080b12"
+          c.strokeText(txt, a, b)
+          c.fillStyle = important ? (light ? "#1b457a" : "#edf5ff") : light ? "#364562" : "#b4c6df"
+          c.fillText(txt, a, b)
+        }
+      }
+      function scale(k, a = W / 2, b = H / 2) {
+        let z = Math.max(0.15 * base, Math.min(15 * base, k * zoom))
+        x = a - ((a - x) * z) / zoom
+        y = b - ((b - y) * z) / zoom
+        zoom = z
+        draw()
+      }
+      $("plus").onclick = () => scale(1.3)
+      $("minus").onclick = () => scale(1 / 1.3)
+      $("fit").onclick = () => frame()
+      let norm = (s) =>
+        s
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+      function search() {
+        let q = norm($("query").value.trim()),
+          a = ordered
+            .filter((i) => norm(title(i)).includes(q))
+            .sort((a, b) => norm(title(a)).indexOf(q) - norm(title(b)).indexOf(q))
+        entries("matches", a)
+        if (!a.length) $("matches").textContent = "Sin resultados"
+      }
+      $("query").oninput = $("query").onfocus = search
+      document.addEventListener("pointerdown", (e) => {
+        if (!e.target.closest(".search")) $("matches").replaceChildren()
+      })
+      document.onkeydown = (e) => {
+        if ($("options").open) return
+        if (
+          ((e.key === "Escape" && sel < 0 && !$("matches").childElementCount && $("menu").hidden) ||
+            ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "g")) &&
+          window.parent !== window
+        ) {
+          e.preventDefault()
+          parent.postMessage("arkeograph-close", location.origin)
+          return
+        }
+        if (e.key === "Escape") {
+          menu(false)
+          if (document.activeElement !== $("query")) $("close").click()
+          $("matches").replaceChildren()
+          $("query").blur()
+        }
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+          e.preventDefault()
+          $("query").focus()
+        }
+        if (e.target === $("query") && e.key === "Enter") $("matches").firstChild?.click?.()
+      }
+      let pointers = new Map(),
+        drag = null
+      function point(e) {
+        let r = can.getBoundingClientRect()
+        return [e.clientX - r.left, e.clientY - r.top]
+      }
+      function hit(a, b) {
+        let best = -1,
+          min = Infinity
+        for (let i of view) {
+          let [u, v] = xy(i),
+            d = Math.hypot(u - a, v - b)
+          if (d < size(i) + 6 && d < min) {
+            best = i
+            min = d
+          }
+        }
+        return best
+      }
+      can.onwheel = (e) => {
+        e.preventDefault()
+        scale(Math.exp(-e.deltaY * 0.0014), ...point(e))
+      }
+      can.onpointerdown = (e) => {
+        menu(false)
+        can.setPointerCapture(e.pointerId)
+        let [a, b] = point(e)
+        pointers.set(e.pointerId, [a, b])
+        drag = { a, b, i: hit(a, b), moved: false }
+        $("tip").textContent = ""
+      }
+      function separation() {
+        let [[a, b], [u, v]] = [...pointers.values()]
+        return Math.hypot(a - u, b - v) || 1
+      }
+      can.onpointermove = (e) => {
+        let [a, b] = point(e)
+        if (pointers.size >= 2) {
+          let old = separation()
+          pointers.set(e.pointerId, [a, b])
+          scale(separation() / old, a, b)
+          drag = null
+          return
+        }
+        if (drag) {
+          let dx = a - drag.a,
+            dy = b - drag.b
+          if (!drag.moved && Math.hypot(dx, dy) < 4) return
+          drag.moved = true
+          drag.a = a
+          drag.b = b
+          let i = drag.i
+          if (i < 0) {
+            x += dx
+            y += dy
+          } else {
+            pos[i] = [(a - x) / zoom, (b - y) / zoom]
+            if (pins.has(key(i))) pins.set(key(i), [...pos[i]])
+          }
+          draw()
+          return
+        }
+        let i = hit(a, b)
+        can.style.cursor = i < 0 ? "grab" : "pointer"
+        if (i !== over) {
+          over = i
+          draw()
+        }
+        let t = $("tip")
+        t.textContent = i < 0 ? "" : title(i) + " · " + adj[i].length + " conexiones"
+        t.style.left = Math.max(0, Math.min(W - t.offsetWidth - 5, a + 14)) + "px"
+        t.style.top = Math.max(5, b - t.offsetHeight - 14) + "px"
+      }
+      can.onpointerup = (e) => {
+        if (drag?.moved && drag.i >= 0) {
+          if (pins.has(key(drag.i))) save()
+          else if (!local) P[drag.i] = [...pos[drag.i]]
+          if (drag.i !== sel) {
+            sel = drag.i
+            route = []
+            details()
+            draw()
+          }
+        }
+        pointers.delete(e.pointerId)
+        if (drag && !drag.moved && drag.i >= 0) choose(drag.i)
+        else if (drag && !drag.moved && sel >= 0) $("close").click()
+        drag = null
+      }
+      can.onpointercancel = (e) => {
+        pointers.delete(e.pointerId)
+        drag = null
+      }
+      can.onpointerleave = () => {
+        over = -1
+        $("tip").textContent = ""
+        draw()
+      }
+
+      can.ondblclick = (e) => {
+        let i = hit(...point(e))
+        if (i >= 0) {
+          sel = i
+          show(true)
+        }
+      }
+      function resize() {
+        let d = Math.min(2, devicePixelRatio)
+        W = can.clientWidth
+        H = can.clientHeight
+        can.width = W * d
+        can.height = H * d
+        ctx.setTransform(d, 0, 0, d, 0, 0)
+        frame()
+      }
+      graph()
+      applyPins()
+      details()
+      resize()
+      new ResizeObserver(resize).observe(can)
+      document.fonts.ready.then(draw)
+    </script>
+  </body>
+</html>
