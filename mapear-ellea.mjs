@@ -37,7 +37,8 @@ function walk(dir,base=''){
   if(f.isDirectory()){walk(file,rel+'/');continue}
   const dest=map(rel)
   const restricted=/(^|\/)(?:\.[^/]*|privad[ao]s?|private|templates|plantillas|OBSIDIAN PLANS)(\/|$)/i
-  if(restricted.test(rel)||restricted.test(dest))continue
+  const homepage=rel==='OBSIDIAN PLANS/index.md' && dest==='index.md'
+  if((!homepage && restricted.test(rel))||restricted.test(dest))continue
   if(/\.md$/i.test(rel)&&!publicNote(file,rel,dest))continue
   assert(!/(^|\/)privadas(\/|$)/i.test(dest),'Ruta privada: '+rel)
   if(/\.base$/i.test(dest))assert(dest==='DATABASES/ARKEOFICTA ENTRADAS.base','Base no autorizada: '+rel)
