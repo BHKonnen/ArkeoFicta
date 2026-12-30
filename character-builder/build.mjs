@@ -145,8 +145,16 @@ export function buildCharacterBuilder(input,output){
  const elements=readElements(input,cards)
  const bloodFile=path.join(input,'Arkeo Skill Trees','Arts','Ars Magëia','Haemomagéia.md')
  const blood=fs.existsSync(bloodFile)&&/^---\n[^]*?\n---/.exec(read(bloodFile))?.[0].match(/^publish: true\s*$/m)?read(bloodFile).match(/^# (.+)$/m)?.[1]:null
- const html=read(path.join(here,'template.html')).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans,elements,blood}).replaceAll('<','\\u003c'))
+ const rules=JSON.parse(read(path.join(here,'arkeoficta.json')))
+ const bridge={name:rules.name,version:rules.version,workshop:rules.nodes.find(n=>n.name==='Workshop').id,nodes:rules.nodes.map(n=>{
+ const options=rules.options[n.option]
+ return {id:n.id,name:n.name,tree:rules.trees.find(t=>t.id===n.tree).name,option:Array.isArray(options)?options:options?.values,optionText:n.optionText,from:n.spellChoice?.from}
+ })}
+ for(const x of data)if(!bridge.nodes.some(n=>n.name===x.name&&n.tree===trees[x.t]))throw Error('Missing C&C mapping for '+x.name)
+ const adapter=read(path.join(here,'cnc.js')).replace('BRIDGE_DATA',()=>JSON.stringify(bridge).replaceAll('<','\\u003c'))
+ const html=read(path.join(here,'template.html')).replace('CNC_ADAPTER',()=>adapter).replace('CATALOG_JSON',()=>JSON.stringify({trees,data,groups,plans,elements,blood}).replaceAll('<','\\u003c'))
  fs.mkdirSync(output,{recursive:true})
+ fs.copyFileSync(path.join(here,'arkeoficta.json'),path.join(output,'arkeoficta.json'))
  fs.writeFileSync(path.join(output,'character-builder.html'),html)
  // Quartz strips .html from internal note links. This page runs outside its SPA.
  const home=path.join(output,'index.html')

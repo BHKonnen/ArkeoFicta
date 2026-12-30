@@ -36,10 +36,18 @@ main .top{border-top:none}
 .pmentry em{display:block;color:#cad6e5;font:normal 13px/1.4 system-ui;margin-top:4px}.pmentry>summary{min-height:96px}.pmentry>summary span{padding:10px 0}.pmentry img{height:96px;align-self:stretch;object-fit:cover}.pmentry p,.elpick p,.elintro p{white-space:pre-line;line-height:1.55}.pmentry[open]{border-color:#47cabe}.pmextra summary{font-weight:bold}.pmentry img[hidden]{display:none}.pmentry>summary:has(img[hidden]){padding-left:16px;border-left:3px solid #48babd}.pmentry>summary:focus-visible{outline:2px solid cyan;outline-offset:-3px}@media(max-width:550px){.pmentry img{width:63px;height:85px;align-self:center}.pmentry>summary{gap:9px}.pmentry em{font-size:12px}}.pmchart{margin:12px 0 20px;border:1px solid #344556;border-radius:12px;background:#0e151f;padding:12px}.pmchart table{table-layout:fixed;width:100%;border-spacing:4px;border-collapse:separate}.pmchart caption{text-align:left;font-size:17px;font-weight:bold;padding:4px;color:#ecf6ff}.pmchart caption span{font-size:13px;font-weight:400;color:#adbed0;margin-left:12px}.pmchart th,.pmchart td{border:0;text-align:center;padding:2px;background:transparent}.pmchart th:first-child{width:15%}.pmchart small{display:block;color:#9daec0;font-weight:400}.pmchart td:not(.skip){background:#172536;border-radius:8px}.pmchart button{display:block;width:100%;background:transparent;color:#e5f5ff;white-space:normal;border:0;padding:7px 1px;font-size:15px}.pmchart button.boost{display:inline-block;width:auto;font-size:12px;border:1px solid #3c526a;color:#7fe3d5;margin:1px 2px 4px;padding:3px 6px}.pmchart .pmgold{color:#ffdc91;background:#282315;margin-top:6px}.pmchart button:hover,.pmchart button:focus-visible{background:#24585c;color:white}@media(max-width:600px){.pmchart{padding:3px}.pmchart table{border-spacing:2px}.pmchart th:first-child{width:19%}.pmchart button,.pmchart th{font-size:12px;overflow-wrap:anywhere}.pmchart small{font-size:10px}.pmchart button.boost{font-size:11px;padding:3px}.pmchart caption span{display:block;margin:4px 0}} .pmcommon{background:#121f29;border-left:3px solid #55dccc;padding:12px 16px;border-radius:6px;color:#67e1d7}.pmcommon p{white-space:pre-line;line-height:1.55;color:#d4e4f2;margin:5px 0 0}.pmperk{padding:6px 8px;font-size:12px;line-height:1.5;color:var(--elt,#efcb86)}.elemental .elup.pmchoices{grid-template-columns:repeat(4,minmax(0,1fr))}.pmchoices .elpick:last-child{border:1px solid #aa8747;border-radius:9px}.pmchoices .elpick button{white-space:normal}.elpick b{white-space:nowrap}@media(max-width:950px){.elemental .elup.pmchoices{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:530px){.elemental .elup.pmchoices{grid-template-columns:1fr}}.pmowned,.pmwon{border:1px solid var(--elt);background:color-mix(in srgb,var(--elt) 10%,#101722);padding:12px;border-radius:9px;color:#f2f6ff;line-height:1.55}.pmowned{display:flex;gap:6px 21px;align-items:center;flex-wrap:wrap;margin:12px 0;border-left:5px solid var(--elt)}.pmwon{font-size:14px;margin:6px}.pmowned strong,.pmowned b,.pmwon strong{color:var(--elt)}.pmowned small,.pmwon small{display:block;color:#cad3df}.pmowned strong{font-size:17px}</style></head>
 <body><header><div><a class="home" href="./index.html">← ArkeoFicta</a><h1>Character Builder</h1><p>Earn one point of each type per level from level 2. Open a Personal Path to switch saved builds. Test mode lets you plan beyond your current level.</p></div>
 <div class="row"><label>Character / build name<input id="character" maxlength="60"></label><label>Level<select id="level"></select></label></div></header>
-<div class="sticky"><div class="bar"><div class="seg"><button id="build">Build</button><button id="test">Test</button></div><div class="wallet" id="wallet"></div><small id="planned"></small><button class="push" id="log">Picks</button><button id="undo">Undo</button><button id="reset">Reset</button><button id="save">Export</button></div></div>
+<div class="sticky"><div class="bar"><div class="seg"><button id="build">Build</button><button id="test">Test</button></div><div class="wallet" id="wallet"></div><small id="planned"></small><button class="push" id="log">Picks</button><button id="undo">Undo</button><button id="reset">Reset</button><button id="transfer">C&amp;C · JSON</button><button id="save">Markdown</button></div></div>
 <main><nav aria-label="Skill categories" id="nav"></nav><div id="poolHint"></div><nav aria-label="Skill trees" id="subnav"></nav><div class="top"><h2 id="heading"></h2><small id="total"></small><select class="push" id="branch" aria-label="Branch"></select><button id="compact">Compact view</button></div>
 <div class="note" id="note"></div><details id="workbench" hidden><summary>Workshop</summary></details><div class="grid" id="grid"></div>
 <footer>Arkeo Ficta · Build data stays in this browser. Magic: The Gathering artwork © Wizards of the Coast. Credits and <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a> links on each card. Unofficial fan project.</footer></main>
+<style>#cncDialog{max-width:min(94vw,540px);padding:22px;overflow-wrap:anywhere}#cncDialog p{line-height:1.55}#cncDialog .row{flex-wrap:wrap;gap:8px}#cncDialog a{color:inherit;text-decoration:underline}#cncNote{padding:12px;border:1px solid currentColor;border-radius:8px}#transfer{color:#8edfc8}</style>
+<dialog id="cncDialog"><div class="row"><h2>Arkeo Ficta · C&amp;C</h2><button class="push" onclick="this.closest('dialog').close()">Close</button></div>
+<small id="cncVersion"></small>
+<p><strong>1 · Ruleset</strong><br><a download="arkeoficta.json" href="./arkeoficta.json">Download arkeoficta.json</a> for Ruleset library → Add ruleset file.</p>
+<p><strong>2 · Character</strong> · <span id="cncPath"></span><br>Export JSON from C&amp;C first. Import that file here to preserve inventory, counters and parked systems. To keep your wiki purchases, select Use file as base. The base is cleared on reload or when another file replaces it. Files are processed locally.</p>
+<div class="row"><button onclick="document.getElementById('cncFile').click()">Import from C&amp;C</button><input id="cncFile" type="file" accept=".json,application/json" hidden><button id="cncExport">Export to C&amp;C</button></div>
+<p role="status" id="cncNote"></p><div class="row"><button id="cncApply" hidden>Replace local plan</button><button id="cncBase" hidden>Keep my plan · Use file as base</button></div>
+<p>Back up your current character before using Import JSON in C&amp;C. It replaces the full record. Select unassigned spells on the sheet.</p></dialog>
 <dialog id="dialog"><div class="row"><h2>Build summary</h2><button class="push" onclick="this.closest('dialog').close()">Close</button></div><div id="list"></div></dialog>
 <div id="toast" role="status" hidden></div>
 <script>
@@ -193,7 +201,7 @@ function status(x,l=picks,f=inputs[x.id]||{}){
  if(x.t===8&&x.type==='Training'&&!l.some(q=>data[q.id].t===8&&data[q.id].type==='Training'))cost=0
  const chosen=x.spec&&currentPool(l)?.spec
  let [a,b]=x.gates[rank]||[0,0],missing=x.req.filter(k=>!has(data[k],l)),left=a-spent(x.t,'',l),gap=b-spent(x.t,x.branch,l)
- return {prev,rank,cost,cap,a,b,missing,left,gap,lock:badSpell||(x.t===12&&!!elLock(x,l))||!!(chosen&&chosen!==x.spec)||!!missing.length||left>0||gap>0,p:{id:x.id,cost,label,base,slots,spellClass,spell:f.spell||0,pay:f.pay||'Auto',rank}}
+ return {prev,rank,cost,cap,a,b,missing,left,gap,lock:badSpell||(x.t===12&&!!elLock(x,l))||!!(chosen&&chosen!==x.spec)||!!missing.length||left>0||gap>0,p:{id:x.id,cncPick:f.cncPick,cost,label,base,slots,spellClass,spell:f.spell||0,pay:f.pay||'Auto',rank}}
 }
 function valid(l){let prev=[];for(const p of l){
  let x=data[p.id];if(!x||heroes[x.t]&&x.t!==hero)return false
@@ -266,6 +274,7 @@ function act(id){
  const condition={'Pillar of Strength':'Fighter with Second Wind',Psychokinesis:'Telekinetic feat',Telepathy:'innate telepathy'}[s.name]
  if(condition&&!confirm('Confirm on the character sheet or with the DM: '+condition+'?'))return
  if(s.name==='Learn Spell'&&(!p.spellClass||!p.label))return say('Choose an initiated class and enter the spell name.')
+ if(bindings[id]?.optionText&&!p.label)return say('Enter '+bindings[id].optionText+' first.')
  if(s.per&&!p.label){say('Enter a skill name to track its ranks.');return}
  snap();picks.push(p);draw('s'+id)
 }
@@ -289,9 +298,9 @@ function tile(x){
  const {prev,rank,cost,cap,a,b,lock,p}=status(x),own=has(x),locked=lock&&!cap,poor=!cap&&!test&&!allocate([...picks,p],level).ok
  const rankable=ranks.length>1,price=cap&&x.t===8?prev[0].cost:cap?ranks.join('/'):cost
  let form='',badge=own?'<span class="ok">'+(!ranks[0]?'✓ Learned':'✓ '+(x.repeat?prev.length+' learned':rankable?'Rank '+rank:'Learned'))+'</span>':''
- if(x.repeat){
+ if(x.repeat||bindings[id]?.optionText){
  if(opts)form+=select(id,'label',opts.map(n=>[n,n]),f.label)
- else form+='<input data-label="'+id+'" maxlength="90" value="'+esc(f.label||'')+'" placeholder="'+(name==='Learn Spell'?'Spell name':'Choice or note (optional)')+'">'
+ else form+='<input data-label="'+id+'" maxlength="90" value="'+esc(f.label||'')+'" placeholder="'+(name==='Learn Spell'?'Spell name':bindings[id]?.optionText||'Choice or note (optional)')+'">'
  if(x.per&&!skillHistory(x,picks,f.label||'').length)form+=select(id,'base',[[0,'Sheet · untrained'],[1,'Sheet · half proficiency'],[2,'Sheet · proficient'],[3,'Sheet · expertise']],f.base||0)
  if(name==='Learn Spell')form+=select(id,'spellClass',knownClasses(picks).map(n=>[n,n]),f.spellClass)+select(id,'slots',Array.from({length:10},(_,i)=>[i,i?'Highest slot · '+i:'No spell slots']),f.slots||0)+select(id,'spell',Array.from({length:10},(_,i)=>[i,i?'Spell level '+i:'Cantrip']),f.spell||0)
  }
@@ -504,6 +513,7 @@ $('save').onclick=()=>{
  const costs=sources(picks,level)
  const text=['# '+$('character').value,heroes[hero]+' · Level '+level+' · '+(test?'Test · Minimum level '+minLevel(picks):'Build'),allocate(picks,level).used.map((a,j)=>pools[j]+' '+a+'/'+(level-1)).join(' · '),...(currentPool()?['Superiority Dice · '+currentPool().pool+' · '+currentPool().name]:[]),...[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')].filter(Boolean),...benchExport(),...elExport(),...picks.map((p,j)=>{let x=data[p.id];return '## '+x.name+(p.label?' · '+p.label:'')+'\n\n'+trees[x.t]+' · '+x.branch+' · '+costs[j]+(x.ranks.length>1?' · Rank '+(p.rank+1):'')+(x.name==='Learn Spell'?' · Spell level '+p.spell:'')+'\n\n'+x.text+'\n\n['+x.card.name+' · '+x.card.artist+']('+x.card.url+')'})].join('\n\n')
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/markdown'}));a.download=heroes[hero]+'-build.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+CNC_ADAPTER
 let initial=5
 try{let h=+localStorage.getItem(key+'active');if(heroes[h]&&groups[h]?.length)initial=h}catch{}
 const requestedHero=new URLSearchParams(location.search).get('character')
