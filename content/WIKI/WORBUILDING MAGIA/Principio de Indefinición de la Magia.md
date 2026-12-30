@@ -19,6 +19,7 @@ related_entries:
   - "[[Camino de Eru]]"
 ---
 
+
 # Principio de Indefinición de la Magia
 
 El **Principio de Indefinición de la Magia** reúne las posturas que sostienen que la magia no puede quedar completamente contenida en una definición, un modelo o una explicación única. No es una doctrina uniforme: distintas escuelas lo aceptan por motivos muy diferentes y extraen de él consecuencias distintas.
@@ -27,15 +28,15 @@ El principio no exige negar que los efectos mágicos puedan estudiarse ni que se
 
 ## El Tesauro Antológico
 
-En el _Tesauro Antológico del [[Adeptus Scholasticus|Adeptus Aescolásticus]]_, «magia» es uno de los pocos términos que carecen de una definición concreta. La entrada conserva la siguiente formulación:
+En el *Tesauro Antológico del [[Adeptus Scholasticus|Adeptus Aescolásticus]]*, «magia» es uno de los pocos términos que carecen de una definición concreta. La entrada conserva la siguiente formulación:
 
 > **MAGIA:** aquello que no puede ser definido.
 >
 > Toda definición de magia deja de ser una definición de magia en el momento en que consigue definirla. Magia y todos los conceptos aledaños en los idiomas conocidos se resisten a ser concretados o definidos.
 >
-> Si puede explicarse, **es un fenómeno**.\
-> Si puede reproducirse, **es una técnica**.\
-> Si puede medirse, **es una ciencia**.\
+> Si puede explicarse, **es un fenómeno**.  
+> Si puede reproducirse, **es una técnica**.  
+> Si puede medirse, **es una ciencia**.  
 > Si puede demostrarse, **es un hecho**.
 >
 > **En definitiva, si puede ser comprendido, no es magia.**

@@ -14,6 +14,7 @@ campana:
   - ellea-base
 ---
 
+
 # Domus Ossa
 
 Domus Ossa es la orden de [[Fatum Trinitae - guías del más allá]]. Custodia la reflexión sobre el destino, el juicio y la muerte, y representa a la Trinidad ante el [[El Dodecádron]].

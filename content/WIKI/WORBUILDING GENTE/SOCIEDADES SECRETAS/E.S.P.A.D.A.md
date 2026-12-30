@@ -20,8 +20,8 @@ related_groups:
   - "[[Templus Magistratus]]"
 ---
 
-# E.S.P.A.D.A
 
+# E.S.P.A.D.A
 ### Ficha de organización
 
 | Atributo                | Detalle |

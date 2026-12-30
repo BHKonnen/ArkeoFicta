@@ -15,6 +15,7 @@ campana:
   - ellea-base
 ---
 
+
 # Mejanomageia
 
 La mejanomageia es  un [[Ars Magëia]]  creado por  [[Ámel Pantagarga]] y se trata de la disciplina dedicada a transformar objetos mundanos y a aprovechar objetos mágicos. Estudia formas de observar, experimentar y trabajar con la naturaleza de los objetos, con especial atención a sus manifestaciones físicas.

@@ -18,6 +18,7 @@ related_characters:
   - "[[Ámel Pantagarga]]"
 ---
 
+
 # Principio del Perro Verde
 
 El **Principio del Perro Verde** es una formulación de la [[Teoría Mnemónica]]: que una práctica mágica haya funcionado muchas veces no garantiza que produzca siempre el mismo resultado, incluso cuando las circunstancias parezcan idénticas.

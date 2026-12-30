@@ -18,6 +18,7 @@ related_entries:
   - "[[Tiempo De Mago]]"
 ---
 
+
 # Magia El Aquelarre
 
 **Magia El Aquelarre**, también conocida como Magia La Concurrencia, es la mayor convención de arcanistas y practicantes libres de [[ELLEA]]. Se celebra cada cinco años, con ajustes marcados por el [[Tiempo De Mago]], en una localización distinta de Ellea según el ganador de la última Copa del Anfitrión. Combina intercambio de conocimientos, comercio de artefactos, búsqueda de aprendices, paneles y competiciones.
@@ -52,3 +53,5 @@ La mayoría de sus miembros son elfos. Junto a ellos trabajan los voluntarios, a
 - [[CHISPA]]
 - [[Tiempo De Mago]]
 - [[Magia]]
+
+

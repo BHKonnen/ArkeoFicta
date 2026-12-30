@@ -14,6 +14,7 @@ campana:
   - ellea-base
 ---
 
+
 # Offijium, Guarda de los Contratos
 
 Offijium es dios de lo público y de la mente racional; patrón de mercaderes, políticos y diplomáticos. Nació cuando la primera promesa dejó de susurrarse y fue escrita para que no pudiera negarse. Enseñó a sellar acuerdos, medir obligaciones y distinguir el deseo del deber.

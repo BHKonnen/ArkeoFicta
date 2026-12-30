@@ -1,12 +1,16 @@
 ---
+publish: true
+created: 2026-02-08T17:05:38.764Z
+modified: 2026-12-02T16:47:44.801Z
+published: 2026-12-02T16:47:44.801Z
 resumen: Continente de Ellea que alberga el Mar del Albedrío, las selvas de El-Aneling y las extensas estepas septentrionales.
 topic: geobiologia
 location_type: continente
 parent_location: "[[ELLEA]]"
 campana:
   - segunda-campaña
-publish: true
 ---
+
 
 # Primordia
 
@@ -38,3 +42,5 @@ El Acueducto Occidental lleva de Sorgente Prima, en la Bahía de las Repúblicas
 ## Pueblos y lenguas
 
 El **primario** permite entenderse en buena parte del Albedrío. El **primordial** se conserva en las tradiciones elementales y es la lengua oficial de las [[Las Mahans|Mahans]]. En las montañas occidentales viven los El-Eluney, y en el Albedrío hay comunidades [[Los Donaris|donaris]] de orígenes diversos. Véanse [[Pueblos del Albedrío]] y [[Lenguas del Albedrío]].
+
+

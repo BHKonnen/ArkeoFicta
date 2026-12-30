@@ -23,6 +23,7 @@ related_locations:
 related_characters: []
 ---
 
+
 # Edad del Enjendaramiento
 
 **1415 a 2097 DE · 1597 a 2279 CMA**

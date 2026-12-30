@@ -10,6 +10,7 @@ campana:
   - albedrio
 ---
 
+
 # Las Virtudes
 
 Las Virtudes son las **36 estrellas** de la banda estelar visible en el plano de la órbita de Ellea alrededor de Ámon. Cada estrella representa una virtud. Muchas se parecen en brillo, por lo que los navegantes suelen reconocer primero una estrella conocida y seguir el orden de sus vecinas.

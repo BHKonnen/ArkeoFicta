@@ -1,12 +1,16 @@
 ---
+publish: true
+created: 2026-12-02T16:13:14.729Z
+modified: 2026-12-02T16:47:14.548Z
+published: 2026-12-02T16:47:14.548Z
 resumen: Región al sur del Mar del Albedrío donde se encuentra la Primera Isla.
 topic: geobiologia
 location_type: region
 parent_location: "[[Primordia]]"
 campana:
   - albedrio
-publish: true
 ---
+
 
 # Bahía Añil y las Mil Islas
 

@@ -19,6 +19,7 @@ related_entries:
   - "[[Magia]]"
 ---
 
+
 # Intuicionismo
 
 El **Intuicionismo** es una de las principales corrientes de las [[Escuelas Artísticas de la Magia]]. Comparte su rechazo a que la capacidad de definir la magia sea condición necesaria para conocerla y pone el acento en la sensibilidad, la práctica y el reconocimiento directo de las manifestaciones mágicas.

@@ -14,6 +14,7 @@ campana:
   - ellea-base
 ---
 
+
 # Mekanes, la Mente de la Máquina
 
 Mekanes es la deidad neutral de la tecnología, la invención y el progreso; patrón de inventores, ingenieros y constructores. El Mekánes es la capacidad de los seres inteligentes de insuflar espíritu a los objetos que crean: cada herramienta o mecanismo posee una conciencia que espera reconocimiento.

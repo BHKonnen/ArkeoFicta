@@ -5,8 +5,9 @@ aliases:
   - Calendario Iserbita
   - Calendario
 created: 2026-11-18T08:52:11.608Z
-modified: 2026-11-18T08:53:46.485Z
-published: 2026-11-18T08:53:46.485Z
+modified: 2026-12-28T17:37:22.443Z
+published: 2026-12-28T17:37:22.443Z
+resumen: Cómputo del tiempo en Ellea y relación de sus ciclos con los movimientos de Ámon y Lajteia.
 topic: conocimientos
 multi_tag:
   - cronologia
@@ -15,6 +16,7 @@ multi_tag:
 campana:
   - ellea-base
 ---
+
 
 # Calendario de Ellea
 
@@ -127,7 +129,7 @@ Cuenta los años desde el desenlace de la [[La Guerra Por La Vida|Guerra por la 
 
 La doctrina más extendida sostiene que el mundo atraviesa el **Tercer Día de Ellea**. Las Eras delimitan grandes períodos de la historia del planeta y de sus pueblos, separados por transformaciones de alcance planetario. Para la mayor parte de la población —salvo elfos, historiadores y académicos— la era del mundo tiene una importancia práctica limitada y suele añadirse simplemente al fechar un documento.
 
-El cómputo de las Eras empezó con la llegada de la escritura y la fundación de la Orden del _Adeptus Aescolastichus_, por lo que el inicio de la Primera Era no está definido con precisión. La Primera Era es opaca, tanto en su desarrollo como en su final. La Segunda Era estuvo marcada por la gran coalición global de Emortualis y terminó con la Guerra por la Vida. La época actual pertenece a la Tercera Era.
+El cómputo de las Eras empezó con la llegada de la escritura y la fundación de la Orden del *Adeptus Aescolastichus*, por lo que el inicio de la Primera Era no está definido con precisión. La Primera Era es opaca, tanto en su desarrollo como en su final. La Segunda Era estuvo marcada por la gran coalición global de Emortualis y terminó con la Guerra por la Vida. La época actual pertenece a la Tercera Era.
 
 ## Véase también
 

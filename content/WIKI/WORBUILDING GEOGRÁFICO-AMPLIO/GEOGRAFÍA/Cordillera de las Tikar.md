@@ -16,6 +16,7 @@ location_type: region
 parent_location: "[[El Mar del Albedrío]]"
 ---
 
+
 # Cordillera de las Tikar
 
 La **Cordillera de las Tikar**, también llamada **Montes Tikar**, ocupa el oeste del [[El Mar del Albedrío|Mar del Albedrío]]. Sus laderas y penillanuras marcan uno de los límites del mar. La cordillera de las Tikar es la más grande de toda Primordia, recorriendo el continente de Norte a sur en su costado oriental. Y separando el continente en dos. Al otro lado de las Tikar se encuentra la denominada como [[Mala Tierra]].

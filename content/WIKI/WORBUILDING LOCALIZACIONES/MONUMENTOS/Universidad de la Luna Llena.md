@@ -1,12 +1,16 @@
 ---
+publish: true
+created: 2026-12-02T16:37:17.129Z
+modified: 2026-12-02T16:47:14.551Z
+published: 2026-12-02T16:47:14.551Z
 resumen: Universidad de Waipo y referente de la enseñanza institucional de la magia no divina en Primordia.
 topic: geobiologia
 location_type: universidad
 parent_location: "[[Wen-Waipo]]"
 campana:
   - albedrio
-publish: true
 ---
+
 
 # Universidad de la Luna Llena
 

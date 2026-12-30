@@ -23,6 +23,7 @@ related_locations:
 related_characters: []
 ---
 
+
 # Fin de la Segunda Era
 
 **Postvida y reapertura de Iserb · c. 482 AE a 0 DE · c. 300 MA a 182 CMA**

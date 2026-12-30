@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Menardi, la Quinta
 
 Menardi es una hija de [[Marabunta - Gran Nacimiento]] y encarna la reproducción y la réplica. Su [[Segmento de Simiente]] se centra en pasión, deseo, continuidad y transmisión de la vida.

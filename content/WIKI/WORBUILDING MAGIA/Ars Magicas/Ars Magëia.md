@@ -19,6 +19,7 @@ related_entries:
   - "[[Mejanomageia]]"
 ---
 
+
 # Ars Magëia
 
 El término **Ars Magëia** —en plural, **Artes Mágicas**— reúne agrupaciones de prácticas concretas. No designa una teoría sobre la naturaleza de la magia ni una tradición cultural completa: describe un campo de acción identificado por sus procedimientos, materiales, objetivos o fenómenos.

@@ -17,6 +17,7 @@ related_entries:
   - "[[Fan-Ankohl]]"
 ---
 
+
 # Clan Hen-Zansen
 
 El **Clan Hen-Zansen** es un clan de origen nómada y guerrero procedente de las laderas de las Tikar. Gobierna [[Fan-Ankohl]] junto a las comunidades locales bajo el régimen del archiardunado asociado a [[Iserb]].

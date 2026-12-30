@@ -20,6 +20,7 @@ related_entries:
   - "[[Escriba del peregrino (ENTRADAS)]]"
 ---
 
+
 # Las Gamakas
 
 Las **Gamakas** son un grupo de ladrones misteriosos, reconocibles por sus ropas de color lima y sus melodías pegadizas. Operan por distintos puertos del [[El Mar del Albedrío|Mar del Albedrío]] y pueden considerarse una banda pirata por sus métodos, aunque no parecen mantener territorio ni obedecer una cadena de mando visible.
@@ -42,7 +43,7 @@ No se conoce una causa política permanente detrás de sus golpes. Pueden acepta
 
 ## La asamblea de Wën Wabät
 
-El [Escriba del Peregrino](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas) informó de que las Gamakas fueron utilizadas como distracción durante el sabotaje de la asamblea extraordinaria de [[Wën Wabät]]. Sus hurtos y canciones desviaron a los guardias justo antes de que los verdaderos agresores, entre ellos infiltrados de los Piratas Verdes, atacaran a los asistentes.
+El [Escriba del Peregrino](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-las-princesas-embarradas) informó de que las Gamakas fueron utilizadas como distracción durante el sabotaje de la asamblea extraordinaria de [[Wën Wabät]]. Sus hurtos y canciones desviaron a los guardias justo antes de que los verdaderos agresores, entre ellos infiltrados de los Piratas Verdes, atacaran a los asistentes.
 
 La información disponible no permite determinar quién contrató a la banda ni si conocían el alcance completo de la operación.
 
@@ -52,3 +53,5 @@ La información disponible no permite determinar quién contrató a la banda ni 
 | --- | --- |
 | [[Wën Wabät]] | Escenario de la operación de distracción más conocida. |
 | [[Escriba del peregrino (ENTRADAS)]] | Fuente pública principal sobre su participación en el sabotaje. |
+
+

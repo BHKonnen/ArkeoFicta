@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Orijalcom, Portador de Lajteia
 
 Orijalcom es el dios de [[Lajteia-Horologe|Lajteia]], la Luna Mayor: señor de lo oculto, lo no dicho y aquello que no debe ser comprendido del todo. Algunos textos lo sitúan antes de que las cosas recibieran nombre, incluso antes del primer amanecer medido por Horae. Carga por el cielo nocturno a Lajteia, la luna de nueve pechos.

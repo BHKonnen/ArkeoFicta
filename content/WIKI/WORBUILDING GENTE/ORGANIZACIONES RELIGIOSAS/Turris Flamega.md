@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Turris Flamega
 
 Las Hermanas de la Torre Llameante son la orden de [[Suun - Portadora de Amon|Suun]] y sus representantes ante el [[El Dodecádron]]. Proceden de Tirell, en el Ducado de Ber, y son conocidas por sus escudos, su mediación y su justicia ambulante; también actúan militarmente para defender a otros cuando es necesario.

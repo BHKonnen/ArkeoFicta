@@ -23,6 +23,7 @@ related_entries:
   - "[[Puerto de Mäp]]"
 ---
 
+
 # Nueva República de Mäp
 
 La **Nueva República de Mäp** es el orden político surgido en [[Mäp]] después de la caída de [[Reocardo de Mäp]]. Su núcleo se sitúa en [[Puerto de Mäp]], desde donde los círculos revolucionarios proclamaron una república frente al antiguo régimen archiardunal.

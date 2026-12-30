@@ -57,3 +57,5 @@ La documentación recuperada tras el asedio menciona una operación adelantada e
 ## Financiación y relaciones
 
 La caída de [[Reocardo de Mäp]] se vinculó a acusaciones de financiación del Segmento y al comercio de Manglar Homicida y [[Pólvora blanca]]. Como consecuencia, autoridades relacionadas con [[Iserb]] y el Wämot retiraron al archidunai sus títulos y privilegios.
+
+

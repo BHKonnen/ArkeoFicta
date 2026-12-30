@@ -1,12 +1,16 @@
 ---
+publish: true
+created: 2026-12-02T16:10:22.512Z
+modified: 2026-12-02T16:47:14.547Z
+published: 2026-12-02T16:47:14.547Z
 resumen: Región al otro lado de las Tikar, accesible desde el Albedrío por el Valle Rojo de Farnese.
 topic: geobiologia
 location_type: region
 parent_location: "[[Primordia]]"
 campana:
   - albedrio
-publish: true
 ---
+
 
 # Mala Tierra
 

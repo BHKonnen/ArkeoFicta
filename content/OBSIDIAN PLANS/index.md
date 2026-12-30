@@ -5,10 +5,11 @@ aliases:
   - Guía de Ellea
 title: ArkeoFicta
 created: 2026-11-23T15:13:58.824Z
-modified: 2026-12-22T11:40:15.914Z
-published: 2026-12-22T11:40:15.914Z
+modified: 2026-12-26T17:09:39.004Z
+published: 2026-12-26T17:09:39.004Z
 resumen: Índice público para explorar el mundo, la historia, las sociedades y la magia de Ellea.
 ---
+
 
 ## Bienvenida a Ellea
 

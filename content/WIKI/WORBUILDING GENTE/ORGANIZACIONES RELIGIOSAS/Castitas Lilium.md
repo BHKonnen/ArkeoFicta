@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Castitas Lilium
 
 Los clérigos de Castitas Lilium son discretos y se consideran miembros quienes han prometido su vida directamente a [[Psijem - Guarda de las Promesas]]. No poseen rituales ni jerarquías rígidas: cada persona consagra su vida a un juramento concreto y lo mantiene como vínculo vivo con la diosa.

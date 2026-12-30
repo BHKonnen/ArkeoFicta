@@ -16,6 +16,7 @@ location_type: region
 parent_location: "[[El Mar del Albedrío]]"
 ---
 
+
 # Bahía Verde
 
 La **Bahía Verde**, también llamada **Verde Bahía**, es una región estratégica de aguas verdosas, manglares y resguardos del sur del [[El Mar del Albedrío|Mar del Albedrío]]. La isla de [[Tarrade]] la protege y sirve como base de los [[Los Piratas Verdes|Piratas Verdes]].

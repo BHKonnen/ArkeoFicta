@@ -12,6 +12,7 @@ campana:
   - albedrio
 ---
 
+
 # Lenguas del Albedrío
 
 Las rutas de comercio, guerra y peregrinación del [[El Mar del Albedrío|Mar del Albedrío]] han puesto en contacto a comunidades de procedencias muy distintas. Una misma ciudad puede reunir hablantes de varias tradiciones, y la lengua de una persona no determina por sí sola su pueblo, especie o filiación política.

@@ -14,6 +14,7 @@ campana:
   - ellea-base
 ---
 
+
 # Magíomnemónicos
 
 Los magíomnemónicos o ecos de la mágia es un termino utilizado por los magos de la [[Teoría Mnemónica|Escuela Mnemónica]] para referirse a los rastros y auras que deja la magia en la [[Mnemnoesphera]]z.

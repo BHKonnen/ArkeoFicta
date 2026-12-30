@@ -15,6 +15,7 @@ related_groups:
   - "[[Templus Magistratus]]"
 ---
 
+
 # Círculo del Agua
 
 El **Círculo del Agua** es una orden asociada a la **Travesía de las Espinas**, dentro de las rutas atendidas por el [[Templus Magistratus]]. La información pública no documenta todavía su doctrina, sede ni estructura interna.

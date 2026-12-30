@@ -1,6 +1,10 @@
 ---
+publish: true
 aliases:
   - Aquelarre de las Brujas
+created: 2026-12-02T16:43:56.082Z
+modified: 2026-12-02T16:47:14.553Z
+published: 2026-12-02T16:47:14.553Z
 resumen: Círculo de Waipo formado por docentes de la Universidad de la Luna Llena y liderado por Amarantha Alabastro Espiral.
 topic: sociedad
 multi_tag:
@@ -10,14 +14,14 @@ campana:
   - albedrio
 group_type: other
 related_groups:
-  - '[[Wën Wïtan Wämot]]'
+  - "[[Wën Wïtan Wämot]]"
 related_characters:
-  - '[[Princesa Amarantha Alabastro Espiral]]'
+  - "[[Princesa Amarantha Alabastro Espiral]]"
 related_entries:
-  - '[[Círculos del Albedrío]]'
-  - '[[Universidad de la Luna Llena]]'
-publish: true
+  - "[[Círculos del Albedrío]]"
+  - "[[Universidad de la Luna Llena]]"
 ---
+
 
 # Círculo de la Luna
 

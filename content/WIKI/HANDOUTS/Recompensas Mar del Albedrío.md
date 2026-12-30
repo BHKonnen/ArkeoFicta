@@ -7,7 +7,7 @@ created: 2026-11-30T08:06:44.415Z
 modified: 2026-12-28T17:37:22.455Z
 published: 2026-12-28T17:37:22.455Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Registro de personas buscadas en el Albedrío, recompensas ofrecidas y condiciones de captura.
 handout_type: registro-de-recompensas
 campana:

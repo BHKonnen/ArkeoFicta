@@ -18,6 +18,7 @@ related_entries:
   - "[[Marcos de entendimiento de la Magia]]"
 ---
 
+
 # Mnemnoesphera
 
 La **Mnemnoesphera**, también llamada **las Venas de Ellea**, es el concepto central de la [[Teoría Mnemónica]]. Se define como el sustrato ontológico de huellas potencialmente decodificables que emerge de toda interacción física en el universo: la manifestación irreversible de todo cambio ocurrido.

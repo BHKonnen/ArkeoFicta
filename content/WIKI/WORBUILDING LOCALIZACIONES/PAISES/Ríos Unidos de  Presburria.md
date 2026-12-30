@@ -15,6 +15,7 @@ campana:
   - ellea-base
 ---
 
+
 ## Resumen
 
 **Presburria**, conocida históricamente como el **Khanato de Presburria** y, en su apogeo, la **Hegemonía presburriana**, es un Estado del norte de [[Primordia]]. Fue una de las grandes potencias imperiales de los dos siglos pasados y se organizó alrededor del río Presburria y sus llanuras.

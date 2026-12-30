@@ -15,6 +15,7 @@ campana:
   - ellea-base
 ---
 
+
 # Adeptus Scholasticus
 
 El Adeptus Scholasticus es una red de escribas, bibliotecarios y filósofos dedicada a proteger secretos, ruinas y textos. Su tarea es mantener viva la evolución del conocimiento sin depender de la memoria humana.

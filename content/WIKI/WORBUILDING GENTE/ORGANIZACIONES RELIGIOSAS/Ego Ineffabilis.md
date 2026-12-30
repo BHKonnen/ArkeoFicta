@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Ego Ineffabilis
 
 Ego Ineffabilis es la orden que representa a [[Orijalcom - Portador de Lajteia]] ante el [[El Dodecádron]]. Su tradición cultiva el secreto, la interpretación indirecta y la adaptación frente a aquello que no puede comprenderse por completo.

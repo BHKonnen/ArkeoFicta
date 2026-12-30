@@ -21,6 +21,7 @@ related_entries:
   - "[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]"
 ---
 
+
 # Manglar Homicida
 
 El **Manglar Homicida** es una planta prohibida originaria del [[Mar de Cetrín]] cuyo comercio y uso se asocian a operaciones clandestinas en el [[El Mar del Albedrío|Mar del Albedrío]].  El manglar homicida especialmente sus semillas están prohibídas por la [[CHISPA]] por su peligro contra infraestructuras y población civil.

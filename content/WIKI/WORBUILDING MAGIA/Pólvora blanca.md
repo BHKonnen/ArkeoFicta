@@ -17,6 +17,7 @@ related_characters:
   - "[[Reocardo de Mäp]]"
 ---
 
+
 # Pólvora blanca
 
 La **pólvora blanca** es un componente alquímico de alta reactividad, comparable por sus riesgos al fósforo blanco. La [[CHISPA]] la clasifica como material limitado: no está prohibida en toda circunstancia, pero su fabricación, custodia, transporte y empleo requieren registro y supervisión especializada.

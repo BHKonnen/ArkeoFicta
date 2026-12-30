@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Segmento de Sangre
 
 El Segmento de Sangre reúne a diversos grupos de seguidores de [[Jernu]], el Segundo, hijo de [[Marabunta - Gran Nacimiento]]. Representa el sustento y la caza; sus prácticas ponen el acento en supervivencia, ambición y el equilibrio entre presa y depredador.

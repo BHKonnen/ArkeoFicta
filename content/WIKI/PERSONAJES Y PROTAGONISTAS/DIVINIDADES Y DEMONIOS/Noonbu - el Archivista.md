@@ -13,6 +13,7 @@ campana:
   - ellea-base
 ---
 
+
 # Noonbu, el Archivista
 
 Noonbu es hijo de Omneme y su primer regalo a los mortales fue la escritura. Más que un dios, es una doctrina centrada en documentar y preservar: donde Omneme enseñó a recordar, Noonbu enseñó a registrar y conservar aquello que se perdería.

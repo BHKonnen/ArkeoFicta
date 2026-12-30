@@ -19,9 +19,10 @@ related_entries:
   - "[[Mnemnoesphera]]"
 ---
 
+
 # Escuela del Silencio
 
-> _«De la nada, nada puede salir»._
+> *«De la nada, nada puede salir».*
 
 La **Escuela del Silencio**, también denominada **Hipótesis del Silencio** o **Hipótesis del Vacío**, es una corriente filosófica que sitúa el origen de la magia más allá de los límites ontológicos de nuestra realidad.
 
@@ -33,7 +34,7 @@ Sus defensores sostienen que la realidad en la que existimos podría constituir 
 
 La Escuela del Silencio parte de una antigua formulación de la filosofía de [[ELLEA]], considerada por sus seguidores uno de los principios fundamentales de la existencia:
 
-_"**De la nada, nada puede salir.**"_
+*"**De la nada, nada puede salir.**"*
 
 **Todo acontecimiento debe poseer un base o fundamento que permita explicar su existencia**. Si un hechicero produce fuego donde antes no lo había, debe existir algo que haga posible ese fuego.
 
@@ -87,6 +88,7 @@ La principal crítica a la explicación mnemónica reside en que la existencia d
 La memoria de un incendio no contiene necesariamente el calor que este produjo. Del mismo modo, la existencia de información acerca de un acontecimiento no demuestra que dicha información posea las propiedades físicas necesarias para reproducirlo. La Teoría Mnemónica debe explicar mediante qué mecanismo una huella puede dar lugar a una manifestación física y de dónde proceden las condiciones necesarias para que esta ocurra.
 
 Para los filósofos del Silencio, la Mnemnoesphera podría intervenir en la determinación de la forma que adquiere un fenómeno mágico sin constituir necesariamente su origen.
+
 
 ## El Principio de Indefinición
 

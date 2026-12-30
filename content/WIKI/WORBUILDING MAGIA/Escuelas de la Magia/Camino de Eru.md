@@ -19,6 +19,7 @@ related_entries:
   - "[[Selune Enneangeli]]"
 ---
 
+
 # Camino de Eru
 
 El **Camino de Eru** es "el proyecto intelectual" principalmente asociado a la [[Teoría Mnemónica]] que persigue una explicación unificada del universo, particularmente en el caso de los teóricos Mnemónicos a la Magia.
@@ -34,3 +35,5 @@ Algunos creen que desaparecieron para proteger Ellea, de las ramificaciones del 
 ## Método Actual
 
 "El Camino de Eru"  actual representa un método más que una organización. Un método que emplea la observación, la formulación de hipótesis, la experimentación, la elaboración de modelos matemáticos y la revisión del conocimiento adquirido. Su propósito es integrar gradualmente hallazgos de distintas ramas del estudio mágico en un marco explicativo común.
+
+

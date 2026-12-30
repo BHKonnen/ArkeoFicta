@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Jernu, el Segundo
 
 Jernu es un hijo de [[Marabunta - Gran Nacimiento]] y patrono del sustento y la caza. Su [[Segmento de Sangre]] defiende supervivencia, ambición y el equilibrio entre presa y depredador. Afirma haber sido el primer nacido.

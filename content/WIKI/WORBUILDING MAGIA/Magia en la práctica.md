@@ -18,6 +18,7 @@ related_entries:
   - "[[Ars Magëia]]"
 ---
 
+
 # Magia en la práctica
 
 Las [[Marcos de entendimiento de la Magia|escuelas de pensamiento de la magia]] son marcos filosóficos: proponen maneras de comprender qué es la magia, de dónde procede y qué puede conocerse de ella. Influyen en el lenguaje, los objetivos y las interpretaciones de quienes las siguen, pero rara vez determinan por sí solas cómo se hace magia.

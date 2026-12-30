@@ -15,13 +15,14 @@ related_characters:
 related_groups: []
 ---
 
+
 # La Barraca
 
 **La Barraca** fue una troupe ambulante de artistas de circo y teatro, escépticos por vocación, fundada en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima|Brotante]] hacia el año 2992. Su primer director fue [[Pazzo El Payaso|Pazzo]], y sus representaciones tuvieron una importancia decisiva en el desarrollo y posterior caída de la monarquía de [[Pekkia]].
 
 ## Origen
 
-El nombre procede del apodo afectuoso del barco que llevó a la liberación a varios de sus miembros: el viejo galeón destartalado _Priscilla, Reina de los Mares_. La nave había pertenecido a un esclavista imperial que terminó convertido en liberador y permitió escapar a quienes serían el núcleo de la compañía. Varios de sus miembros habían huido de la esclavitud en Bloburgo durante los sucesos que desembocarían en [[La guerra de Los Harapos]].
+El nombre procede del apodo afectuoso del barco que llevó a la liberación a varios de sus miembros: el viejo galeón destartalado *Priscilla, Reina de los Mares*. La nave había pertenecido a un esclavista imperial que terminó convertido en liberador y permitió escapar a quienes serían el núcleo de la compañía. Varios de sus miembros habían huido de la esclavitud en Bloburgo durante los sucesos que desembocarían en [[La guerra de Los Harapos]].
 
 ## Arte y política
 
@@ -32,3 +33,5 @@ La troupe no era de ningrún gurpo político ni de ningún ejército. Su influen
 ## Legado
 
 Después de Pazzo, «la barraca» pasó a designar también una manera de hacer arte itinerante, aunque no fue lo mismo. Muchos de sus miembros convencidos de la revolución decidieron tomar las armas y unirse a la revolución de Gonsalo, pereciendo durante la Guerra de los Muertos y la Madera. Aún así en las decadas posteriores un pequeño grupo mantuvo su legado vivo en la ciudad de Brotante.
+
+

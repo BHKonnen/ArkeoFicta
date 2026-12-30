@@ -13,6 +13,7 @@ campana:
   - ellea-base
 ---
 
+
 # Rúbrica
 
 Una rúbrica, también llamada **sello**, es un encantamiento, objeto o clase de magia que sella la magia.

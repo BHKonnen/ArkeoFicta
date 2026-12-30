@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Psijem, Guarda de las Promesas
 
 Psijem es la diosa de lo privado, del alma y de las emociones; protege a familias, amantes y juramentos íntimos. Nació del primer juramento susurrado entre dos mortales que decidieron confiar el uno en el otro.

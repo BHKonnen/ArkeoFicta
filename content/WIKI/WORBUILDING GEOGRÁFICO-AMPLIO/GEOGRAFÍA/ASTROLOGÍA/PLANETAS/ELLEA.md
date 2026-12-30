@@ -7,6 +7,7 @@ resumen: El planeta habitado de Ellea, sus continentes y sus dos satélites.
 location_type: planet
 ---
 
+
 # ELLEA
 
 **Ellea** es el planeta habitado al que sus pueblos llaman, simplemente, el Mundo. Sus geografías, religiones y rutas de navegación se ordenan a menudo en relación con [[Iserb]], aunque esa centralidad es una afirmación religiosa y política antes que una medida aceptada por todos los continentes.

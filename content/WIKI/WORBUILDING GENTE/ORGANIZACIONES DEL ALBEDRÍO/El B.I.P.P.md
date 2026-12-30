@@ -31,7 +31,7 @@ related_groups:
 
 # El B.I.P.P.
 
-El **B.I.P.P.** es el _Barco Internacional de Préstamos Piratas_: una organización o barco dedicado a los préstamos piratas y relacionado con los [[Piratas Amarillos]]. La información disponible vincula a [[Tiskarr el Masticadientes]] con la entidad.
+El **B.I.P.P.** es el *Barco Internacional de Préstamos Piratas*: una organización o barco dedicado a los préstamos piratas y relacionado con los [[Piratas Amarillos]]. La información disponible vincula a [[Tiskarr el Masticadientes]] con la entidad.
 
 ## Integrantes conocidos
 
@@ -49,14 +49,13 @@ El glosario del vault relaciona expresamente el B.I.P.P. con los Piratas Amarill
 
 ### Crisis financiera
 
-Un artículo del _Escriba del Peregrino_ registra el colapso de las finanzas del B.I.P.P. y menciona su desaparición como un factor de incertidumbre para las compañías mercantes. El estado actual de la entidad no queda confirmado por esa fuente.
+Un artículo del *Escriba del Peregrino* registra el colapso de las finanzas del B.I.P.P. y menciona su desaparición como un factor de incertidumbre para las compañías mercantes. El estado actual de la entidad no queda confirmado por esa fuente.
 
 ## Véase también
 
 - [[Piratas Amarillos]]
 - [[Tiskarr el Masticadientes]]
 - [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]
-
 ## Papel entre los Piratas Amarillos
 
 El B.I.P.P., o **Banco Internacional de Prestamistas Piratas**, forma parte de las bandas notorias vinculadas a los Piratas Amarillos. [[Tiskarr el Masticadientes]] es su figura asociada conocida.

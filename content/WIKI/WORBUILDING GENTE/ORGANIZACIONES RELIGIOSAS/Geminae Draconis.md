@@ -14,6 +14,7 @@ campana:
   - ellea-base
 ---
 
+
 # Geminae Draconis
 
 Geminae Draconis es la organización de [[Heremus y Horae - el Infinito y el Inexorable]]. Reúne las exigencias de expansión y voluntad de Heremus con el orden puntual e inexorable de Horae; es su única representación ante el [[El Dodecádron]].

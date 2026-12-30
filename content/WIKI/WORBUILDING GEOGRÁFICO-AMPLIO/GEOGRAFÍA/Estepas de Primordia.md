@@ -1,12 +1,16 @@
 ---
+publish: true
+created: 2026-12-02T16:20:47.316Z
+modified: 2026-12-02T16:47:14.549Z
+published: 2026-12-02T16:47:14.549Z
 resumen: Grandes llanuras de hierba del norte de Primordia, atravesadas por ríos y bordeadas por la taiga hacia el norte.
 topic: geobiologia
 location_type: region
 parent_location: "[[Primordia]]"
 campana:
   - albedrio
-publish: true
 ---
+
 
 # Estepas de Primordia
 

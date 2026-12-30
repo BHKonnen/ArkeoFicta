@@ -21,6 +21,7 @@ related_groups: []
 related_characters: []
 ---
 
+
 # Puerto Nuevo
 
 Puerto Nuevo fue un asentamiento de la Alta Costa Norte, en la zona septentrional de la Península de las Brujas. Hoy se encuentra abandonado y no reconoce gobierno ni autoridad estable.

@@ -15,6 +15,7 @@ related_entries:
   - "[[Magia El Aquelarre]]"
 ---
 
+
 # Tiempo De Mago
 
 El **Tiempo De Mago** es el sistema temporal empleado para organizar [[Magia El Aquelarre]]. Regula el ritmo de sus ediciones y permite ajustar el calendario de la convención cuando la sucesión ordinaria de años no resulta adecuada.

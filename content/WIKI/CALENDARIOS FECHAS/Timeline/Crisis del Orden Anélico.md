@@ -26,6 +26,7 @@ related_characters:
   - "[[Gran Capitán Barba Ciprés]]"
 ---
 
+
 # Crisis del Orden Anélico
 
 **Presente de la campaña · 3033 DE · 3215 CMA**

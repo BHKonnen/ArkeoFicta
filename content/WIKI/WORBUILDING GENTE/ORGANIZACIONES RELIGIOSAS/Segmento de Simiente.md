@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Segmento de Simiente
 
 El Segmento de Simiente sigue a [[Menardi]], la Quinta, hija de [[Marabunta - Gran Nacimiento]]. Representa la reproducción y la réplica: su tradición se centra en la pasión, el deseo, la continuidad y la transmisión de la vida.

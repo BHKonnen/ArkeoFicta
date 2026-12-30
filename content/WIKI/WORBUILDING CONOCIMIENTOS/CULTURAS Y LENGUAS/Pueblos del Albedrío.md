@@ -17,6 +17,7 @@ related_entries:
   - "[[Wën Wabät]]"
 ---
 
+
 # Pueblos del Albedrío
 
 Las ciudades-estado del [[El Mar del Albedrío|Mar del Albedrío]] reúnen poblaciones de distintas ascendencias, lenguas y tradiciones. El Albedrío es un crisol cultural: sus comunidades se mezclan y se distribuyen por todo el mar, de modo que en la mayoría de las ciudades no predomina un solo grupo étnico. [[Iserb]] es el centro de una cultura regional compartida, o koiné, que se extiende hasta las ciudades de las princesas del [[Wën Wïtan Wämot]]. Iserb es un centro compartido por los distintos pueblos del Albedrío, sin adscripción étnica exclusiva. Las poblaciones costeras del norte y del sur presentan variantes de esa cultura común.
@@ -32,7 +33,6 @@ Las ciudades-estado del [[El Mar del Albedrío|Mar del Albedrío]] reúnen pobla
 | **Clan Hen-Zansen**                           | Clan nómada procedente de la [[Cordillera de las Tikar\|cordillera de las Tikar]] que gobierna [[Fan-Ankohl]] junto a las comunidades locales. La influencia de los pueblos de las Tikar se aprecia sobre todo en el oeste y es limitada por su escasa presencia demográfica. |
 | **Presburria**                                | El [[Ríos Unidos de  Presburria\|Khanato de Presburria]], del norte de Primordia, influyó durante casi dos siglos en el norte del Albedrío.                                                                                                                                   |
 |                                               |                                                                                                                                                                                                                                                                               |
-
 ## Identidad wen
 
 La identidad wen se asocia principalmente al origen urbano y abarca a poblaciones de distintas ciudades del Albedrío. En la vida cotidiana, la ciudad de origen y el credo suelen pesar más en la identificación de una persona. La lengua y las costumbres compartidas como por ejemplo la momificación y resurrección ritual vinculan a comunidades de una región organizada en ciudades-estado más que en paises.
@@ -55,7 +55,10 @@ Las comunidades donaris forman parte del ámbito cultural wen y ocupan una posic
 
 La mayor parte de la población a la que se aplica el término vive en comunidades tribales de los bosques. También existen comunidades donaris urbanas. En Waipo, la mayoría de los donaris vive lejos de las murallas. Dentro del recinto amurallado se concentra la población considerada "pura" según esas convenciones locales. Ambas poblaciones comparten numerosas prácticas culturales, aunque los habitantes de intramuros rechazan la denominación donari.
 
+
 ## Véase también
 
 - [[Especies del Albedrío]]
 - [[Lenguas del Albedrío|Lenguas del Albedrío]]
+
+

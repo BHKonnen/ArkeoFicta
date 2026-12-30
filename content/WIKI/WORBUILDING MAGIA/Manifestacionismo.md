@@ -18,11 +18,12 @@ related_entries:
   - "[[Magia]]"
 ---
 
+
 # Manifestacionismo
 
 El **Manifestacionismo** o Escuela Circular es una corriente de las [[Escuelas Artísticas de la Magia]] que concibe la magia como una forma de manifestación de la realidad. Los seres conscientes e inconscientes pueden intervenir en ella, dirigirla o participar de ella, pero no poseen necesariamente el monopolio de la acción mágica.
 
-> _«El fuego no necesita saber que arde. ¿Por qué habría de saber la montaña que hace magia?»._
+> *«El fuego no necesita saber que arde. ¿Por qué habría de saber la montaña que hace magia?».*
 >
 > — [[Mahan Xi]]
 

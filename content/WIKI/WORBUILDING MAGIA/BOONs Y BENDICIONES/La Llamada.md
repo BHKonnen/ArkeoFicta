@@ -19,6 +19,7 @@ related_entries:
   - "[[Templus Magistratus]]"
 ---
 
+
 # La Llamada
 
 La Llamada, también conocida como la Gran Peregrinación, es un movimiento religioso que recorre toda [[ELLEA]] y conduce a miles de personas hacia [[Iserb]]. Sus motivos son diversos: buscar el favor de una deidad, pedir perdón, sanar una enfermedad, cumplir una aspiración personal, establecerse en la ciudad sagrada o participar de las oportunidades económicas que genera el camino.

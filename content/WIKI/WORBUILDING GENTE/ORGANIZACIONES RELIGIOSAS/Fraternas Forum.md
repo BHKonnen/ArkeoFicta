@@ -12,6 +12,7 @@ campana:
   - ellea-base
 ---
 
+
 # Fraternas Forum
 
 Fraternas Forum representa a [[Offijium - Guarda de los Contratos]] ante el [[El Dodecádron]]. Su ámbito es la palabra declarada, los acuerdos verificables y las obligaciones asumidas en público.

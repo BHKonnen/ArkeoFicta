@@ -22,6 +22,7 @@ related_entries:
   - "[[Mäp]]"
 ---
 
+
 # Reocardo de Mäp
 
 **Reocardo de Mäp**, llamado «el Despeñador» y citado como **Roderico de Mäp** en los [[Documentos del alcaide Mediamejilla|papeles de Mediamejilla]], fue el dirigente del antiguo archiardunado de [[Mäp]]. Su ruptura con el [[Wën Wïtan Wämot|Wämot]] y con las autoridades de [[Iserb]] precipitó una crisis que transformó la región.

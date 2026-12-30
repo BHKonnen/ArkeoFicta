@@ -21,6 +21,7 @@ related_groups: []
 related_characters: []
 ---
 
+
 # Nemmo
 
 Nemmo es un puerto menor del [[El Mar del Albedrío|Mar del Albedrío]] gobernado por su propia república pirata. A diferencia de los puertos bajo influencia de los Verdes o de las grandes bandas, su autoridad se presenta como independiente.

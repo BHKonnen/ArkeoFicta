@@ -21,6 +21,7 @@ related_groups:
   - "[[Iserb]]"
 ---
 
+
 # Materiales, objetos y sustancias prohibidas
 
 La [[CHISPA]] regula los materiales, objetos y sustancias que presentan un riesgo arcano o social inadmisible. El catálogo no sustituye la investigación de cada caso: una sustancia puede ser ilícita por su uso, su procedencia, su transporte o el daño que permite causar.

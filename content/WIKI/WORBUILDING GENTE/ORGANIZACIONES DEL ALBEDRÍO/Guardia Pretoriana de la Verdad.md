@@ -18,6 +18,7 @@ related_groups:
   - "[[Templus Magistratus]]"
 ---
 
+
 # Guardia Pretoriana de la Verdad
 
 La Guardia Pretoriana de la Verdad, también llamada Guardia de Iserb, es la fuerza de élite al servicio exclusivo de los ciudadanos de [[Iserb]]. Constituye la última línea de defensa dentro de la ciudad sagrada y custodia la Zanja Albina.

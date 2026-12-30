@@ -14,6 +14,7 @@ campana:
   - ellea-base
 ---
 
+
 # Hexalita
 
 La hexalita, también llamada **hexal**, es un mineral mágico poderoso y peligroso, conocido por sus propiedades extrañas y potencialmente mutógenas.

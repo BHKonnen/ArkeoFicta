@@ -11,6 +11,7 @@ campana:
   - albedrio
 ---
 
+
 # Lengua Djvati
 
 La **lengua djvati** es el idioma asociado a [[Los Djvati]]. La información pública disponible la describe como poco conocida: sus hablantes, distribución y relación con otras lenguas del Albedrío siguen sin documentar.

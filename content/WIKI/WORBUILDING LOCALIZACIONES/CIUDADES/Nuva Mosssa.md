@@ -22,6 +22,7 @@ related_groups:
 related_characters: []
 ---
 
+
 # Nuva Mosssa
 
 Nuva Mosssa es un puerto menor del [[El Mar del Albedrío|Mar del Albedrío]] organizado como república pirata. Su política y seguridad están bajo la influencia de [[Los Piratas Verdes]], aunque la autoridad local concreta no está documentada.

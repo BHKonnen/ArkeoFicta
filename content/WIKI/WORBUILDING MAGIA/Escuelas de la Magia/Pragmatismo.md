@@ -20,6 +20,7 @@ related_entries:
   - "[[Magia]]"
 ---
 
+
 # Pragmatismo
 
 El **Pragmatismo** es una corriente de las [[Escuelas Artísticas de la Magia]] que juzga el valor de una teoría por lo que permite hacer: comprender una experiencia, desarrollar una práctica o resolver un problema. No exige decidir si la magia posee una explicación última antes de trabajar con ella.
