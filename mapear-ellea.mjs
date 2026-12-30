@@ -41,7 +41,7 @@ function walk(dir,base=''){
   if((!homepage && restricted.test(rel))||restricted.test(dest))continue
   if(/\.md$/i.test(rel)&&!publicNote(file,rel,dest))continue
   assert(!/(^|\/)privadas(\/|$)/i.test(dest),'Ruta privada: '+rel)
-  if(/\.base$/i.test(dest))assert(dest==='DATABASES/ARKEOFICTA ENTRADAS.base','Base no autorizada: '+rel)
+  assert(!/\.base$/i.test(dest),'Base no autorizada en content: '+rel)
   assert(!/\.excalidraw(?:\.md)?$/i.test(dest),'Dibujo sin revisar: '+rel)
   assert(!/[\\:]/.test(dest)&&!dest.split('/').some(x=>['','.','..'].includes(x)),dest)
   assert(!seen.has(key(dest)),'Colisión, revisar las dos versiones de '+dest)
@@ -51,6 +51,13 @@ function walk(dir,base=''){
  }
 }
 walk(source)
+// The public base is versioned outside Syncer's content folder. Never enable
+// vault-wide Bases export: other databases must not enter the repository.
+const baseDest='DATABASES/ARKEOFICTA ENTRADAS.base'
+const baseFile='ellea-assets/ARKEOFICTA ENTRADAS.base'
+assert(fs.statSync(baseFile).isFile() && !fs.lstatSync(baseFile).isSymbolicLink())
+assert(!seen.has(key(baseDest)), 'Base duplicada en content')
+jobs.push({file:baseFile,dest:baseDest})
 for(const name of ['index.md','DATABASES/ARKEOFICTA ENTRADAS.base',...Object.values(routes).filter(x=>x.startsWith('Arkeo Skill Trees/'))])
  assert(jobs.some(j=>j.dest===name),'Falta '+name)
 fs.mkdirSync(out)
