@@ -262,7 +262,7 @@ flowchart TD
 > 
 > 1\. Threshold −1 2 pts
 > 
-> 2\. Threshold −2 total 4 pts
+> 2\. Threshold −2 total · 4 additional pts (6 Minor overall). Does not stack with other threshold reductions unless explicitly stated.
 
 > [!note]- Development notes · Draft
 > 
@@ -369,15 +369,6 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    s23["Battle Master Initiate · 2 pts"]
-    style s23 fill:#172638,stroke:#70c7ba,color:#e8effa
-    click s23 "obsidian://open?file=Arkeo%20Skill%20Trees%2FCommon%20Masteries%2FMartial%20Mastery%23Battle%20Master%20Initiate"
-    s24["Die Progression · 1/1/1/1 pts"]
-    style s24 fill:#172638,stroke:#70c7ba,color:#e8effa
-    click s24 "obsidian://open?file=Arkeo%20Skill%20Trees%2FCommon%20Masteries%2FMartial%20Mastery%23Die%20Progression"
-    s25["Learn Maneuver · 2 pts · repeatable (max 3)"]
-    style s25 fill:#172638,stroke:#70c7ba,color:#e8effa
-    click s25 "obsidian://open?file=Arkeo%20Skill%20Trees%2FCommon%20Masteries%2FMartial%20Mastery%23Learn%20Maneuver"
     s26["Quick Action · 1/2/3/4 pts"]
     style s26 fill:#172638,stroke:#70c7ba,color:#e8effa
     click s26 "obsidian://open?file=Arkeo%20Skill%20Trees%2FCommon%20Masteries%2FMartial%20Mastery%23Quick%20Action"
@@ -399,8 +390,6 @@ flowchart TD
     s32["Extraneous Dodge · 2 pts"]
     style s32 fill:#172638,stroke:#70c7ba,color:#e8effa
     click s32 "obsidian://open?file=Arkeo%20Skill%20Trees%2FCommon%20Masteries%2FMartial%20Mastery%23Extraneous%20Dodge"
-    s23 --> s24
-    s23 --> s25
     s26 --> s27
     s28 --> s29
     s29 --> s30
@@ -408,49 +397,7 @@ flowchart TD
     s28 --> s31
 ```
 
-[[#Battle Master Initiate|Battle Master Initiate]] · [[#Die Progression|Die Progression]] · [[#Learn Maneuver|Learn Maneuver]] · [[#Quick Action|Quick Action]] · [[#Improved Quick Action|Improved Quick Action]] · [[#Redirect Momentum|Redirect Momentum]] · [[#Throw|Throw]] · [[#Unstoppable Force|Unstoppable Force]] · [[#Catch|Catch]] · [[#Extraneous Dodge|Extraneous Dodge]]
-
-### Battle Master Initiate
-
-> [!minor]+ 2 pts · Minor
-> **Unlocks:** [[#Die Progression|Die Progression]], [[#Learn Maneuver|Learn Maneuver]]
->
-> Gain two d6 superiority dice and learn one maneuver.
-
-> [!note]- Development notes · Draft
-> 
-
-### Die Progression
-
-> [!minor]+ 1/1/1/1 pts · Minor
-> **Requires:** [[#Battle Master Initiate|Battle Master Initiate]]
->
-> Requires step 2: 4 pts in tree, step 3: 8 pts in tree, step 4: 12 pts in tree
-> 
-> Increase the superiority dice.
-> 
-> 1\. 3d6 1 pt
-> 
-> 2\. 3d8 1 pt
-> 
-> 3\. 4d8 1 pt
-> 
-> 4\. 4d10 1 pt
-
-> [!note]- Development notes · Draft
-> 
-
-### Learn Maneuver
-
-> [!minor]+ 2 pts · repeatable (max 3) · Minor
-> **Requires:** [[#Battle Master Initiate|Battle Master Initiate]]
->
-> Requires take 1: 4 pts in tree, take 2: 8 pts in tree, take 3: 12 pts in tree
-> 
-> Learn one additional maneuver. You can take this skill up to 3 times.
-
-> [!note]- Development notes · Draft
-> 
+[[#Quick Action|Quick Action]] · [[#Improved Quick Action|Improved Quick Action]] · [[#Redirect Momentum|Redirect Momentum]] · [[#Throw|Throw]] · [[#Unstoppable Force|Unstoppable Force]] · [[#Catch|Catch]] · [[#Extraneous Dodge|Extraneous Dodge]]
 
 ### Quick Action
 

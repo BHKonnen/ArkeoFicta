@@ -181,14 +181,19 @@ mix+='</section>'
 }
 
 
+const sharedSkill=x=>['Study Plan','Vocational Training'].includes(x.name)
+const skillHistory=(x,l,label)=>l.filter(p=>(p.id===x.id||sharedSkill(x)&&sharedSkill(data[p.id]))&&p.label?.toLowerCase()===label.toLowerCase())
+const knownClasses=l=>[...new Set(l.filter(p=>data[p.id].name==='Magic Initiate').map(p=>p.label).filter(Boolean))]
 function status(x,l=picks,f=inputs[x.id]||{}){
- let prev=taken(x,l),label=(f.label||'').trim(),rank=x.per?prev.filter(p=>p.label.toLowerCase()===label.toLowerCase()).length:x.repeat?0:prev.length
+ let prev=taken(x,l),label=(f.label||'').trim(),hist=x.per?skillHistory(x,l,label):[],base=Number(hist[0]?.base??f.base??0),rank=x.per?base+hist.length:x.repeat?0:prev.length
+ const spellClass=f.spellClass||'',slots=Number(f.slots??(f.id!=null?f.spell:0))||0
+ const badSpell=x.name==='Learn Spell'&&((spellClass&&!knownClasses(l).includes(spellClass))||Number(f.spell||0)>slots)
  let cost=x.name==='Learn Spell'?1+Number(f.spell||0):x.ranks[rank],cap=rank>=x.ranks.length
  if(x.k==='att'&&!cap)cost=attuned(l)?elCosts[1]:elCosts[0]
  if(x.t===8&&x.type==='Training'&&!l.some(q=>data[q.id].t===8&&data[q.id].type==='Training'))cost=0
  const chosen=x.spec&&currentPool(l)?.spec
  let [a,b]=x.gates[rank]||[0,0],missing=x.req.filter(k=>!has(data[k],l)),left=a-spent(x.t,'',l),gap=b-spent(x.t,x.branch,l)
- return {prev,rank,cost,cap,a,b,missing,left,gap,lock:(x.t===12&&!!elLock(x,l))||!!(chosen&&chosen!==x.spec)||!!missing.length||left>0||gap>0,p:{id:x.id,cost,label,spell:f.spell||0,pay:f.pay||'Auto',rank}}
+ return {prev,rank,cost,cap,a,b,missing,left,gap,lock:badSpell||(x.t===12&&!!elLock(x,l))||!!(chosen&&chosen!==x.spec)||!!missing.length||left>0||gap>0,p:{id:x.id,cost,label,base,slots,spellClass,spell:f.spell||0,pay:f.pay||'Auto',rank}}
 }
 function valid(l){let prev=[];for(const p of l){
  let x=data[p.id];if(!x||heroes[x.t]&&x.t!==hero)return false
@@ -223,7 +228,8 @@ function switchTo(h){
   let pending=l.picks.slice(),repriced=false
   while(pending.length){
    const later=[]
-   for(const p of pending){
+   for(let p of pending){
+    if(p.skill==='The Way of Eileen/Colapse Echo')p={...p,skill:'The Way of Eileen/Collapse Echo'}
     if(p.skill?.startsWith('Elementalism/'))p.skill='Prima Magëia/'+p.skill.slice(13)
     if(p.skill==='Prima Magëia/Greater Fusion')p.skill='Prima Magëia/Fusion Mastery'
     const renamed={'Fire · Combustion':'Fire · Scorch','Fire Mastery · Wildfire':'Fire Mastery · Combustion','Water Mastery · Frozen Ground':'Water Mastery · Frozen Ground','Wind · Conduction':'Wind · Gale','Wind Mastery · Overcharge':'Wind Mastery · Arc','Earth Mastery · Shatterpoint':'Earth Mastery · Blast'}
@@ -242,6 +248,7 @@ function switchTo(h){
    pending=later
   }
   if(repriced||updated.length!==l.picks.length){
+   if(!localStorage.getItem(key+h+'.preCnc'))localStorage.setItem(key+h+'.preCnc',JSON.stringify(l))
    localStorage.setItem(key+h+'.backup',JSON.stringify(l))
    say('Rules changed. Costs recalculated. '+(l.picks.length-updated.length)+' unavailable picks removed. Previous build backed up locally.')
   }
@@ -256,10 +263,18 @@ function snap(){historyList.push({picks:[...picks],level,test,pure,ability,bench
 function act(id){
  let s=data[id],{p,lock,cap}=status(s)
  if(lock||cap||!test&&!allocate([...picks,p],level).ok)return
+ const condition={'Pillar of Strength':'Fighter with Second Wind',Psychokinesis:'Telekinetic feat',Telepathy:'innate telepathy'}[s.name]
+ if(condition&&!confirm('Confirm on the character sheet or with the DM: '+condition+'?'))return
+ if(s.name==='Learn Spell'&&(!p.spellClass||!p.label))return say('Choose an initiated class and enter the spell name.')
  if(s.per&&!p.label){say('Enter a skill name to track its ranks.');return}
  snap();picks.push(p);draw('s'+id)
 }
 function remove(k){let next=picks.filter((p,j)=>j!==k)
+ if(data[picks[k].id].t===8){
+ let first=true
+ next=next.map(p=>{const x=data[p.id];if(x.t!==8||x.type!=='Training')return p
+ const cost=first?0:1;first=false;return {...p,cost}})
+ }
  if(data[picks[k].id].t===12)next=elReprice(next)
  if(!valid(next)){const blockers=next.filter(p=>data[p.id].req.includes(picks[k].id));let msg=blockers.length?'Remove first · '+[...new Set(blockers.map(p=>data[p.id].name))].join(', '):'Refund the later rank or dependent skill first.';if($('dialog').open)$('err').textContent=msg;else say(msg);return}
  snap();let id=picks[k].id;picks=next;draw('s'+id);if($('dialog').open)ledger()}
@@ -270,13 +285,15 @@ function tile(x){
  const {id,card,name,branch,type,ranks,req}=x,kids=children(x),shut=folded.has(id),sub=closed.has(id),f=inputs[id]||(inputs[id]={})
  const opts=options[name]
  if(opts&&!f.label)f.label=opts[0]
+ if(name==='Learn Spell'&&!knownClasses(picks).includes(f.spellClass))f.spellClass=knownClasses(picks)[0]||''
  const {prev,rank,cost,cap,a,b,lock,p}=status(x),own=has(x),locked=lock&&!cap,poor=!cap&&!test&&!allocate([...picks,p],level).ok
  const rankable=ranks.length>1,price=cap&&x.t===8?prev[0].cost:cap?ranks.join('/'):cost
  let form='',badge=own?'<span class="ok">'+(!ranks[0]?'✓ Learned':'✓ '+(x.repeat?prev.length+' learned':rankable?'Rank '+rank:'Learned'))+'</span>':''
  if(x.repeat){
  if(opts)form+=select(id,'label',opts.map(n=>[n,n]),f.label)
- else form+='<input data-label="'+id+'" maxlength="90" value="'+esc(f.label||'')+'" placeholder="'+(name==='Learn Spell'?'Spell and class':'Choice or note (optional)')+'">'
- if(name==='Learn Spell')form+=select(id,'spell',Array.from({length:10},(_,i)=>[i,i?'Spell level '+i:'Cantrip']),f.spell||0)
+ else form+='<input data-label="'+id+'" maxlength="90" value="'+esc(f.label||'')+'" placeholder="'+(name==='Learn Spell'?'Spell name':'Choice or note (optional)')+'">'
+ if(x.per&&!skillHistory(x,picks,f.label||'').length)form+=select(id,'base',[[0,'Sheet · untrained'],[1,'Sheet · half proficiency'],[2,'Sheet · proficient'],[3,'Sheet · expertise']],f.base||0)
+ if(name==='Learn Spell')form+=select(id,'spellClass',knownClasses(picks).map(n=>[n,n]),f.spellClass)+select(id,'slots',Array.from({length:10},(_,i)=>[i,i?'Highest slot · '+i:'No spell slots']),f.slots||0)+select(id,'spell',Array.from({length:10},(_,i)=>[i,i?'Spell level '+i:'Cantrip']),f.spell||0)
  }
  if(type==='Art'&&!cap)form+=select(id,'pay',[['Auto','Auto · ● Minor / ■ Major'],['Minor',mark('Minor')],['Major',mark('Major')],...(cost>1?[['Split','1 ● Minor + 1 ■ Major']]:[])],p.pay)
  let desc=esc(x.text),info=req.map(k=>'<a href="#s'+k+'" data-jump="'+k+'">'+(has(data[k])?'✓ ':'')+esc(data[k].name)+'</a>')
@@ -289,7 +306,8 @@ function tile(x){
  if(kids.length)actions+='<button class="stat" data-kids="'+id+'">'+kids.length+' sub-skill'+(kids.length>1?'s':'')+'</button>'
  let next=test&&!cap&&!lock?'<div class="req">Next pick · Level '+minLevel([...picks,p])+'</div>':''
   if(!test&&!cap&&!lock&&!poor&&(type==='Art'||type==='Training'))next='<div class="req">Pay · '+sources([...picks,p],level).at(-1)+'</div>'
- let notes=prev.map(r=>esc(r.label)+(r.spell>0?' · L'+r.spell:'')).filter(Boolean)
+ if(x.per&&skillHistory(x,picks,f.label||'').length)info.push('Shared rank · '+rank+' / 3 including sheet')
+ let notes=prev.map(r=>esc(r.label)+(r.spellClass?' · '+esc(r.spellClass):'')+(r.spell>0?' · L'+r.spell:'')).filter(Boolean)
  return '<div class="node"><article tabindex="-1" id="s'+id+'" class="tile '+(own?'learned ':locked?'locked ':'')+(shut?'compact ':'')+(x.cap?'cap':'')+'"><div class="visual '+(name.length>31?'long':'')+'"><img alt="'+esc(card.name)+'" src="'+card.image+'" onerror="this.outerHTML=\'<span class=missing>Art unavailable · Open card below</span>\'"><div class="tags"><span class="price '+(type==='Art'?'artpool':type.toLowerCase())+'">'+price+' '+mark(type)+'</span>'+badge+(x.cap?'<span class="star">★</span>':'')+'</div><button class="fold" aria-label="Toggle '+esc(name)+' details" aria-expanded="'+!shut+'" data-fold="'+id+'">'+(shut?'+':'−')+'</button><h3>'+esc(name)+'</h3></div><div class="info"><div class="desc">'+desc+'</div>'+(form?'<div class="inputs">'+form+'</div>':'')+(rankable?'<small>Rank costs · '+ranks.join(' / ')+'</small>':'')+(notes.length?'<div class="req">✓ '+notes.join(', ')+'</div>':'')+'<div class="actions">'+actions+'</div>'+next+(info.length?'<div class="req">Requires '+info.join(' · ')+'</div>':'')+'<a class="art" href="'+card.url+'" target="_blank" rel="noopener">Art · '+esc(card.name)+' · '+esc(card.artist)+' ↗</a></div>'+(kids.length?'<button aria-label="Toggle child skills" class="toggle" data-kids="'+id+'">'+(sub?'+':'−')+'</button>':'')+'</article>'+(kids.length&&!sub?'<div class="children">'+kids.map(tile).join('')+'</div>':'')+'</div>'
 }
 function piracyBenefit(name,l=picks){
@@ -460,7 +478,7 @@ function draw(anchor){
  $('total').textContent=[spent(tree)+' pts in tree',...(tree===3?[piracyBenefit('Captain’s Orders'),piracyBenefit('Freediving')]:[])].filter(Boolean).join(' · ')
  $('branch').innerHTML=['',...groups[tree]].map(n=>'<option value="'+esc(n)+'">'+esc(n||'All branches')+'</option>').join('')
  $('branch').value=filter;$('branch').hidden=tree===12;$('compact').hidden=tree===12||tree===8&&filter==='Superiority Dice';$('compact').textContent=tree===8?(groups[8].slice(1).some(n=>(!filter||filter===n)&&!shutGroups.has(n))?'Collapse columns':'Expand columns'):compact?'Full view':'Compact view'
- const hint=tree===13?'':tree===12?'First affinity 2 ■ Major · Additional affinities 1 each · One Dominion per character. Click a learned skill to refund it. Open a name for its rules.':tree===11?'8 Major points. Working Prototype unlocks the Workshop and all four processes. Advanced Engineering requires 5 points in this tree.':tree===9?'Fabio Valente · 32 Major points. Each capstone requires both linked skills and 6 points already spent in its own column.':tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===10?'Requirements count points already spent across all three columns of this tree. Auto uses Minor first.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Telekinetic and innate telepathy assumed.':'')
+ const hint=tree===13?'':tree===12?'First affinity 2 ■ Major · Additional affinities 1 each · One Dominion per character. Click a learned skill to refund it. Open a name for its rules.':tree===11?'8 Major points. Working Prototype unlocks the Workshop and all four processes. Advanced Engineering requires 5 points in this tree.':tree===7?'Giovanny · 32 Major points. Bell maneuvers share one fallback d6 until you gain a normal pool. Sea memories are independent.':tree===9?'Fabio Valente · 32 Major points. Each capstone requires both linked skills and 6 points already spent in its own column.':tree===8?'One pool. Choose one path and refund ranks from IV to I to switch. Your first Basic is free, then 1 ▲ Training each. Specialized costs 1 ● Minor after 4 pts. Hover or focus a name to preview. Click to keep it open. Rank I grants the passive. Rank IV improves dice only.':tree<3?'Training uses Training first, then Minor. Other mastery skills use Minor.':tree===10?'Requirements count points already spent across all three columns of this tree. Auto uses Minor first.':tree===3?'Auto spends available Minor first, then Major. Choose a pool to lock the cost.':'Choose 0-point skills for free. They unlock skills without counting toward thresholds.'+(tree===5?' Confirm external prerequisites when learning a skill.':'')
  $('note').textContent=hint+' '+(a.spill?a.spill+' Minor used for Training. ':'')+(test?'Plan requires level '+L+'. ':'')+(local?'Saved locally.':'Local storage unavailable.')
  $('grid').className='grid'+(filter?' single':tree===11?' four legend':groups[tree].length===4?' four':'')
  if(tree===13){$('grid').innerHTML='';$('branch').hidden=true;$('compact').hidden=true;$('total').textContent='';$('poolHint').textContent=''}else if(tree===12)renderElements();else if(tree===8)maneuverView();else $('grid').innerHTML=groups[tree].map(br=>filter&&br!==filter?'':'<section class="col"><div class="head">'+esc(br)+'<small>'+spent(tree,br)+' pts</small></div><div class="tree">'+(items(tree).filter(x=>x.branch===br&&(!x.req.length||tree===11&&data[x.req[0]].branch!==br)).map(tile).join('')||'<div class="empty">Draft · No skills yet</div>')+'</div></section>').join('')
@@ -479,7 +497,7 @@ $('undo').onclick=()=>{let h=historyList.pop();if(h){({picks,level,test,pure,abi
 $('reset').onclick=()=>{snap();picks=[];draw();say('Build cleared. Use Undo to restore it.')}
 $('compact').onclick=()=>{if(tree===8){const names=groups[8].slice(1).filter(n=>!filter||filter===n);const close=names.some(n=>!shutGroups.has(n));for(const n of names)close?shutGroups.add(n):shutGroups.delete(n);draw();return}compact=!compact;folded=new Set(compact?data.map(x=>x.id):[]);closed.clear();draw()}
 $('branch').onchange=e=>{filter=e.target.value;shutGroups.delete(filter);draw()}
-document.addEventListener('change',e=>{let d=e.target.dataset;if(d.control!=null){inputs[d.control][d.k]=e.target.value;draw('s'+d.control)}})
+document.addEventListener('change',e=>{let d=e.target.dataset;if(d.control!=null){if(d.k==='label')inputs[d.control].base=0;inputs[d.control][d.k]=e.target.value;draw('s'+d.control)}})
 document.addEventListener('input',e=>{let d=e.target.dataset;if(d.label!=null)inputs[d.label].label=e.target.value})
 document.onclick=e=>{const d=(e.target.closest("button,a")||e.target).dataset;if(d.rule!=null){hideRule();const id=+d.rule,b=e.target.closest('button'),show=!shownRules.has(id);if(show)shownRules.add(id);else shownRules.delete(id);b.setAttribute('aria-expanded',show);$('s'+id).querySelector('.mRule').hidden=!show;return}if(d.buy!=null)act(+d.buy);if(d.refund!=null)remove(+d.refund);if(d.jump!=null&&d.jump!=="" ){e.preventDefault();$('dialog').close();activate(+d.jump)}if(d.category!=null){const k=+d.category;tree=k===3?hero:(lastTree[k]??categories[k].ids.find(id=>groups[id]?.length));filter='';draw();$('nav').querySelector('[aria-pressed=true]').focus({preventScroll:true})}if(d.tree!=null){const t=+d.tree;if(heroes[t]&&t!==hero){switchTo(t)}else{tree=t;filter='';draw()}}for(const [attr,set] of [['fold',folded],['kids',closed]])if(d[attr]!=null){let id=+d[attr];set.has(id)?set.delete(id):set.add(id);draw('s'+id)}}
 $('save').onclick=()=>{

@@ -89,6 +89,8 @@ flowchart TD
 >
 > Choose a Charisma or Wisdom skill and purchase each rank separately.
 
+> A skill has one shared rank across Study Plan and Vocational Training. Count your existing proficiency first. Expertise costs 3 Training if already proficient.
+
 > [!note]- Development notes · Draft
 > 
 

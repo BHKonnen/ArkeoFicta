@@ -64,6 +64,8 @@ flowchart TD
 > 
 > Learn Magic Initiate to choose a class.
 
+> Choose a class learned through Magic Initiate. Cantrips require no slots. To learn a leveled spell, you must have a Spellcasting or Pact Magic slot of that level or higher. These spells are always prepared, do not count against your prepared limit and use your own slots. This grants no slots or free casts.
+
 > [!note]- Development notes · Draft
 > 
 
@@ -112,6 +114,8 @@ flowchart TD
 > [!training]+ 1/2/3 per rank · repeatable · Training
 >
 > Choose an Intelligence or Wisdom skill and purchase each rank separately.
+
+> A skill has one shared rank across Study Plan and Vocational Training. Count your existing proficiency first. Expertise costs 3 Training if already proficient.
 
 > [!note]- Development notes · Draft
 > 
@@ -459,7 +463,7 @@ flowchart TD
 > [!minor]+ 3 pts · Minor
 > **Unlocks:** [[#Sense Latent Arcana|Sense Latent Arcana]]
 >
-> You can cast Detect Magic as a ritual that takes 1 minute instead of the normal ritual time. Once per day, you can cast it as an action.
+> You can cast Detect Magic as a ritual that takes 1 minute instead of the normal ritual time. Once per Long Rest, you can cast it as an action.
 
 > [!note]- Development notes · Draft
 > 

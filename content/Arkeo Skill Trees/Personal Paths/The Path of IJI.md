@@ -163,6 +163,8 @@ When a skill in this tree prevents your movement or forces your actions, you hav
 
 ## Esoteric Magpie
 
+Narrative abilities without defined effects remain pending. Resolve them with the DM.
+
 [[#Path map|↑ Map]] · 14 skills
 
 ### Shivers
@@ -248,7 +250,7 @@ You may not know what the old arts are, but how little does it mean when they ar
 **Requires:** [[#Borrowed Rites|Borrowed Rites]]  
 **Unlocks:** [[#Affinity|Affinity]]
 
-Once per day during a short rest, you can commune. Receive power. Receive clarity.
+Once per Long Rest, during a Short Rest, you can commune. Receive power. Receive clarity.
 
 ### Affinity
 
@@ -290,7 +292,7 @@ Concentrate. Read it.
 
 Requires step 1: 8 pts in Esoteric Magpie, step 2: 12 pts in Esoteric Magpie
 
-No description yet.
+Narrative draft. Resolve with the DM. No additional mechanics have been defined.
 
 1\. Step 1 1 pt
 

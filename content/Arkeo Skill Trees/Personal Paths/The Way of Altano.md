@@ -130,7 +130,7 @@ As a Bonus Action, manifest a halo for 1 minute. It sheds Bright Light in a 15-f
 
 **1 pt** · Major · Requires [[#Halo of Ámon|Halo of Ámon]] · [[#Path map|↑ Map]]
 
-As a Magic action, end your halo in a burst. Enemies in its light make a Dexterity save against your spell save DC, taking 2d6 + your Proficiency Bonus in Fire or Radiant damage on a failure or half as much on a success.
+As a Magic action, end your halo in a burst. Enemies in its light make a Dexterity save against your spell save DC, taking 2d6 + your Proficiency Bonus in Fire or Radiant damage on a failure or half as much on a success. If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 ### Crown of Noon
 
@@ -174,7 +174,7 @@ After applying Sheltering Light, you can take any remaining damage in the creatu
 
 #### Alessa’s Vengeance
 
-When you use Witness to Injustice, you can use your Reaction to sacrifice 1 or more Hit Points. Choose Fire or Radiant damage. The enemy makes a Wisdom saving throw against your spell save DC.
+When you use Witness to Injustice, you can use your Reaction to sacrifice 1 or more Hit Points. Choose Fire or Radiant damage. The enemy makes a Wisdom saving throw against your spell save DC. If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 - **Failure:** It takes damage equal to the Hit Points sacrificed and is Blinded for 1 minute.
 - **Success:** It takes half that damage (rounded down) and isn’t Blinded.
@@ -209,7 +209,7 @@ Religious institutions that acknowledge the Call of Iserb recognize your right t
 
 **1 pt** · Major · Requires [[#Bearing Witness|Bearing Witness]] + 4 pts in Blessed Fate · [[#Path map|↑ Map]]
 
-As a Magic action, display your mark and demand peace. Creatures of your choice within 30 feet that can see or hear you must succeed on a Wisdom saving throw against your spell save DC or become unable to take hostile actions for up to 1 minute (Concentration).
+As a Magic action, display your mark and demand peace. Creatures of your choice within 30 feet that can see or hear you must succeed on a Wisdom saving throw against your spell save DC or become unable to take hostile actions for up to 1 minute (Concentration). If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 Affected creatures can move, speak, defend themselves, and withdraw. The effect ends for a creature if it takes damage or witnesses you or your allies perform a hostile action.
 

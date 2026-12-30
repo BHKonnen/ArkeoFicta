@@ -116,6 +116,11 @@ export function buildCharacterBuilder(input,output){
  }}
  let text=body.slice(meta.length).replace(/^\*\*(Requires|Unlocks|Investment):.*$|^Requires (step |take |\d+ pts).*$/gm,'').replaceAll('\\.','.').replaceAll('**','').replaceAll('#### ','').replaceAll('*','').replaceAll('_','').replace(/\n{3,}/g,'\n\n').trim()
 
+ if(t===7){
+ const intro=sec.split(/^### /m)[0].split('\n').filter(l=>l.startsWith('**')).join('\n').replaceAll('**','').replace('[[Maneuvers|Superiority Dice]]','Superiority Dice')
+ if(intro&&['The Smallest Shepherds','The First Chime','A Bell for the Living','The Bell That Rings Twice'].includes(name))text+='\n\n'+intro
+ }
+ if(t===4&&branch==='Esoteric Magpie')text+='\n\nNarrative draft. Resolve undefined effects with the DM.'
  const card=cards[tree+'/'+name]??Object.entries(cards).find(([key])=>key.startsWith(tree+'/'))?.[1]??Object.values(cards)[0]
  if(data.some(x=>x.t===t&&x.name===name))throw Error(tree+' duplicate '+name)
  data.push({id:data.length,t,branch,name,type,ranks,repeat,per,gates,requires:[...new Set(requires)],text,card,cap:meta.includes('Capstone')||(t===10&&gates[0][0]===10)})

@@ -52,7 +52,7 @@ cssclasses:
 
 **2 pts** · Choose your first affinity and learn its basic Manifestation.
 
-**Elemental Ability.** Choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. Learn Elementalism using that ability. Your elemental save DC equals 8 + your Proficiency Bonus (PB) + that ability modifier. Your attacks and other spells keep their usual ability.
+**Elemental Ability.** Choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. Learn the Elementalism cantrip for free using that ability. It requires no Spellcasting feature and does not count against your class cantrip limit. Your elemental save DC equals 8 + your Proficiency Bonus (PB) + that ability modifier. Your attacks and other spells keep their usual ability.
 
 **Affinities.** Fire deals Fire damage, Water deals Cold, Wind deals Lightning and Earth deals Thunder. All learned affinities are active unless you use Purity.
 
@@ -224,7 +224,7 @@ After resolving Concussion or Blast, even if the target saved or did not move, s
 
 **1 pt** · Requires your Dominion
 
-After a Long Rest you may dedicate yourself to your Dominion until your next Long Rest. Other affinities, Fusion and Quintessence are inactive. During this time you have one additional Dominion use. You still need the usual setup. Your element also improves its Dominion power.
+After a Long Rest you may dedicate yourself to your Dominion until your next Long Rest. Other affinities, Fusion and Quintessence are inactive. During this time you have one additional Dominion use. You can convert spells only into the active Dominion’s damage type. You still need the usual setup. Your element also improves its Dominion power.
 
 **Fire.** Reroll one Incineration damage die once. Use the new result.
 

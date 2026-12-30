@@ -135,9 +135,9 @@ Choose one specialization. Rank I locks the other two until refunded. Each rank 
 
 Gain 2d6 superiority dice. Recover all spent dice on a Short or Long Rest. Choose one Basic Maneuver for free. Each additional Basic costs 1 ▲ Training. All maneuvers share one pool.
 
-Roll only when instructed. Use one maneuver per turn, including on another creature’s turn. Battle Masters may use more than one, but never stack maneuvers on a single attack or check. Save DC = 8 + proficiency bonus + Strength or Dexterity modifier unless specified.
+Roll only when instructed. Use one maneuver per turn, including on another creature’s turn. Never stack maneuvers on a single attack or check. Save DC = 8 + proficiency bonus + Strength or Dexterity modifier unless specified.
 
-Use this entry instead of Battle Master Initiate and Learn Maneuver. Use the progression below instead of the Martial Mastery version. Do not stack duplicate grants.
+Arkeo replaces the Battle Master subclass with this single shared pool. If you refund the free Basic, the next remaining Basic becomes free. If none remain, your next Basic is free.
 
 ### Die Progression
 

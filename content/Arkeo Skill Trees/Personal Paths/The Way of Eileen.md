@@ -28,7 +28,7 @@ cssclasses:
 > > - **[[#Delayed Manifestation|Delayed Manifestation]]** · 1
 > >     - [[#Conditional Release|Conditional Release]] · 1
 > >         - [[#Mnemonic Imprint|Mnemonic Imprint]] · 1 (2+)
-> >             - ★ [[#Colapse Echo|Colapse Echo]] · 3 (6+)
+> >             - ★ [[#Collapse Echo|Collapse Echo]] · 3 (6+)
 > >     - [[#Suspended Decision|Suspended Decision]] · 1
 > >         - [[#Parallel Processing|Parallel Processing]] · 1 (4+)
 > > - **[[#Geometric Reconfiguration|Geometric Reconfiguration]]** · 1
@@ -84,11 +84,11 @@ You can imprint a dormant spell of level 3 or lower onto a nonmagical object. It
 
 **Uses:** Once per Long Rest.
 
-### Colapse Echo
+### Collapse Echo
 
 **3 pts** · ★ Capstone · Requires [[#Mnemonic Imprint|Mnemonic Imprint]] + 6 pts in Mnemonic Echos · [[#Path map|↑ Map]]
 
-When an enemy you can see within 60 feet finishes casting an instantaneous spell of level 4 or lower, use your Reaction before it takes effect. If you have no dormant spell, force the caster to make an Intelligence save against your spell save DC.
+When an enemy you can see within 60 feet finishes casting an instantaneous spell of level 4 or lower, use your Reaction before it takes effect. If you have no dormant spell, force the caster to make an Intelligence save against your spell save DC. If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 On a failure, the spell becomes dormant. Choose up to two perceptible triggers. It releases on the first trigger or at the end of your next turn, whichever comes first.
 
@@ -157,7 +157,7 @@ You gain a Fly Speed equal to your Speed and can hover without Concentration or 
 
 **1 pt** · Major · Requires [[#Psychokinesis|Psychokinesis]] · [[#Path map|↑ Map]]
 
-As a Magic action, target a Medium or smaller creature within 30 feet. It must succeed on a Strength saving throw against your spell save DC or become Grappled for up to 1 minute (Concentration).
+As a Magic action, target a Medium or smaller creature within 30 feet. It must succeed on a Strength saving throw against your spell save DC or become Grappled for up to 1 minute (Concentration). If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 As a Bonus Action, move the Grappled creature up to 10 feet in any direction. It repeats the save at the end of each of its turns, ending the effect on a success.
 
@@ -167,7 +167,7 @@ As a Bonus Action, move the Grappled creature up to 10 feet in any direction. It
 
 **0 pts** · Major · Requires innate telepathy · [[#Path map|↑ Map]]
 
-Use your existing telepathic range unless a skill specifies otherwise. Saving throws use your spell save DC.
+Use your existing telepathic range unless a skill specifies otherwise. Saving throws use your spell save DC. If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 #### Thought Injection
 
@@ -251,7 +251,7 @@ Once you use this feature, you cannot use it again until you finish a Short or L
 
 **1 pt** · Major · Requires [[#Second Identity|Second Identity]] · [[#Path map|↑ Map]]
 
-As a Magic action, assume your disguise in plain sight. Choose creatures within 30 feet that can see you. Each must succeed on a Wisdom save against your spell save DC or suffer these effects for 1 minute, even in combat.
+As a Magic action, assume your disguise in plain sight. Choose creatures within 30 feet that can see you. Each must succeed on a Wisdom save against your spell save DC or suffer these effects for 1 minute, even in combat. If you lack a spell save DC, use 8 + Proficiency Bonus + the discipline’s ability modifier. If unspecified, choose Intelligence, Wisdom or Charisma once for that discipline.
 
 - Disadvantage on Wisdom (Perception) checks to notice anyone else.
 - No Opportunity Attacks against anyone but you.
