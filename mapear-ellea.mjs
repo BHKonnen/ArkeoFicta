@@ -38,7 +38,10 @@ function walk(dir,base=''){
   const dest=map(rel)
   const restricted=/(^|\/)(?:\.[^/]*|privad[ao]s?|private|templates|plantillas|OBSIDIAN PLANS)(\/|$)/i
   const homepage=rel==='OBSIDIAN PLANS/index.md' && dest==='index.md'
-  if((!homepage && restricted.test(rel))||restricted.test(dest))continue
+  // Previously approved public illustrations live in Obsidian's template directory.
+  const illustration=Object.hasOwn(routes,rel) && rel==='attachments/'+dest &&
+   /^(?:Excalidraw\/)?TEMPLATES\/SAVE FOLDER\/[^/.][^/]*\.(?:png|jpe?g|gif|webp)$/i.test(dest)
+  if(!illustration && ((!homepage && restricted.test(rel))||restricted.test(dest)))continue
   if(/\.md$/i.test(rel)&&!publicNote(file,rel,dest))continue
   assert(!/(^|\/)privadas(\/|$)/i.test(dest),'Ruta privada: '+rel)
   assert(!/\.base$/i.test(dest),'Base no autorizada en content: '+rel)
@@ -51,6 +54,10 @@ function walk(dir,base=''){
  }
 }
 walk(source)
+for(const [rel,dest] of Object.entries(routes)){
+ if(rel.startsWith('attachments/') && /\/TEMPLATES\/SAVE FOLDER\/.*\.(png|jpe?g|gif|webp)$/i.test(rel)
+    && fs.existsSync(path.join(source,rel)))assert(seen.has(key(dest)),'Ilustración omitida: '+dest)
+}
 // The public base is versioned outside Syncer's content folder. Never enable
 // vault-wide Bases export: other databases must not enter the repository.
 const baseDest='DATABASES/ARKEOFICTA ENTRADAS.base'
