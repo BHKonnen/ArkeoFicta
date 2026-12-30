@@ -19,19 +19,32 @@ function map(s){
  if(/^attachments\/(TEMPLATES|Excalidraw)\//.test(s))return s.slice(12)
  return s
 }
+// Static routes keep historical URLs. Syncer sends new wiki notes under WIKI/.
+function publicNote(file,rel,dest){
+ const known=Object.hasOwn(routes,rel)||old.has(rel)
+ if(!known && !rel.startsWith('WIKI/'))return false
+ if(!known && old.has(dest))throw Error('Ruta histórica reservada: '+dest)
+ const header=fs.readFileSync(file,'utf8').replace(/^\uFEFF/,'').match(/^---[ \t]*\r?\n([\s\S]*?)^---[ \t]*\r?$/m)
+ if(!header || header.index!==0)return false
+ let meta
+ try{meta=yaml.parse(header[1])}catch{throw Error('Cabecera YAML inválida: '+rel)}
+ return meta?.publish===true && !meta.private && !meta.draft
+}
 function walk(dir,base=''){
  for(const f of fs.readdirSync(dir,{withFileTypes:true})){
   const rel=base+f.name, file=path.join(dir,f.name)
   assert(!f.isSymbolicLink(),rel)
   if(f.isDirectory()){walk(file,rel+'/');continue}
   const dest=map(rel)
+  const restricted=/(^|\/)(?:\.[^/]*|privad[ao]s?|private|templates|plantillas|OBSIDIAN PLANS)(\/|$)/i
+  if(restricted.test(rel)||restricted.test(dest))continue
+  if(/\.md$/i.test(rel)&&!publicNote(file,rel,dest))continue
   assert(!/(^|\/)privadas(\/|$)/i.test(dest),'Ruta privada: '+rel)
   if(/\.base$/i.test(dest))assert(dest==='DATABASES/ARKEOFICTA ENTRADAS.base','Base no autorizada: '+rel)
   assert(!/\.excalidraw(?:\.md)?$/i.test(dest),'Dibujo sin revisar: '+rel)
   assert(!/[\\:]/.test(dest)&&!dest.split('/').some(x=>['','.','..'].includes(x)),dest)
   assert(!seen.has(key(dest)),'Colisión, revisar las dos versiones de '+dest)
   seen.add(key(dest))
-  if(/\.md$/i.test(rel)&&!old.has(dest))throw Error('Nota sin aprobar en rutas-ellea.json: '+rel)
   if(/skill trees/i.test(dest))assert(dest.startsWith('Arkeo Skill Trees/'),dest)
   jobs.push({file,dest})
  }
@@ -43,7 +56,7 @@ fs.mkdirSync(out)
 for(const {file,dest} of jobs){
  const to=path.join(out,dest)
  fs.mkdirSync(path.dirname(to),{recursive:true})
- if(!dest.endsWith('.md')){fs.copyFileSync(file,to);continue}
+ if(!/\.md$/i.test(dest)){fs.copyFileSync(file,to);continue}
  const md=fs.readFileSync(file,'utf8')
  const mapped=md.replace(/(\[\[)([^\]|#\n]+?)(\\?)(?=[|#\]])/g,(all,start,target,esc)=>{
   if(!target.includes('/'))return all
