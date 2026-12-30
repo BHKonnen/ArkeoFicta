@@ -4,8 +4,8 @@ aliases:
   - Mercucho Wattan Arjenso
   - Mercucho Wattan
 created: 2026-02-08T17:05:38.332Z
-modified: 2026-12-22T11:39:45.530Z
-published: 2026-12-22T11:39:45.530Z
+modified: 2026-12-28T17:37:22.642Z
+published: 2026-12-28T17:37:22.642Z
 resumen: Gran wyrm de mercurio y accionista histórico de la C.C.O., desplazado del control de Brotante tras una OPA.
 character_type: major
 estado_vital: desconocido
@@ -22,30 +22,29 @@ related_entries:
   - "[[Brotante Prima]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Mercucho Arjenso
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/6e669947-6b2e-4437-8244-58520a20ab5b.png|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/6e669947-6b2e-4437-8244-58520a20ab5b.png|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Mercucho Wattan Arjenso |
 > | **Ocupación** | Principal accionista histórico de la C.C.O. |
 > | **Naturaleza** | Gran wyrm de mercurio |
-> | **Última ubicación conocida** | Fuera de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]] |
+> | **Última ubicación conocida** | Fuera de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] |
 > | **Estatus actual** | Participación congelada tras la OPA de 3033 |
-> | **Vínculos** | [[Compañía Del Canal Occidental (C.C.O.)]]; [[Anatar Li Stalhi|Stalih]]; [[Anna Komnene Arjenso]]; [[El Duxe]] |
+> | **Vínculos** | [[Compañía Del Canal Occidental (C.C.O.)]]; [[Anatar Li Stalhi\|Stalih]]; [[Anna Komnene Arjenso]]; [[El Duxe]] |
 > | Nombre completo | Mercucho Wattan Arjenso |
 > | Ocupación / rol | Principal accionista histórico de la C.C.O. |
 > | Naturaleza | Great Wyrm de mercurio |
 > | Afiliación | Sociedad Wattan y [[Compañía Del Canal Occidental (C.C.O.)]] |
 > | Estatus actual | Participación congelada tras la OPA de la C.C.O. |
-> | Última ubicación conocida | Fuera de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]] |
+> | Última ubicación conocida | Fuera de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] |
+
 
 # Mercucho Arjenso
 
@@ -59,7 +58,7 @@ Su familia ha mantenido el gobierno de Brotante durante generaciones. La línea 
 
 ### Apariencia física
 
-No hay  detalles documentados sobre su apariencia personal.
+ No hay  detalles documentados sobre su apariencia personal.
 
 ---
 
@@ -77,7 +76,7 @@ Le interesan los libros, los idiomas y los objetos únicos, incluso cuando parec
 
 La operación promovida por el Duxe y sus aliados industriales desplazó a Mercucho y a la Sociedad Wattan del liderazgo efectivo de la C.C.O. Su participación pasó del 35 % al 20 %, mientras el Duxe, la I.P.A. y otros grupos consolidaban una nueva mayoría.
 
-La negativa de Mercucho a entregar activos que la compañía consideraba propios, incluida su residencia, derivó en su salida de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]] y en la congelación de su participación.
+La negativa de Mercucho a entregar activos que la compañía consideraba propios, incluida su residencia, derivó en su salida de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] y en la congelación de su participación.
 
 #### La Hacienda Arjenso
 
@@ -90,5 +89,8 @@ La Hacienda Arjenso, en Brotante Prima, aparece identificada como su residencia 
 - **[[Compañía Del Canal Occidental (C.C.O.)]]:** accionista histórico desplazado del control efectivo.
 - **[[Anatar Li Stalhi]]:** amigo íntimo y veterano de las intrigas del Albedrío.
 - **[[Anna Komnene Arjenso]]:** miembro de la rama Komnene-Arjenso de su familia.
+
+
+
 
 ---

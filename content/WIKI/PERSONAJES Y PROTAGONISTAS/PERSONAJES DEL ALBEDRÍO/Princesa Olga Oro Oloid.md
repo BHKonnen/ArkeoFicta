@@ -3,8 +3,9 @@ publish: true
 aliases:
   - Olga Oro Oloid
 created: 2026-11-23T11:58:33.261Z
-modified: 2026-12-22T11:38:41.872Z
-published: 2026-12-22T11:38:41.872Z
+modified: 2026-12-28T17:37:22.592Z
+published: 2026-12-28T17:37:22.592Z
+resumen: Gobernante de Wën-Wareni y figura del Wën Wïtan Wämot.
 character_type: minor
 estado_vital: vivo
 campana:
@@ -17,21 +18,19 @@ related_entries:
   - "[[Wën-Wareni]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Olga Oro Oloid
->
 > ![[attachments/Princesa Olga Oro Oloid.jpg|240]]
 >
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Título** | Princesa de [[Wën-Wareni]] |
 > | **Casa** | Oro Oloid |
-> | **Papel** | Principal líder de los círculos conservadores del [[Wën Wïtan Wämot|Wämot]] |
+> | **Papel** | Principal líder de los círculos conservadores del [[Wën Wïtan Wämot\|Wämot]] |
 
 ## Descripción general
 

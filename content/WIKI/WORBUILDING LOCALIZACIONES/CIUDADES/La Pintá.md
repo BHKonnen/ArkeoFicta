@@ -21,10 +21,9 @@ related_characters: []
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # La Pintá
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** |  |

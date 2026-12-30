@@ -23,10 +23,9 @@ related_characters:
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # Puerto de Mäp
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** |  |
@@ -36,7 +35,7 @@ location_type: city
 > | **Gobernante** | Círculos Revolucionarios |
 > | **Tipo de gobierno** | República de Puerto de Mäp, observadora del [[Wën Wïtan Wämot]] |
 > | **Grupos relacionados** | Círculos Revolucionarios |
-> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Reocardo de Mäp.md|Reocardo de Mäp]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Reocardo de Mäp.md\|Reocardo de Mäp]] |
 
 # Puerto de Mäp
 

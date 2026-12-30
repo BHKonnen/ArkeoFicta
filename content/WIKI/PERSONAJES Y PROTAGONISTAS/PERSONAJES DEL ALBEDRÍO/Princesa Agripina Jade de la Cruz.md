@@ -20,16 +20,14 @@ related_entries:
   - "[[Wën Wabät]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Princesa Agripina Jade de la Cruz
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/327a9fb4-a20f-4868-a8af-12ddd7ab0e7f.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre completo** | Princesa Agripina Jade de la Cruz |
@@ -39,11 +37,12 @@ related_entries:
 > | **Tipo** | Personaje secundario |
 >
 > ###### Personajes relacionados
->
 > - [[Agaraphon Rrrôn]]
 > - [[Comodoro Mijxael]]
 > - [[Princesa Amarantha Alabastro Espiral]]
 > - [[Princesa Olruth Esmeralda Waripe]]
+
+
 
 ### Descripción general
 
@@ -69,7 +68,8 @@ En el [[Wën Wïtan Wämot|Wämot]], Agripina se cuenta entre las aliadas de [[P
 
 La posición de Agripina es precaria frente a la de las demás princesas. Ella y su ciudad arrastran deudas importantes que el Wämot está pagando, mientras distintas fuerzas disputan el control efectivo de Wabät.
 
-La princesa ha mantenido una relación complicada con [[Agaraphon Rrrôn]], miembro de la Churchpol, y con el pirata verde [[Comodoro Mijxael]], antiguo miembro de esa misma organización. Sus relaciones y los problemas de Wabät salieron a la luz durante la asamblea del Wämot celebrada en la ciudad; el episodio fue recogido en [«Las princesas embarradas»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas).
+La princesa ha mantenido una relación complicada con [[Agaraphon Rrrôn]], miembro de la Churchpol, y con el pirata verde [[Comodoro Mijxael]], antiguo miembro de esa misma organización. Sus relaciones y los problemas de Wabät salieron a la luz durante la asamblea del Wämot celebrada en la ciudad; el episodio fue recogido en [«Las princesas embarradas»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-las-princesas-embarradas).
+
 
 La autoridad de Agripina en [[Wën Wabät]] se ve limitada por las deudas de la ciudad y por los intereses de quienes buscan influir en ella. La princesa debe moverse entre apoyos y presiones que no siempre coinciden:
 

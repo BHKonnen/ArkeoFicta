@@ -17,6 +17,7 @@ campana:
 timeline:
 ---
 
+
 # Los Djvati
 
 Los djvati, también llamados dvati, davati o duvati, son una especie sentiente de [[ELLEA]]. Casi siempre existen en pares: dos cuerpos de la misma especie comparten una sola mente, aunque cada cuerpo puede expresar una personalidad propia.
@@ -29,7 +30,7 @@ Cada pareja posee una conexión mental innata y comparte percepciones, experienc
 
 ## Cultura y leyendas
 
-Los djvati son una de las especies más esquivas de Primordia. Se desconoce su ciclo vital, su reproducción, la [[Lengua Djvati|lengua djvati]] y gran parte de sus prácticas culturales.
+Los djvati son una de las especies más esquivas de Primordia. Se desconoce su ciclo vital, su reproducción, la [[Lengua Djvati|lengua djvati]] y gran parte de sus prácticas culturales. 
 
 - Las leyendas afirman que dos individuos pueden fusionarse en uno de mayor tamaño, aunque se ignoran las circunstancias.
 - La numerología es una de sus supersticiones principales y muchos djvati rehúyen la magia.
@@ -46,3 +47,5 @@ Los djvati son una de las especies más esquivas de Primordia. Se desconoce su c
 - [[Lengua Djvati]]
 - [[Guardia Pretoriana de la Verdad]]
 - [[Glosario y desambiguaciones]]
+
+

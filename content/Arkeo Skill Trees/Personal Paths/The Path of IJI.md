@@ -1,9 +1,14 @@
 ---
 publish: true
+created: 2026-12-13T12:05:40.222Z
+modified: 2026-12-30T12:35:11.906Z
+published: 2026-12-30T12:35:11.906Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Personal progression path for IJI, including the Arms of Aaaros.
 ---
+
 # The Path of IJI
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

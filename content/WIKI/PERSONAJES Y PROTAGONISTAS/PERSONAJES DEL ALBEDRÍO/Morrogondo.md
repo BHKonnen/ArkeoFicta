@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:23.481Z
-modified: 2026-12-22T11:37:55.437Z
-published: 2026-12-22T11:37:55.437Z
+modified: 2026-12-28T17:37:22.577Z
+published: 2026-12-28T17:37:22.577Z
+resumen: Morrogondo y sus vínculos con los Piratas Morados.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -14,56 +15,22 @@ related_events: []
 related_entries: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Morrogondo
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/417d7601-524a-4971-b140-94917870f60a.png|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/417d7601-524a-4971-b140-94917870f60a.png|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Nombre completo** | Morrogondo |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Morrogondo y sus vínculos con los Piratas Morados.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Piratas Morados]]

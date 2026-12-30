@@ -4,7 +4,7 @@ created: 2026-12-01T17:09:01.744Z
 modified: 2026-12-01T17:16:00.996Z
 published: 2026-12-01T17:16:00.996Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Relato epistolar de las aventuras de Al-Bahri y la tripulación del Santa Fortuna.
 handout_type: libro
 campana:
@@ -15,6 +15,7 @@ related_groups: []
 related_events: []
 related_entries: []
 ---
+
 
 # Las proezas y fortunas de Bahri y acompañantes
 
@@ -64,6 +65,8 @@ Aunque no nos hemos visto, y no creo que lo hagamos nunca, Teleaqara, te escribo
 
 Espero que la trifulca y el trasiego no os hayan perseguido a ti y tu familia como lo hicieron con vuestro padre. Aunque carezco de detalles del principio del viaje sobre este océano que tanto he guardado, te devuelvo todas las cartas que me legó, desde que abandonara puerto hace ya tantos años.
 
+  
+
 Todo comenzó, como seguramente sabes, cuando tu padre huía dentro de aquel barril sobre la costa de la isla mayor de Natjalio, cuando como no, orgulloso y terco hijo de la fogosa tierra de Al-Naure, navegante de porte y raza Bahri… amigo mío…. decidió insultar al mar.
 
 ## Carta 1: Mano, moneda y partida
@@ -80,6 +83,8 @@ Bahri, sabiendo de las intenciones del rey y de su fama apostadora, siempre le e
 
 Cuando llegó el momento de partir, llegó también el momento de pagar. Era una deuda tan desorbitada que no podrían saldarla ni aunque sacaran los clavos del barco y vendieran la madera para leña. Aquel villano de Püjc, estaba embelesado como un niño en un cumpleaños. Con su ejercito preparado y bien armado, esperando la orden, todos esperando el pillaje Püjc el que más.
 
+  
+
 Con una sonrisa de oreja a oreja, Bahri, le hizo una oferta a aquel insidioso rey que no podía rechazar… “_Todo o nada_, _tendrás mi vida infinita y el servicio de todos mis compañeros de por vida, pero si triunfo nos perdonas las deudas y nos dejarás marchar, “todo o nada”, solamente dame el placer de un último juego de azar, con el que te quieras arriesgar_”. Püjc el rey de los engaños, vió en ese momento una oportunidad que no podía dejar pasar, confiado en que sus trucos y trampas le harían triunfar, aceptó sin dudar.
 
 “Una moneda al aire, que la suerte decida quien debe pagar” grazno entre risotadas el rey tramposo que estaba deseando apostar.
@@ -87,6 +92,8 @@ Con una sonrisa de oreja a oreja, Bahri, le hizo una oferta a aquel insidioso re
 Lanzó el rey una moneda al aire, cruz Bahri escaparía libre y cara Püjc les ganaría en servidumbre por toda la eternidad. Desconfiado de su suerte, y confiado en su talento natural, Püjc sabía algo que Bahri no. La moneda de oro que acababa de lanzar era más falsa que su honestidad.
 
 Por toda su vida maldeciría el rey su fortuna, y aquel día en que la moneda de dos caras que él mismo había lanzado cayó sólidamente de canto sobre la arena.
+
+  
 
 No le quedó otra que refunfuñar, sabiendo la lección que la Fortuna le había dado, pues no sin demoras y extorsiones, aquel tramposo tuvo que dejarlos marchar. Al que desde entonces no puedo evitar que su nombre fuera mofa, risa y refrán. “El Rey Engañoso” fue “El rey Engañado”, o para los más perspicaces tan solo “El Desafortunado”.
 
@@ -98,6 +105,8 @@ Todo lo lanzó O-genos mar de mares, contra el casco del Santa Fortuna, y todo c
 
 Hasta que un día el viento dejó de soplar, tan de inmediata como si le hubieran robado el aliento al cielo, y luego le hubieran cosido la boca. Durante 10 días y 9 noches, ni una brizna de viento soplaba sobre las velas del Santa Fortuna, sobre las congeladas aguas del más grande de los océanos. Ligeros de provisiones tras su duelo con Püjc, Bahri empezó a lamentar bajo el cielo de la décima noche.
 
+  
+
 “Mísera mía maldad que me lleva
 
 En este dilema en que me hallo
@@ -105,6 +114,8 @@ En este dilema en que me hallo
 Enterrado en este viejo sayo
 
 Mejor tuviéramos un mal encallo”
+
+  
 
 Y bajo estas palabras de arrepentimiento, tragándose el orgullo, sin quererlo la canción formulo un hechizo. La magia, que seguía las lágrimas que caían sobre el espejo del agua estancada hicieron que las estrellas se apiadaron de Bahri, especialmente entre todas ellas la cardinal virtud de la Paciencia.
 
@@ -127,6 +138,8 @@ Perseguidos por los magos  de Lemuria el Santa Fortuna, y en lo profundo del do
 Mientas se hundían en las aguas, en el interior del titán y en el fondo del mar tuvieron la suerte de encontrarse un valle, una gruta submarina de la antigüedad. Tan en lo profundo que O-genos no les dejaría escapar y los manda a un nido de bestias del mar. Afortunadamente estaban dormidas y el Titan Bailarín los derrotó sin pestañear.
 
 ## Carta 2: Regalos del Este
+
+  
 
 Siguiendo el túnel submarino, el Santa fortuna llega al cabo de Punta de Zu, después de haber tomado un desvío por la tierra sumergida. En Punta Zu al sur de Primordia conocen al vigía de un faro llamado Hasamaru (El escritor del libro) que les dice que si necesitan ayuda para pacificar a O-genos hacerle una ofrenda en Iserb es la mejor idea. Hasaramu se ofrece a guiarlos para que hagan su camino y atiendan su llamada.
 
@@ -251,6 +264,8 @@ Mientras bebían todos presentes, a bordo del Santa Fortuna, un hombre de aspect
 Y en vez de ensartarlo, pronunció las siguientes palabras….
 
 (Aquí acaba la 6 carta)
+
+  
 
 ## Carta 7: Perdida
 

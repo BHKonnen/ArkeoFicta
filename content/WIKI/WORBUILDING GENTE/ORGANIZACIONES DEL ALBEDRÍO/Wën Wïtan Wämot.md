@@ -5,8 +5,8 @@ aliases:
   - WënWïtanWämot
   - Wamot
 created: 2026-09-21T21:31:10.501Z
-modified: 2026-12-22T11:39:46.212Z
-published: 2026-12-22T11:39:46.212Z
+modified: 2026-12-28T17:40:02.382Z
+published: 2026-12-28T17:40:02.382Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -28,6 +28,7 @@ related_groups:
 El **WënWïtanWämot no constituye un Estado ni un gobierno supranacional**. Es una institución política común de las ciudades-estado y principados del [[Mar del Albedrío]], sus funciones principalmente parlamentarias, tenuemente  legislativas y diplomáticas. Su autoridad depende de los estados que lo integran, pero no sustituye a sus propios gobiernos.
 
 El Wämot cuenta con una **única cámara**, en la que conviven dos formas de representación: los representantes elegidos por los [[Círculos del Albedrío]] de los estados miembros y la representación permanente de las dinastías que gobiernan dichos estados.
+
 
 ### Hemiciclo interactivo
 
@@ -84,7 +85,7 @@ Los **estados observadores** también pueden designar representantes para partic
 
 ### Representación de las dinastías gobernantes
 
-Junto a los representantes elegidos, las **familias que gobiernan los estados miembros poseen puestos permanentes dentro del Wämot**. Estas dinastías constituyen la representación de la nobleza tradicional y mantienen su presencia independientemente de los procesos electorales de los Círculos.
+Junto a los representantes elegidos, las **familias que gobiernan los estados miembros poseen puestos permanentes dentro del Wämot**. Estas dinastías constituyen la representación de la nobleza tradicional y mantienen su presencia independientemente de los procesos electorales de los Círculos. 
 
 Originalmente existían **doce dinastías con presencia permanente** en el Wämot. Con el paso de las eras y la desaparición o pérdida de poder de varias de ellas, actualmente solo **cuatro familias** conservan estos puestos.
 
@@ -102,7 +103,7 @@ La presidencia ejerce la dirección institucional del Wämot y representa a la c
 
 Por encima de las disputas entre representantes, dinastías y facciones se encuentran las **Mahans**, una antigua orden de figuras que representan la tierra misma sobre la que el wamot ejerce autoridad, y quienes tienen la última palabra sobre sobre el funcionamiento de las sesiones del Wämot.
 
-Las Mahans representan el círculo, en otras palabras son  **la cámara** misma. Su función es garantizar el correcto desarrollo de los debates, hacer cumplir las normas de la asamblea y mantener el orden durante las sesiones. A diferencia de la presidencia política del Wämot, las Mahans son **completamente neutrales** frente a las facciones y conflictos políticos dentro y fuera de la cámara.
+Las Mahans representan el círculo, en otras palabras son  **la cámara** misma. Su función es garantizar el correcto desarrollo de los debates, hacer cumplir las normas de la asamblea y mantener el orden durante las sesiones. A diferencia de la presidencia política del Wämot, las Mahans son **completamente neutrales** frente a las facciones y conflictos políticos dentro y fuera de la cámara. 
 
 **El metodo de elección de la Mahan encargada de cada sesión es secreto**. Cuestionar su neutralidad en la cámara conlleva la pena de exilio.
 
@@ -131,12 +132,12 @@ El núcleo histórico del Wämot está compuesto por las cuatro ciudades cardina
 | **[[Puerto Esmeralda]]** _(Wën-Waripe)_      | Esmeralda Waripe    | [[Princesa Olruth Esmeralda Waripe]]     | Potencia astillera y naval del norte; sede de _La Línea Azul_.                          |
 | **[[Wën-Wabat]]** _(Veneno del Sur)_         | Jade Cruz           | [[Princesa Agripina Jade de la Cruz]]    | Enclave estratégico del sur.                                                            |
 
-> [!info] Enclaves Históricos\
+> [!info] Enclaves Históricos  
 > Otras ciudades originales del sistema imperial del Wämot, como  Wën-Wawïuska y _Wën-Wapeka_  y (actual [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]), pasaron a control directo de la C.C.O. tras la caída de las dinastías Ámbar Ángulo y Arjenso.
 
 ### Estados observadores
 
-El Wämot permite la presencia de estados que no forman parte de los miembros permanentes de la cámara. Su condición de observadores no es uniforme: algunos pueden **designar representantes y participar en las sesiones**, mientras que otros se limitan a observar los debates sin intervenir en ellos.
+El Wämot permite la presencia de estados que no forman parte de los miembros permanentes de la cámara. Su condición de observadores no es uniforme: algunos pueden **designar representantes y participar en las sesiones**, mientras que otros se limitan a observar los debates sin intervenir en ellos. 
 
 El estatus de observador puede ser revocado por faltas graves o agresiones diplomáticas. La participación de estos estados no les otorga la misma posición institucional que a los principados miembros ni altera la representación permanente de las dinastías gobernantes.
 
@@ -148,7 +149,8 @@ Actualmente existen tres estados observadores:
 | ----------------------------------- | -------------------------- | ---------------------------------------------------------------------------------------- |
 | **[[Nueva República de Mäp]]**      | Sí                         | Participa en las sesiones como estado observador. Su incorporación al Wämot es reciente. |
 | **[[Iserb]]**                       | No                         | Mantiene una presencia exclusivamente observadora y no participa en las sesiones.        |
-| **[[Archiardunado de Fan Ankohl]]** | Sí                         | Cuenta con representación y participa en las sesiones del Wämot.                         |
+| **[[Fan-Ankohl\|Archiardunado de Fan Ankohl]]** | Sí                         | Cuenta con representación y participa en las sesiones del Wämot.                         |
+
 
 ## Acontecimientos Geopolíticos Recientes
 
@@ -160,16 +162,16 @@ El Wämot actuaba como mediador oficial en las negociaciones de paz entre la C.C
 
 El posterior atentado con [[Manglar Homicida]] en el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]], ejecutado por la capitana rebelde **Amilwä**, destruyó la infraestructura del canal y puso fin a las conversaciones.
 
-> [!warning] Declaración de ruptura\
+> [!warning] Declaración de ruptura  
 > Ante la negativa de la C.C.O. de conceder amnistía a las princesas gemelas, el Wämot abandonó de forma unánime las charlas de paz. La presidenta Amarantha Alabastro declaró públicamente:
->
+> 
 > _«No apoyaremos una paz que no solo es mal interesada, sino que encima va en contra de nuestros intereses»._
 
 #### Sabotaje de la Cumbre en Wën-Wareni
 
 Durante la asamblea extraordinaria convocada en la ciudad de los puentes para discutir la respuesta militar frente a la C.C.O., el evento fue víctima de un ataque infiltrado.
 
-La célebre banda de ladronas **[[Las Gamakas]]** fue empleada como distracción musical para desviar a la guardia urbana, permitiendo el asalto directo de los **[[Piratas Verdes]]** y desencadenando incendios y crisis diplomáticas entre el Wämot y el [[Templus Magistratus]].
+La célebre banda de ladronas **[[Las Gamakas]]** fue empleada como distracción musical para desviar a la guardia urbana, permitiendo el asalto directo de los **[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Piratas Verdes|Piratas Verdes]]** y desencadenando incendios y crisis diplomáticas entre el Wämot y el [[Templus Magistratus]].
 
 #### Ruptura y Crisis con el Archidunai de Mäp
 

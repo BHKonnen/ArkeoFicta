@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-13T11:04:07.248Z
-modified: 2026-11-21T19:37:09.814Z
-published: 2026-11-21T19:37:09.814Z
+modified: 2026-12-28T13:13:11.518Z
+published: 2026-12-28T13:13:11.518Z
 resumen: Mayor pecio y centro pirata del Mar del Albedrío.
 topic: geobiologia
 multi_tag:
@@ -13,7 +13,7 @@ campana:
 aliases: []
 city_type: Pecio y asentamiento pirata
 population: No documentada todavía
-region: Noroeste del Albedrío, Generosity Beach
+region: Bahía de la Fortuna, extremo norte de las Vituperinas
 ruler: No documentado todavía
 government_type: Autoridad pirata no centralizada
 related_groups:
@@ -24,20 +24,19 @@ related_characters:
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # Santa Fortuna
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** |  |
 > | **Tipo de ciudad** | Pecio y asentamiento pirata |
 > | **Población** | No documentada todavía |
-> | **Región** | Noroeste del Albedrío, Generosity Beach |
+> | **Región** | Bahía de la Fortuna, extremo norte de las Vituperinas |
 > | **Gobernante** | No documentado todavía |
 > | **Tipo de gobierno** | Autoridad pirata no centralizada |
 > | **Grupos relacionados** | Piratas y redes criminales |
-> | **PNJ relacionados** | [[Elga Tazzer|Elga Tazzer]],[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Madam M M.md|Madam M M]] |
+> | **PNJ relacionados** | [[Elga Tazzer\|Elga Tazzer]],[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Madam M M.md\|Madam M M]] |
 
 # Santa Fortuna
 
@@ -46,7 +45,7 @@ location_type: city
 | Atributo | Detalle |
 | --- | --- |
 | Tipo | Pecio y asentamiento pirata |
-| Localización | Noroeste del Albedrío, Generosity Beach |
+| Localización | Bahía de la Fortuna, extremo norte de las Vituperinas |
 | Población | No documentada todavía |
 | Gobierno | Autoridad pirata no centralizada |
 | Gobernante | No documentado todavía |
@@ -57,7 +56,7 @@ Santa Fortuna es el mayor pecio del Mar del Albedrío y un hervidero decadente d
 
 ## Localización y gobierno
 
-Se encuentra en la Generosity Beach, al noroeste del Albedrío. Ninguna autoridad única gobierna el conjunto del pecio.
+El pecio ocupa la [[Bahía de la Fortuna]], entre las islas de Generosidad y Santa. Ninguna autoridad única gobierna el conjunto del pecio.
 
 ## Exportaciones y actividad
 
@@ -66,6 +65,7 @@ No documentadas todavía.
 ## Barrios y sitios notables
 
 - Los bajos fondos y pecios de Santa Fortuna.
+- La Playa de la Generosidad (*Generosity Beach*), en la isla de Generosidad, donde los piratas depositan sus ofrendas a Fortuna.
 - El establecimiento Quilla Contra Quilla.
 - El Orfanato de la Cadena.
 

@@ -12,6 +12,7 @@ campana: Segunda Campaña
 timeline: Calendario Imperial
 ---
 
+ 
 # Timeline del Albedrío
 
 Cronología de referencia de [[Primordia]] y de la Segunda Campaña. El presente es el **año 3033 del Calendario Imperial**, equivalente al **año 3215 del Calendario Iserbita**. No enumera cada reinado, incursión o reforma local: reúne los hechos que modificaron de forma duradera el mar, sus rutas, sus instituciones o la vida de sus pueblos.
@@ -102,11 +103,13 @@ Primordia reabre sus rutas y la magia de memoria altera los registros de la épo
 
 La magia de memoria y antimemética vuelve inaccesible parte de la historia del período.
 
+
 ## Edad del Albedrío Presburriano
 
 **Antes de la Edad de los Principados** · [[Edad del Albedrío Presburriano|Consultar la ficha y sus acontecimientos]]
 
 Período anterior a la caída del Imperio Presburriano y a la fragmentación del Albedrío.
+
 
 ## Edad de los Principados (2662 DE a 3033 DE · 2844 CMA a 3215 CMA)
 
@@ -137,3 +140,8 @@ La crisis de 3033 enfrenta a los poderes del Albedrío y compromete sus rutas e 
 - **3033 DE · 3215 CMA — Los Papeles de Mediamejilla** · Instituciones. Los documentos de Iserlohn revelan corrupción, tráfico de influencias y operaciones clandestinas.
 - **3033 DE · 3215 CMA — La Segunda Crisis Tikar** · Crisis. Refugiados, cenizas, malas cosechas y el corte de exportaciones amenazan la subsistencia regional.
 - **3033 DE · 3215 CMA — La Gran Asamblea de Waipo** · Diplomacia. Las princesas debaten la guerra, los privilegios nobiliarios y el futuro del Wämot.
+
+
+
+
+

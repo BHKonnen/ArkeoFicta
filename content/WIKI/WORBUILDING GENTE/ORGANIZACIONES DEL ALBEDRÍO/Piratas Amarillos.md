@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:16.919Z
-modified: 2026-11-13T10:44:00.909Z
-published: 2026-11-13T10:44:00.909Z
+modified: 2026-12-28T17:37:22.645Z
+published: 2026-12-28T17:37:22.645Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -27,13 +27,12 @@ related_groups:
 | **Figura conocida** | [[Tiskarr el Masticadientes]] |
 | **Entidad asociada** | [[El B.I.P.P]] |
 | **Ámbito de actividad** | [[Mar del Albedrío]] |
-| **Actividad pública reciente** | Información pendiente |
 
 ---
 
 # Piratas Amarillos
 
-Los **Piratas Amarillos** son una banda pirata vinculada al [[El B.I.P.P|B.I.P.P.]], el _Barco Internacional de Préstamos Piratas_. Las fuentes disponibles asocian a la organización con [[Tiskarr el Masticadientes]].
+Los **Piratas Amarillos** son una banda pirata vinculada al [[El B.I.P.P|B.I.P.P.]], el *Barco Internacional de Préstamos Piratas*. Las fuentes disponibles asocian a la organización con [[Tiskarr el Masticadientes]].
 
 ## Integrantes conocidos
 
@@ -45,7 +44,7 @@ Los **Piratas Amarillos** son una banda pirata vinculada al [[El B.I.P.P|B.I.P.P
 
 ### [[El B.I.P.P]]
 
-El glosario del vault define B.I.P.P. como _Barco Internacional de Préstamos Piratas_ y lo relaciona expresamente con los Piratas Amarillos.
+El glosario del vault define B.I.P.P. como *Barco Internacional de Préstamos Piratas* y lo relaciona expresamente con los Piratas Amarillos.
 
 ## Actividad reciente
 
@@ -55,7 +54,6 @@ No hay actividad pública concreta documentada todavía para la banda.
 
 - [[El B.I.P.P]]
 - [[Tiskarr el Masticadientes]]
-
 ## Organización y motivaciones
 
 Los Piratas Amarillos no tienen una cabeza ni una organización central. El amarillo identifica a muchas tripulaciones sin afiliación fija, como sucedía con la tripulación del Rey de los Piratas. La obtención de oro es la motivación predominante de estas bandas, por lo que negociar con ellas suele resultar más sencillo.

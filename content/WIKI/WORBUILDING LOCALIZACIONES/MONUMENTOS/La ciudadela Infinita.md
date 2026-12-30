@@ -1,9 +1,11 @@
 ---
 publish: true
 created: 2026-02-08T17:05:38.611Z
-modified: 2026-11-19T12:21:04.883Z
-published: 2026-11-19T12:21:04.883Z
+modified: 2026-12-28T17:37:22.659Z
+published: 2026-12-28T17:37:22.659Z
+resumen: Sede del Templo Universal del Camino en Iserb, a cuyos pies se accede a la Escalera Infinita.
 ---
+
 
 ### **La ciudadela infinita**
 
@@ -19,4 +21,6 @@ Al tratarse de la sede de la sede del Panteón Ecuménico, solo aquellos consagr
  
  Antes de que la sangre corriese por nuestras venas. Mil y un imperios se han alzado y caído a las puertas de la ciudad, sin que estas se cerraran a los peregrinos. Sus muros respiran la historia de Primordia, pulidos por un centenar de millones de manos. Inscritos con las historias de todas aquellos que vienen a visitarla y adorarla. Mientras ella,  **La torre de los mil nombres**, faro del mundo, piedra de la esperanza, Espiga del Árbol de Plata, Señora de los Caminantes, Sede de Toda la fe, Puerta del universo, Protectora de los que Son y Ciudadela infinita se mantiene impecable, inmutable, inefable frente a todos notros para visitarla.
 
-La ciudadela Infinita es considerada la primera de las [[Los 12 Pedestales de Iserb|doce maravillas del universo]].
+La ciudadela Infinita es considerada la primera de las [[Los 12 Pedestales de Iserb|doce maravillas del universo]]. 
+
+ 

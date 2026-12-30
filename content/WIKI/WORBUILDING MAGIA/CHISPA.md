@@ -14,6 +14,7 @@ campana:
 timeline: Calendario Imperial
 ---
 
+
 # CHISPA
 
 La **CHISPA** es el nombre más extendido del **C**onvenio sobre **H**echicería **I**nternacional, **S**eguridad y **P**rácticas **A**rcanas. Un acuerdo internacional que regula el empleo de la magia. Reúne los **Estatutos de Regulación Unificada** y constituye el marco con el que se juzgan los crímenes contra la magia equiparables a crímenes de guerra.
@@ -22,6 +23,8 @@ Ha sido ratificada, reformada y discutida por múltiples naciones, órdenes e in
 
 > [!abstract] Alcance
 > La CHISPA no pretende definir qué es la magia. Regula los actos, instrumentos y consecuencias de su uso cuando lesionan la vida, la voluntad o el albedrío de otros.
+
+
 
 ## Preámbulo
 
@@ -33,7 +36,8 @@ El convenio establece como fines comunes la protección de la vida y dignidad de
 
 ## SIGNATARIOS
 
-_tabla por desarrollar_
+*tabla por desarrollar*
+
 
 ## Título I. Disposiciones generales
 

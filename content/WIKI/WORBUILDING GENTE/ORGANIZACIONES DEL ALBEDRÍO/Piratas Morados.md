@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:12.207Z
-modified: 2026-12-22T11:39:11.936Z
-published: 2026-12-22T11:39:11.936Z
+modified: 2026-12-28T17:43:09.224Z
+published: 2026-12-28T17:43:09.224Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -12,9 +12,9 @@ campana:
 group_type: "Pirata #Pirata"
 related_characters:
   - "[[Pazzo El Payaso]]"
-  - '[[Belbin "El Bardo"]]'
+  - "[[Belbin El Bardo]]"
   - "[[Chef]]"
-  - '[[Eddy "El Blanco"]]'
+  - "[[Eddy El Blanco]]"
   - "[[Eloy]]"
   - "[[Mahan Día]]"
   - "[[Martha Carabelle]]"
@@ -33,11 +33,12 @@ related_characters:
 | ----------------------------- | ------------------------------ |
 | **Nombre**                    | Los Piratas Morados            |
 | **Tipo**                      | Banda pirata corsaria          |
-| **Líder**                     | [[Pazzo]] / [[Eddy El Blanco]] |
+| **Líder**                     | [[Pazzo El Payaso\|Pazzo]] / [[Eddy El Blanco]] |
 | **Nave insignia**             | [[El Príncipe Púrpura]]        |
-| **Base de operaciones**       | ???                            |
+| **Base de operaciones** | Sin documentar                            |
 | **Enemigos y rivales**        | [[C.C.0]]                      |
 | **Última actividad conocida** | 3033 C.S.                      |
+
 
 ---
 
@@ -61,7 +62,7 @@ Sus integrantes forman una compañía peculiar en la que conviven artistas, cria
 | [[Pazzo El Payaso\|Pazzo]]              | Capitán Morado; antiguo líder de la banda                                    | Fundador 2999             |
 | [[Eddy El Blanco\|Eddy «El Blanco»]]    | Capitán actual                                                               | Fundador 2999             |
 | [[Belbin "El Bardo"\|Belbin, el Bardo]] | Vicecapitana y maestra de ceremonias                                         | 3020                      |
-| [[Mahan Día]]                           | Dríada y timonél; su _genius loci_ reside en el Príncipe Púrpura             | Fundador 2999             |
+| [[Mahan Día]]                           | Dríada y timonél; su *genius loci* reside en el Príncipe Púrpura             | Fundador 2999             |
 | [[Erric de Fracto]]                     | Tripulante                                                                   | 3005                      |
 | [[Eritzabez]]                           | Contacto principal con [[Acerola Horizonte Puñal Sobre El Corazón\|Acerola]] | ???                       |
 | [[Chef]]                                | Chef hermano de Salud                                                        | 3033                      |
@@ -76,13 +77,16 @@ Sus integrantes forman una compañía peculiar en la que conviven artistas, cria
 > [!note] Fechas de ingreso
 > No hay fechas de incorporación documentadas todavía. La última columna queda preparada para registrarlas cuando se conozcan.
 
-## Relaciones y alianzas
 
-### [[Madam M.M.]]
+
+
+
+## Relaciones y alianzas
+### [[Madam M M|Madam M.M.]]
 
 Administradora del establecimiento de placer [[Quilla Contra Quilla]], situado en el pecio Atuna de [[Santa Fortuna]]. Mantiene una estrecha amistad con Pazzo y una relación de confianza con los Piratas Morados.
 
-### [[Stalih]] y [[Los Recaderos]]
+### [[Anatar Li Stalhi|Stalih]] y [[Los Recaderos]]
 
 Stalih, antiguo líder de Los Recaderos, ha aceptado los planes para extraer a Pazzo de su cautiverio. Esta colaboración vincula a los Piratas Morados con las redes de contactos y operaciones que actúan dentro de Iserlohn.
 
@@ -106,22 +110,26 @@ Según _El Escriba del Peregrino_, número 23749, correspondiente al mes Fratern
 
 Los secuestradores exigieron un rescate de 250.000 piezas de plata. La noticia relaciona directamente la actividad reciente de la facción con una operación de gran repercusión pública, aunque la identidad de sus responsables concretos no queda establecida por el mero uso de velas moradas.
 
+
+
+
+
 ## Véase también
 
 - [[Guerra de Colores]]
-
+    
 - [[El Príncipe Púrpura]]
-
+    
 - [[Iserlohn]]
-
--[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente]]]
-
-- [[Piratas Verdes]]
-
+    
+-[[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente]]
+    
+- [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Piratas Verdes|Piratas Verdes]]
+    
 - [[Los Recaderos]]
-
+    
 - [[Santa Fortuna]]
-
+    
 - [[Reinery Adámas Sphaîra Komnene Arjenso]]
-
-- [[Compañía del Canal Occidental]]
+    
+- [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]]

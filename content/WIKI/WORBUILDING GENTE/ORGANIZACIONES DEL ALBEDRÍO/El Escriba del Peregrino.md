@@ -3,8 +3,8 @@ publish: true
 aliases:
   - El Diario Del Peregrino
 created: 2026-12-01T11:36:35.898Z
-modified: 2026-12-22T11:39:31.721Z
-published: 2026-12-22T11:39:31.721Z
+modified: 2026-12-28T17:43:09.223Z
+published: 2026-12-28T17:43:09.223Z
 resumen: Periódico semanal de actualidad que informa sobre la política, los conflictos y la vida pública del Albedrío.
 topic: sociedad
 multi_tag:
@@ -20,6 +20,7 @@ related_characters:
   - "[[Jorgar Pellegrino]]"
 related_groups: []
 ---
+
 
 # El Escriba del Peregrino
 
@@ -39,7 +40,7 @@ related_groups: []
 
 ### Miembros, firmas y entidades vinculadas
 
-La redacción está estrechamente vinculada a la [[Familia Pellegrino.canvas|Familia Pellegrino]], una dinastía de periodistas. Entre las firmas conservadas figuran [[Gavland Pellegrino|Gavland Pelegrino]], [[Quiara Pelegrino|Kiara Pelegrino]], [[Tazzagan Zhine]], Marteen Pelegrino y [[Jorgar Pellegrino|Jogar Pelegrino]].
+La redacción está estrechamente vinculada a la Familia Pellegrino, una dinastía de periodistas. Entre las firmas conservadas figuran [[Gavland Pellegrino|Gavland Pelegrino]], [[Quiara Pelegrino|Kiara Pelegrino]], [[Tazzagan Zhine]], Marteen Pelegrino y [[Jorgar Pellegrino|Jogar Pelegrino]].
 
 Los apuntes de la familia identifican a Kiara como editora jefa y especialista en política internacional y conflictos del sureste, y a Gavland como responsable de comunicaciones religiosas, Iserb y el oeste del Albedrío. Jogar cubre el noroeste y destaca por sus entrevistas. También se menciona a [[Adastra Pellegrino]], antigua integrante de la redacción; a [[Ática Pellegrino]] y Na del Belench-Pahualti, fallecidas mientras cubrían una noticia; y a [[Rigor Pellegrino]], fallecido durante una investigación.
 
@@ -47,6 +48,8 @@ Los apuntes de la familia identifican a Kiara como editora jefa y especialista e
 
 El periódico se publica cada Cógitum mediante un sistema de correo especializado. Sus noticias se adaptan a las zonas donde circulan: habitualmente una aborda un asunto de interés para todo el mar y las demás se centran en hechos locales.
 
-Cubre asuntos de gran repercusión: la crisis alimentaria, las disputas del [[Wón Wótan Wómot]], la situación en [[Iserb]], las operaciones de la [[Compañía Del Canal Occidental (C.C.O.)]] y los conflictos de las rutas marítimas. Sus artículos también recogen acusaciones, declaraciones y rumores, por lo que deben leerse como prensa del mundo y no como una voz neutral o definitiva.
+Cubre asuntos de gran repercusión: la crisis alimentaria, las disputas del [[Wën Wïtan Wämot|Wón Wótan Wómot]], la situación en [[Iserb]], las operaciones de la [[Compañía Del Canal Occidental (C.C.O.)]] y los conflictos de las rutas marítimas. Sus artículos también recogen acusaciones, declaraciones y rumores, por lo que deben leerse como prensa del mundo y no como una voz neutral o definitiva.
 
 ## Historia del periódico
+
+

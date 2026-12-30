@@ -3,8 +3,9 @@ publish: true
 aliases:
   - Belbin "El Bardo"
 created: 2026-09-21T21:31:10.750Z
-modified: 2026-12-22T11:39:53.169Z
-published: 2026-12-22T11:39:53.169Z
+modified: 2026-12-28T17:37:22.506Z
+published: 2026-12-28T17:37:22.506Z
+resumen: Figura del mundo del espectáculo vinculada a los Piratas Morados.
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -17,29 +18,26 @@ related_groups:
   - "[[Piratas Morados]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Belbin "El Bardo"
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/111afa5a-3cc2-46cf-a7a1-33163dd295e2.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
 > | **Nombre completo**      | Belbin                                                                                                      |
-> | **Alias / Título**       | [[Belbin El Bardo|Belbin "El Bardo"]],                                                                                          |
+> | **Alias / Título**       | [[Belbin El Bardo\|Belbin "El Bardo"]],                                                                                          |
 > | **Raza / Especie**       | Mediana / Halfling                                                                                          |
 > | **Fecha de nacimiento**  | 3001                                                                                                        |
 > | **Ocupación / Rol**      | Bardo, acróbata, maestro de ceremonias y pirata                                                             |
 > | **Afiliaciones**         | Los [[Piratas Morados]] (_El Príncipe Púrpura_)                                                                 |
 > | **Familiares / Aliados** | Arlequin                                                                                                    |
 > | **Rasgos físicos**       | Heterocromía (ojo azul claro y ojo púrpura brillante)                                                       |
-
 # [[Belbin El Bardo|Belbin "El Bardo"]]
 
 Belbin «El Bardo» es una figura conocida en el mundo del espectáculo, el submundo pirata y el panorama arcano del Mar del Albedrío. Es música, acróbata e ilusionista, famosa por su habilidad para convertir objetos cotidianos en instrumentos musicales. Entre los [[Piratas Morados]] ejerce como vicecapitana y maestra de ceremonias.

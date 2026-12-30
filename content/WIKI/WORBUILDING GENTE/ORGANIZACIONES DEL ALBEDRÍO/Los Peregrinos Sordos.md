@@ -22,6 +22,7 @@ related_characters:
   - "[[Ulfur]]"
 ---
 
+
 # Los Peregrinos Sordos
 
 > [!info] Fichas de protagonistas
@@ -34,12 +35,14 @@ related_characters:
 | **Actividad** | Viajes, exploración y resolución de encargos en el Mar del Albedrío |
 | **Base de operaciones** | Itinerante |
 | **Primer punto de reunión documentado** | Marabella, Reino de Torrudogol |
-| **Primera embarcación documentada** | _Priscila, Reina de los Mares_ |
+| **Primera embarcación documentada** | *Priscila, Reina de los Mares* |
 | **Última actividad conocida** | 3033 C.S. |
 
 ## Descripción general
 
-Los **Peregrinos Sordos** son una compañía itinerante de aventureros que viaja por el Mar del Albedrío. Se conocieron por primera vez en la localidad de Marabella, antes de iniciar su viaje embarcandose en el _Priscila, Reina de los Mares_. Desde entonces, el grupo ha recorrido puertos, islas y dejado el Mar del Albedrío en un estado irreconocible. El tiempo dirá si para bien o para mal.
+Los **Peregrinos Sordos** son una compañía itinerante de aventureros que viaja por el Mar del Albedrío. Se conocieron por primera vez en la localidad de Marabella, antes de iniciar su viaje embarcandose en el *Priscila, Reina de los Mares*. Desde entonces, el grupo ha recorrido puertos, islas y dejado el Mar del Albedrío en un estado irreconocible. El tiempo dirá si para bien o para mal. 
+
+
 
 ## Véase también
 

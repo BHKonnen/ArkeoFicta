@@ -4,7 +4,7 @@ created: 2026-12-02T09:54:35.990Z
 modified: 2026-12-02T11:56:52.083Z
 published: 2026-12-02T11:56:52.083Z
 tags:
-  - "#Handouts"
+  - Handouts
 resumen: Código de conducta de la piratería en el Mar del Albedrío.
 handout_type: libro
 campana:
@@ -16,6 +16,7 @@ related_events: []
 related_entries:
   - "[[El Mar del Albedrío]]"
 ---
+
 
 # El Liber Ergo Nautas
 
@@ -219,3 +220,5 @@ Todo Capitán debiere reclamar y contar sus muertos, en la medida que la circuns
 Los muertos tienen derecho a funeral según costumbre, a nadie se le obligara o prohibirá a participar o llorar a los muertos. Su parte será entregada a quien hubieren nombrado o repartida entre la tripulación si nada dejaron dicho.
 
 Si el Capitán mismo fallare en salvaguardar este derecho, o el mismo u otro ocultare muertos, desparecidos por cual fuera el motivo, o prohibiere u obligare o violare los derechos mencionados será ahogado con monedas en la boca.
+
+

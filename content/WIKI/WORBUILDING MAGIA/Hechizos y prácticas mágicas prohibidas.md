@@ -11,6 +11,7 @@ campana:
   - albedrio
 ---
 
+
 # Hechizos y prácticas mágicas prohibidas
 
 La [[CHISPA]] prohíbe aquellas artes cuyo método o consecuencia convierta a personas, comunidades o entidades conscientes en meros instrumentos. La lista no sustituye al juicio de un tribunal: una práctica puede ser ilícita aunque no figure todavía con nombre propio en los Estatutos.
@@ -31,7 +32,7 @@ La CHISPA permite intervenir una práctica concreta cuando exista un daño demos
 | **El Telar de Sangre**         | Vincular linajes mediante sangre para determinar obediencia, capacidad o posición civil.           | Libertad, igualdad y autonomía corporal.               | Incluye el registro hemomántico usado para perseguir a una estirpe.                          |                                                                                    |
 | **Jaula del Nombre Verdadero** | Capturar, comerciar o esclavizar a una entidad consciente mediante su nombre verdadero.            | Personalidad jurídica y libertad de entidades mágicas. | También alcanza a quienes trafican con los nombres y sellos resultantes.                     |                                                                                    |
 | **Jardín Estéril**             | Alterar de forma permanente tierras, aguas o cosechas para expulsar o destruir a una población.    | Subsistencia civil y territorio habitable.             | Suele perseguirse como crimen de guerra y contra la magia.                                   |                                                                                    |
-| \*\*Necroinjerto \*\*              | Alterar un cadáver reanimado para suprimir recuerdos, voluntad o capacidad de revocar el servicio. | Albedrío y dignidad póstuma.                           | Es especialmente relevante para las administraciones de no muertos del [[Mar del Albedrío]]. |                                                                                    |
+| **Necroinjerto **              | Alterar un cadáver reanimado para suprimir recuerdos, voluntad o capacidad de revocar el servicio. | Albedrío y dignidad póstuma.                           | Es especialmente relevante para las administraciones de no muertos del [[Mar del Albedrío]]. |                                                                                    |
 
 ## Aplicación
 

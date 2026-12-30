@@ -4,8 +4,8 @@ aliases:
   - Fan-Gaël
   - La Ciudad de los Túneles
 created: 2026-11-13T11:04:07.228Z
-modified: 2026-11-21T19:37:18.125Z
-published: 2026-11-21T19:37:18.125Z
+modified: 2026-12-28T13:13:11.535Z
+published: 2026-12-28T13:13:11.535Z
 resumen: Puerto menor del Albedrío pendiente de desarrollo.
 topic: geobiologia
 multi_tag:
@@ -26,10 +26,9 @@ related_characters:
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # Fan-Gaol
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Fan-Gaël,La Ciudad de los Túneles |
@@ -38,8 +37,9 @@ location_type: city
 > | **Región** | Costa de la Península de Iserb |
 > | **Gobernante** | Etna Komneme |
 > | **Tipo de gobierno** | Archiardunado asociado a Iserb |
-> | **Grupos relacionados** | [[Templos Magistratus|Templos Magistratus]],[[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]] |
-> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Etna Komneme.md|Etna Komneme]] |
+> | **Grupos relacionados** | [[Templos Magistratus\|Templos Magistratus]],[[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md\|Iserb]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONALIDADES/Etna Komneme.md\|Etna Komneme]] |
+
 
 ## Resumen
 
@@ -51,7 +51,7 @@ El enclave controla una de las entradas a la península y es, por ello, una de l
 
 ### Puerto y túneles
 
-Aunque posee un puerto abierto a las [[Lagunas de Nadie]], la actividad pirata de la zona hace que resulte prácticamente inutilizable. La defensa de la ciudad se concentra por ello en sus túneles, accesos terrestres y control de paso hacia la península.
+Aunque posee un puerto abierto a las [[Laguna de Nadie|Lagunas de Nadie]], la actividad pirata de la zona hace que resulte prácticamente inutilizable. La defensa de la ciudad se concentra por ello en sus túneles, accesos terrestres y control de paso hacia la península.
 
 ### Relaciones
 

@@ -2,8 +2,8 @@
 publish: true
 title: Especies del Albedrío
 created: 2026-12-01T15:13:56.380Z
-modified: 2026-12-22T11:39:23.313Z
-published: 2026-12-22T11:39:23.313Z
+modified: 2026-12-28T13:18:24.433Z
+published: 2026-12-28T13:18:24.433Z
 resumen: Especies y formas de vida inteligentes documentadas en el Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -11,6 +11,7 @@ multi_tag:
 campana:
   - albedrio
 ---
+
 
 # Especies del Albedrío
 
@@ -34,6 +35,10 @@ Los **despertados** son animales de distintas especies que han despertado. La cl
 ### Gentes tocadas por los Engen
 
 Las personas **tocadas por los Engen** pueden pertenecer a distintos grupos de origen. Esta categoría comprende, entre otros, a los fae, a personas de linajes elementales, a las plantas y hongos despertados y a tieflings y asimares; no constituye por sí sola otro grupo definido por la viabilidad reproductiva.
+
+### Comunidades submarinas
+
+En la [[Laguna de Nadie]] se han documentado numerosos asentamientos de pequeño tamaño bajo el agua. Entre sus habitantes se cuentan [[Los Donaris|donaris]], tritones y otras criaturas anfibias.
 
 ## Véase también
 

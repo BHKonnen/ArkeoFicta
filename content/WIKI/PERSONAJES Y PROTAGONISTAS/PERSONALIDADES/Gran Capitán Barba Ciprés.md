@@ -24,16 +24,14 @@ related_entries:
 related_events: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Gran Capitán Barba Ciprés
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/b7f1fbc9-cbe7-4ffb-a9ad-47c60f7bbad0.png|240]]
 >
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Barba Ciprés |

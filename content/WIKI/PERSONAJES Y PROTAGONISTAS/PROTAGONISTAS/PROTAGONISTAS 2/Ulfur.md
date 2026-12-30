@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-11-17T17:12:44.560Z
-modified: 2026-12-22T11:39:34.482Z
-published: 2026-12-22T11:39:34.482Z
+modified: 2026-12-28T17:37:22.694Z
+published: 2026-12-28T17:37:22.694Z
+resumen: Personaje jugador de la compañía de los Peregrinos Sordos.
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -10,6 +11,7 @@ campana:
 related_groups:
   - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 ---
+
 
 # Ulfur
 
@@ -21,4 +23,4 @@ related_groups:
 | **Compañía** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] |
 | **Presencia en campaña** | Integrante adicional de la compañía |
 
-###
+### 

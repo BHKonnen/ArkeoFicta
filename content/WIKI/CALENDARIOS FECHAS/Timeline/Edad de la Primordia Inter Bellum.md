@@ -24,6 +24,7 @@ related_locations:
 related_characters: []
 ---
 
+
 # Edad de la Primordia Inter Bellum
 
 **82 AE a 800 DE · 100 a 982 CMA**
@@ -37,6 +38,7 @@ La relativa paz de la era convive con desurbanización, esclavitud, rivalidades 
 ## Acontecimientos
 
 ### Los años de la Primordia Inter Bellum · 82 AE–800 DE · 100–982 CMA
+
 
 - **c. 100 DE · c. 282 CMA — [[Crisis del Nasciturus]]** · Religión. La aparición del culto a Suun desata una crisis sobre la posibilidad de que un dios nazca de nuevo.
 - **c. 180 DE · c. 362 CMA — [[Guerra de los Gemelos]]** · Guerra. El conflicto termina en el primer empate de la historia del Dodecadrón.

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Archiardunado
 created: 2026-10-06T22:44:38.976Z
-modified: 2026-11-28T11:16:20.778Z
-published: 2026-11-28T11:16:20.778Z
+modified: 2026-12-28T17:40:02.373Z
+published: 2026-12-28T17:40:02.373Z
 resumen: Territorios autónomos vinculados a Iserb por dependencia política, religiosa y económica.
 topic: conocimientos
 multi_tag:
@@ -13,6 +13,7 @@ multi_tag:
 campana:
   - ellea-base
 ---
+
 
 # Archiardunados
 
@@ -34,15 +35,15 @@ Esta capacidad no significa que el Dodecadrón administre normalmente los Archia
 
 Actuales Archiardunados
 
-## El Archiardunados Mäp
+##  El Archiardunados Mäp
 
 **[[Nueva República de Mäp]]** es uno de los Archiardunados más importantes de Iserb y también uno de los ejemplos más claros de las tensiones que puede producir el sistema.
 
-Mäp llegó a estar cerca de romper completamente con Iserb debido a las acciones de su dirigente **[[Reocardo de Mäp]]**, conocido como _El Despeñador_.
+Mäp llegó a estar cerca de romper completamente con Iserb debido a las acciones de su dirigente **[[Reocardo de Mäp]]**, conocido como *El Despeñador*.
 
 Reocardo rompió con el [[Dodecadrón]] a raíz de una disputa sobre la expansión de las competencias legislativas de Iserb, que consideraba contraria a los [[Acuerdos Anélicos]].
 
-Posteriormente se descubrió que había financiado al [[Segmento de Sangre]] y participado en el comercio de _Manglar Homicida_ y [[Pólvora blanca]].
+Posteriormente se descubrió que había financiado al [[Segmento de Sangre]] y participado en el comercio de *Manglar Homicida* y [[Pólvora blanca]].
 
 Como consecuencia, el Dodecadrón y las autoridades correspondientes revocaron sus títulos y privilegios.
 
@@ -54,12 +55,12 @@ Una parte importante de los territorios vinculados a Iserb son comunidades insul
 
 En muchos casos, su relación con Iserb no comenzó mediante una conquista directa. Las comunidades se acercaron voluntariamente a la ciudad y al [[Templos Magistratus]] buscando protección frente a los piratas, particularmente en los últimos 50 años . La incorporación a la esfera de Iserb permitió mantener las estructuras locales mientras se obtenía protección exterior.
 
-El más significativo de estos archiardunados Insulares es el [[El Archiardunado de Fan-Ankohl]]
+El más significativo de estos archiardunados Insulares es el [[Fan-Ankohl|El Archiardunado de Fan-Ankohl]]
 
 En el [[El Mar del Albedrío|Mar del Albedrío]] los cambios de poder, las migraciones y las alianzas territoriales son habituales, y el concepto de nación todavía no posee el significado que tendría en otros contextos.
 
+
 > [!info] Véase también
->
 > - [[Iserb]]
 > - [[Dodecadrón]]
 > - [[Templo Unificado del Camino de Iserb]]

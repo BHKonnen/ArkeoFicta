@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:27.110Z
-modified: 2026-11-12T13:42:00.022Z
-published: 2026-11-12T13:42:00.022Z
+modified: 2026-12-28T17:37:22.549Z
+published: 2026-12-28T17:37:22.549Z
+resumen: Persona buscada por Iserb, la C.C.O. y las Princesas con una recompensa de 780 000 SP.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -19,41 +20,9 @@ related_entries: []
 | Atributo | Detalle |
 | --- | --- |
 | **Nombre completo** | Lajdi Ne |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Persona buscada por Iserb, la C.C.O. y las Princesas con una recompensa de 780 000 SP.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Ámel Pantagarga]]

@@ -9,8 +9,8 @@ aliases:
   - Unidad A.13.X
   - Alex RioPlata
 created: 2026-11-19T13:52:29.311Z
-modified: 2026-12-22T11:39:45.491Z
-published: 2026-12-22T11:39:45.491Z
+modified: 2026-12-22T12:52:44.682Z
+published: 2026-12-22T12:52:44.682Z
 resumen: Unidad A.13.X, conocida como Axel, Duxe de Sorgente y máxima autoridad ejecutiva de la C.C.O. desde la OPA de 3033.
 character_type: major
 estado_vital: desconocido
@@ -22,21 +22,19 @@ related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
   - "[[I.P.A.]]"
 related_entries:
-  - "Sorgente Prima"
+  - Sorgente Prima
   - "[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]"
 related_events: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # El Duxe
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/2022c303-7387-4f91-9ee8-6368bc7f5494.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Axel; Unidad A.13.X; Duxe de Sorgente |

@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Centro del Universo
 created: 2026-11-13T10:46:04.239Z
-modified: 2026-11-23T12:55:19.622Z
-published: 2026-11-23T12:55:19.622Z
+modified: 2026-12-28T12:04:49.273Z
+published: 2026-12-28T12:04:49.273Z
 resumen: Geografía y administración civil de la ciudad de Iserb.
 topic: geobiologia
 multi_tag:
@@ -24,19 +24,18 @@ related_characters: []
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # La Ciudad de Iserb
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Centro del Universo |
 > | **Tipo de ciudad** | Ciudad fortificada e independiente |
 > | **Población** | Casi 11 millones de habitantes |
 > | **Región** | [[Primordia]], [[El Mar del Albedrío]] |
-> | **Gobernante** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md|Círculo de La Ciudad de Iserb]] |
+> | **Gobernante** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md\|Círculo de La Ciudad de Iserb]] |
 > | **Tipo de gobierno** | Gobierno civil municipal con autoridad religiosa de [[Iserb]] |
-> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md|Círculo de La Ciudad de Iserb]],[[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md|Iserb]] |
+> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Círculo de La Ciudad de Iserb.md\|Círculo de La Ciudad de Iserb]],[[WIKI/WORBUILDING LOCALIZACIONES/PAISES/Iserb.md\|Iserb]] |
 > | **PNJ relacionados** |  |
 
 # La Ciudad de Iserb
@@ -53,9 +52,13 @@ El gobierno civil corresponde al [[Círculo de La Ciudad de Iserb]], responsable
 
 Los miembros del [[Templos Magistratus]] protegen las rutas de peregrinación, investigan delitos contra la magia y hacen cumplir las normas del Templo Unificado. Su presencia convive con una población que no está formada solo por devotos y peregrinos, sino por una maraña de marineros, mercaderes, cantineros, médicos, pescadores, artesanos y una de las redes de servicio más amplias y complejas que permiten abastecer las redes de servicio para residentes y visitantes.
 
+La ciudad es el único lugar de extracción del [[Aliento de Iserb|aliento de Iserb]], con el que se fabrican los talentos utilizados en el intercambio de favores.
+
 ## Centro de peregrinación
 
 La Ciudadela atrae peregrinos de todo el planeta. Su concentración de templos, monumentos y archivos convierte a la ciudad en lugar de intercambio religioso, intelectual y político, pero también en escenario de desacuerdos entre cultos reconocidos, jurisdicciones exteriores y comunidades cuyas tradiciones quedan fuera de la autoridad efectiva de Iserb.
+
+Los itinerarios del [[Camino de los Héroes]] atraviesan la ciudad y confluyen en el pedestal de [[Fatum Trinitae - guías del más allá|Fatum Trinitae]].
 
 ## Referencias del lugar
 

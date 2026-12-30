@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-13T10:37:12.710Z
-modified: 2026-12-22T11:39:44.079Z
-published: 2026-12-22T11:39:44.079Z
+modified: 2026-12-28T17:40:02.388Z
+published: 2026-12-28T17:40:02.388Z
 resumen: Ciudades del Mar del Albedrío con nota propia en el vault.
 topic: geobiologia
 multi_tag:
@@ -11,6 +11,7 @@ multi_tag:
 campana:
   - albedrio
 ---
+
 
 # Ciudades del Albedrío
 
@@ -38,7 +39,7 @@ campana:
 | [[Puerto Nuevo]]  | Ninguna                         | Abandonado                                                              | Puerto menor abandonado, sin gobierno reconocido.                                                                      |
 | [[Wën-Wareni]]    | [[Princesa Olga Oro Oloid]]     | Principado de la dinastía Oro Oloid, integrante del [[Wën Wïtan Wämot]] | Ciudad de los Puentes y del pontazgo. Sus puentes cruzan los cañones del río Oloid. Ha sido sede tradicional de asambleas extraordinarias del Wämot.                     |
 | [[Puerto de Mäp]] | Círculos Revolucionarios        | República de Puerto de Mäp, observadora del Wämot                       | Puerto controlado por los Círculos Revolucionarios tras la caída de Reocardo de Mäp.                                   |
-| [[Fan-Ankohl]]    | [[Archiardunado de Fan Ankohl]] | Archiardunado observador del Wämot                                      | Archiardunado insular asociado a Iserb y representado como observador en el Wämot.                                     |
+| [[Fan-Ankohl]]    | [[Fan-Ankohl\|Archiardunado de Fan Ankohl]] | Archiardunado observador del Wämot                                      | Archiardunado insular asociado a Iserb y representado como observador en el Wämot.                                     |
 | [[Fan-Gaol]]      | [[Etna Komneme]]                 | Archiardunado asociado a Iserb                                          | Ciudad fortificada de túneles que controla una entrada a la península de Iserb. |
 | [[Tarrade]]       | [[Gran Capitán Barba Ciprés]]   | Base bajo control pirata                                                | Isla y base de los [[Los Piratas Verdes]], desde la que ejercen influencia sobre la Bahía Verde y el sur del Albedrío. |
 
@@ -48,7 +49,7 @@ campana:
 | ----------------- | -------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------- |
 | [[La Pintá]]      | Sin especificar                  | Sin especificar     | Pecio mencionado entre los asentamientos bajo autoridad pirata; pendiente de desarrollo.                  |
 | [[La Niña]]       | Autoridad no especificada        | Puerto neutral      | Puerto flotante del noreste del Albedrío, conocido por su bazar, cambistas, empeños y presencia de magia. |
-| [[Santa Fortuna]] | Autoridad pirata no centralizada | Asentamiento pirata | El mayor pecio del Mar del Albedrío, un hervidero decadente de piratas en la Generosity Beach.            |
+| [[Santa Fortuna]] | Autoridad pirata no centralizada | Asentamiento pirata | El mayor pecio del Mar del Albedrío, situado en la [[Bahía de la Fortuna]].            |
 
 ## Navegación de localidades
 
@@ -83,5 +84,8 @@ campana:
 
 ## Fuentes del vault
 
+
 - [[Principados y Princesas del Albedrío]]
 - [[Wën Wïtan Wämot]]
+
+

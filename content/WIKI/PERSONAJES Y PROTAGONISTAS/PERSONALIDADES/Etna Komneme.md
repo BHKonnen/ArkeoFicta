@@ -21,14 +21,12 @@ related_entries:
 related_events: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Etna Komneme
->
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Ocupación** | Archiardún de Fan-Gaol |

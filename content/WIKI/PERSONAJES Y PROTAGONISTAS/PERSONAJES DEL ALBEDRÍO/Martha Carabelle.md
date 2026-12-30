@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:30.938Z
-modified: 2026-12-22T11:37:55.227Z
-published: 2026-12-22T11:37:55.227Z
+modified: 2026-12-28T17:37:22.559Z
+published: 2026-12-28T17:37:22.559Z
+resumen: Martha Carabelle y sus vínculos con los Piratas Morados.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -14,56 +15,22 @@ related_events: []
 related_entries: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Martha Carabelle
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/61eedea7-0022-410a-886b-66bd693342e2.jpg|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/61eedea7-0022-410a-886b-66bd693342e2.jpg|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Nombre completo** | Martha Carabelle |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Martha Carabelle y sus vínculos con los Piratas Morados.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Piratas Morados]]

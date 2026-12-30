@@ -1,8 +1,13 @@
 ---
 publish: true
+created: 2026-12-13T12:05:40.113Z
+modified: 2026-12-30T12:35:11.902Z
+published: 2026-12-30T12:35:11.902Z
 cssclasses:
   - arkeo-skills
+resumen: Scholar training and spellcasting options in the common mastery tree.
 ---
+
 # Scholar Mastery
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

@@ -25,16 +25,14 @@ related_entries:
 related_events: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Lady Isbel Bellona
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/b157b67a-d378-41e4-bf99-c31db7da498a.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Capitana Lady Isbel Bellona; Lady Bellona |

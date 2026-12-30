@@ -22,12 +22,10 @@ related_groups:
 related_characters: []
 ---
 
+
 > [!infobox]
->
 > # Pekkia
->
 > ###### Perfil de localidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Tipo de ciudad** | Puerto fluvial |

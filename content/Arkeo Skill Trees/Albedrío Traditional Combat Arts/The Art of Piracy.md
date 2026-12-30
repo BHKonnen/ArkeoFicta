@@ -1,13 +1,18 @@
 ---
 publish: true
+created: 2026-12-14T16:56:20.904Z
+modified: 2026-12-28T17:40:02.354Z
+published: 2026-12-28T17:40:02.354Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
   - maneuver-map
+resumen: A skill tree for piracy and swashbuckling in the Albedrío.
 ---
+
 # The Art of Piracy
 
-[[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]] · [[Liber Ergo Nautas|Pirate Code]]
+[[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]] · [[El Liber Ergo Nautas|Pirate Code]]
 
 **Albedrío Traditional Combat Arts** · [[La Golondrina Negra|Ship sheet]]
 

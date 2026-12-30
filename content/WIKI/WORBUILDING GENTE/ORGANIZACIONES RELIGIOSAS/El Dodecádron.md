@@ -17,6 +17,7 @@ related_groups:
   - "[[Templo Ecuménico del Camino de Iserb]]"
 ---
 
+  
 # El Dodecádron
 
 El **Dodecádron** es el máximo órgano religioso y político del [[Templo Universal del Camino]]. Representa a las principales religiones y órdenes sagradas vinculadas a [[Iserb]] y establece el marco religioso que deben respetar los cultos asociados.
@@ -46,12 +47,12 @@ En 3033 C.S., el Dodecadrón cuenta con **once asientos ocupados y un duodécimo
 
 El duodécimo pedestal permanece vacío por razones simbólicas y políticas. En la tradición iserbita, el doce representa una estructura completa; el asiento sin ocupar limita además la concentración de poder y evita empates en el consejo.
 
+
 ### Cambios de representación
 
 Las religiones representadas pueden cambiar según su poder e influencia en la ciudad. El último culto en incorporarse fue el de Suun, que sustituyó al de Bifronte. Según esta tradición, los cultos a Marabunta, Heremus y Horae, y Fortuna nunca han abandonado el consejo.
 
 ## Funciones
-
 El [[Dodecadrón]] establece las normas fundamentales que rigen la relación entre [[Iserb]], sus religiones y los territorios asociados.
 
 Entre sus competencias se encuentran:
@@ -78,17 +79,18 @@ Un precedente es el de [[Reocardo de Mäp]]: tras descubrirse su financiación d
 El Dodecadrón no administra directamente [[La Ciudad de Iserb]] ni controla sus templos, que dependen de sus respectivas órdenes. La administración civil corresponde al [[Círculo de La Ciudad de Iserb]], que ejerce las funciones de gobierno local.
 
 > [!info] Instituciones relacionadas
->
+> 
 > - [[Iserb]]
->
+>     
 > - [[Templo Unificado del Camino de Iserb]]
->
+>     
 > - [[Templos Magistratus]]
->
+>     
 > - [[Archiardunados]]
->
+>     
 > - [[Círculo de La Ciudad de Iserb]]
->
+>     
 > - [[Nueva República de Mäp]]
->
+>     
 > - [[Reocardo de Mäp]]
+>

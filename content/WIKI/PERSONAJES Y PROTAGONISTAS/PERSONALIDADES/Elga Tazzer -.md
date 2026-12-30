@@ -25,25 +25,22 @@ related_entries:
 related_events: []
 ---
 
+
 # Elga Tazzer
 
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Elga Tazzer
->
 > ![[attachments/Elga Tazzer.png|240]]
->
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Eelga Tazzer |
 > | **Ocupación** | Operadora de los Recaderos en Santa Fortuna |
 > | **Naturaleza** | Psíquica |
 > | **Última ubicación conocida** | [[Santa Fortuna]] |
-> | **Vínculos** | [[Los Recaderos]], [[Anatar Li Stalhi|Stalih]] y [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Marat Tazzer]] |
+> | **Vínculos** | [[Los Recaderos]], [[Anatar Li Stalhi\|Stalih]] y [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Marat Tazzer]] |
 > | **Nombre** | Elga Tazzer |
 > | **Ocupación / rol** | Dirige a los Recaderos desde Santa Fortuna |
 > | **Edad aproximada** | Casi 40 años |
@@ -52,11 +49,12 @@ related_events: []
 > | **Fe** | Kekeri y Fortuna |
 > | **Relaciones principales** | Stahli, Marat Tazzer y Kiara Peregrino |
 
+
 ## Descripción general
 
 Personalidad: Eelga Tazzer tiene la energía de alguien que inestable, que no ha sanado un proceso extremadamente traumatico, pero que ha aprendido a ocultar su enfermedad mental y sociopatía. Neurodivergente af. Tono extrañamente neutro de voz todo el rato.
 
-Apariencia: Tiene casi 40, pelo negro extremadamente liso y largo como una cortina o un anuncio de champo, con flequillo. Ojos azules, mide 1.69. Le gusta llevar vestidos negros, de tubo muy ligeros y comodos. Tiene enormes cicatrices blancas en los brazos en los hombros el cuello y el lado izquierdo de su cara, uno de los ojos esta blanco e interne.
+Apariencia: Tiene casi 40, pelo negro extremadamente liso y largo como una cortina o un anuncio de champo, con flequillo. Ojos azules, mide 1.69. Le gusta llevar vestidos negros, de tubo muy ligeros y comodos. Tiene enormes cicatrices blancas en los brazos en los hombros el cuello y el lado izquierdo de su cara, uno de los ojos esta blanco e interne. 
 
 ## Historia
 

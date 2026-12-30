@@ -18,16 +18,14 @@ related_entries:
   - "[[Puerto Esmeralda]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Princesa Olruth Esmeralda Waripe
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/55cd62bf-9456-4e2f-8027-751b6b71d06f.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre completo** | Princesa Olruth Esmeralda Waripe |
@@ -36,7 +34,7 @@ related_entries:
 > | **Edad** | 21 años |
 > | **Estado vital** | Viva |
 > | **Compañía** | Un enorme gólem |
-> | **Personajes relacionados** | [[Princesa Amarantha Alabastro Espiral|Amarantha]]; [[Princesa Agripina Jade de la Cruz|Agripina]] |
+> | **Personajes relacionados** | [[Princesa Amarantha Alabastro Espiral\|Amarantha]]; [[Princesa Agripina Jade de la Cruz\|Agripina]] |
 
 ### Descripción general
 
@@ -58,6 +56,8 @@ En el [[Wën Wïtan Wämot|Wämot]], Olruth mantiene una alianza con [[Princesa 
 
 ---
 
+
+
 ### Intervenciones registradas
 
 La familia Esmeralda Waripe desciende de una rama secundaria de los gobernantes originales de Puerto Esmeralda, anteriormente conocido como Wën-Wäripe. La rama principal pereció durante la invasión presburriana del Mar del Albedrío, hace unos doscientos años.
@@ -68,4 +68,4 @@ Tras la caída de la autoridad presburriana, la familia Esmeralda Elipse fue rei
 
 Las relaciones de Olruth con el antiguo Archiardunado de Mäp se tensaron durante el gobierno de Reocardo, el Despeñador. Mäp era el principal exportador de grano de la región y, tras el rechazo de Reocardo a ampliar las competencias del Wämot, se temía que empleara su poder comercial para presionar a los principados.
 
-Olruth respondió advirtiendo de que, si volvía a subir el precio del grano, reanudaría los controles tarifarios en los astilleros de [[Puerto Esmeralda]]. El [Escriba del Peregrino](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot) interpretó la declaración como una llamada a que las demás potencias, especialmente Iserb, intervinieran. La caída posterior de Reocardo y la aparición de una república revolucionaria alteraron la situación política de Mäp.
+Olruth respondió advirtiendo de que, si volvía a subir el precio del grano, reanudaría los controles tarifarios en los astilleros de [[Puerto Esmeralda]]. El [Escriba del Peregrino](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-reocardo-de-map-se-desmarca-del-wenwitanwamot) interpretó la declaración como una llamada a que las demás potencias, especialmente Iserb, intervinieran. La caída posterior de Reocardo y la aparición de una república revolucionaria alteraron la situación política de Mäp.

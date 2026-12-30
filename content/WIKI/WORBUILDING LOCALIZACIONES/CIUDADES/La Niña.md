@@ -22,10 +22,9 @@ related_characters: []
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # La Niña
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** |  |

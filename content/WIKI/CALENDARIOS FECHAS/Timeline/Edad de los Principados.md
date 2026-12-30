@@ -24,6 +24,7 @@ related_locations:
 related_characters: []
 ---
 
+
 # Edad de los Principados
 
 **Desde 2662 DE · 2844 CMA**
@@ -32,7 +33,7 @@ related_characters: []
 
 ## Resumen
 
-Tras la Caída del Imperio Presburriano el vacío de poder deja el Mar del Albedrío  dividido entre principados, compañías comerciales, ciudades y facciones piratas sin una autoridad capaz de imponer un orden común. La expansión de la C.C.O., el debilitamiento del WënWïtanWämot y las revoluciones de Pekkia convierten el periodo en una larga disputa por las rutas, la soberanía y el control de las instituciones.
+Tras la Caída del Imperio Presburriano el vacío de poder deja el Mar del Albedrío  dividido entre principados, compañías comerciales, ciudades y facciones piratas sin una autoridad capaz de imponer un orden común. La expansión de la C.C.O., el debilitamiento del WënWïtanWämot y las revoluciones de Pekkia convierten el periodo en una larga disputa por las rutas, la soberanía y el control de las instituciones. 
 
 ## Acontecimientos
 

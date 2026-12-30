@@ -1,9 +1,14 @@
 ---
 publish: true
+created: 2026-12-13T12:26:09.306Z
+modified: 2026-12-30T12:35:11.908Z
+published: 2026-12-30T12:35:11.908Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Eileen’s personal path, including the use of mnemonic echoes to delay spells.
 ---
+
 # The Way of Eileen
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

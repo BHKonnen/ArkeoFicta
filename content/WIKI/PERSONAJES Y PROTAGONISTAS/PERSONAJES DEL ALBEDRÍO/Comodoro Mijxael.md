@@ -1,4 +1,8 @@
 ---
+publish: true
+created: 2026-09-21T21:31:15.784Z
+modified: 2026-12-28T17:43:09.200Z
+published: 2026-12-28T17:43:09.200Z
 resumen: Comodoro de los Piratas Verdes, muerto durante la disputa interna de Tarrade en 3033 DE.
 character_type: minor
 estado_vital: fallecido
@@ -14,24 +18,21 @@ related_groups:
 related_events: []
 related_entries:
   - "[[Escriba del peregrino (ENTRADAS)]]"
-publish: true
 ---
+
 
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Comodoro Mijxael
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/a76a7b59-3eaf-4001-a154-9f1fe3a81d62.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre** | Comodoro Mijxael |
 > | **Estado vital** | fallecido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Afiliación** | [[Los Piratas Verdes]] |
 > | **Cargo** | Comodoro y jefe de los Empecinados |
 > | **Última actividad documentada** | Disputa por el mando en [[Tarrade]] (3033 DE) |
@@ -51,3 +52,5 @@ Las fuentes sitúan la pugna en un contexto de tensiones con sectores del [[El S
 - [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Amilwa]]: rival por el control de la escuadra durante la crisis de Tarrade.
 - [[Gran Capitán Barba Ciprés]]: comandante bajo cuya convalecencia ejerció funciones de mando.
 - [[Los Piratas Verdes]]: organización a la que pertenecía y dentro de la cual dirigía a los Empecinados.
+
+

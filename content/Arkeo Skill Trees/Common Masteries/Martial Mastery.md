@@ -1,8 +1,13 @@
 ---
 publish: true
+created: 2026-12-13T12:05:40.006Z
+modified: 2026-12-30T13:20:05.946Z
+published: 2026-12-30T13:20:05.946Z
 cssclasses:
   - arkeo-skills
+resumen: Martial training and assault techniques in the common mastery tree.
 ---
+
 # Martial Mastery
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

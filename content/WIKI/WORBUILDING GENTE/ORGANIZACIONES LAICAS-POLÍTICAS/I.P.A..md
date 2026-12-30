@@ -4,8 +4,8 @@ aliases:
   - IPA
   - Industrias Pesadas Acueducto
 created: 2026-11-13T16:38:30.061Z
-modified: 2026-12-22T11:39:46.362Z
-published: 2026-12-22T11:39:46.362Z
+modified: 2026-12-22T12:52:44.685Z
+published: 2026-12-22T12:52:44.685Z
 resumen: División industrial, metalúrgica y de manufactura automatizada de la C.C.O.
 topic: sociedad
 multi_tag:
@@ -20,10 +20,11 @@ related_characters:
 related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
 related_entries:
-  - "Sorgente Prima"
+  - Sorgente Prima
   - "[[Fortaleza Prisión de Iserlohn]]"
   - "[[WIKI/HANDOUTS/Escriba del peregrino (ENTRADAS)]]"
 ---
+
 
 # I.P.A.
 
@@ -62,7 +63,7 @@ Esta alianza de capital e industria hizo posible la OPA hostil que desplazó a [
 
 ### Operaciones militares y conflictos
 
-Durante la Operación Tormenta del Océano contra los Piratas Azules y mercenarios libres, el almirante-sintético VOR-89 dirigió la flota mecanizada de la I.P.A. La fuerza destruyó a su adversario, pero la captura del acorazado _POTEMKIM-7_ convirtió el resultado en una victoria pírrica.
+Durante la Operación Tormenta del Océano contra los Piratas Azules y mercenarios libres, el almirante-sintético VOR-89 dirigió la flota mecanizada de la I.P.A. La fuerza destruyó a su adversario, pero la captura del acorazado *POTEMKIM-7* convirtió el resultado en una victoria pírrica.
 
 Tras la reestructuración, la I.P.A. inició el despliegue de una nueva armada totalmente automatizada en el mar. [[Iserb]] no condeno el ataque pero si el WënWïtanWämot como una violación de los [[Acuerdos Anélicos]].
 
@@ -77,4 +78,4 @@ Los Papeles de Mediamejilla, documentos secretos filtrados del antiguo alcaide d
 - **[[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]]:** matriz corporativa y estructura que sostiene La Fuente.
 - **[[Mercucho Arjenso]]:** antiguo accionista mayoritario desplazado durante la OPA de 3033 C.S.
 - **[[Fortaleza Prisión de Iserlohn|Iserlohn]]:** institución penitenciaria vinculada a los registros que comprometen a la I.P.A.
-- **[[WIKI/HANDOUTS/Escriba del peregrino (ENTRADAS)]]:** publicación relevante para la investigación de los acontecimientos de 3033 C.S.
+- **[[Notion/Arkeo Ficta/ARKEO FICTA ENTRIES/El Escriba del Peregrino]]:** publicación relevante para la investigación de los acontecimientos de 3033 C.S.

@@ -4,8 +4,8 @@ aliases:
   - C.C.0
   - Canal Occidental
 created: 2026-02-08T17:05:38.586Z
-modified: 2026-12-22T12:53:07.787Z
-published: 2026-12-22T12:53:07.787Z
+modified: 2026-12-28T17:40:02.384Z
+published: 2026-12-28T17:40:02.384Z
 resumen: Zaibatsu y compañía-estado que controla La Fuente, las ciudades del entorno de El Acueducto y una parte esencial de su infraestructura.
 topic: sociedad
 multi_tag:
@@ -21,7 +21,8 @@ related_groups:
   - "[[I.P.A.]]"
 ---
 
-\#[[Compañía Del Canal Occidental (C.C.O.)]]]
+
+#[[Compañía Del Canal Occidental (C.C.O.)]]
 
 La **Compañía del [[Canal Occidental]]**, frecuentemente abreviada como **C.C.O.**, es una **compañía-estado** que controla las tierras y ciudades situadas alrededor de [[El Acueducto]]. Su territorio constituye un estado corporativo denominado "La Fuente" cuya administración, economía e infraestructura están bajo el control total de la compañía.
 
@@ -34,16 +35,14 @@ La C.C.O. controla las ciudades y territorios aledaños situados alrededor de [[
 Los principales nucleos urbanos  bajo control de la compañía son:
 
 - Sorgente Prima : es uno de los principales centros de la C.C.O. y su capital terrestre e industrial.
-  -[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]] : constituye el principal centro marítimo de la compañía y el principal acceso al albedrío
+-[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] : constituye el principal centro marítimo de la compañía y el principal acceso al albedrío
 
-- [[Ríos Secos]]
-
-- [[Peralte del Lago]]
-
-- [[Curva de La Frontera]]
+- [[Río Seco]]
+- [[Peralte del Lago]] y la [[Fortaleza de Peralte del Lago|fortaleza homónima]]
+- [[Curva de la Frontera]]
 
 - [[Tesonora]]: Uno de los nuevos puertos fundados por la CC0 en la costa del albedrío.
-
+  
 ## Gobierno y estructura corporativa
 
 La C.C.O. combina la estructura de una gran compañía comercial con la administración territorial de un Estado. Su gobierno se encuentra condicionado tanto por su dirección ejecutiva como por los grandes grupos que poseen participaciones en la compañía.
@@ -66,11 +65,11 @@ Entre las principales estructuras de poder de la C.C.O. se encuentran:
 
 El accionariado de la C.C.O. cambió radicalmente tras la **OPA promovida por el Duxe y los principales grupos industriales asociados a la compañía**.
 
-La operación supuso el desplazamiento de **[[Mercucho Arjenso]] y de la Sociedad Wattan** del liderazgo efectivo de la C.C.O. Mercucho, que había sido durante años el principal accionista de la compañía, perdió su posición dominante frente a una nueva coalición formada por el Duxe y varios de los principales grupos económicos de la C.C.O, particularmente la I.P.A y[[La Cofradía]]] con un apoyo sorprendente de Posiciones Iserbitas.
+La operación supuso el desplazamiento de **[[Mercucho Arjenso]] y de la Sociedad Wattan** del liderazgo efectivo de la C.C.O. Mercucho, que había sido durante años el principal accionista de la compañía, perdió su posición dominante frente a una nueva coalición formada por el Duxe y varios de los principales grupos económicos de la C.C.O, particularmente la I.P.A y[[La Cofradía]] con un apoyo sorprendente de Posiciones Iserbitas.
 
 La confiscaciones de las participaciones del **B.I.P.P.** y la subasta del accionariado de **Electromageia T.A.S.** siendo los movimientos previos que permitieron el cambio de la balanza. Las participaciones que ambos grupos poseían fueron adquiridas por **[[La Cofradía]], Industrias Pesadas Acueducto (I.P.A.), PIPI-S.A. (Posiciones Iserbitas)** y el propio **Duxe**.
 
-> [!warning] OPA contra la Sociedad Wattan\
+> [!warning] OPA contra la Sociedad Wattan  
 > La operación tuvo un caracter histórico: Desplazando por primera vez en la historia desde la refundación imperial, a la Familia Arjenso de la dirección.
 
 ### Accionariado anterior
@@ -89,7 +88,7 @@ Antes de la reestructuración, la distribución conocida del accionariado era:
 | **Total**                                 | **10 %** | **96 %**          |
 La nueva estructura accionarial estableció al **Duxe**, como presidente de la compañía a pesar de ser el tenedor con menor poder accionarial, los motivos de su nombramiento aún son desconocidos..
 
-La operación supuso una **reorganización del poder interno de la compañía**, en la que los grupos industriales y financieros aliados con el Duxe pasaron a controlar una parte mayor del capital mientras [[Mercucho Arjenso]] perdía su posición histórica. No solo eso, parte de los assets controlados por Mercucho eran propiedad de la compañía inclusive su residencia, la negativa de Mercucho a entregarlos ha derivado en la huida de [[Mercucho Arjenso]] de su propia ciudad y país y la congelación de su participación.
+La operación supuso una **reorganización del poder interno de la compañía**, en la que los grupos industriales y financieros aliados con el Duxe pasaron a controlar una parte mayor del capital mientras [[Mercucho Arjenso]] perdía su posición histórica. No solo eso, parte de los assets controlados por Mercucho eran propiedad de la compañía inclusive su residencia, la negativa de Mercucho a entregarlos ha derivado en la huida de [[Mercucho Arjenso]] de su propia ciudad y país y la congelación de su participación. 
 
 ## La Sincronización
 
@@ -122,14 +121,14 @@ La compañía también mantiene estructuras de inteligencia destinadas a detecta
 
 ## Crisis del año 3033 C.S.
 
-Durante el año **3033 C.S.**, la C.C.O. se encuentra inmersa en una importante crisis política y militar. Que ya acarreaba desde decadas anterioires, particularmente en conflictos de media intensidad contra[[El Segmento de Sangre]]] por su expansion territorial en las selvas del albedrío occidental, terrenos que fueron adquiridos según la C.C.O legalmente de miembros del Wämot, pero que según[[El Segmento de Sangre]]], donde el wamöt no tenía autoridad.
+Durante el año **3033 C.S.**, la C.C.O. se encuentra inmersa en una importante crisis política y militar. Que ya acarreaba desde decadas anterioires, particularmente en conflictos de media intensidad contra[[El Segmento de Sangre]] por su expansion territorial en las selvas del albedrío occidental, terrenos que fueron adquiridos según la C.C.O legalmente de miembros del Wämot, pero que según[[El Segmento de Sangre]], donde el wamöt no tenía autoridad. 
 
 La compañía ha sufrido una serie de ataques contra sus infraestructuras, entre ellos:
 
 1. El secuestro masivo de peregrinos en [[Peralte del Lago]] por parte del [[Segmento de Sangre]].
-2. El ataque contra el puerto de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]]] mediante [[Manglar Homicida]], perpetrado por la capitana verde **Amilwä**.
+2. El ataque contra el puerto de[[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] mediante [[Manglar Homicida]], perpetrado por la capitana verde **Amilwä**.
 3. El asalto al taller de **T.A.S.** en Sorgente Prima.
-4. La destrucción de [[Nuevo Puerto]]. Donde tenía importantes inversiones.
+4. La destrucción y posterior abandono de [[Nuevo Puerto]], donde la Compañía tenía importantes inversiones. 
 
 ### Ruptura con el Wämot
 
@@ -141,13 +140,13 @@ El Wämot abandonó posteriormente las conversaciones de paz, alegando conflicto
 
 ### Ley marcial
 
-Tras la escalada de ataques, la C.C.O. declaró la **ley marcial en todo[[El Acueducto]]]**.
+Tras la escalada de ataques, la C.C.O. declaró la **ley marcial en todo[[El Acueducto]]**.
 
 La medida ha supuesto la imposición de restricciones sobre la circulación, el control del tráfico de artefactos mágicos y un mayor control sobre las ciudades y territorios bajo administración de la compañía.
 
 ### Armada automática
 
-Tras la reorganización de la dirección de la compañía, la C.C.O. movilizó su flota automatizada en[[El Mar del Albedrío]]].
+Tras la reorganización de la dirección de la compañía, la C.C.O. movilizó su flota automatizada en[[El Mar del Albedrío]].
 El despliegue provocó nuevas tensiones con [[Iserb]] y el [[WënWïtanWämot]], que consideraron la movilización una violación de los [[Acuerdos Anélicos]].
 
 ## Relaciones políticas
@@ -157,7 +156,9 @@ La posición de la C.C.O. dentro del Mar del Albedrío la enfrenta con varias de
 Entre sus principales relaciones se encuentran:
 
 - **[[WënWïtanWämot]]:** relaciones tensas y deterioradas tras la ruptura de las negociaciones de paz.
-- **[[Iserb]]:** mantiene intereses económicos y religiosos vinculados al flujo de peregrinos que atraviesan[[El Acueducto]]].
+- **[[Iserb]]:** mantiene intereses económicos y religiosos vinculados al flujo de peregrinos que atraviesan[[El Acueducto]].
 - **[[Segmento de Sangre]]:** conflicto abierto con las fuerzas insurgentes que operan contra la C.C.O.
 - **[[Templus Magistratus]]:** relación marcada por las diferencias entre las estructuras corporativas de la C.C.O. y las instituciones tradicionales.
-- **[[Piratas Verdes]]:** considerados una amenaza dentro de la situación de inestabilidad regional.
+- **[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Piratas Verdes|Piratas Verdes]]:** considerados una amenaza dentro de la situación de inestabilidad regional.
+
+

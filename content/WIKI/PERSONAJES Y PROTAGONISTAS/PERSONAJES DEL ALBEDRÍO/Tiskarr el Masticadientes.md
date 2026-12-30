@@ -1,37 +1,38 @@
 ---
+publish: true
+created: 2026-09-21T21:31:09.130Z
+modified: 2026-12-28T17:43:09.220Z
+published: 2026-12-28T17:43:09.220Z
 resumen: Figura vinculada al B.I.P.P. y a las intrigas de Brotante, relacionada con Netty y varias redes del Albedrío.
 character_type: minor
 estado_vital: desconocido
 campana:
   - albedrio
 related_characters:
-  - '[[Aylira Masticadientes]]'
-  - '[[Netty]]'
-  - '[[Sub Zero]]'
-  - '[[Viki "Surfeatormentas"]]'
+  - "[[Aylira Masticadientes]]"
+  - "[[Netty]]"
+  - "[[Sub Zero]]"
+  - "[[Viki Surfeatormentas]]"
 related_groups:
-  - '[[El B.I.P.P]]'
+  - "[[El B.I.P.P]]"
 related_events: []
 related_entries: []
-publish: true
 ---
+
 
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Tiskarr el Masticadientes
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/52c1f76f-4987-4222-85eb-f84bbe31594a.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Nombre completo** | Tiskarr el Masticadientes |
-> | **Vínculo conocido** | [[El B.I.P.P|Barco Internacional de Préstamos Piratas]] |
+> | **Vínculo conocido** | [[El B.I.P.P\|Barco Internacional de Préstamos Piratas]] |
 
 # Tiskarr el Masticadientes
 

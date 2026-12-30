@@ -5,8 +5,8 @@ aliases:
   - Donaris
 title: Los Donaris
 created: 2026-12-02T10:42:19.296Z
-modified: 2026-12-02T11:56:52.097Z
-published: 2026-12-02T11:56:52.097Z
+modified: 2026-12-28T13:18:24.446Z
+published: 2026-12-28T13:18:24.446Z
 resumen: Linajes mixtos y comunidades del Albedrío a los que se aplica la denominación donari.
 topic: sociedad
 multi_tag:
@@ -15,9 +15,14 @@ campana:
   - albedrio
 ---
 
+
 # Los Donaris
 
 En el [[El Mar del Albedrío|Mar del Albedrío]], el término **donari** se aplica tanto a personas cuyos rasgos se interpretan como señales visibles de ascendencia mixta como a comunidades muy diversas de la región. En la sociedad wen suele emplearse de forma despectiva. Algunas comunidades lo han adoptado como nombre propio.
+
+En la [[Península de las Brujas]], una numerosa comunidad donari habita el [[Bosque de la Tumba de las Lanzas]].
+
+En el noroeste del Albedrío hay comunidades donaris en los pequeños asentamientos submarinos de la [[Laguna de Nadie]].
 
 ## Linajes y clasificación por especies
 
@@ -29,4 +34,4 @@ Se ha propuesto que la magia hizo posibles algunos cruces entre humanoides y des
 
 La mayoría de las comunidades donaris tiene su origen en poblaciones locales del Albedrío que, con el tiempo, se mezclaron con peregrinos, migrantes y otros recién llegados. Sus tradiciones e influencias varían de una comunidad a otra, solo la discriminación a menudo es la experiencia comaprtida entre grupos que pueden tener escasos vínculos entre sí.
 
-En los bosques hay comunidades con organización política propia. En las ciudades, muchos donaris afrontan condiciones de vida  precarias, mientras que los que viven en los bosques mantienen las prácticas culturales más ancestrales del albedrío.
+En los bosques hay comunidades con organización política propia. En las ciudades, muchos donaris afrontan condiciones de vida  precarias, mientras que los que viven en los bosques mantienen las prácticas culturales más ancestrales del albedrío. 

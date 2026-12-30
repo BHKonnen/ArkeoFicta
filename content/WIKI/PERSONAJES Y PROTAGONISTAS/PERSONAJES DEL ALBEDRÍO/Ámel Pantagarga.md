@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.931Z
-modified: 2026-12-22T11:39:11.369Z
-published: 2026-12-22T11:39:11.369Z
+modified: 2026-12-28T21:17:15.687Z
+published: 2026-12-28T21:17:15.687Z
+resumen: Mago de Primordia y antiguo compañero y rival de Mala Manzana.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -15,20 +16,18 @@ related_characters:
   - "[[Selune Enneangeli]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Ámel Pantagarga
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/2e412a9a-3ad5-4a72-9242-5b8ef412769b.png|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/2e412a9a-3ad5-4a72-9242-5b8ef412769b.png|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > |**Nombre completo**|Ámel Pantagarga|
 > |**Especie**|Elfo|
 > |**Edad**|Más de 6.000 años|
@@ -39,14 +38,13 @@ related_characters:
 > |**Estado**|Último miembro del Camino de Eru original en Ellea|
 > |**Reconocimiento**|Uno de los magos más influyentes de Primordia|
 > |**Apariciones destacadas**|Guerra por la Vida, Convención M4GÍ4S EL AQUELARRE y Estatuto de la CHISPA|
-
 # Ámel Pantagarga
 
 ## Biografía
 
 Ámel Pantagarga es el mago más reconocido de toda Primordia y probablemente el más Influyente de todo Ellea.  Este elfode la tierra de aspecto demacrado y carácter solitario, ha dedicado buena parte de sus más de seis mil años de vida al estudio de la **Transmutación** y la **Mejanomagëia**, disciplina centrada en la transformación de objetos mundanos y el aprovechamiento de artefactos mágicos.
 
-Su posición dentro de la historia de la magia académica es excepcional, y se le atribuye ser uno de los principales contibuidores al desarrollo de la [[Teoría Mnemónica]] Ámel es el último miembro conocido en Ellea del Camino de Eru original, manteniendo así el prestigiosísimo título de **Primer Maestro de la Transmutación**.
+Su posición dentro de la historia de la magia académica es excepcional, y se le atribuye ser uno de los principales contibuidores al desarrollo de la [[Teoría Mnemónica]] Ámel es el último miembro conocido en Ellea del Camino de Eru original, manteniendo así el prestigiosísimo título de **Primer Maestro de la Transmutación**. 
 
 ### La Guerra por la Vida
 
@@ -66,7 +64,8 @@ A lo largo de su vida ha acumulado un extenso legado de descubrimientos, aprend�
 
 Durante la **745.ª edición de M4GÍ4S EL AQUELARRE**, imparte una clase magistral dedicada a la Mejanomagëia y la Transmutación. La convención se celebra en el pecio de _La Niña_ durante la tercera semana del primer mes del año, y reúne a algunas de las figuras más reconocidas del panorama mágico de Primordia.
 
-En esta edición comparte cartel con otros destacados eruditos y especialistas arcanos, entre ellos [[Ergonomía Sincera]],[[Soplillo el encantador]]], [[Mirha y Margoth]], [[Aranceli]] y [[Menos-0]]
+En esta edición comparte cartel con otros destacados eruditos y especialistas arcanos, entre ellos [[Ergonomía Sincera]],[[Soplillo el encantador]], [[Mirha y Margoth]], [[Aranceli]] y [[Sub Zero|Menos-0]]
+
 
 ## Legado y Aportaciones
 
@@ -77,13 +76,16 @@ Con más de seis mil años de experiencia, Ámel Pantagarga representa un víncu
 - Descubridor de "Los Perros" o "Zorrolobos" Tiene un "Zorrolobo" llamado "Libro"
 - Se lea tribuye el establecimiento académico del campo de la [[Mejanomageia]]
 - Se le atribuye la educación de infinidad de alumnos, entre lo más destacados [[Selune Enneangeli]]
-- Hechizos que se le atribuyen:
-  - Passwall
-  - varias versiones simplificadas de fetherfall
-  - varias versiones simplificadas de heatmetal
-  - Ámel Second Nature
-  - Terramorf
-  - Matter Mitossis
-  - Ideaweight
-  - Metalmemory
-  - Imposible Geometry
+- Hechizos que se le atribuyen: 
+	- Passwall
+	- varias versiones simplificadas de fetherfall 
+	- varias versiones simplificadas de heatmetal
+	- Ámel Second Nature
+	- Terramorf
+	- Matter Mitossis
+	- Ideaweight
+	- Metalmemory
+	- Imposible Geometry
+
+
+

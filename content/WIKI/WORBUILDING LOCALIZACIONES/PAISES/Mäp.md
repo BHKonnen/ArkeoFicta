@@ -19,13 +19,14 @@ related_characters:
   - "[[Reocardo de Mäp]]"
 ---
 
+
 # Mäp
 
 **Mäp** es una gran planicie situada al suroeste del [[El Mar del Albedrío|Mar del Albedrío]]. Su territorio estuvo organizado como archiardunado asociado a [[Iserb]] y es conocido por sus abundantes tierras de cultivo y sus exportaciones de grano.
 
 ## Situación y geografía
 
-La región limita al oeste con las montañas Tikar y con los barrancos del Río Teñido, al norte con la península de Iserb y al este con el Mar del Albedrío.
+La región limita al oeste con las montañas Tikar y con los barrancos del Río Teñido, al norte con la península de Iserb y al este con el Mar del Albedrío. 
 
 Mäp fue originalmente una región muy boscosa. Los invasores seleuces la conocían como el **Borde del Mapa**. Durante la tercera campaña imperial, la [[Campaña de los campos de Mäp|campaña de los campos de Mäp]] devastó sus bosques y, después, [[La Gran Deflagración|la Gran Deflagración]] los destruyó y abrasó. Hoy, junto a sus campos de cultivo, la región está marcada por las rocas ígneas y el cristal de roca que dejó la explosión.
 
@@ -35,4 +36,7 @@ La fortaleza de **Punto Cráter** es el centro de Mäp. Entre las otras poblacio
 
 ## Situación política actual
 
-La crisis política enfrentó a su antiguo dirigente, [[Reocardo de Mäp]] y a su familia con el [[Wën Wïtan Wämot|Wämot]] y el [[El Dodecádron|Dodecadrón]]. Tras la caída del antiguo orden, [[Puerto de Mäp]] proclamó la [[Nueva República de Mäp]]. El territorio sigue dividido entre fuerzas republicanas y los leales a [[Iserb]] . Mientras todas las comunidades se vena fectadas por la llegada de refugiados, desde las Montañas Tikar.
+La crisis política enfrentó a su antiguo dirigente, [[Reocardo de Mäp]] y a su familia con el [[Wën Wïtan Wämot|Wämot]] y el [[El Dodecádron|Dodecadrón]]. Tras la caída del antiguo orden, [[Puerto de Mäp]] proclamó la [[Nueva República de Mäp]]. El territorio sigue dividido entre fuerzas republicanas y los leales a [[Iserb]] . Mientras todas las comunidades se vena fectadas por la llegada de refugiados, desde las Montañas Tikar. 
+ 
+
+

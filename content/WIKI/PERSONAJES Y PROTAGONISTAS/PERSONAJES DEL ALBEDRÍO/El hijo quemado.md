@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.406Z
-modified: 2026-11-12T13:41:59.967Z
-published: 2026-11-12T13:41:59.967Z
+modified: 2026-12-28T17:37:22.522Z
+published: 2026-12-28T17:37:22.522Z
+resumen: Personaje del Albedrío vinculado a Mercucho Arjenso.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -19,41 +20,9 @@ related_entries: []
 | Atributo | Detalle |
 | --- | --- |
 | **Nombre completo** | El hijo quemado |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Personaje del Albedrío vinculado a Mercucho Arjenso.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Mercucho Arjenso]]

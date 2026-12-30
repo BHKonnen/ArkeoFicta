@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-01T14:49:48.694Z
-modified: 2026-12-01T14:59:42.897Z
-published: 2026-12-01T14:59:42.897Z
+modified: 2026-12-24T12:04:00.248Z
+published: 2026-12-24T12:04:00.248Z
 topic: historia
 multi_tag:
   - Cronología
@@ -24,6 +24,7 @@ related_locations:
 related_characters: []
 ---
 
+
 # Edad de la Primordia Imperial
 
 **800 a 1415 DE · 982 a 1597 CMA**
@@ -38,6 +39,7 @@ Las campañas de Seleuce transforman ciudades, rutas y poderes del litoral; la p
 
 ### Los años de la Primordia Imperial · 800–1415 DE · 982–1597 CMA
 
+
 - **800 DE · 982 CMA — [[Primera Campaña Imperial]]** · Guerra. Seleuce inicia la invasión y toma el Acueducto y las estepas.
 - **c. 825 DE · c. 1007 CMA — [[Segunda Campaña Imperial]]** · Guerra. La caída de Brotante y el incendio de la costa oriental desplazan a sus poblaciones.
 - **889 DE · 1071 CMA — [[Refundación de La Compañía del Canal]]** · Instituciones. Seleuce refunda la C.C.O. para sostener su corredor estratégico.
@@ -49,6 +51,6 @@ Las campañas de Seleuce transforman ciudades, rutas y poderes del litoral; la p
 - **Desde c. 980 DE · c. 1162 CMA — [[Retirada de las Tropas Imperiales]]** · Retirada. El Imperio repliega sus tropas durante siglos, aunque conserva la bahía de las Repúblicas.
 - **c. 1100 DE · c. 1282 CMA — [[Expulsión de los Seguidores del Rescoldeciente]]** · Religión. Las expulsiones dispersan a los seguidores del Rescoldeciente por las comunidades portuarias.
 - **c. 1265–1415 DE · c. 1447–1597 CMA — [[Coalición de la Mahan Xi]]** · Reconquista. El Wämot recupera el núcleo del Mar del Albedrío durante casi siglo y medio de guerra.
-- **c. 1415 DE · c. 1597 CMA — [[Asesinato de la Mahan Xi]]** · Asesinato. El Imperio asesina a Xi y detiene el avance de la reconquista.
-- **c. 1415 DE · c. 1597 CMA — [[Asesinato de la Mahan Neïde]]** · Asesinato. El Wämot asesina a la sucesora de Xi, cerrando la edad con otra ruptura política.
+- **c. 1415 DE · c. 1597 CMA — [[Asesinato de la Mahan Xi]]** · Asesinato. La muerte de Xi detiene la reconquista. El Wämot acusa al Imperio, aunque la hipótesis más verosímil implica a miembros de la propia asamblea.
+- **c. 1415 DE · c. 1597 CMA — [[Asesinato de la Mahan Neöde]]** · Asesinato. Neöde pone fin a la tercera campaña imperial. El Wämot la asesina en público y el juicio amañado contra ella disuelve la coalición de Xi.
 - **1415 DE · 1597 CMA — Fin de la Edad de la Primordia Imperial** · Transición. El Imperio conserva la bahía de las Repúblicas, pero pierde el control del núcleo de Primordia.

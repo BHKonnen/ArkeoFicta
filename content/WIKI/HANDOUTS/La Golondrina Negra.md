@@ -4,10 +4,11 @@ aliases:
   - Golondrina Negra
   - Hoja de barco de los Peregrinos Sordos
 created: 2026-11-30T08:13:29.833Z
-modified: 2026-12-22T11:39:33.795Z
-published: 2026-12-22T11:39:33.795Z
+modified: 2026-12-28T17:37:22.450Z
+published: 2026-12-28T17:37:22.450Z
 tags:
-  - "#handouts"
+  - handouts
+resumen: Ficha naval de La Golondrina Negra con sus maniobras, armamento y puestos de combate.
 handout_type: ficha-de-barco
 campana:
   - albedrio
@@ -27,6 +28,7 @@ related_groups:
   - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 related_entries: []
 ---
+
 
 # La Golondrina Negra
 
@@ -119,7 +121,7 @@ Prueba enfrentada. Si la nave abordada gana, recupera 10 pies de velocidad.
 
 ### Plato de elemental
 
-Una vez al día permite controlar e invocar un elemental de agua con el perfil de un _water weird_.
+Una vez al día permite controlar e invocar un elemental de agua con el perfil de un *water weird*.
 
 ### Mascarón vistoso
 
@@ -162,4 +164,4 @@ La información obtenida puede incluir:
 - actividad notable, carga, acompañantes o daños;
 - un rumor o leyenda.
 
-#handouts
+#handouts 

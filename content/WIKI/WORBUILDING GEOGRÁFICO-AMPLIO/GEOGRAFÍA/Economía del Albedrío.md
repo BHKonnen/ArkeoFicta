@@ -2,8 +2,8 @@
 publish: true
 title: Economía del Albedrío
 created: 2026-12-02T10:52:45.173Z
-modified: 2026-12-22T11:39:46.410Z
-published: 2026-12-22T11:39:46.410Z
+modified: 2026-12-28T13:13:11.529Z
+published: 2026-12-28T13:13:11.529Z
 resumen: Especialización de las ciudades, rutas comerciales y dependencias de abastecimiento en el Mar del Albedrío.
 topic: sociedad
 campana:
@@ -13,6 +13,7 @@ related_entries:
   - "[[Ciudades del Albedrío]]"
   - "[[El Acueducto]]"
 ---
+
 
 # Economía del Albedrío
 
@@ -46,16 +47,16 @@ Las subregiones costeras se presentan en el orden de la ficha [[El Mar del Albed
 
 | Región                              | Producción y especialización                                                                     | Dependencias y papel comercial                                                                                                                                                         |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Golfo de Pikunpalde**             | Madera, piedra y pieles del norte.                                                               | La madera del norte abastece, entre otros compradores, a los astilleros de [[Puerto Esmeralda]].                                                                                       |
+| **[[Golfo de Pikunpalde]]**             | Madera, piedra y pieles del norte.                                                               | Las villas madereras talan grandes extensiones de los bosques del norte para abastecer, entre otros compradores, a los astilleros de [[Puerto Esmeralda]].                                                                                       |
 | **Alta Costa Norte**                | Seda, otros textiles, criaturas y maderas exóticas.                                              | Tiene poca población y carece de puertos principales.                                                                                                                                  |
-| **Península de las Brujas**         | Objetos mágicos, artículos de lujo, papel y formación de magos.                                  | [[Wen-Waipo\|Waipo]] concentra la oferta de productos mágicos de la que dependen otros puertos. La fabricación de papel es una de sus principales industrias.                          |
+| **[[Península de las Brujas]]**         | Objetos mágicos, artículos de lujo, papel y formación de magos.                                  | [[Wen-Waipo\|Waipo]] concentra la oferta de productos mágicos de la que dependen otros puertos. La fabricación de papel es una de sus principales industrias.                          |
 | **Alta Costa Sur**                  | Constructos y cultivos en las grandes extensiones agrícolas de la C.C.O. cercanas al Acueducto.  | La Compañía del Canal Occidental controla este tramo costero. [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] recibe mercancías del exterior y exporta constructos por el corredor del [[El Acueducto\|Acueducto]]. |
 | **Costa de Pantarrota**             | Metales y piedras preciosas, y buenas aguas para la pesca.                                       | Es una costa casi deshabitada, con ruinas y sin puertos. Pocas expediciones se aventuran en ella.                                                                                      |
 | **Orillas Ponzoñosas**              | Venenos, perfumes esclavos, bienes esotéricos y especias del sur.                                | También circulan mercancías ilícitas. [[Wën Wabät\|Wën Wäbat]] destaca por la producción de venenos.                                                                                   |
 | **Verde Bahía**                     | Pesca abundante en una región de escasos recursos económicos.                                    | Por la bahía salen los alimentos de [[Mäp]] y entran la plata de las Tikar y mercancías de la bahía Añil. [[Wën-Wareni]], la Ciudad de los Puentes, es el nexo de esos flujos.         |
-| \*\*[[Península de Iserb]] \*\*         | Estampas, iconos religiosos e incienso. Iserb también forma clérigos que parten a otros lugares. | La península y la ciudad absorben grandes cantidades de recursos, en especial alimentos procedentes de Mäp.                                                                            |
+| **[[Península de Iserb]] **         | Estampas, iconos religiosos e incienso. Iserb también forma clérigos que parten a otros lugares. | La península y la ciudad absorben grandes cantidades de recursos, en especial alimentos procedentes de Mäp.                                                                            |
 | **Archipiélago de las Vituperinas** | Cocos y ron.                                                                                     | La producción es escasa y la piratería tiene una presencia destacada.                                                                                                                  |
-| **Lagunas de Nadie**                | Servicios mercenarios,  bebidas alcohólicas, y contrabando.                                      | La región está bajo control pirata. Su potencial económico supera la prosperidad que ha alcanzado.                                                                                     |
+| **[[Laguna de Nadie]]**                | Servicios mercenarios,  bebidas alcohólicas, y contrabando.                                      | Las bandas piratas se reparten el control de la región sin que ninguna la domine por completo. Su potencial económico supera la prosperidad que ha alcanzado.                                                                                     |
 | **[[Mäp]]**                         | Hortalizas, carnes y otros alimentos.                                                            | Es el principal productor y proveedor de alimentos del Albedrío. La interrupción de sus embarques expone a los puertos compradores al desabastecimiento.                               |
 
 ## Rutas y mercados

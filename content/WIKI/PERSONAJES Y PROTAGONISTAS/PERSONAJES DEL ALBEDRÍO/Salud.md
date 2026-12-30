@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:20.733Z
-modified: 2026-12-22T11:37:56.051Z
-published: 2026-12-22T11:37:56.051Z
+modified: 2026-12-28T17:37:22.598Z
+published: 2026-12-28T17:37:22.598Z
+resumen: Personaje vinculado a los Piratas Morados y a Chef.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -15,56 +16,23 @@ related_events: []
 related_entries: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Salud
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/aae0b62a-8bd3-4501-b87e-c8df62cc6257.png|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/aae0b62a-8bd3-4501-b87e-c8df62cc6257.png|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Nombre completo** | Salud |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Personaje vinculado a los Piratas Morados y a Chef.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Piratas Morados]]
+- [[Chef]]

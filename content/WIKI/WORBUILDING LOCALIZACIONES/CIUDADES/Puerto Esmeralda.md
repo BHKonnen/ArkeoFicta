@@ -4,8 +4,8 @@ aliases:
   - Wën-Waripe
   - Ciudad del Guardián del Norte
 created: 2026-11-13T11:04:07.217Z
-modified: 2026-11-21T19:37:16.143Z
-published: 2026-11-21T19:37:16.143Z
+modified: 2026-12-28T13:00:19.300Z
+published: 2026-12-28T13:00:19.300Z
 resumen: Puerto y astillero principal del norte del Albedrío.
 topic: geobiologia
 multi_tag:
@@ -24,20 +24,19 @@ related_characters:
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # Puerto Esmeralda
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Wën-Waripe,Ciudad del Guardián del Norte |
 > | **Tipo de ciudad** | Puerto mayor y astillero |
 > | **Población** | 750 000 habitantes |
 > | **Región** | Norte del Albedrío, crestas de la Gran Antibahía |
-> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
+> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md\|Princesa Olruth Esmeralda Waripe]] |
 > | **Tipo de gobierno** | Principado del [[Wën Wïtan Wämot]] |
 > | **Grupos relacionados** |  |
-> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md|Princesa Olruth Esmeralda Waripe]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olruth Esmeralda Waripe.md\|Princesa Olruth Esmeralda Waripe]] |
 
 # Puerto Esmeralda
 
@@ -54,7 +53,7 @@ location_type: city
 
 ## Resumen
 
-Puerto Esmeralda es el puerto y astillero más importante del norte del Albedrío. Su industria naval abastece tanto a las flotas mercantes como a los principados del Wämot.
+Puerto Esmeralda es el puerto y astillero más importante del norte del Albedrío. Sus astilleros reciben madera de los bosques del [[Golfo de Pikunpalde]]. Su industria naval abastece tanto a las flotas mercantes como a los principados del Wämot.
 
 ## Localización y gobierno
 
@@ -68,10 +67,10 @@ Se levanta sobre las crestas de la Gran Antibahía. La princesa Olruth Esmeralda
 ## Barrios y sitios notables
 
 - Astilleros y dependencias del Gran Gremio de Astilleros.
-- Dependencias del Gran Gremio de Cartógrafos.
+- Dependencias del [[Gran Gremio de Cartógrafos]].
 
 ## Historia y relaciones
 
 - La Hegemonía Presburriana.
 - El Gran Gremio de Astilleros.
-- El Gran Gremio de Cartógrafos.
+- El [[Gran Gremio de Cartógrafos]], fundado por el Imperio Seleuce.

@@ -24,20 +24,19 @@ related_characters:
 location_type: city
 ---
 
+
 > [!infobox]
->
 > # Wën-Wareni
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Alias** | Ciudad de los Puentes |
 > | **Tipo de ciudad** | Principado |
 > | **Población** | Aproximadamente 90.000 habitantes |
 > | **Región** | Suroeste del Mar del Albedrío, cañón del río El-oyd |
-> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md|Princesa Olga Oro Oloid]] |
+> | **Gobernante** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md\|Princesa Olga Oro Oloid]] |
 > | **Tipo de gobierno** | Principado de la dinastía Oro Oloid, integrante del [[Wën Wïtan Wämot]] |
-> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md|Wën Wïtan Wämot]] |
-> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md|Princesa Olga Oro Oloid]] |
+> | **Grupos relacionados** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Wën Wïtan Wämot.md\|Wën Wïtan Wämot]] |
+> | **PNJ relacionados** | [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Princesa Olga Oro Oloid.md\|Princesa Olga Oro Oloid]] |
 
 # Wën-Wareni
 
@@ -61,13 +60,17 @@ Wën-Wareni se alza sobre los puentes que cruzan los cañones del río Oloid. Su
 La información conservada la sitúa junto al río Oloid. La gobierna la dinastía Oro Oloid bajo la princesa Olga Oro Oloid.
 La ciudad se encuentra en el suroeste del Mar del Albedrío, a menos de un centenar de kilómetros de la Bahía Verde. El río El-oyd atraviesa las tierras arcillosas hasta el mar, formando un cañón profundo; Wën-Wareni ocupa uno de sus pasos más estrechos.
 
+
 ## Exportaciones y actividad
 
+
 Wareni es el principal paso desde el suroeste de Primordia hacia Iserb. Por la ciudad pasan la Travesía de las Estrellas y la Travesía Fría, que continúa hacia Mäp. Los puentes cobran peaje y los ingresos del paso han hecho de la familia Oro Oloid la más rica de Primordia.
+
 
 ## Barrios y sitios notables
 
 Toda la ciudad está construida sobre los numerosos puentes que cruzan el cañón. El puente principal, controlado por la princesa, es una gran estructura de piedra gris: la más ancha y transitada de la ciudad. Cuenta con cuatro torres, dos en cada extremo.
+
 
 ## Historia y relaciones
 

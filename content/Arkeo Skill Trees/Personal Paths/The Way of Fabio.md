@@ -1,12 +1,17 @@
 ---
 publish: true
+created: 2026-12-16T18:52:04.666Z
+modified: 2026-12-28T17:37:22.483Z
+published: 2026-12-28T17:37:22.483Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Fabio’s personal skill tree and the Paparazzo path.
 ---
+
 # The Way of Fabio
 
-[[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]] · [[PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente|Fabio Valente]]
+[[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]] · [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Fabio Valente|Fabio Valente]]
 
 **Personal Paths** · Bard
 

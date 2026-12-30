@@ -24,6 +24,7 @@ related_entries:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
 ---
 
+
 # Las Mahans
 
 ### Ficha de concepto
@@ -35,11 +36,12 @@ related_entries:
 | **Función tradicional** | Mediación entre círculos , espíritus y comunidades mortales          |
 | **Ámbito**              | Cultos elementales, y entornos naturales de Primordia                |
 
+
 ### Descripción general
 
 Los **Mhans**, también llamados **Mahans**, son individuos y figuras religiosas o mediums que existen desde la antigüedad en Ellea, partícularmente en el Continente de Primordia. Actuan como nexo entre lo espiritual y lo terrenal, entre lo terrenal y lo espiritual. Su autoridad les permite  ejercer de árbitros entre los numerosos cónclaves y círculos políticos como representantes de la tierra misma.
 
-En la tradición náutica del [[El Mar del Albedrío|Mar del Albedrío]], los términos _maham_ y _mhan_ también designan a guardianes, chamanes y narradores orales. Sus testimonios son una fuente relevante para cartografiar monstruos, leyendas y particularmente la conexión con los [[ngen]] y [[Genius Locci]]
+En la tradición náutica del [[El Mar del Albedrío|Mar del Albedrío]], los términos *maham* y *mhan* también designan a guardianes, chamanes y narradores orales. Sus testimonios son una fuente relevante para cartografiar monstruos, leyendas y particularmente la conexión con los [[ngen]] y [[Genius Locci]]
 
 ---
 
@@ -65,16 +67,17 @@ Se enfrentó al Emperador en combate singular y selló la mayoría de rutas y ru
 
 La Mhan Neöde era la sucesora de la Mhan-Chi, tras el supuesto asesinato de Chi, ella misma fue asesinada, y su cuerpo desmembrado. Se le atribuye el asesinato a miembros en descontento con el poder de la orden del [[Wën Wïtan Wämot|WënWïtanWämot]]
 
+
 #### Mhan Beb
 
-Mhan Beb es una dríade vinculada al _genius loci_ del Árbol de la Alegría. Habita en la selva de la Alegría de la Sombra, en la Alta Costa, donde ejerce como guardiana de su espíritu tutelar.
+Mhan Beb es una dríade vinculada al *genius loci* del Árbol de la Alegría. Habita en la selva de la Alegría de la Sombra, en la Alta Costa, donde ejerce como guardiana de su espíritu tutelar.
 
 #### [[Mahan Día]]
 
-Mahan Día es una dríade de fuego y miembro de la tripulación de los [[Piratas Morados]], a bordo del _Príncipe Púrpura_. Después de que la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] incendiara su bosque natal, su _genius loci_ se fusionó con el espíritu de la nave.
+Mahan Día es una dríade de fuego y miembro de la tripulación de los [[Piratas Morados]], a bordo del *Príncipe Púrpura*. Después de que la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] incendiara su bosque natal, su *genius loci* se fusionó con el espíritu de la nave.
 
 ---
 
 ### Legado cultural
 
-Aunque la autoridad política de los Mhans se ha debilitado, el término conserva un peso ritual y cultural. Se emplea para reconocer a quienes custodian la memoria oral, interpretan señales espirituales o mantienen vínculos con un territorio y sus presencias sobrenaturales. En este sentido, el legado de los Mhans sobrevive ya sea dentro de Iserb o en las tierras aún salvajes de Primordia.
+Aunque la autoridad política de los Mhans se ha debilitado, el término conserva un peso ritual y cultural. Se emplea para reconocer a quienes custodian la memoria oral, interpretan señales espirituales o mantienen vínculos con un territorio y sus presencias sobrenaturales. En este sentido, el legado de los Mhans sobrevive ya sea dentro de Iserb o en las tierras aún salvajes de Primordia. 

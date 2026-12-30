@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Pluralismo mágico
 created: 2026-11-25T18:16:10.632Z
-modified: 2026-11-25T18:58:51.880Z
-published: 2026-11-25T18:58:51.880Z
+modified: 2026-12-28T17:40:02.394Z
+published: 2026-12-28T17:40:02.394Z
 resumen: Corriente artística que sostiene que los fenómenos llamados mágicos no comparten necesariamente un origen o naturaleza común.
 topic: conocimientos
 multi_tag:
@@ -20,11 +20,12 @@ related_entries:
   - "[[Soplillo el encantador]]"
 ---
 
+
 # Pluralismo
 
 El **Pluralismo** es una corriente de las [[Escuelas Artísticas de la Magia]] que rechaza la necesidad de una teoría única capaz de explicar todas las manifestaciones mágicas. Considera que "magia" puede ser un nombre compartido para fenómenos de naturaleza, origen y funcionamiento distintos.
 
-Frente a la búsqueda de una explicación unificada de la [[Teoría Mnemónica]] y el [[El Camino de Eru|Camino de Eru]], los pluralistas defienden teorías parciales, provisionales y adecuadas a cada clase de fenómeno.
+Frente a la búsqueda de una explicación unificada de la [[Teoría Mnemónica]] y el [[WIKI/WORBUILDING MAGIA/Escuelas de la Magia/Camino de Eru|Camino de Eru]], los pluralistas defienden teorías parciales, provisionales y adecuadas a cada clase de fenómeno.
 
 > _«Haber dado el mismo nombre a dos cosas no las convierte en la misma cosa»._
 

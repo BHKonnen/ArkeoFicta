@@ -3,8 +3,9 @@ publish: true
 aliases:
   - Altano Parraverde
 created: 2026-02-08T17:05:38.755Z
-modified: 2026-12-22T11:39:34.184Z
-published: 2026-12-22T11:39:34.184Z
+modified: 2026-12-28T17:37:22.674Z
+published: 2026-12-28T17:37:22.674Z
+resumen: Personaje de los Peregrinos Sordos originario del Imperio Seleuce.
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -12,6 +13,7 @@ campana:
 related_groups:
   - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 ---
+
 
 # Altano Parraverde
 
@@ -24,3 +26,8 @@ related_groups:
 | **Compañía** | [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] |
 | **Presencia en campaña** | Integrante del grupo reunido en Marabella en 3033 C.S. |
 | **Rasgo documentado** | Conocimiento religioso y capacidad para detectar enfermedades mágicas |
+
+
+
+  
+  

@@ -1,10 +1,15 @@
 ---
 publish: true
+created: 2026-12-13T12:05:39.976Z
+modified: 2026-12-30T12:35:11.894Z
+published: 2026-12-30T12:35:11.894Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
   - maneuver-map
+resumen: Combat maneuvers and the rules for using superiority dice.
 ---
+
 # Maneuvers
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

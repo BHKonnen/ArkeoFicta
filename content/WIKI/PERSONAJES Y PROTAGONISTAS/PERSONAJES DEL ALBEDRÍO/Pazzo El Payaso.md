@@ -15,19 +15,19 @@ related_groups:
   - "[[La Banda del Segundo Rey]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Pazzo El Payaso
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/8d0ee2c8-0eda-4cbb-a8cc-10099f7bc9b3.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
-
 # Pazzo El Payaso
+
+
+

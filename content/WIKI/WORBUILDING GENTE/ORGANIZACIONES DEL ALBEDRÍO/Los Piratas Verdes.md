@@ -41,6 +41,7 @@ related_groups:
 
 Los **Piratas Verdes** son una banda corsaria más grande en el [[Mar del Albedrío]].  Su capitán [[Gran Capitán Barba Ciprés|Barba Cipres]]  es uno de los capitanes pirata más temidos y respetados con una flota estimable a su servicio de unos 60-120 navíos. Los verdes son toda una institución política que controla desde su base en la isla de [[Tarrade]] grandes extensiones de la conocída como [[Bahía Verde]] y el sur del Albedrío.
 
+
 ## Integrantes conocidos
 
 | Integrante | Función o relación conocida |
@@ -54,22 +55,21 @@ Los **Piratas Verdes** son una banda corsaria más grande en el [[Mar del Albedr
 
 ### [[El Segmento de Sangre]]
 
-El segmento de sangre es en la práctica o era, el brazo político, ideológico y militar en tierra de los piratas verdes, aunque representan una tradicción religiosa muy anterior los verdes y el segmento han encontrado en la rivalidad a la CCO a los Rojos y en la defensa de los derechos de los [[Donari]] una fuerte alianza.
+El segmento de sangre es en la práctica o era, el brazo político, ideológico y militar en tierra de los piratas verdes, aunque representan una tradicción religiosa muy anterior los verdes y el segmento han encontrado en la rivalidad a la CCO a los Rojos y en la defensa de los derechos de los [[Donari]] una fuerte alianza.  
 
 ### [[Piratas Rojos]]
 
-La rivalidad entre rojos y verdes se extiende desde hace más de tres décadas algunos incluso dice que  antes, cuando los capitanes de ambas bandas, Barba Cipress, e Isabel Bellona se enfrentaron durante la disolución de la Banda de Gonsalo. La capitana Bellona ha sido un  azote constante de las flotas verdes, e incluso ciertas voces la consideran responsable del único hijo de Barba Ciprés.
+La rivalidad entre rojos y verdes se extiende desde hace más de tres décadas algunos incluso dice que  antes, cuando los capitanes de ambas bandas, Barba Cipress, e Isabel Bellona se enfrentaron durante la disolución de la Banda de Gonsalo. La capitana Bellona ha sido un  azote constante de las flotas verdes, e incluso ciertas voces la consideran responsable del único hijo de Barba Ciprés. 
 
 ## Actividad reciente
 
 ### Conflicto con la C.C.O.
 
-Los artículos del _Escriba del Peregrino_ describen un conflicto abierto entre la C.C.O., los Verdes y otras facciones de Iserlohn, con rutas marítimas del Albedrío sur bajo amenaza.
+Los artículos del *Escriba del Peregrino* describen un conflicto abierto entre la C.C.O., los Verdes y otras facciones de Iserlohn, con rutas marítimas del Albedrío sur bajo amenaza.
 
 ### Ataque de Brotante
 
 La prensa atribuye a Amilwa, presentada como miembro de los Verdes, el atentado con [[Manglar Homicida]] que dañó el puerto de [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima]] y precipitó el final de las conversaciones de paz entre la C.C.O. y el [[El Segmento de Sangre|Segmento de Sangre]].
-
 ### Bandas notorias
 
 Los Verdes reúnen bandas independientes bajo la autoridad del [[Gran Capitán Barba Ciprés]], cuyo barco es [[El Gran Mader de Balsa]]. Entre las tripulaciones y capitanes vinculados a la coalición se encuentran:
@@ -80,7 +80,9 @@ Los Verdes reúnen bandas independientes bajo la autoridad del [[Gran Capitán B
 - [[Capitana Pirra]] y los piratas de [[Lavanda Esmeralda]].
 - [[Capitana Amigdalia]] y [[La Banda de las Lanzas]].
 
-## Rumores
+
+## Rumores 
 
 - Barba Ciprés y la Churchpol mantendrían acuerdos secretos que provocan tensiones y envidias entre otros piratas.
 - Ciprés tendría un hijo ilegítimo que sería la clave para encontrar un gran tesoro.
+

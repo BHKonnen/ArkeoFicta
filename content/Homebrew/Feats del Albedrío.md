@@ -4,13 +4,15 @@ aliases:
   - Albedrío Homebrew Feats
   - Dotes del Albedrío
 created: 2026-11-30T07:07:02.113Z
-modified: 2026-11-30T09:18:19.468Z
-published: 2026-11-30T09:18:19.468Z
+modified: 2026-12-28T17:37:22.440Z
+published: 2026-12-28T17:37:22.440Z
 tags:
   - Homebrew
+resumen: Catálogo de dotes del Albedrío con sus requisitos y efectos en partida.
 topic: reglas
 source_note: Notion importado
 ---
+
 
 # Feats del Albedrío
 
@@ -34,7 +36,6 @@ source_note: Notion importado
 ## Dotes mágicas
 
 #### Onomanthy Initiate
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
@@ -58,7 +59,6 @@ You can use Name of Revelation a number of times equal to your Proficiency Bonus
 ---
 
 #### Mnemónic Sense
-
 (_General Feat (Prerequisite: Level 4+, Ability to Cast at Least One Spell)_
 
 **Ability Score Increase**. Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
@@ -72,7 +72,6 @@ You can use Name of Revelation a number of times equal to your Proficiency Bonus
 ---
 
 #### Communion
-
 _General Feat (Prerequisite: Level 4+)_
 
 You have learned to petition the spirits, engen, djinn, echos, or genii loci, and ancient powers that dwell within the world. Through offerings and ritual, you can persuade a local entity to lend you some of its power.
@@ -120,7 +119,6 @@ If you knowingly break the agreement before fulfilling the demand, you lose the 
 ---
 
 #### Embodied Spellcraft
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence, Wisdom, Dexterity, or Charisma score by 1, to a maximum of 20.
@@ -134,7 +132,6 @@ _General Feat (Prerequisite: Level 4+)_
 ---
 
 #### Unorthodox Incantation
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
@@ -147,10 +144,11 @@ The replacement must be audible and must require the use of your voice. It can't
 
 **Lingering Resonance.** When you cast a spell with Verbal components, you can preserve its incantation as a lingering echo. Until the end of your next turn, you can reproduce the incantation as a Bonus Action to create an audible distraction. Choose a point you can see within 90 feet of you; the sound appears to originate from that point and lasts until the start of your following turn. One creature of your choice within 10 feet of that point has Disadvantage on its next Wisdom (Perception) check relying on hearing before the echo ends.
 
+  
+
 ---
 
 #### Unnatural Vessel
-
 _General Feat (Prerequisite: Level 4+)_
 
 You have invited a supernatural power to inhabit, alter, or temporarily reinforce your body. Your flesh becomes a vessel for a strength that does not belong to you.
@@ -164,6 +162,8 @@ You have invited a supernatural power to inhabit, alter, or temporarily reinforc
 - **Strength Beyond Flesh.** You have Advantage on Strength (Athletics) checks, and you count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. You have Advantage on Strength saving throws.
 
 **The Price of Flesh.** When you accept the augmentation, choose a physical or behavioural restriction imposed by the entity. Examples include being unable to eat cooked food, being compelled to sleep beneath the open sky, being unable to cross a threshold without permission, or being unable to refuse a direct challenge. The DM must approve a meaningful restriction. If you knowingly violate it, the augmentation ends until your next Long Rest.
+
+  
 
 ---
 
@@ -184,7 +184,6 @@ _General Feat (Prerequisite: Level 4+)_
 ---
 
 #### Fishing Rod Master
-
 _General Feat (Prerequisite: Level 4+, Dexterity 13+)_
 
 **Ability Score Increase.** Increase your Dexterity or Wisdom score by 1, to a maximum of 20.
@@ -205,7 +204,6 @@ You can use Dexterity instead of Strength for attack and damage rolls with this 
 ---
 
 #### Mirmidon Formation
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Strength or Constitution score by 1, to a maximum of 20.
@@ -217,7 +215,6 @@ _General Feat (Prerequisite: Level 4+)_
 ---
 
 #### Anti-Caster Drill
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Dexterity score by 1, to a maximum of 20.
@@ -231,7 +228,6 @@ You can use this benefit a number of times equal to your Proficiency Bonus, and 
 ---
 
 #### Entangling Specialist
-
 _General Feat (Prerequisite: Level 4+)_
 
 You have mastered the use of restraints and entangling weapons to disable dangerous opponents.
@@ -243,7 +239,6 @@ You have mastered the use of restraints and entangling weapons to disable danger
 ---
 
 #### Suppressing Fire
-
 _General Feat (Prerequisite: Level 4+)_
 
 You know how to use ranged attacks to disrupt enemy advances and protect your allies.
@@ -256,12 +251,15 @@ You can use this benefit only once per turn.
 
 **Pin Down**. When you hit a creature with a ranged weapon attack, you can reduce its Speed by 10 feet until the start of your next turn. You can use Pin Down a number of times equal to your Proficiency Bonus, regaining all expended uses when you finish a Long Rest. You can apply both benefits to the same hit.
 
+  
+
+  
+
 ## Dotes de los colores piratas
 
 ---
 
 #### Black Powder Initiate (Black)
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Dexterity or Constitution score by 1, to a maximum of 20.
@@ -291,7 +289,6 @@ You can use Arcane Salvager a number of times equal to your Proficiency Bonus, a
 ---
 
 #### Master of Parley (Purple)
-
 _General Feat (Prerequisite: Level 4+, Charisma or Wisdom 13+)_
 
 **Ability Score Increase.** Increase your Charisma or Wisdom score by 1, to a maximum of 20.
@@ -306,7 +303,9 @@ On a failed save, the creature agrees to a temporary truce lasting a number of r
 
 Creatures that succeed on the save are not bound by the truce. Participants can move, speak, negotiate, exchange objects and perform other non-hostile activities normally. The truce ends early for a participant if it or its allies take a hostile action against another participant. Once you use Call for Parley, you cannot use it again until you finish a Long Rest.
 
-**Words of Retreat**. When you or an ally say something that could provoke hostility, offend someone, or worsen an ongoing social interaction, you can use a Reaction to immediately rephrase or retract your last statement. You can then make a Charisma (Deception or Persuasion) check against the creature's passive Insight score. On a success, the creature dismisses the previous statement as a misunderstanding, joke, slip of the tongue, or deliberate exaggeration. It doesn't take offence or become hostile solely because of that statement.
+**Words of Retreat**. When you or an ally say something that could provoke hostility, offend someone, or worsen an ongoing social interaction, you can use a Reaction to immediately rephrase or retract your last statement. You can then make a Charisma (Deception or Persuasion) check against the creature's passive Insight score. On a success, the creature dismisses the previous statement as a misunderstanding, joke, slip of the tongue, or deliberate exaggeration. It doesn't take offence or become hostile solely because of that statement. 
+
+  
 
 ---
 
@@ -320,10 +319,10 @@ You gain proficiency with martial weapons, and one weapon mastery.
 
 **Turn the Blade**. When a creature you can see hits you with a melee attack while within your reach, you can take a Reaction to redirect its attack towards a creature within your reach. The attacker must make a Strength saving throw (DC 8 + your Proficiency Bonus + the stat increased by this feat). On a failed save, the attack targets a creature of your choice instead of you, using the original attack roll. The new target must be a legal target for the attack. You can use this reaction a number of times equal to your proficiency bonus.
 
+
 ---
 
 #### Gold-Toothed Gambler (Gold)
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Dexterity or Charisma score by 1, to a maximum of 20.
@@ -332,12 +331,13 @@ You gain proficiency with thieves tools, if you already have it you gain experti
 
 **Dirty Trick**. When a creature misses you with an attack roll, you can take a Reaction to attempt to steal an object from it. The target must be within your reach and must not be holding the object you attempt to steal; an accessible, unsecured object worn by the target is eligible. Make a Dexterity (Sleight of Hand) check contested by the target's Wisdom (Perception) check. On a success, you steal the chosen object, provided it can be carried in one hand and isn't secured to the target.
 
-**Pickpocket.** When you successfully steal an item using Sleight of Hand, you can immediately conceal it or replace it with a similar-sized item you are holding.
+**Pickpocket.** When you successfully steal an item using Sleight of Hand, you can immediately conceal it or replace it with a similar-sized item you are holding. 
+
+  
 
 ## Dotes de las princesas
 
 ## **Master of Disguise**
-
 _General Feat (Prerequisite: Level 4+, Charisma 13+)_
 
 **Ability Score Increase.** Increase your Dexterity, Intelligence, or Charisma score by 1, to a maximum of 20.
@@ -353,7 +353,6 @@ You can use Perfect Impersonation a number of times equal to your Proficiency Bo
 ---
 
 ## **Demagogue**
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence or Charisma score by 1, to a maximum of 20.
@@ -371,7 +370,6 @@ Once you use Incite Action, you can't use it again until you finish a Short or L
 ---
 
 ## **Favor Broker**
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.
@@ -389,7 +387,6 @@ You can use Call in a Favor a number of times equal to your Proficiency Bonus, r
 ---
 
 ## **Silver-Tongued Devil**
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence or Charisma score by 1, to a maximum of 20.
@@ -427,7 +424,6 @@ You can use Keeper's Intervention a number of times equal to your Proficiency Bo
 ---
 
 ## **Exploit Weakness**
-
 _General Feat (Prerequisite: Level 4+)_
 
 **Ability Score Increase.** Increase your Intelligence, Dexterity, or Wisdom score by 1, to a maximum of 20.
@@ -458,10 +454,11 @@ While the challenge lasts, you gain the following benefits, choose 1 benefit eac
 
 After you  issue a Formal Challenge, you can't use it again until you finish a Short or Long Rest.
 
+  
+
 ## Dotes de esgrima
 
 #### True Dream Initiate
-
 _General Feat (Prerequisite: Level 4+, Proficiency with a Finesse Weapon)_
 
 **Ability Score Increase.** Increase your Dexterity or Intelligence score by 1, to a maximum of 20.
@@ -493,7 +490,6 @@ You can use Vor und Nach a number of times equal to your Proficiency Bonus, rega
 ---
 
 ## Becküchner Initiate
-
 _General Feat (Prerequisite: Level 4+, Proficiency with Shortswords)_
 
 You have mastered the deceptive cuts, sudden changes of line, and close-quarter techniques of the Becküchner tradition. Every parry leaves another opening.
@@ -512,7 +508,17 @@ The target makes the normal saving throw against your Grapple or Shove. You must
 
 You can use Messer Wrestling once per turn.
 
+  
+
+  
+
+  
+
 ---
+
+  
+
+  
 
 ## Dotes de los tocados
 
@@ -585,6 +591,8 @@ Ability Score Increase. +1 to any asi , to a maximum of 20.
 **Emptiness Within**. You learn the Silence spell.
 
 Empty mnemónic circle. Choose a school of magic, you have advante on saves and resistance to spells of the choosen school.
+
+  
 
 Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you gain this feat).
 

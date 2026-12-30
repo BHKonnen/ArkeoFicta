@@ -20,6 +20,7 @@ related_entries:
   - "[[Ergonomía Sincera]]"
 ---
 
+
 # Holismo
 
 El **Holismo** es una corriente de las [[Escuelas Artísticas de la Magia]] que entiende cada manifestación mágica como parte de una red de relaciones más amplia. No niega necesariamente que exista una explicación común para la magia; cuestiona que un observador situado dentro de la realidad pueda abarcarla por completo.
@@ -41,8 +42,9 @@ El conocimiento de la totalidad exigiría conocer también al propio observador,
 Esta posición ha dado lugar a dos interpretaciones principales:
 
 - **Holismo epistemológico:** la magia podría poseer una explicación completa, pero ningún observador particular estaría en condiciones de alcanzarla.
-
+  
 - **Holismo ontológico:** las manifestaciones mágicas son inseparables de la totalidad de la realidad y pierden parte de su naturaleza cuando se estudian de manera aislada.
+
 
 El holismo mantiene ciertas afinidades con la Teoría Mnemónica. Ambas corrientes reconocen la importancia de las relaciones entre los acontecimientos y la posibilidad de que cambios aparentemente insignificantes tengan consecuencias sobre fenómenos distantes.
 

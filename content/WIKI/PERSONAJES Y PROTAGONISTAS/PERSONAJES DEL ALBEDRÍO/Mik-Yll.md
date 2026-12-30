@@ -4,8 +4,9 @@ aliases:
   - Myk Ill
   - Mik-Yll
 created: 2026-09-21T21:31:31.906Z
-modified: 2026-12-22T11:39:33.980Z
-published: 2026-12-22T11:39:33.980Z
+modified: 2026-12-28T17:41:28.555Z
+published: 2026-12-28T17:41:28.555Z
+resumen: Personaje jugador que se incorpora a los Peregrinos Sordos.
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -13,7 +14,7 @@ campana:
 related_characters:
   - "[[El Profeta]]"
   - "[[Obo]]"
-  - '[[Urbino Gonzzola "El Azote"]]'
+  - "[[Urbino Gonzzola El Azote]]"
 related_groups:
   - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 ---
@@ -31,3 +32,5 @@ related_groups:
 ### Presencia en la campaña
 
 Myk Ill se incorpora a los Peregrinos Sordos como personaje jugador. La bitácora consultada todavía no aporta detalles verificables sobre su procedencia, capacidades o trayectoria; esta página queda preparada para registrar su desarrollo en campaña.
+
+

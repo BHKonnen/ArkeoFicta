@@ -4,9 +4,9 @@ aliases:
   - Genius Locci
   - Genii locorum
 created: 2026-11-18T09:19:56.783Z
-modified: 2026-12-22T11:39:48.991Z
-published: 2026-12-22T11:39:48.991Z
-resumen: Espíritu vinculado de manera específica a un lugar o fenómeno natural.
+modified: 2026-12-28T11:23:27.314Z
+published: 2026-12-28T11:23:27.314Z
+resumen: Ngen de un lugar concreto.
 topic: conocimientos
 multi_tag:
   - religiones-e-ideologias
@@ -15,13 +15,11 @@ campana:
   - ellea-base
 ---
 
+
 # Genius Loci
 
-Un _genius loci_ es un espíritu asociado de manera específica a una tierra, un lugar o un fenómeno natural, al que cumple una función vinculada. El plural latino es _genii locorum_.
-
-En Ellea, los [[Djinn]] se entienden como espíritus elementales de esta clase. Su  también considerados un tipo de [[ngen]], espíritus relacionados con lugares y fenómenos naturales.
+Un *genius loci* es el [[ngen]] de un lugar concreto. El plural latino es *genii locorum*. También los *djinn* son *ngen*, con la particularidad de que se desplazan de un lugar a otro y suelen representar un fenómeno elemental.
 
 ## Véase también
 
-- [[Djinn]]
 - [[Glosario y desambiguaciones]]

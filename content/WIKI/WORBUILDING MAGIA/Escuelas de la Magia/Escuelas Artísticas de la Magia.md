@@ -18,15 +18,17 @@ related_entries:
   - "[[Magia]]"
 ---
 
+
 # Escuelas Artísticas de la Magia
 
-> _«Magia es magia»._
+> *«Magia es magia».*
 
 Las **Escuelas Artísticas de la Magia** reúnen un conjunto heterogéneo de tradiciones filosóficas, prácticas y corrientes de pensamiento que comparten una actitud semejante ante la magia, aunque sus posiciones puedan ser contradictorias y no exista una doctrina común que las reúna.
 
 La denominación de _artísticas_ procede de su concepción de la práctica mágica como una forma de expresión, interpretación o experiencia que no requiere necesariamente una explicación teórica completa. Esto no implica que sus seguidores rechacen el estudio académico, la experimentación o los descubrimientos de la [[Teoría Mnemónica]].
 
 La principal discrepancia con los arcanistas mnemónicos reside en la necesidad, posibilidad y utilidad de alcanzar una explicación unificada de la magia
+
 
 ## Una magia que se reconoce
 
@@ -55,7 +57,6 @@ Una persona puede hacer magia, pero también una roca, un paisaje, una canción,
 | [[Holismo]]           | Comprender completamente la magia exigiría comprender la totalidad de la realidad. |
 | [[Pragmatismo]]       | El valor del conocimiento mágico reside en su aplicación y experiencia.            |
 | [[Manifestacionismo]] | La magia es una manifestación inherente a la realidad.                             |
-
 ## El Principio del Perro Verde
 
 Las Escuelas Artísticas conceden especial importancia al [[Principio del Perro Verde]], pese a que su formulación procede de la Escuela Mnemónica.
@@ -63,14 +64,15 @@ Las Escuelas Artísticas conceden especial importancia al [[Principio del Perro 
 La aparición de resultados inesperados en procedimientos habitualmente fiables ha sido interpretada de distintas maneras:
 
 - Los intuicionistas consideran que el conocimiento formal de un procedimiento podría omitir elementos perceptibles mediante la experiencia.
-
+  
 - Los manifestacionistas cuestionan que la magia deba ajustarse necesariamente a la intención de quien la practica.
-
+  
 - Los pluralistas contemplan la posibilidad de que un mismo procedimiento intervenga sobre fenómenos de naturaleza diferente.
-
+  
 - Los holistas atribuyen las anomalías a relaciones con elementos de la realidad que han quedado fuera del estudio.
-
+  
 - Los pragmatistas consideran que la posibilidad de una anomalía debe incorporarse a la práctica, independientemente de que pueda explicarse su origen.
+  
 
 No existe una interpretación artística unificada del principio. Tampoco todos sus seguidores consideran que las anomalías constituyan una demostración del Principio de Indefinición.
 

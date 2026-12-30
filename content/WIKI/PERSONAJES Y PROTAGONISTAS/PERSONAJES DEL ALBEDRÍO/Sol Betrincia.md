@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:24.805Z
-modified: 2026-12-22T11:37:56.157Z
-published: 2026-12-22T11:37:56.157Z
+modified: 2026-12-28T17:37:22.607Z
+published: 2026-12-28T17:37:22.607Z
+resumen: Personaje vinculado a Eileen D. Betrincia y a Marril Dedadana.
 character_type: Mayor
 estado_vital: desconocido
 campana:
@@ -17,56 +18,25 @@ related_events: []
 related_entries: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Sol Betrincia
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/25bfe242-cb2c-4f02-8dc6-98d55a228a03.jpg|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/25bfe242-cb2c-4f02-8dc6-98d55a228a03.jpg|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
 > | **Tipo** | Mayor |
 > | **Nombre completo** | Sol Betrincia |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Personaje vinculado a Eileen D. Betrincia y a Marril Dedadana.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Eileen D. Betrincia]]
+- [[Marril Dedadana]]
+- [[Mön Vizardo]]
+- [[Selune Enneangeli]]

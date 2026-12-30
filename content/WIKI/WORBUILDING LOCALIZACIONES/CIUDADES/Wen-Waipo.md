@@ -5,8 +5,9 @@ aliases:
   - Wën-Waipo
   - Wën Waipo
 created: 2026-02-08T17:05:38.564Z
-modified: 2026-12-04T19:07:09.052Z
-published: 2026-12-04T19:07:09.052Z
+modified: 2026-12-28T17:43:09.228Z
+published: 2026-12-28T17:43:09.228Z
+resumen: Ciudad de las Brujas y principado electivo de la Alta Costa del Mar del Albedrío.
 city_type: Ciudad grande
 population: Aproximadamente 150.000 habitantes
 region: Península de las Brujas, Alta Costa del Mar del Albedrío
@@ -19,40 +20,41 @@ related_characters:
 location_type: city
 ---
 
+
+
 > [!infobox]
->
 > # Wën-Waipo
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Conocida como** | Ciudad de las Brujas |
 > | **Tipo** | Ciudad grande |
 > | **Población** | Aproximadamente 150.000 habitantes |
-> | **Región** | Península de las Brujas, Alta Costa del [[El Mar del Albedrío|Mar del Albedrío]] |
+> | **Región** | Península de las Brujas, Alta Costa del [[El Mar del Albedrío\|Mar del Albedrío]] |
 > | **Gobernante** | [[Princesa Amarantha Alabastro Espiral]] |
 > | **Gobierno** | Principado electivo |
 > | **Organización** | [[Wën Wïtan Wämot]] |
 
 # **Wen-Waipo**
-
 > [!info|bg-c-purple]-
 
 ## Consulta rápida
 
-Waipo, la Ciudad de las Brujas, es un principado electivo del Mar del Albedrío.
+Waipo, la Ciudad de las Brujas, es un principado electivo del Mar del Albedrío. La ciudad se alza en el extremo de la [[Península de las Brujas]].
 
 - [[#Quién ejerce la autoridad|¿Quién gobierna y administra la ciudad?]]
 - [[Universidad de la Luna Llena|¿Qué es la Universidad de la Luna Llena?]]
 - [[#Barrios y lugares destacados|¿Dónde están los barrios y lugares principales?]]
 - [[#Tiendas y servicios destacados|¿Dónde están las tiendas y los servicios?]]
 
-## DESCRIPCIÓN:
 
-La ciudad de Wen-Waipo también conocida como la "Ciudad de Las brujas" es la tercera ciudad más grande del Mar del Albedrío, en dirección opuesta a [[Iserb]] en el mar. La ciudad se encuentra en un promontorio o montaña que se eleva para enfrentar al mar que se extreña en forma de valle mientras enfrenta a la montaña, este angosto paso le da una defensa natural frente a los ataques. Aunque su principal defensa son los extensos bosques y selvas impenetrables a su alrededor. El elemento más llamativo de la ciudad son las colosales losas de jade negro y verde, gravadas con millares de nombres y lenguas distintas, que se encuentran por toda la ciudad en círculos concencéntricos.
+## DESCRIPCIÓN:
+ 
+ La ciudad de Wen-Waipo también conocida como la "Ciudad de Las brujas" es la tercera ciudad más grande del Mar del Albedrío, en dirección opuesta a [[Iserb]] en el mar. La ciudad se encuentra en un promontorio o montaña que se eleva para enfrentar al mar que se extreña en forma de valle mientras enfrenta a la montaña, este angosto paso le da una defensa natural frente a los ataques. Aunque su principal defensa son los extensos bosques y selvas impenetrables a su alrededor. El elemento más llamativo de la ciudad son las colosales losas de jade negro y verde, gravadas con millares de nombres y lenguas distintas, que se encuentran por toda la ciudad en círculos concencéntricos. 
+ 
 
 ## NOMBRE CEREMONIAL:
+La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Trono de Alabastro. La Gran Morada de los hojas del Éxodo, la Ciudad Sabia, Hija y sede la Luna Llena, Amiga del Oricalco, Regada con la Sangre de Mil Dinastías. Primero de los círculos.  Regalada por Wen como capital para sus enjoyadas y poderosas hijas. 
 
-La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Trono de Alabastro. La Gran Morada de los hojas del Éxodo, la Ciudad Sabia, Hija y sede la Luna Llena, Amiga del Oricalco, Regada con la Sangre de Mil Dinastías. Primero de los círculos.  Regalada por Wen como capital para sus enjoyadas y poderosas hijas.
 
 ## Quién ejerce la autoridad
 
@@ -83,7 +85,8 @@ La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Tr
 ### Otros lugares
 
 - **Puerto de la Media Luna:** acceso marítimo situado en una bahía flanqueada por dos brazos rocosos fortificados, con controles tarifarios estrictos.
-- **Puerta de Sangre:** zona estudiantil y de hospedaje para peregrinos. Su ubicación respecto a las murallas está pendiente de precisar.
+- **Puerta de Sangre:** zona estudiantil y de hospedaje para peregrinos.
+
 
 ## Tiendas y servicios destacados
 
@@ -95,9 +98,10 @@ La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Tr
 - **Torre del Cenit:** centro de investigación de magia astral y sede del Gremio de Astronavegantes de Waipo.
 - **Biblioteca de la Luna Llena:** biblioteca académica con colecciones mágicas y obras de acceso restringido.
 
-### Barrio de los Caballeros/ Harénes
 
-**Casa del Caballero y Barrio de los Caballeros/ Harénes:** antiguos espacios vinculados al servicio real, ocupados ahora en buena parte por tiendas y establecimientos de lujo bajo supervisión de la Casa Alabastro Espiral.
+###  Barrio de los Caballeros/ Harénes
+
+ **Casa del Caballero y Barrio de los Caballeros/ Harénes:** antiguos espacios vinculados al servicio real, ocupados ahora en buena parte por tiendas y establecimientos de lujo bajo supervisión de la Casa Alabastro Espiral.
 
 - **Mercado de las Siete Agujas:** mercado comercial y artesanal con talleres, puestos y establecimientos de los gremios.
 - **La Aguja de Plata:** ropa, bordados y accesorios encantados.
@@ -105,48 +109,37 @@ La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Tr
 - **El Taller del Tercer Trazo:** prótesis, constructos y herramientas articuladas.
 - **Poción y Media:** pociones, elixires y consumibles mágicos.
 - **Cristales de Luna:** joyería, gemas y componentes mágicos de alto valor.
-- **Cripta de los Nunca Muertos:** guarda registros de linajes, nombramientos, funcionarios y documentos administrativos.
+-  **Cripta de los Nunca Muertos:** guarda registros de linajes, nombramientos, funcionarios y documentos administrativos.
 - **Ministerio de la Continuidad:** centro administrativo de la [[La Real Orden del Servicio|Real Orden de Servicio]].
+
 
 ### Pozo Lago y Plaza de la Luna Nueva
 
 - **El Fondo:** mercado ilegal en los embarcaderos inferiores, especializado en contrabando.
 - La Casa de los Rechazados: Cabarét y lupanar con divas varias
-- **La Anguila Ciega:** taberna de contrabandistas, estibadores y marineros.
-- **El Agua Hasta el Cuello:** casa de apuestas flotante instalada en una vieja embarcación.
-- **Casa de las Cien Llaves:** casa de empeños que comercia con objetos, información y secretos.
-- **El Sello Roto:** establecimiento clandestino dedicado a retirar marcas de propiedad y comerciar con objetos robados.
-- **Sangre por Sangre:** comercio de componentes hemománticos de procedencia cuestionable.
-- **La Luna Menguante:** cabaret y sala de espectáculos frecuentado por comerciantes y contactos clandestinos.
-- **El As Bajo la Manga:** casino donde se apuestan dinero, deudas, favores e información.
+
 
 ### Aspirantes
 
 - **La Última Voluntad:** reliquias funerarias, herencias, testamentos y objetos de antiguas sepulturas.
-
 - **La Viuda Alegre:** taberna de enterradores, mercenarios y veteranos de guerra.
 
 - **VARITAS-TAS:** varitas, bastones y otros focos arcanos.
-
 - **La Sanguijuela Flembotómica:** estudios de sangre, tratamientos curativos y encantamientos protectores.
-
 - **Entinta2:** pergaminos, tintas, grimorios y material de escritura arcana.
-
 - **La Última Página:** librería de segunda mano con apuntes y libros mágicos usados.
-
 - **La Varita de Segunda Mano:** focos arcanos reparados y objetos mágicos defectuosos.
 
 - **El Caldero Contento:** ingredientes alquímicos, pociones sencillas y material de laboratorio.
-
 - **La Decimotercera Esencia:** perfumería y comercio de esencias y componentes mágicos.
-
 - **Lo que el Mago se Dejó:** objetos perdidos, empeñados y recuperados de expediciones.
 
 - **El Sobresaliente:** taberna estudiantil que ofrece una ronda gratuita a quienes obtienen la máxima nota.
-
 - **El Sexto Dedo:** taberna de hechiceros autodidactas, brujas y estudiantes expulsados; organiza duelos y apuestas.
 
+
 ## Otros puntos de interés
+
 
 - **Torre de Sangre Azul:** espacio dedicado al estudio de la magia hereditaria y el talento innato.
 
@@ -155,7 +148,12 @@ La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Tr
 - **Plaza de la Luna Creciente o Plaza de la Uña:** dominada por un gran anfiteatro semicircular; frente a él se encuentra la Luna Partida, centro académico y sede semipermanente de Magia, el Aquelarre.
 
 - **Salón de los Círculos:** sede de las reuniones extraordinarias del Wën-Wïtan-Wämot.
+- **[[Puertas de Sangre]]:** pasos entre los menhires de los tres círculos que rodean la ciudad. Los funcionarios de la Real Orden del Servicio tallan en la piedra el nombre de quien entra con su propia sangre.
 
-- **Puerta de Sangre:** entrada principal equipada con menhires que registran la sangre y la identidad de quienes atraviesan las murallas.
+
+
+
 
 ## Personajes notables
+
+

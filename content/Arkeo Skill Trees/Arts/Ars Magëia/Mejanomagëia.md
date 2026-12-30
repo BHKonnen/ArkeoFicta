@@ -1,10 +1,15 @@
 ---
 publish: true
 title: Mejanomagëia
+created: 2026-12-18T11:31:08.321Z
+modified: 2026-12-28T17:37:22.669Z
+published: 2026-12-28T17:37:22.669Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Foundation and progression of the Mejanomagëia skill tree.
 ---
+
 # Mejanomagëia
 
 [[Ars Magëia|← Ars Magëia]] · [[Rules and Progression|Rules]] · [[Mejanomageia|Lore]] · [[Ámel Pantagarga]] · [[Tratado Sobre la Mejanomagëia en Ellea|Treatise]]

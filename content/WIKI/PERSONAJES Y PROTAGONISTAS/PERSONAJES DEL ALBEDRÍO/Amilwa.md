@@ -5,8 +5,8 @@ aliases:
   - Mano Muerta Amilwa
   - Capitana Mano Izquierda
 created: 2026-09-21T21:31:14.943Z
-modified: 2026-12-22T11:39:45.407Z
-published: 2026-12-22T11:39:45.407Z
+modified: 2026-12-28T17:43:09.200Z
+published: 2026-12-28T17:43:09.200Z
 resumen: Capitana elfa de los Piratas Verdes, vinculada a los atentados de Wën Wabät y Brotante en 3033 DE.
 character_type: minor
 estado_vital: desconocido
@@ -27,22 +27,20 @@ related_entries:
   - "[[Escriba del peregrino (ENTRADAS)]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Amilwa
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/df621c00-354c-4503-9bf6-7a90887bc7a1.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre** | Amilwa |
 > | **Alias** | "Mano Muerta"; Capitana Mano Izquierda |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Especie** | Elfa |
 > | **Afiliación** | [[Los Piratas Verdes]] |
 > | **Cargo** | Capitana; segunda al mando durante la convalecencia de [[Gran Capitán Barba Ciprés]] |
@@ -63,7 +61,7 @@ Su banda cuenta con [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/C
 
 ### Wën Wabät
 
-En una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en [[Wën Wabät]], el _Diario del Peregrino_ identificó a Amilwa entre los Piratas Verdes que atacaron a los asistentes y sus séquitos. El artículo presenta el asalto como parte de un sabotaje en el que [[Las Gamakas]] habrían servido de distracción; esta interpretación pertenece a los informes preliminares del periódico y no establece por sí sola la cadena de mando completa.
+En una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en [[Wën Wabät]], el *Diario del Peregrino* identificó a Amilwa entre los Piratas Verdes que atacaron a los asistentes y sus séquitos. El artículo presenta el asalto como parte de un sabotaje en el que [[Las Gamakas]] habrían servido de distracción; esta interpretación pertenece a los informes preliminares del periódico y no establece por sí sola la cadena de mando completa.
 
 ### El sabotaje de Brotante
 
@@ -75,6 +73,8 @@ La documentación relacionada con Netty describe un complot en Tarrade y afirma 
 
 ## Fuentes disponibles
 
-- [«Barba Ciprés vive: la lucha sigue»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-barba-cipres-vive-la-lucha-sigue).
-- [«Las princesas embarradas»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas).
-- [«Saboteados los acuerdos de paz»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-saboteados-los-acuerdos-de-paz).
+- [«Barba Ciprés vive: la lucha sigue»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-barba-cipres-vive-la-lucha-sigue).
+- [«Las princesas embarradas»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-las-princesas-embarradas).
+- [«Saboteados los acuerdos de paz»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-saboteados-los-acuerdos-de-paz).
+
+

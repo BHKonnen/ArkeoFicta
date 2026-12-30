@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-11-17T17:12:44.548Z
-modified: 2026-12-22T11:39:34.402Z
-published: 2026-12-22T11:39:34.402Z
+modified: 2026-12-28T17:37:22.689Z
+published: 2026-12-28T17:37:22.689Z
+resumen: Ficha de Stardust como personaje de los Peregrinos Sordos.
 character_type: PC
 estado_vital: desconocido
 campana:
@@ -10,6 +11,7 @@ campana:
 related_groups:
   - "[[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]]"
 ---
+
 
 # Stardust
 

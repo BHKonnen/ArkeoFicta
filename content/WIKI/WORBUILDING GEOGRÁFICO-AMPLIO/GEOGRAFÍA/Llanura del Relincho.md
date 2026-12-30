@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-28T16:02:39.570Z
-modified: 2026-11-28T16:07:21.604Z
-published: 2026-11-28T16:07:21.604Z
+modified: 2026-12-28T11:54:55.496Z
+published: 2026-12-28T11:54:55.496Z
 resumen: Vasta llanura oriental del Mar del Albedrío, donde el terreno se encuentra con las paredes elevadas de sus aguas.
 topic: geobiologia
 multi_tag:
@@ -14,8 +14,9 @@ location_type: region
 parent_location: "[[El Mar del Albedrío]]"
 ---
 
+
 # Llanura del Relincho
 
-La **Llanura del Relincho** se extiende al este del [[El Mar del Albedrío|Mar del Albedrío]]. Hacia ella desciende el terreno alrededor de la [[La Meseta Dejthan]] mientras la superficie del mar se eleva junto a la costa formando sus características paredes de agua.
+La **Llanura del Relincho** se extiende al este del [[El Mar del Albedrío|Mar del Albedrío]]. Hacia ella desciende el terreno alrededor de la meseta de Dekhan mientras la superficie del mar se eleva junto a la costa formando sus características paredes de agua.
 
 La Alta Costa Sur conecta la llanura con [[El Acueducto]], lo que la convierte en una de las principales puertas de entrada al Albedrío.

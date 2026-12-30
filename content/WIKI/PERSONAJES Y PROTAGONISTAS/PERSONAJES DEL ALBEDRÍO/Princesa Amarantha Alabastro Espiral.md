@@ -25,16 +25,14 @@ related_groups:
   - "[[El Segmento de Sangre]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Princesa Amarantha Alabastro Espiral
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/3d23aa86-d6b5-4084-9cd7-db15e9991977.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre completo** | Amarantha Alabastro Espiral |
@@ -56,7 +54,7 @@ related_groups:
 
 ### Ascenso al poder y reputación
 
-- **Purga dinástica:** Amarantha accedió al trono de Waipo tras asesinar deliberadamente a la gran mayoría de sus  primas. Aunque el fratricidio y la eliminación de rivales eran prácticas esperables en las luchas de poder de la Casa Alabastro Espiral, llevó la purga a un extremo que nadie anticipaba.
+- **Purga dinástica:** Amarantha accedió al trono de Waipo tras asesinar deliberadamente a la gran mayoría de sus  primas. Aunque el fratricidio y la eliminación de rivales eran prácticas esperables en las luchas de poder de la Casa Alabastro Espiral, llevó la purga a un extremo que nadie anticipaba. 
 - **Entorno familiar:** Entre sus parientes conocidas se cuentan las princesas brujas gemelas [[Boboi]] y [[Bosbos]], así como [[Ethel Alabastro Espiral]].
 
 ---
@@ -68,7 +66,7 @@ Como presidenta del WënWïtanWämot, Amarantha lidera la facción **Nacionalist
 - **Ruptura de la paz:** Encabezó la decisión unánime del Wämot de abandonar las conversaciones de paz entre la [[Compañía Del Canal Occidental (C.C.O.)|Compañía del Canal Occidental]] y el [[El Segmento de Sangre|Segmento de Sangre]]. El detonante fue la negativa de la C.C.O. a conceder amnistía a Boboi y Bosbos, quienes habían robado material militar de la compañía.
 - **Ampliación de competencias:** Lidera el bloque que reclama reformar y aumentar el poder legislativo y de acción directa del Wämot frente a Iserb y la C.C.O.
 
-> _«No apoyaremos una paz que no solo está mal interesada, sino que va en contra de nuestros intereses»._
+> *«No apoyaremos una paz que no solo está mal interesada, sino que va en contra de nuestros intereses».*
 
 ---
 
@@ -81,7 +79,7 @@ Durante sus visitas diplomáticas vinculadas a las negociaciones de paz, Amarant
 ### Gobierno de Wën-Waipo
 
 - **Control arcano:** Bajo su mandato, Waipo mantiene un férreo control del comercio y la magia a través de la Universidad de la Luna Llena, dominada por arcanistas de talento innato, y del marcaje místico de los menhires de jade. En ellos quedan registrados la sangre y el nombre de cada visitante.
-- **Burocracia de no-muertos:** Para prevenir golpes de Estado contra la monarquía, los cargos administrativos públicos de menor categoría se asignan a la _Real Orden de Servicio_, integrada por no-muertos inteligentes.
+- **Burocracia de no-muertos:** Para prevenir golpes de Estado contra la monarquía, los cargos administrativos públicos de menor categoría se asignan a la *Real Orden de Servicio*, integrada por no-muertos inteligentes.
 
 #### Relaciones diplomáticas y de poder
 

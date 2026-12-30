@@ -1,10 +1,15 @@
 ---
 publish: true
 title: Prima Magëia
+created: 2026-12-18T12:28:07.608Z
+modified: 2026-12-30T12:35:11.912Z
+published: 2026-12-30T12:35:11.912Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Skill map and progression options for Prima Magëia.
 ---
+
 # Prima Magëia
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

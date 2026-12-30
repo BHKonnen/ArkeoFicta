@@ -1,8 +1,13 @@
 ---
 publish: true
+created: 2026-12-13T12:05:40.149Z
+modified: 2026-12-30T12:35:11.904Z
+published: 2026-12-30T12:35:11.904Z
 cssclasses:
   - arkeo-skills
+resumen: Social training and mischief techniques in the common mastery tree.
 ---
+
 # Social Mastery
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

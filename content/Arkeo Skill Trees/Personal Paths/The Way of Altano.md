@@ -1,9 +1,14 @@
 ---
 publish: true
+created: 2026-12-14T12:31:10.335Z
+modified: 2026-12-30T12:35:11.907Z
+published: 2026-12-30T12:35:11.907Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Altano’s personal path of healing and diagnosis.
 ---
+
 # The Way of Altano
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

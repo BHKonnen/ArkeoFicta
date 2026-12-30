@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:09.659Z
-modified: 2026-12-22T11:39:45.849Z
-published: 2026-12-22T11:39:45.849Z
+modified: 2026-12-28T17:40:02.365Z
+published: 2026-12-28T17:40:02.365Z
+resumen: Maga del Camino de Eru e investigadora de la Teoría Persuasiva.
 character_type: minor
 estado_vital: vivo
 campana:
@@ -18,16 +19,14 @@ related_groups:
   - "[[Camino de Eru]]"
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Selune Enneangeli
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/0baae071-1890-4d53-afc0-ec43f5ce1a2f.jpg|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre completo** | Selune Enneangeli |
@@ -54,10 +53,9 @@ La actividad más conocida de Selune era regentar su establecimiento , [[Selune 
 
 ## Acontecimientos relevantes
 
-A pesar de su discreción, Selune Enneangeli ha estado vinculada a algunos de los acontecimientos más importantes de la historia de Ellea.
-
-- Fundación de Emortualis:
-- [[La Guerra Por La Vida]]:
+A pesar de su discreción, Selune Enneangeli ha estado vinculada a algunos de los acontecimientos más importantes de la historia de Ellea. 
+- Fundación de Emortualis: 
+-  [[La Guerra Por La Vida]]: 
 - Caída de [[La Coalición]]
 - Caída de los 11 Estados Sagrados
 - Caída de la Nobleza Pahualti
@@ -79,14 +77,12 @@ Durante la reunión secreta celebrada a bordo de [[Iserlohn]], en la que partici
 Su historia permanece, en buena medida, fuera del alcance de los registros públicos. Para quienes conocen su nombre, sin embargo, Selune Enneangeli es mucho más que una maga de extraordinario talento.
 
 Entre sus contribuciones están
-
 - La Ampliación de la [[Teoría Mnemónica]] particularmente en el ámbito de la [[Mecanísmos de Regenarción Mnemónica]]
 - El Primer desarrollo aplicado de teletransporte Mnemónico
 - Prácticamente el establecimiento de una teoría paralela centrada en percepción, la [[Teoría Persuasiva]]
-- La investigación de los denominados [[Cristales de Alma]]
+- La investigación de los denominados [[Piedras de Alma|Cristales de Alma]]
 - El desarrollo de distintos objetos y técnicas de ofuscación
 - Sin embargo su logro del que está más orgullosa son sus alumnos [[Mön Wizardo]], [[Sol Betrincia]] y [[Eileen D. Betrincia]]
-
 ## La naturaleza de la ilusión y la [[Teoría Persuasiva]]
 
 Su trabajo parte de una idea central: la ilusión no se limita a falsear los sentidos, sino que puede intervenir en la relación entre memoria y realidad.

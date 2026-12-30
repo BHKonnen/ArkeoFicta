@@ -1,12 +1,19 @@
 ---
 publish: true
+created: 2026-12-14T16:40:54.148Z
+modified: 2026-12-30T12:35:11.911Z
+published: 2026-12-30T12:35:11.911Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Giovanny’s personal skill tree and the Shepherd of the Tikar path.
 ---
+
 # The Way of Giovanny
 
-**Personal Paths · Design draft**
+[[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]] · [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Giovanny Giorgio|Giovanny Giorgio]]
+
+**Personal Paths** · Fighter / Ranger · Design draft
 
 ## Consulta rápida
 
@@ -60,7 +67,7 @@ cssclasses:
 
 **The swarm.** These insects are spirits of the Tikar. They grant only the effects described below. They can sense your quarry only within the ritual’s original area and only if the ritual could still detect it there. You can follow physical tracks beyond that boundary.
 
-El-Eluney · Cordillera de las Tikar
+[[El-Eluney]] · [[Cordillera de las Tikar]]
 
 ### The Smallest Shepherds
 

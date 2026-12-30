@@ -3,13 +3,14 @@ publish: true
 aliases:
   - Símbolos de Ellea
 created: 2026-11-23T14:13:39.545Z
-modified: 2026-12-01T13:59:20.718Z
-published: 2026-12-01T13:59:20.718Z
+modified: 2026-12-28T17:43:09.198Z
+published: 2026-12-28T17:43:09.198Z
 tags:
-  - "#meta/wiki"
+  - meta/wiki
 handout_type: guia-de-referencia
 resumen: Guía visual de símbolos religiosos y de asociaciones de Ellea.
 ---
+
 
 # Índice de símbolos
 
@@ -17,8 +18,5 @@ resumen: Guía visual de símbolos religiosos y de asociaciones de Ellea.
   <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" src="https://www.canva.com/design/DAHYGbW0cE0/ggTcKFgZwByManT_aJoeRA/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
 </div>
 
-## Pendiente de completar
 
-- Faltan otros símbolos religiosos
-- Símbolos de otras asociaciones etc
--
+

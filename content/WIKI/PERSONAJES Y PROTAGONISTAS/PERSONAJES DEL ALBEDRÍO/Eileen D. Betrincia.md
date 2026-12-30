@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:15.482Z
-modified: 2026-12-22T11:37:54.356Z
-published: 2026-12-22T11:37:54.356Z
+modified: 2026-12-28T17:40:02.359Z
+published: 2026-12-28T17:40:02.359Z
+resumen: Integrante de los Peregrinos Sordos vinculada a Sol Betrincia y a Marril Dedadana.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -18,56 +19,25 @@ related_events: []
 related_entries: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Eileen D. Betrincia
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/fca29242-6bc3-4094-83a7-80b7887609de.png|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/fca29242-6bc3-4094-83a7-80b7887609de.png|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Nombre completo** | Eileen D. Betrincia |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Integrante de los Peregrinos Sordos vinculada a Sol Betrincia y a Marril Dedadana.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos|Los Peregrinos Sordos]]
+- [[Marril Dedadana]]
+- [[Neilira Dedana]]
+- [[Sol Betrincia]]

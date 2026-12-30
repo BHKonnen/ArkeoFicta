@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Teoría de la Persuasión
 created: 2026-11-29T10:34:29.511Z
-modified: 2026-11-29T10:55:07.022Z
-published: 2026-11-29T10:55:07.022Z
+modified: 2026-12-28T11:33:14.091Z
+published: 2026-12-28T11:33:14.091Z
 resumen: Propuesta de Selune Enneangeli que relaciona la percepción, el recuerdo y la forma en que la realidad se manifiesta.
 topic: conocimientos
 multi_tag:
@@ -18,6 +18,7 @@ related_entries:
   - "[[Teoría Mnemónica]]"
   - "[[Mnemnoesphera]]"
 ---
+
 
 # Teoría Persuasiva
 
@@ -35,6 +36,7 @@ Este planteamiento vincula el ilusionismo de Selune con las investigaciones mnem
 
 ## Alcance
 
-La Teoría Persuasiva es relativamente reciente, desarrollada a partir del descubrimiento de los [[Piedras de Alma]] en la ciudad de [[Baenibardi]], un material aparentemente capaz de según Selune de manifestar la mnemnoesfera y solidificarla en nuestra realidad, siendo capaz de atrapar o manifestar un écomnenmónico en la realidad de forma pura.
+La Teoría Persuasiva surgió a raíz del hallazgo de las [[Piedras de Alma]] en la ciudad de [[Baenibardi]]. Según Selune, estos cristales permitirían que la [[Mnemnoesphera]] se manifestase y solidificase en nuestra realidad. La posibilidad de captar un eco mnemónico en estado puro sigue siendo una hipótesis. Las copias de la identidad de una persona obtenidas hasta la fecha son imperfectas.
 
 Esta clase de objetos eran considerados imposibles hasta el momento según la teoría mnemónica, ya que hasta cierto punto rompería la superposición. Las investigaciones de Selune en manipulación de la percepción, hablan de como la percepción de esa superposición, está sujeta a la persuasión de los actuadores mnemónicos. Si las teorías de Selune fueran probadas ciertas, sería un avance importantísimo en la teoría mnemónica al poder encontrar así el punto actuador entre mnemnoesfera y realidad.
+

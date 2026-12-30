@@ -4,33 +4,33 @@ aliases:
   - Recompensas del Mar del Albedrío
   - Lista de recompensas
 created: 2026-11-30T08:06:44.415Z
-modified: 2026-12-22T11:39:12.969Z
-published: 2026-12-22T11:39:12.969Z
+modified: 2026-12-28T17:37:22.455Z
+published: 2026-12-28T17:37:22.455Z
 tags:
   - "#handouts"
+resumen: Registro de personas buscadas en el Albedrío, recompensas ofrecidas y condiciones de captura.
 handout_type: registro-de-recompensas
 campana:
   - albedrio
 ---
+
 
 # Recompensas Mar del Albedrío
 
 ## Consulta rápida
 
 > [!danger] Máxima prioridad
->
 > - [[Lady Isbel Bellona]] — **100 talentos o 2 500 000 SP** · Iserb · vivo o muerto.
 > - [[Eddy El Blanco]] — **900 000 SP** · Iserb / CCO · solo vivo.
 > - [[Lajdi Ne]] — **780 000 SP** · Iserb / CCO / Princesas · especial.
 
 > [!success] Recompensas canceladas
->
 > - [[Gran Capitán Barba Ciprés]] — cancelada.
 > - [[Marconte Viento raíz]] — cancelada.
 
 ## Piratas Rojos y Piropiratas
 
-### [[Lady Isbel Bellona]] · La Loca
+### [[Lady Isbel Bellona]] · La Loca 
 
 - **Banda:** Los Piropiratas / Rojos.
 - **Recompensa:** Especial — 100 talentos o 2 500 000 SP de Iserb, vivo o muerto.
@@ -192,4 +192,5 @@ campana:
 - **Banda, alias y cargos:** Sin datos.
 - **Recompensa:** Especial — 780 000 SP de Iserb / CCO / Princesas.
 
-#handouts
+
+#handouts 

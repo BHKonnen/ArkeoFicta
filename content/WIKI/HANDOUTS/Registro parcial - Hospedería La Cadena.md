@@ -4,7 +4,7 @@ created: 2026-12-01T17:16:40.634Z
 modified: 2026-12-01T17:22:09.724Z
 published: 2026-12-01T17:22:09.724Z
 tags:
-  - "#handouts"
+  - handouts
 resumen: Fragmentos recuperados del registro de custodia infantil de la Hospedería La Cadena.
 handout_type: registro
 campana:
@@ -16,6 +16,7 @@ related_groups: []
 related_events: []
 related_entries: []
 ---
+
 
 # Registro parcial — Hospedería La Cadena
 
@@ -40,10 +41,10 @@ Nombre: ██████
 - Transferido a: Urbino Gonzzola
 - Cantidad abonada: Dotación anual de la CC0
 - Observaciones:
-  - Miedo severo al agua y la oscuridad
-  - Aprendió a leer antes que el resto
-  - Desarrollo normal, (de momento)
-  - Urbino se encargará personalmente.
+	- Miedo severo al agua y la oscuridad
+	- Aprendió a leer antes que el resto
+	- Desarrollo normal, (de momento)
+	- Urbino se encargará personalmente.
 
 ---
 
@@ -58,9 +59,11 @@ Nombre: Desdemona
 - Trasferido a: ██████ Puerto Esmeralda
 - Cantidad abonada: 1000 pp
 - Observaciones:
-  - Episodios febriles recurrentes
-  - Dice recordar cosas imposibles
-  - Talento inato para la magia
+	- Episodios febriles recurrentes
+	- Dice recordar cosas imposibles
+	- Talento inato para la magia
+
+  
 
 ---
 
@@ -75,9 +78,9 @@ Nombre: Ysbell
 - Trasferido a: Tripulación del ██████
 - Cantidad abonada: 0
 - Observaciones:
-  - Capacidades mágicas inátas
-  - no llora
-  - “Gonsola se opuso a la entrega”
+	- Capacidades mágicas inátas
+	- no llora
+	- “Gonsola se opuso a la entrega”
 
 ---
 
@@ -89,15 +92,15 @@ Nombre: Æylira y Eelga
 - Edad al ingreso: 8 y 10 años.
 - Procedencia: Guerra en Pekkia
 - Salida:
-  - La menor fallecida en Custodiario de 3183.
-  - La mayor abandonó el hospicio en 3186.
+	- La menor fallecida en Custodiario de 3183.
+	- La mayor abandonó el hospicio en 3186.
 - Trasferido a: Anatar Li
 - Cantidad abonada: XX talentos de Iserb
 - Observaciones:
-  - “preguntó por ellas usando sus nombres completos”
-  - “Muy unidas”
-  - “Posterior problema de socialización”
-  - “las niña parecía conocerle de antemano”
+	- “preguntó por ellas usando sus nombres completos”
+	- “Muy unidas”
+	- “Posterior problema de socialización”
+	- “las niña parecía conocerle de antemano”
 
 ---
 
@@ -112,7 +115,7 @@ Nombre: Ysbell
 - Trasferido a: Imposible
 - Cantidad abonada: -8000
 - Observaciones:
-  - Perdimos 12
+	- Perdimos 12
 
 ---
 
@@ -127,9 +130,9 @@ Nombre: ██████
 - Trasferido a: Mäp
 - Cantidad abonada: 360 pp
 - Observaciones:
-  - “conducta agresiva, pero fuerte”
-  - “el menor aseguró haber vivido aquí antes”
-  - “recomendado para trabajo físico”
+	- “conducta agresiva, pero fuerte”
+	- “el menor aseguró haber vivido aquí antes”
+	- “recomendado para trabajo físico”
 
 ---
 
@@ -144,9 +147,9 @@ Nombre: Martha
 - Trasferido a: Tripulación Pirata, voluntaria
 - Cantidad abonada: 0 pp
 - Observaciones:
-  - “Múltiples pujas de hombres pudientes rechazadas”
-  - “Talento para el canto”
-  - “Fuerte y obediente”
+	- “Múltiples pujas de hombres pudientes rechazadas”
+	- “Talento para el canto”
+	- “Fuerte y obediente”
 
 ---
 
@@ -161,8 +164,10 @@ Nombre: Karolus
 - Trasferido a: Representante del magistratus
 - Cantidad abonada:
 - Observaciones:
-  - “sellado por orden externa”
-  - “no registrar apellido”
+	- “sellado por orden externa”
+	- “no registrar apellido”
+
+  
 
 ---
 
@@ -177,7 +182,11 @@ Nombre: ???
 - Trasferido a: Jetem
 - Cantidad abonada: 3400 piezas de plata (AOEBC)
 - Observaciones:
-  - “bien está lo que bien acaba“
+	- “bien está lo que bien acaba“
+
+  
+
+  
 
 ---
 
@@ -192,9 +201,10 @@ Nombre: Ulfur
 - Trasferido a:
 - Cantidad abonada:
 - Observaciones:
-  - “duerme plácidamente”
+	- “duerme plácidamente”
 
 ---
+
 
 ...faltan al menos tres libros más del registro.
 

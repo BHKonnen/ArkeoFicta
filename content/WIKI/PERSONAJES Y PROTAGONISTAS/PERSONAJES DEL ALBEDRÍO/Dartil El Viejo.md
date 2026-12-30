@@ -3,8 +3,9 @@ publish: true
 aliases:
   - Dartil "El Viejo"
 created: 2026-09-21T21:31:19.935Z
-modified: 2026-11-12T13:41:59.940Z
-published: 2026-11-12T13:41:59.940Z
+modified: 2026-12-28T17:40:02.358Z
+published: 2026-12-28T17:40:02.358Z
+resumen: Dartil, apodado el Viejo, figura entre los contactos de Tía Aba.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -21,41 +22,9 @@ related_entries: []
 | Atributo | Detalle |
 | --- | --- |
 | **Nombre completo** | Dartil "El Viejo" |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Dartil, apodado el Viejo, figura entre los contactos de Tía Aba.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[WIKI/PERSONAJES Y PROTAGONISTAS/PERSONAJES DEL ALBEDRÍO/Tía Aba|Tía Aba]]

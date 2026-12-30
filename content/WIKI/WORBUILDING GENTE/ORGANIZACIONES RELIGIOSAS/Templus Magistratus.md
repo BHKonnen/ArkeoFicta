@@ -7,8 +7,8 @@ aliases:
   - Churchpol
   - Churchpolice
 created: 2026-11-18T13:35:57.943Z
-modified: 2026-12-04T19:25:34.173Z
-published: 2026-12-04T19:25:34.173Z
+modified: 2026-12-28T17:41:28.578Z
+published: 2026-12-28T17:41:28.578Z
 resumen: Organización interreligiosa que protege las travesías de peregrinación y el acceso a Iserb.
 topic: sociedad
 multi_tag:
@@ -22,7 +22,7 @@ related_characters:
   - "[[Hermana Carmen]]"
   - "[[Koten Hen-Zansen]]"
   - "[[Matter Plangere]]"
-  - '[[Urbino Gonzzola "El Azote"]]'
+  - "[[Urbino Gonzzola El Azote]]"
   - "[[Vivisector]]"
 related_groups:
   - "[[Compañía Del Canal Occidental (C.C.O.)]]"
@@ -35,11 +35,12 @@ related_entries:
   - "[[Las Travesías del Albedrío]]"
 ---
 
+
 # Templus Magistratus
 
 El **Templus Magistratus**, conocido coloquialmente como **Churchpol**, es una organización interreligiosa encargada de proteger a quienes recorren Primordia siguiendo [[La Llamada]] y de salvaguardar el acceso a [[Iserb]]. Lo integran sobre todo voluntarios de las religiones representadas en el [[Dodecadrón]], aunque otras confesiones del [[Templo Ecuménico de Iserb]] pueden participar en circunstancias concretas.
 
-También llamado _Churchpolice_, cuenta con grupos armados dirigidos por clérigos que encarnan la autoridad de Iserb en las rutas de peregrinación.
+También llamado *Churchpolice*, cuenta con grupos armados dirigidos por clérigos que encarnan la autoridad de Iserb en las rutas de peregrinación.
 
 ## Organización
 
@@ -60,6 +61,8 @@ Por encima de las cohortes se sitúan los **Altos Vigilios**, de rango platino. 
 | De las Estrellas | Ssséric Lyran | [[Fraternas Forum]] |
 
 ## Competencias y límites
+
+El Templus Magistratus emplea sellos de [[Aliento de Iserb|aliento de Iserb]] para inhibir hechizos o formas concretas de magia en personas y zonas determinadas.
 
 El Magistratus vigila las rutas de peregrinación, coordina la respuesta ante los peligros del camino y protege la llegada a Iserb. La defensa interior de la ciudad no entra en su jurisdicción: corresponde a la [[Guardia Pretoriana de la Verdad]].
 

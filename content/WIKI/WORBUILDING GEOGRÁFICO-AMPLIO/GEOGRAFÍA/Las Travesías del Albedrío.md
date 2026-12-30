@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-11-18T12:49:25.429Z
-modified: 2026-12-22T11:39:46.445Z
-published: 2026-12-22T11:39:46.445Z
+modified: 2026-12-28T13:13:11.535Z
+published: 2026-12-28T13:13:11.535Z
 resumen: Las cinco rutas principales de peregrinación hacia Iserb a través del Mar del Albedrío.
 topic: geobiologia
 multi_tag:
@@ -12,13 +12,14 @@ campana:
   - albedrio
 ---
 
+
 # Las Travesías del Albedrío
 
 Las Travesías del Albedrío son las rutas de peregrinación más reconocidas para quienes siguen [[La Llamada]] hacia [[Iserb]]. Aunque existen senderos secundarios, estas cinco rutas concentran buena parte de los viajeros, el comercio, la vigilancia religiosa y los peligros del camino.
 
 ## Travesía Lunar
 
-Parte de [[Wen-Waipo|Waipó]] y cruza el estrecho en barco. Se conecta con la Travesía Solar en [[El Acueducto]]. Es una de las opciones más rápidas y seguras por mar, aunque llegar a Waipó implica atravesar el Bosque de la Tumba de las Lanzas.
+Parte de [[Wen-Waipo|Waipó]] y cruza el estrecho en barco. Se conecta con la Travesía Solar en [[El Acueducto]]. Es una de las opciones más rápidas y seguras por mar, aunque llegar a Waipó implica atravesar el [[Bosque de la Tumba de las Lanzas]].
 
 ## Travesía Solar
 
@@ -26,7 +27,7 @@ La Travesía Solar nace en la bahía de las Repúblicas y conserva el trazado de
 
 ## Travesía de las Espinas
 
-Se separa de la Travesía Solar en el Acueducto y recorre la costa norte. Atraviesa bosques espinosos, asentamientos escasos y territorios de tribus nómadas, algunas dedicadas al saqueo. Tras [[Puerto Esmeralda]], ofrece dos continuaciones: embarcar hacia Iserb, con el riesgo de la piratería, o seguir por el golfo de Pikunpalde, [[Pekkia]] y las Lagunas de Nadie antes de alcanzar la península de Iserb.
+Se separa de la Travesía Solar en el Acueducto y recorre la costa norte. Atraviesa bosques espinosos, asentamientos escasos y territorios de tribus nómadas, algunas dedicadas al saqueo. Tras [[Puerto Esmeralda]], ofrece dos continuaciones: embarcar hacia Iserb, con el riesgo de la piratería, o bordear el [[Golfo de Pikunpalde|golfo de Pikunpalde]] por el norte y continuar por [[Pekkia]] y las [[Laguna de Nadie|Lagunas de Nadie]] hasta la península de Iserb. En el golfo, la orilla se desplaza tan lentamente que los peregrinos pueden ajustar el trazado de la ruta a medida que el mar avanza o retrocede.
 
 ## Travesía de las Estrellas
 

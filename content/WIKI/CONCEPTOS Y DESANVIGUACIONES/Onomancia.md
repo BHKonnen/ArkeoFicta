@@ -12,9 +12,10 @@ campana:
   - ellea-base
 ---
 
+
 # Onomancia
 
-La onomancia es un [[Ars Magëia]] perteneciente a la [[Escuela Semántica]] es una disciplina centrada en reconocer lo que los magos mnemónicos considerarían la parte nombrable de la magia. Como Ars magëia es uno de los más antiguos, poderosos y difíciles de dominar.
+La onomancia es un [[Ars Magëia]] perteneciente a la [[Escuela Semántica]] es una disciplina centrada en reconocer lo que los magos mnemónicos considerarían la parte nombrable de la magia. Como Ars magëia es uno de los más antiguos, poderosos y difíciles de dominar. 
 
 ## Véase también
 

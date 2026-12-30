@@ -5,8 +5,9 @@ aliases:
   - Capitán Morcote
   - Morcote Viento raíz
 created: 2026-09-21T21:31:29.854Z
-modified: 2026-11-23T13:21:08.801Z
-published: 2026-11-23T13:21:08.801Z
+modified: 2026-12-28T17:37:22.557Z
+published: 2026-12-28T17:37:22.557Z
+resumen: Personaje vinculado a los Piratas Verdes y al Gran Capitán Barba Ciprés.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -24,41 +25,10 @@ related_entries: []
 | Atributo | Detalle |
 | --- | --- |
 | **Nombre completo** | Marconte "Viento raíz" |
-| **Ocupación / Rol** | Desconocido |
-| **Naturaleza** | Desconocida |
-| **Estatus legal** | Desconocido |
-| **Recompensa** | Desconocida |
-| **Última ubicación conocida** | Desconocida |
-| **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Personaje vinculado a los Piratas Verdes y al Gran Capitán Barba Ciprés.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[Los Piratas Verdes]]
+- [[Gran Capitán Barba Ciprés]]

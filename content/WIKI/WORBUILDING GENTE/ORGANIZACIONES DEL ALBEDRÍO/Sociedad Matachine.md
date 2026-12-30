@@ -1,9 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:28.717Z
-modified: 2026-11-17T17:19:38.036Z
-published: 2026-11-17T17:19:38.036Z
-resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
+modified: 2026-12-28T17:43:09.225Z
+published: 2026-12-28T17:43:09.225Z
+resumen: Sociedad en la que Selune Enneangeli desarrolló parte de su trabajo sobre creación de magia.
 topic: sociedad
 multi_tag:
   - organizaciones
@@ -20,33 +20,14 @@ related_groups: []
 | Atributo | Detalle |
 | --- | --- |
 | **Nombre** | Sociedad Matachine |
-| **Tipo** | other |
+| **Miembros conocidos** | [[Selune Enneangeli]] (antigua integrante) |
 | **Ámbito de actividad** | Desconocido |
 | **Sede / territorio** | Desconocido |
 | **Liderazgo conocido** | Desconocido |
 
 ### Descripción general
 
+Durante su etapa en la **Sociedad Matachine**, [[Selune Enneangeli]] se dedicó a la creación de magia.
+
 ![[attachments/TEMPLATES/SAVE FOLDER/clowns-are-funny-v0-egaerd5qm78d1.gif]]
 
----
-
-### Miembros, aliados y entidades vinculadas
-
-????
-
----
-
-### Actividad e influencia
-
-???
-
----
-
-### Historia e intervenciones registradas
-
-???
-
-#### Relaciones diplomáticas y de poder
-
-???

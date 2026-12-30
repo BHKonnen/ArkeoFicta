@@ -49,7 +49,7 @@ Otra formulación de la teología del Camino recoge estos principios:
 
 ## Los doce dogmas
 
-El Dodecadrón establece las **doce normas o dogmas** que forman el núcleo del Templo Unificado. Y toda religión que quiera establecerse o peregrinar a Iserb debe respetar. También median la relación entre las religiones y los Archiardunados.
+El Dodecadrón establece las **doce normas o dogmas** que forman el núcleo del Templo Unificado. Y toda religión que quiera establecerse o peregrinar a Iserb debe respetar. También median la relación entre las religiones y los Archiardunados. 
 
 | Nº       | Dogma                   | Principio                                             |
 | -------- | ----------------------- | ----------------------------------------------------- |
@@ -73,7 +73,6 @@ El Templo Unificado mantiene una tensión constante entre su aspiración univers
 A pesar de que su doctrina oficial afirma que todas las especies y linajes pertenecen a un mismo origen. Las comunidades que viven lejos de Iserb, o lejos de la ortodoxia del Templo Ecuménico pueden mantener prácticas, divinidades y tradiciones **que no encajan completamente dentro de la ortodoxia**. Es más es habitual que los mismos dioses sean adorados con teologías casi completamente distintas e incluso opuestas al doctrina de Iserb por ejemplo como pasa con el culto a Horae en en el continente de Carth.
 
 Estas diferencias pueden producir conflictos, pero Iserb no intenta (en la actualidad) imponer de manera sistemática su doctrina en todas las regiones. En algunos lugares carece de capacidad para hacerlo y, en otros, la prioridad política es mantener la estabilidad y proteger las rutas de peregrinación.
-
 ## Los pueblos del Mar del Albedrío
 
 La relación entre el Templo Unificado y los pueblos del Mar del Albedrío se basa en buena medida en la protección. Numerosas comunidades insulares se han aproximado a Iserb y al [[Templos Magistratus]] para obtener protección frente a los piratas mediante el sistema de [[Archiardunados]]
@@ -82,18 +81,21 @@ Estas comunidades no son necesariamente consideradas colonias. El [[Mar del Albe
 
 Por ello, una comunidad puede incorporarse a la esfera de Iserb conservando buena parte de sus costumbres y estructuras internas.
 
+
+
 > [!info] Instituciones relacionadas
->
+> 
 > - [[Iserb]]
->
+>     
 > - [[Dodecadrón]]
->
+>     
 > - [[Templos Magistratus]]
->
+>     
 > - [[Archiardunados]]
->
+>     
 > - [[Hodos El]]
->
+>     
 > - [[Marabunta]]
->
+>     
 > - [[Gran Peregrinación]]
+>

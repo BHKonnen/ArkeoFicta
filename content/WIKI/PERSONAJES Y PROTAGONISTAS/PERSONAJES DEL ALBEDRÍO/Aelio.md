@@ -1,8 +1,9 @@
 ---
 publish: true
 created: 2026-09-21T21:31:18.448Z
-modified: 2026-12-22T11:37:53.065Z
-published: 2026-12-22T11:37:53.065Z
+modified: 2026-12-28T17:37:22.492Z
+published: 2026-12-28T17:37:22.492Z
+resumen: Personaje del Albedrío vinculado a la Banda del Segundo Rey y a los Mirmidones Rojos.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -15,56 +16,22 @@ related_events: []
 related_entries: []
 ---
 
+
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Aelio
->
-> ![[attachments/TEMPLATES/SAVE FOLDER/b0a22f29-5d91-4a81-88d5-65220a4402c1.png|240]]]
->
+> ![[attachments/TEMPLATES/SAVE FOLDER/b0a22f29-5d91-4a81-88d5-65220a4402c1.png|240]]
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Estado vital** | desconocido |
-> | **Tipo** | minor |
+> | **Tipo** | Secundario |
 > | **Nombre completo** | Aelio |
-> | **Ocupación / Rol** | Desconocido |
-> | **Naturaleza** | Desconocida |
-> | **Estatus legal** | Desconocido |
-> | **Recompensa** | Desconocida |
-> | **Última ubicación conocida** | Desconocida |
-> | **Seguidores conocidos** | Desconocidos |
 
-### Descripción general
+Personaje del Albedrío vinculado a la Banda del Segundo Rey y a los Mirmidones Rojos.
 
-Nota creada a partir del mapa de relaciones de Kumu del Mar del Albedrío.
+### Vínculos conocidos
 
----
-
-### Apariencia física
-
-_Información pendiente._
-
----
-
-### Corte de seguidores y aliados
-
-_Información pendiente._
-
----
-
-### Cargos y delitos
-
-_Información pendiente._
-
----
-
-### Intervenciones registradas
-
-_Información pendiente._
-
-#### Relaciones diplomáticas y de poder
-
-_Consulta las propiedadeselated\_characters yelated\_groups de esta nota._
+- [[La Banda del Segundo Rey]]

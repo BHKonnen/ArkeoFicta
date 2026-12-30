@@ -27,16 +27,15 @@ related_characters:
   - "[[Comodoro Mijxael]]"
 ---
 
+
 > [!infobox]
->
 > # Wën Wabät
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Conocida como** | Ciudad de los Venenos; Ciudad del Veneno del Sur |
 > | **Tipo** | Ciudad portuaria |
 > | **Población** | No documentada todavía |
-> | **Región** | Orillas Ponzoñosas, sur del [[El Mar del Albedrío|Mar del Albedrío]] |
+> | **Región** | Orillas Ponzoñosas, sur del [[El Mar del Albedrío\|Mar del Albedrío]] |
 > | **Río** | Atrábilis |
 > | **Gobernante** | [[Princesa Agripina Jade de la Cruz]] |
 > | **Gobierno** | Principado |
@@ -86,18 +85,20 @@ Agripina es una princesa débil en comparación con las demás, y tanto ella com
 - **La [[Compañía Del Canal Occidental (C.C.O.)|C.C.O.]]**, atenta a que las exportaciones ilegales no se utilicen para hacer la guerra contra ella.
 - [[**El Padre del Río**]], una misteriosa cuarta fuerza presente en la disputa.
 
+
+
 Agripina mantiene además una relación complicada, con [[Agaraphon Rrrôn]], miembro corrupto de la Churchpol, y el pirata verde [[Comodoro Mijxael]], antiguo miembro de la misma organización. Estas relaciones y las tensiones en torno a la ciudad quedaron al descubierto durante la última reunión del Wämot celebrada en Wabät.
 
 ## Historia y situación reciente
 
 ### El ataque a la asamblea del Wämot
 
-Durante una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en Wabät, un ataque interrumpió la reunión. La noticia [«Las princesas embarradas»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-las-princesas-embarradas) relata que se sospechaba que [[Las Gamakas]] habían servido de distracción antes de que grupos de [[Los Piratas Verdes|Piratas Verdes]], entre ellos Amilwa, atacaran a los asistentes. Tras lo sucedido, el Wämot y el [[Templus Magistratus]] intercambiaron acusaciones y se reclamó una investigación.
+Durante una asamblea del [[Wën Wïtan Wämot|Wämot]] celebrada en Wabät, un ataque interrumpió la reunión. La noticia [«Las princesas embarradas»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-las-princesas-embarradas) relata que se sospechaba que [[Las Gamakas]] habían servido de distracción antes de que grupos de [[Los Piratas Verdes|Piratas Verdes]], entre ellos Amilwa, atacaran a los asistentes. Tras lo sucedido, el Wämot y el [[Templus Magistratus]] intercambiaron acusaciones y se reclamó una investigación.
 
-El artículo también recoge la precaria situación económica de la princesa anfitriona, el rescate previo del Wämot y rumores sobre tráfico de esclavos y sus relaciones con Agaraphon y Mijxael.
+El artículo también recoge la precaria situación económica de la princesa anfitriona, el rescate previo del Wämot y rumores sobre tráfico de esclavos y sus relaciones con Agaraphon y Mijxael. 
 
 ### Acontecimientos posteriores
 
-La noticia [«Barba Ciprés vive: la lucha sigue»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-barba-cipres-vive-la-lucha-sigue) informa del regreso de Barba Ciprés al mando de los Verdes y de la muerte del [[Comodoro Mijxael]] durante una disputa interna en Tarrade. Por su parte, [«Todas las miradas en Waipo»](Escriba%20del%20peregrino%20\(ENTRADAS\).md#noticia-todas-las-miradas-en-waipo-el-wamot-ante-su-prueba-mas-dificil) sitúa a Agripina entre las aliadas de Amarantha y Olruth antes de la siguiente reunión del Wämot.
+La noticia [«Barba Ciprés vive: la lucha sigue»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-barba-cipres-vive-la-lucha-sigue) informa del regreso de Barba Ciprés al mando de los Verdes y de la muerte del [[Comodoro Mijxael]] durante una disputa interna en Tarrade. Por su parte, [«Todas las miradas en Waipo»](Escriba%20del%20peregrino%20(ENTRADAS).md#noticia-todas-las-miradas-en-waipo-el-wamot-ante-su-prueba-mas-dificil) sitúa a Agripina entre las aliadas de Amarantha y Olruth antes de la siguiente reunión del Wämot.
 
 Los ataques recientes de piratas rojos también dejaron barrios de las orillas quemados; queda por documentar su alcance.

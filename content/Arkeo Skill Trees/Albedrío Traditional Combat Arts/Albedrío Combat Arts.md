@@ -1,9 +1,14 @@
 ---
 publish: true
+created: 2026-12-17T11:59:05.050Z
+modified: 2026-12-28T17:37:22.457Z
+published: 2026-12-28T17:37:22.457Z
 cssclasses:
   - arkeo-skills
   - iji-pilot
+resumen: Combat techniques and training paths associated with the factions of the Albedrío.
 ---
+
 # Albedrío Combat Arts
 
 [[Arkeo Skill Trees|← Index]] · [[Rules and Progression|Rules]]

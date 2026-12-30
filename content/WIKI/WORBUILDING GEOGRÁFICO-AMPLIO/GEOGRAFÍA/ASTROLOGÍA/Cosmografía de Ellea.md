@@ -10,9 +10,10 @@ campana:
   - albedrio
 ---
 
+
 # Cosmografía de Ellea
 
-[[ELLEA|Ellea]] es un mundo esférico que orbita alrededor de **Ámon**, el centro de su sistema solar. Según la doctrina del [[Templus Magistratus|Templo Ecuménico]] de [[Iserb]], Ellea ocupa el centro del universo e Iserb es su centro dentro del mundo.
+[[ELLEA|Ellea]] es un mundo esférico que orbita alrededor de **Ámon**, el centro de su sistema solar. Según la doctrina del [[Templus Magistratus|Templo Ecuménico]] de [[Iserb]], Ellea ocupa el centro del universo e Iserb es su centro dentro del mundo. 
 
 ## El sol y las lunas
 

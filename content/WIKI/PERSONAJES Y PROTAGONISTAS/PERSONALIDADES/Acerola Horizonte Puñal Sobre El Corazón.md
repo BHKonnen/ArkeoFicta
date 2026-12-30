@@ -5,8 +5,9 @@ aliases:
   - Acerola Horizonte Espada Sobre El Corazón
   - La Cazapiratas
 created: 2026-02-08T17:05:38.615Z
-modified: 2026-12-22T11:41:06.171Z
-published: 2026-12-22T11:41:06.171Z
+modified: 2026-12-28T17:37:22.640Z
+published: 2026-12-28T17:37:22.640Z
+resumen: Vampira y cazapiratas conocida también como Puñal Bajo el Corazón.
 character_type: minor
 estado_vital: desconocido
 campana:
@@ -25,13 +26,10 @@ related_entries: []
 ## Ficha de personaje
 
 > [!infobox]
->
 > # Acerola Horizonte Puñal Sobre el Corazón
->
 > ![[attachments/TEMPLATES/SAVE FOLDER/8fedabb8-a6f7-462d-9dbc-d05b68fce27d.png|240]]
->
+> 
 > ###### Identidad
->
 > | Atributo | Detalle |
 > | --- | --- |
 > | **Nombre completo** | Acerola Horizonte Puñal Bajo el Corazón / Señora Acerola Horizonte [[Espada]] Sobre el Corazón |
@@ -54,7 +52,8 @@ related_entries: []
 
 ### **Apariencia física**
 
-> \*"Una mujer de mediana edad, raza indeterminada cubierta por un translúcido velo de sombras de cabeza a pies, del cual solo se pueden distinguir dos cosas: los ojos completamente blancos que se iluminan entre la tela, y la figura voluptuosa del cuerpo de Acerola desnudo.
+
+> *"Una mujer de mediana edad, raza indeterminada cubierta por un translúcido velo de sombras de cabeza a pies, del cual solo se pueden distinguir dos cosas: los ojos completamente blancos que se iluminan entre la tela, y la figura voluptuosa del cuerpo de Acerola desnudo.
 
 ---
 
@@ -62,7 +61,7 @@ related_entries: []
 
 Acerola se desplaza acompañada por una pequeña corte de acólitos y sirvientes:
 
-- **[[Eritzabez]]:** Mujer humana de rostro pálido, ojos rojos y pelo corto, vestida con \*"ropajes de muy buena calidad quizá algo anticuados". Actúa como su secretaria personal, tomando nota de todo lo que ocurre alrededor de su señora. Aunque aparenta ser una persona despreocupada, se mantiene en todo momento sumamente atenta.
+- **[[Eritzabez]]:** Mujer humana de rostro pálido, ojos rojos y pelo corto, vestida con *"ropajes de muy buena calidad quizá algo anticuados". Actúa como su secretaria personal, tomando nota de todo lo que ocurre alrededor de su señora. Aunque aparenta ser una persona despreocupada, se mantiene en todo momento sumamente atenta.
 
 - **Demonio de nombre desconocido:** Un ser de cuerpo humano totalmente cubierto en oscuridad, que se expresa mediante un lenguaje horrible que no debe ser conocido.
 
@@ -70,7 +69,7 @@ Acerola se desplaza acompañada por una pequeña corte de acólitos y sirvientes
 
 ### **Cargos y delitos del Acueducto**
 
-En los carteles de anuncios emitidos en Sorgente Prima y [[El Acueducto]], se le atribuyen los siguientes cargos penales\[3]\[5]:
+En los carteles de anuncios emitidos en Sorgente Prima y [[El Acueducto]], se le atribuyen los siguientes cargos penales[3][5]:
 
 - **Piratería y saqueo**.
 - **Múltiples cargos de asesinatos y secuestros**.
@@ -86,7 +85,6 @@ En los carteles de anuncios emitidos en Sorgente Prima y [[El Acueducto]], se le
 Durante los sucesos en la fortaleza de Peralte, tras la inundación del primer piso del ascensor, [[WIKI/WORBUILDING GENTE/ORGANIZACIONES DEL ALBEDRÍO/Los Peregrinos Sordos]] se toparon con [[Eritzabez]] emergiendo del agua portando la cabeza de un vampiro decapitado. [[Eritzabez]] presentó formalmente a su señora, Acerola, al grupo. Se reveló que Acerola se había desplazado hasta la fortaleza debido a que miembros disidentes de **[[La Perdición del Amanecer]]** (una facción de piratas [[Vampiros]]) se habían ocultado allí y acudió personalmente para eliminarlos.
 
 #### **Tupak**
-
 Acerola es la madre biológica de Tupak el genási, junto con un carretero de la ciudad de Sorgente. Al que conoció durante su tiempo en [[La Banda del Segundo Rey]] De los piratas. Acerola conoce [[La Balada del Reloj Derrocado]], e insistió a su hijo que los que la saben solo pueden ser [[Vampiros]] o payasos.
 
 #### **Relaciones diplomáticas y de poder**

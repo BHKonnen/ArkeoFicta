@@ -4,8 +4,8 @@ aliases:
   - Teorías de la magia
   - Hipótesis y teorías mágicas
 created: 2026-10-08T10:13:22.929Z
-modified: 2026-11-29T14:22:39.109Z
-published: 2026-11-29T14:22:39.109Z
+modified: 2026-12-28T17:40:02.351Z
+published: 2026-12-28T17:40:02.351Z
 resumen: Corrientes que intentan explicar qué es la magia, cómo se manifiesta o de dónde procede.
 topic: conocimientos
 multi_tag:
@@ -23,11 +23,13 @@ related_entries:
   - "[[El Camino de Eru]]"
 ---
 
+
+
 # Marcos de entendimiento de la magia
 
 Los marcos de entendimiento de la magia reúnen las distintas hipótesis, teorías y tradiciones filosóficas que estudian su naturaleza, sus manifestaciones y su origen. Buena parte de la discusión académica gira en torno al [[Magia#Definición y El Principio de Indefinición|Principio de Indefinición]] y a la posibilidad de alcanzar un conocimiento completo de la magia.
 
-Aunque las escuelas de pensamiento inspiran la manera en que sus seguidores interpretan y orientan sus actos, las tradiciones regionales y culturales suelen influir más directamente en la práctica cotidiana. Véase [[Magia en la práctica]] para la distinción entre escuelas, tradiciones y [[Magia en la práctica#Ars Magëia o Artes Mágicas|Artes Mágicas]].
+Aunque las escuelas de pensamiento inspiran la manera en que sus seguidores interpretan y orientan sus actos, las tradiciones regionales y culturales suelen influir más directamente en la práctica cotidiana. Véase [[Magia en la práctica]] para la distinción entre escuelas, tradiciones y [[Magia en la práctica#Escuelas, tradiciones y artes|Artes Mágicas]].
 
 Las principales corrientes difieren tanto en sus conclusiones como en las preguntas que consideran pertinentes. Mientras que la Escuela Mnemónica persigue una explicación unificada de los fenómenos mágicos, las Escuelas Artísticas cuestionan la necesidad o la posibilidad de dicha explicación, y la Escuela del Silencio centra su estudio en el origen ontológico de la magia.
 
@@ -39,7 +41,7 @@ Las principales corrientes difieren tanto en sus conclusiones como en las pregun
 | Escuelas Artísticas  | <br>La magia puede reconocerse, experimentarse y practicarse sin necesidad de reducirla a una explicación única. |
 | Escuela del Silencio | <br>La magia tiene su origen más allá de los límites ontológicos de nuestra realidad.                            |
 
-## [[Magia#Definición y El Principio de Indefinición|Principio de Indefinición]].
+## [[Magia#Definición y El Principio de Indefinición|Principio de Indefinición]]. 
 
 También denominado **Principio de Irreductibilidad** o **Principio de Inaprehensibilidad de la Magia**, sostiene que la magia se resiste a toda definición completa.
 
@@ -61,9 +63,10 @@ El desacuerdo entre las distintas escuelas no reside necesariamente en la valide
 
 La cuestión permanece abierta: **si la indefinición constituye una propiedad de la magia o una limitación del conocimiento de quienes la estudian.**
 
+
 ### [[Teoría Mnemónica]]
 
-La magia puede comprenderse mediante el estudio sistemático de sus manifestaciones. Sus seguidores rechazan el Principio de Indefinición y persiguen una explicación unificada a través del [[El Camino de Eru|Camino de Eru]].
+La magia puede comprenderse mediante el estudio sistemático de sus manifestaciones. Sus seguidores rechazan el Principio de Indefinición y persiguen una explicación unificada a través del [[WIKI/WORBUILDING MAGIA/Escuelas de la Magia/Camino de Eru|Camino de Eru]].
 
 ### [[Escuelas Artísticas de la Magia]]
 
@@ -86,5 +89,5 @@ La magia procede de más allá de los límites de la realidad. Por ello, sus def
 La magia surge de la capacidad del significado para intervenir sobre la realidad. Los nombres, las ideas, los símbolos y las interpretaciones poseen propiedades ontológicas capaces de producir efectos más allá de su representación.
 
 ### [[Escuela Modal]]
-
 La magia surge de la capacidad de intervenir sobre las condiciones de posibilidad de la realidad, permitiendo que acontecimientos que no tendrían lugar conforme a sus leyes ordinarias puedan llegar a manifestarse.
+
