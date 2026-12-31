@@ -5,6 +5,8 @@ import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
 import type { QuartzComponent } from "./quartz/components/types"
 import { resolveRelative } from "./quartz/util/path"
 import { h } from "preact"
+// @ts-expect-error Quartz imports inline scripts as bundled strings at build time.
+import kumuGalleryTabs from "./quartz/components/scripts/kumu-gallery.inline"
 
 const normalize = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase().replace(/[-_\s]+/g, " ").trim()
 const values = (v: unknown): string[] => Array.isArray(v) ? v.flatMap(values) : typeof v === "string" ? [v] : []
@@ -110,10 +112,55 @@ const Gallery: QuartzComponent = ({fileData, allFiles}) => {
  return [{title, campaigns, status: values(m.estado_vital)[0], summary: values(m.resumen)[0], aliases:values(m.aliases), url:resolveRelative(fileData.slug!,f.slug)}]
  }).sort((a,b)=>a.title.localeCompare(b.title,"es"))
  const campaigns = [...new Set(people.flatMap(p=>p.campaigns))].sort()
- return h("section",{class:"af-gallery"},h("div",{class:"af-filters"},h("input",{type:"search",placeholder:"Buscar personaje…","aria-label":"Buscar personaje"}),h("select",{"aria-label":"Campaña"},h("option",{value:""},"Todas las campañas"),...campaigns.map(c=>h("option",{value:c},c))),h("label",null,h("input",{type:"checkbox"})," Solo con retrato")),h("p",{class:"af-count","aria-live":"polite"},people.length+" personajes"),h("div",{class:"af-grid"},...people.map(p=>h("a",{class:"af-person internal",href:p.url,"data-search":[p.title,...p.aliases,p.summary,p.status].join(" "),"data-campaign":p.campaigns.join("|")},h("div",{class:"af-portrait"},"Sin retrato"),h("div",{class:"af-person-info"},h("strong",null,p.title),p.status?h("small",null,p.status):null,p.summary?h("small",null,p.summary):null)))))
+ const characters = h("div", { id: "af-characters-panel", role: "tabpanel", "aria-labelledby": "af-characters-tab", tabIndex: 0 },h("div",{class:"af-filters"},h("input",{type:"search",placeholder:"Buscar personaje…","aria-label":"Buscar personaje"}),h("select",{"aria-label":"Campaña"},h("option",{value:""},"Todas las campañas"),...campaigns.map(c=>h("option",{value:c},c))),h("label",null,h("input",{type:"checkbox"})," Solo con retrato")),h("p",{class:"af-count","aria-live":"polite"},people.length+" personajes"),h("div",{class:"af-grid"},...people.map(p=>h("a",{class:"af-person internal",href:p.url,"data-search":[p.title,...p.aliases,p.summary,p.status].join(" "),"data-campaign":p.campaigns.join("|")},h("div",{class:"af-portrait"},"Sin retrato"),h("div",{class:"af-person-info"},h("strong",null,p.title),p.status?h("small",null,p.status):null,p.summary?h("small",null,p.summary):null)))))
+ return h("section", { class: "af-gallery" },
+  h("div", { class: "af-tabs", role: "tablist", "aria-label": "Galería y relaciones" },
+    h("button", {
+      type: "button", role: "tab", id: "af-characters-tab",
+      "aria-controls": "af-characters-panel", "aria-selected": "true",
+    }, "Personajes"),
+    h("button", {
+      type: "button", role: "tab", id: "af-kumu-tab", tabIndex: -1,
+      "aria-controls": "af-kumu-panel", "aria-selected": "false",
+    }, "Mapa de Kumu"),
+  ),
+  characters,
+  h("div", {
+    class: "af-kumu", id: "af-kumu-panel", role: "tabpanel", "aria-labelledby": "af-kumu-tab", hidden: true,
+  },
+  h("iframe", {
+    title: "Relations Weird Sea, mapa interactivo de Kumu",
+    "data-src": "https://embed.kumu.io/78f472c4d6ff7e479e89459029550ee2",
+    allowFullScreen: true,
+    referrerPolicy: "strict-origin-when-cross-origin",
+  }),
+  h("a", {
+    href: "https://kumu.io/LeonVazquez/relations-weird-sea",
+    target: "_blank", rel: "noopener noreferrer", "data-no-spa": "true",
+  }, "Abrir en Kumu")),
+ )
 }
 Gallery.css = ".af-gallery{margin:1rem 0}.af-filters{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}.af-filters input[type=search],.af-filters select{padding:.55rem;border:1px solid var(--gray);border-radius:5px;background:var(--light);color:var(--dark);max-width:100%}.af-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:1rem}.af-grid .af-person{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--lightgray);border-radius:7px;background:var(--light);text-decoration:none;padding:0}.af-grid .af-person[hidden]{display:none}.af-person:hover{border-color:var(--secondary)}.af-portrait{aspect-ratio:3/4;background:color-mix(in srgb,var(--secondary) 10%,var(--light));display:grid;place-items:center;color:var(--gray);font-size:.85rem;overflow:hidden}.af-portrait img{width:100%;height:100%;object-fit:cover;margin:0;border-radius:0}.af-person-info{padding:.7rem;display:flex;flex-direction:column;gap:.35rem}.af-person-info small{color:var(--darkgray);font-weight:400;line-height:1.35;overflow-wrap:anywhere}.af-person-info strong{overflow-wrap:anywhere}.af-count{font-size:.85rem;color:var(--darkgray)}"
 Gallery.afterDOMLoaded = "(()=>{function init(){const root=document.querySelector('.af-gallery');if(!root||root.dataset.ready)return;root.dataset.ready='1';const q=root.querySelector('input[type=search]'),campaign=root.querySelector('select'),only=root.querySelector('input[type=checkbox]'),count=root.querySelector('.af-count'),cards=[...root.querySelectorAll('.af-person')];const norm=s=>s.normalize('NFD').replace(/\\p{Diacritic}/gu,'').toLowerCase();function filter(){let n=0;for(const c of cards){c.hidden=!(norm(c.dataset.search).includes(norm(q.value))&&(!campaign.value||c.dataset.campaign.split('|').includes(campaign.value))&&(!only.checked||c.dataset.portrait==='yes'));if(!c.hidden)n++}count.textContent=n+' personajes'}for(const x of [q,campaign,only])x.addEventListener('input',filter);const observer=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){observer.unobserve(e.target);load(e.target)}},{rootMargin:'500px'});let queue=[],active=0;function load(c){if(c.dataset.loading)return;c.dataset.loading='1';queue.push(c);pump()}function pump(){while(active<5&&queue.length){const c=queue.shift();active++;(async()=>{try{const res=await fetch(c.href);if(!res.ok)return;const doc=new DOMParser().parseFromString(await res.text(),'text/html');const img=doc.querySelector('article .callout[data-callout=\"infobox\"] img, article .callout[data-callout^=\"infobox-\"] img');if(!img)return;const src=img.getAttribute('src');if(!src)return;const picture=document.createElement('img');picture.alt='';picture.decoding='async';picture.onload=()=>{c.querySelector('.af-portrait').replaceChildren(picture);c.dataset.portrait='yes';filter()};picture.src=new URL(src,res.url).href}catch{}finally{active--;pump()}})()}}for(const c of cards)observer.observe(c);only.addEventListener('change',()=>{if(only.checked)for(const c of cards)load(c)});filter()}document.addEventListener('nav',init);document.addEventListener('render',init);init()})();"
+Gallery.css += `
+.af-tabs {
+  display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem;
+  border-bottom: 1px solid var(--background-modifier-border, var(--lightgray));
+}
+.af-tabs button {
+  appearance: none; background: transparent; color: var(--darkgray); font: inherit; cursor: pointer;
+  padding: .5rem .3rem; min-height: 44px; border: 0; border-bottom: 2px solid transparent;
+}
+.af-tabs button[aria-selected="true"] { border-bottom-color: var(--secondary); color: var(--dark); font-weight: 700; }
+.af-tabs button:focus-visible { outline: 2px solid var(--secondary); outline-offset: -2px; }
+.af-gallery [role="tabpanel"][hidden] { display: none; }
+.af-kumu iframe {
+  display: block; box-sizing: border-box; width: 100%; height: clamp(460px, 72vh, 780px);
+  border: 1px solid var(--background-modifier-border, var(--lightgray)); border-radius: 7px;
+}
+.af-kumu > a { display: inline-block; margin-top: .5rem; }
+`
+Gallery.afterDOMLoaded += "\n" + kumuGalleryTabs
 
 
 const ElleaCalendar: QuartzComponent = ({fileData, allFiles}) => {
