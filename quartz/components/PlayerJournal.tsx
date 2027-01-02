@@ -38,7 +38,7 @@ export const PlayerJournal: QuartzComponent = ({ fileData }) => {
         <div id={`journal-panel-${key}`} role="tabpanel" aria-labelledby={`journal-tab-${key}`} hidden={index !== 0}>
           <div class="af-journal-tools">
             <p>{instructions}</p>
-            <a href={url} target="_blank" rel="noopener noreferrer" data-no-spa="true">
+            <a href={url.replace(/\/embed\/$/, "/")} target="_blank" rel="noopener noreferrer" data-no-spa="true">
               Abrir en pantalla completa ↗
             </a>
           </div>
