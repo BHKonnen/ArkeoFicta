@@ -695,3 +695,58 @@ body[data-slug="index"].organizada .left.sidebar:has(.search-container.active) {
 :root[saved-theme="light"] body[data-slug="index"].organizada #quartz-body #af-start h2 {
   color: #234976;
 }
+
+body[data-slug="index"].organizada #quartz-body #af-start .quick a[href$="bitacora-jugadores"] {
+  text-wrap: balance;
+  line-height: 1.25;
+}
+
+body[data-slug="bitacora-jugadores"] {
+  #quartz-root {
+    overflow-x: clip;
+  }
+
+  .page > #quartz-body {
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 1600px !important;
+    margin-inline: auto !important;
+    padding-inline: clamp(.5rem, 2vw, 1.5rem);
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "grid-header" "grid-center" "grid-footer" !important;
+
+    .sidebar { display: none; }
+    .center { min-width: 0; max-width: 100% !important; }
+  }
+}
+
+.af-journal {
+  margin-block: 1rem;
+  .af-tabs { margin-block-start: .75rem; }
+  [role="tabpanel"][hidden] { display: none; }
+
+  .af-journal-tools {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .4rem 1rem;
+    margin-block: .75rem;
+    p { margin: 0; }
+  }
+
+  .af-journal-mobile { display: none; }
+  iframe {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    height: clamp(540px, 78vh, 950px);
+    border: 1px solid var(--lightgray);
+    border-radius: 12px;
+    background: var(--light);
+  }
+
+  @media (max-width: 1200px) {
+    .af-journal-mobile { display: block; }
+  }
+}

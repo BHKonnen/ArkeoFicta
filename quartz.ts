@@ -5,6 +5,7 @@ import { PageTypeDispatcher } from "./quartz/plugins/pageTypes/dispatcher"
 import type { QuartzComponent } from "./quartz/components/types"
 import { resolveRelative } from "./quartz/util/path"
 import { h } from "preact"
+import { PlayerJournal } from "./quartz/components/PlayerJournal"
 // @ts-expect-error Quartz imports inline scripts as bundled strings at build time.
 import kumuGalleryTabs from "./quartz/components/scripts/kumu-gallery.inline"
 
@@ -200,7 +201,7 @@ const config = await loadQuartzConfig()
 config.plugins.emitters.push(Owlbear(), ExpandedGraph())
 export const layout = await loadQuartzLayout()
 const content = layout.byPageType.content ?? {}
-layout.byPageType.content = { ...content, beforeBody: [...(content.beforeBody ?? layout.defaults.beforeBody ?? []), Timeline, Gallery, ElleaCalendar, Virtues, Cosmography], afterBody: [...(content.afterBody ?? layout.defaults.afterBody ?? []), RelatedArticles] }
+layout.byPageType.content = { ...content, beforeBody: [...(content.beforeBody ?? layout.defaults.beforeBody ?? []), Timeline, Gallery, PlayerJournal, ElleaCalendar, Virtues, Cosmography], afterBody: [...(content.afterBody ?? layout.defaults.afterBody ?? []), RelatedArticles] }
 const dispatcher = config.plugins.emitters.findIndex(e => e.name === "PageTypeDispatcher")
 if (dispatcher >= 0) config.plugins.emitters[dispatcher] = PageTypeDispatcher(layout)
 export default config

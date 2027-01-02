@@ -23,7 +23,7 @@ _Quaerite et invenietis._
 - [[ELLEA|Conocer Ellea]]
 - <a href="./static/arkeoficta-graph.html" data-no-spa="true" data-no-popover="true">Vista gráfica</a>
 - [Personajes](./galeria-de-personajes)
-- [[Ciudades del Albedrío|Lugares]]
+- [Bitácora de jugadores](./bitacora-jugadores)
 - [[Timeline del Albedrío|Cronología]]
 
 ## Durante la partida
