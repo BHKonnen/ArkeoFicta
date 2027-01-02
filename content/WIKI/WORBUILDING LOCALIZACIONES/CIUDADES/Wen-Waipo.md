@@ -5,8 +5,8 @@ aliases:
   - Wën-Waipo
   - Wën Waipo
 created: 2026-02-08T17:05:38.564Z
-modified: 2026-12-28T17:43:09.228Z
-published: 2026-12-28T17:43:09.228Z
+modified: 2026-12-31T11:51:52.851Z
+published: 2026-12-31T11:51:52.851Z
 resumen: Ciudad de las Brujas y principado electivo de la Alta Costa del Mar del Albedrío.
 city_type: Ciudad grande
 population: Aproximadamente 150.000 habitantes
@@ -34,116 +34,62 @@ location_type: city
 > | **Gobierno** | Principado electivo |
 > | **Organización** | [[Wën Wïtan Wämot]] |
 
-# **Wen-Waipo**
-> [!info|bg-c-purple]-
+# Wën-Waipo
 
 ## Consulta rápida
 
-Waipo, la Ciudad de las Brujas, es un principado electivo del Mar del Albedrío. La ciudad se alza en el extremo de la [[Península de las Brujas]].
-
+- [[#Tiendas y servicios destacados|¿Dónde compro equipo o busco un servicio?]]
+- [[Tiendas y servicios de Waipo#Comer, beber y salir|¿Dónde puedo comer o quedar con alguien?]]
+- [[#Barrios y lugares destacados|¿Dónde quedan los barrios y los puertos?]]
+- [[#Otros puntos de interés|¿Dónde están los jardines, la biblioteca y los archivos?]]
 - [[#Quién ejerce la autoridad|¿Quién gobierna y administra la ciudad?]]
-- [[Universidad de la Luna Llena|¿Qué es la Universidad de la Luna Llena?]]
-- [[#Barrios y lugares destacados|¿Dónde están los barrios y lugares principales?]]
-- [[#Tiendas y servicios destacados|¿Dónde están las tiendas y los servicios?]]
 
+## La ciudad
 
-## DESCRIPCIÓN:
- 
- La ciudad de Wen-Waipo también conocida como la "Ciudad de Las brujas" es la tercera ciudad más grande del Mar del Albedrío, en dirección opuesta a [[Iserb]] en el mar. La ciudad se encuentra en un promontorio o montaña que se eleva para enfrentar al mar que se extreña en forma de valle mientras enfrenta a la montaña, este angosto paso le da una defensa natural frente a los ataques. Aunque su principal defensa son los extensos bosques y selvas impenetrables a su alrededor. El elemento más llamativo de la ciudad son las colosales losas de jade negro y verde, gravadas con millares de nombres y lenguas distintas, que se encuentran por toda la ciudad en círculos concencéntricos. 
- 
+Wën-Waipo, la Ciudad de las Brujas, es la tercera ciudad más grande del [[El Mar del Albedrío|Mar del Albedrío]]. Se alza en un promontorio de la [[Península de las Brujas]], en dirección opuesta a [[Iserb]]. Un paso estrecho y los bosques y selvas que la rodean dificultan el acceso. Por toda la ciudad hay círculos concéntricos de grandes losas de jade negro y verde, grabadas con miles de nombres en distintas lenguas.
 
-## NOMBRE CEREMONIAL:
-La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Trono de Alabastro. La Gran Morada de los hojas del Éxodo, la Ciudad Sabia, Hija y sede la Luna Llena, Amiga del Oricalco, Regada con la Sangre de Mil Dinastías. Primero de los círculos.  Regalada por Wen como capital para sus enjoyadas y poderosas hijas. 
+## Tiendas y servicios destacados
 
+El directorio de [[Tiendas y servicios de Waipo]] reúne los comercios, sus ubicaciones y sus artículos propios.
 
-## Quién ejerce la autoridad
-
-- **La Corona.** La princesa [[Princesa Amarantha Alabastro Espiral|Amarantha Alabastro Espiral]] gobierna el principado electivo de Waipo.
-- **El [[Círculo de la Luna]].** También llamado **Aquelarre de las Brujas**, lo integra el profesorado de la [[Universidad de la Luna Llena]] y lo lidera Amarantha. Es el círculo de Waipo dentro de la tradición de los [[Círculos del Albedrío]], por la que los territorios eligen o designan a sus representantes en el [[Wën Wïtan Wämot|Wämot]].
-- **La [[La Real Orden del Servicio|Real Orden del Servicio]].** Sus funcionarios no muertos mantienen en marcha la administración del principado, desde los ministerios y los archivos hasta los tribunales.
+- [[Tiendas y servicios de Waipo#Armas, ropa, joyas y reparaciones|Armas, ropa, joyas y reparaciones]]
+- [[Tiendas y servicios de Waipo#Pociones, alquimia y curación|Pociones, alquimia y curación]]
+- [[Tiendas y servicios de Waipo#Varitas, libros y pergaminos|Varitas, libros y pergaminos]]
+- [[Tiendas y servicios de Waipo#Mercados, reliquias y objetos de ocasión|Mercados, reliquias y objetos de ocasión]]
+- [[Tiendas y servicios de Waipo#Comer, beber y salir|Comer, beber y salir]]
 
 ## Barrios y lugares destacados
 
 ### Intramuros
 
-| Barrio o lugar | Descripción |
-| --- | --- |
-| **Universidad de la Luna Llena** | Institución situada en el corazón administrativo de la ciudad, encargada de auditar las mercancías que entran al principado. |
-| **Harénes** | Zona de tiendas y locales que también alberga panteones de familias nobles. |
-| **Lajmedina** | Frente a los Menhires del Muro, es una zona acomodada habitada por gente con dinero que no pertenece a la nobleza. |
-| **Las Espirales** | Zona residencial de palacetes y grandes fortunas. |
+- **Universidad de la Luna Llena**. Institución situada en el corazón administrativo de la ciudad, encargada de auditar las mercancías que entran al principado.
+- **Harénes**. Zona de tiendas y locales que también alberga panteones de familias nobles.
+- **Lajmedina**. Frente a los Menhires del Muro, es una zona acomodada habitada por gente con dinero que no pertenece a la nobleza.
+- **Las Espirales**. Zona residencial de palacetes y grandes fortunas.
 
 ### Extramuros
 
-| Barrio o lugar | Descripción |
-| --- | --- |
-| **Lanzas Rotas** | Distrito humilde para ciudadanos sin talento mágico. |
-| **Aspirantes** | Barrio de clase media alta, habitado sobre todo por estudiantes. |
-| **Plaza de la Luna Nueva** | Zona comercial de la ciudad. |
-| **Pozo Lago** | El otro puerto de la ciudad, vinculado al intercambio y al contrabando arcano con las profundidades del mar. |
+- **Lanzas Rotas**. Distrito humilde para ciudadanos sin talento mágico.
+- **Aspirantes**. Barrio de clase media alta, habitado sobre todo por estudiantes.
+- **Plaza de la Luna Nueva**. Zona comercial de la ciudad.
+- **Pozo Lago**. El otro puerto de la ciudad, vinculado al intercambio y al contrabando arcano con las profundidades del mar.
 
 ### Otros lugares
 
 - **Puerto de la Media Luna:** acceso marítimo situado en una bahía flanqueada por dos brazos rocosos fortificados, con controles tarifarios estrictos.
 - **Puerta de Sangre:** zona estudiantil y de hospedaje para peregrinos.
 
-
-## Tiendas y servicios destacados
-
-### Universidad y alrededores
-
-- **El Decano Borracho:** taberna frecuentada por profesores, investigadores y estudiantes de las facultades superiores.
-- **La Media Matrícula:** comedor económico para estudiantes becados y personal universitario.
-- **El Descanso Eterno:** cafetería frecuentada por funcionarios no muertos; prepara bebidas que muchos de sus clientes ya no pueden consumir.
-- **Torre del Cenit:** centro de investigación de magia astral y sede del Gremio de Astronavegantes de Waipo.
-- **Biblioteca de la Luna Llena:** biblioteca académica con colecciones mágicas y obras de acceso restringido.
-
-
-###  Barrio de los Caballeros/ Harénes
-
- **Casa del Caballero y Barrio de los Caballeros/ Harénes:** antiguos espacios vinculados al servicio real, ocupados ahora en buena parte por tiendas y establecimientos de lujo bajo supervisión de la Casa Alabastro Espiral.
-
-- **Mercado de las Siete Agujas:** mercado comercial y artesanal con talleres, puestos y establecimientos de los gremios.
-- **La Aguja de Plata:** ropa, bordados y accesorios encantados.
-- **La Herradura Imposible:** fabricación y reparación de armas y armaduras mágicas.
-- **El Taller del Tercer Trazo:** prótesis, constructos y herramientas articuladas.
-- **Poción y Media:** pociones, elixires y consumibles mágicos.
-- **Cristales de Luna:** joyería, gemas y componentes mágicos de alto valor.
--  **Cripta de los Nunca Muertos:** guarda registros de linajes, nombramientos, funcionarios y documentos administrativos.
-- **Ministerio de la Continuidad:** centro administrativo de la [[La Real Orden del Servicio|Real Orden de Servicio]].
-
-
-### Pozo Lago y Plaza de la Luna Nueva
-
-- **El Fondo:** mercado ilegal en los embarcaderos inferiores, especializado en contrabando.
-- La Casa de los Rechazados: Cabarét y lupanar con divas varias
-
-
-### Aspirantes
-
-- **La Última Voluntad:** reliquias funerarias, herencias, testamentos y objetos de antiguas sepulturas.
-- **La Viuda Alegre:** taberna de enterradores, mercenarios y veteranos de guerra.
-
-- **VARITAS-TAS:** varitas, bastones y otros focos arcanos.
-- **La Sanguijuela Flembotómica:** estudios de sangre, tratamientos curativos y encantamientos protectores.
-- **Entinta2:** pergaminos, tintas, grimorios y material de escritura arcana.
-- **La Última Página:** librería de segunda mano con apuntes y libros mágicos usados.
-- **La Varita de Segunda Mano:** focos arcanos reparados y objetos mágicos defectuosos.
-
-- **El Caldero Contento:** ingredientes alquímicos, pociones sencillas y material de laboratorio.
-- **La Decimotercera Esencia:** perfumería y comercio de esencias y componentes mágicos.
-- **Lo que el Mago se Dejó:** objetos perdidos, empeñados y recuperados de expediciones.
-
-- **El Sobresaliente:** taberna estudiantil que ofrece una ronda gratuita a quienes obtienen la máxima nota.
-- **El Sexto Dedo:** taberna de hechiceros autodidactas, brujas y estudiantes expulsados; organiza duelos y apuestas.
-
-
 ## Otros puntos de interés
 
+- **Casa del Caballero y Barrio de los Caballeros / Harénes:** antiguos espacios vinculados al servicio real, ocupados ahora en buena parte por tiendas y establecimientos de lujo bajo supervisión de la Casa Alabastro Espiral.
+- **Torre del Cenit:** centro de investigación de magia astral y sede del Gremio de Astronavegantes de Waipo, en la zona de la Universidad.
+- **Biblioteca de la Luna Llena.** Biblioteca académica con colecciones mágicas y obras de acceso restringido, en la [[Universidad de la Luna Llena]].
+- **Cripta de los Nunca Muertos:** guarda registros de linajes, nombramientos, funcionarios y documentos administrativos en el Barrio de los Caballeros / Harénes.
+- **Ministerio de la Continuidad:** centro administrativo de la [[La Real Orden del Servicio|Real Orden del Servicio]], en el Barrio de los Caballeros / Harénes.
 
 - **Torre de Sangre Azul:** espacio dedicado al estudio de la magia hereditaria y el talento innato.
 
-- **Jardines Reales:** ocupan el terreno del antiguo palacio y reúnen plantas de todo el Albedrío. La mayor parte está abierta al público; las ruinas del palacio principal están reservadas a la Casa Alabastro Espiral.
+- **[[Jardines Reales]]:** ocupan el terreno del antiguo palacio y reúnen plantas de todo el Albedrío. La mayor parte está abierta al público; las ruinas del palacio principal están reservadas a la Casa Alabastro Espiral.
 
 - **Plaza de la Luna Creciente o Plaza de la Uña:** dominada por un gran anfiteatro semicircular; frente a él se encuentra la Luna Partida, centro académico y sede semipermanente de Magia, el Aquelarre.
 
@@ -152,8 +98,13 @@ La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Tr
 
 
 
+## Quién ejerce la autoridad
 
+- **La Corona.** La princesa [[Princesa Amarantha Alabastro Espiral|Amarantha Alabastro Espiral]] gobierna el principado electivo de Waipo.
+- **El [[Círculo de la Luna]].** También llamado **Aquelarre de las Brujas**, lo integra el profesorado de la [[Universidad de la Luna Llena]] y lo lidera Amarantha. Es el círculo de Waipo dentro de la tradición de los [[Círculos del Albedrío]], por la que los territorios eligen o designan a sus representantes en el [[Wën Wïtan Wämot|Wämot]].
+- **La [[La Real Orden del Servicio|Real Orden del Servicio]].** Sus funcionarios no muertos mantienen en marcha la administración del principado, desde los ministerios y los archivos hasta los tribunales.
 
-## Personajes notables
+## Nombre ceremonial
+La Esplendida Urbe de la Tercera Orbita, la Opuesta, la Imperecedera sede del Trono de Alabastro. La Gran Morada de los hojas del Éxodo, la Ciudad Sabia, Hija y sede la Luna Llena, Amiga del Oricalco, Regada con la Sangre de Mil Dinastías. Primero de los círculos.  Regalada por Wen como capital para sus enjoyadas y poderosas hijas.
 
 

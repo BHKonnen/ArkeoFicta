@@ -2,8 +2,8 @@
 publish: true
 title: Cosmografía de Ellea
 created: 2026-12-02T11:30:07.802Z
-modified: 2026-12-02T11:56:52.112Z
-published: 2026-12-02T11:56:52.112Z
+modified: 2026-12-31T11:24:35.361Z
+published: 2026-12-31T11:24:35.361Z
 resumen: Ellea en el cosmos, su sol, sus dos lunas y la banda estelar.
 topic: geobiologia
 campana:
@@ -36,3 +36,5 @@ Se conoce poco sobre los supuestos mares de Lajteia. Distintas culturas cuentan 
 El cielo nocturno de Ellea tiene pocas estrellas visibles. En el plano de su órbita alrededor de Ámon se distingue una banda de **36 estrellas** asociadas con la diosa [[Altjterra]] . Se conocen como [[Las Virtudes|las Virtudes]] porque cada estrella representa una virtud que tienen los seres vivos.
 
 Los navegantes pueden usar la banda para mantener un rumbo si reconocen una estrella y saben por dónde sale o se pone en esa época del año. La semejanza entre muchas Virtudes dificulta identificarlas por separado. Su orden en la banda y las más reconocibles sirven de referencia.
+
+Fuera de la banda se distingue [[La Estrella Solitaria]], un astro rojo que cambia de posición con respecto a las Virtudes.

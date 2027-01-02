@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-09-21T21:31:29.259Z
-modified: 2026-12-22T11:39:45.980Z
-published: 2026-12-22T11:39:45.980Z
+modified: 2027-01-02T13:07:38.649Z
+published: 2027-01-02T13:07:38.649Z
 resumen: Organización mencionada en el mapa de relaciones del Mar del Albedrío.
 topic: sociedad
 multi_tag:
@@ -50,6 +50,12 @@ El glosario del vault relaciona expresamente el B.I.P.P. con los Piratas Amarill
 ### Crisis financiera
 
 Un artículo del *Escriba del Peregrino* registra el colapso de las finanzas del B.I.P.P. y menciona su desaparición como un factor de incertidumbre para las compañías mercantes. El estado actual de la entidad no queda confirmado por esa fuente.
+
+### Aanval, la Deflagración Encadenada
+
+Durante el incidente en la sede del B.I.P.P. en [[WIKI/WORBUILDING LOCALIZACIONES/CIUDADES/Brotante Prima|Brotante Prima]], los Peregrinos Sordos vieron aparecer en las paredes las palabras «Gran Guerrero Espiritual: Aanval, la Deflagración Encadenada». Cada uno pudo leer la inscripción como si estuviera en su lengua materna. La bitácora describe la participación de cuatro djinns en la invocación y cuatro deflagraciones progresivas.
+
+*Fuente: [Bitácora de Viaje - Albedrio](https://docs.google.com/document/d/1OkHNyeiiJ9lOgz2RbNmzChIawYKYsJUWxS8YqdZjhCc/edit?usp=drivesdk), capítulo 31, «Cenizas entre las monedas».*
 
 ## Véase también
 

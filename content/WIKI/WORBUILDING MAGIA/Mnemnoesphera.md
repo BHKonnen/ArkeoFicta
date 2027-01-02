@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Las Venas de Ellea
 created: 2026-10-08T11:12:28.126Z
-modified: 2026-11-28T11:50:43.727Z
-published: 2026-11-28T11:50:43.727Z
+modified: 2027-01-02T13:07:38.644Z
+published: 2027-01-02T13:07:38.644Z
 resumen: Sustrato ontológico de huellas y memoria colectiva sobre el que la Teoría Mnemónica explica la acción de la magia.
 topic: magia
 multi_tag:
@@ -58,6 +58,12 @@ Según este marco, si un millón de personas recuerdan que un mago hizo volar un
 La teoría no ha resuelto si la Mnemnoesphera conserva sólo información sobre el pasado o si los acontecimientos siguen, de algún modo, constitutivamente presentes en ella. Tampoco demuestra que una huella contenga por sí misma la materia, la energía o las propiedades necesarias para reproducir lo que recuerda: la memoria de un incendio no contiene necesariamente su calor.
 
 La [[Escuela del Silencio]] cuestiona que pueda explicar el origen de la magia. Para sus críticos, la Mnemnoesphera puede ser un medio o una consecuencia de la interacción mágica, sin ser por ello su causa primera.
+
+## Una incursión en las Venas de Ellea
+
+Los Peregrinos Sordos describieron un paraje al que llegaron a través de la savia del Árbol de más allá del cielo. Vieron árboles inmensos cuyas hojas se deshacían en arena y túneles apenas visibles en el aire, entrelazados como una red. En un claro encontraron un manantial que fluía hacia arriba. La bitácora sitúa allí su encuentro con [[El Hombre Fútrido|el Jardinero del Manantial]].
+
+*Fuente: [Bitácora de Viaje - Albedrio](https://docs.google.com/document/d/1OkHNyeiiJ9lOgz2RbNmzChIawYKYsJUWxS8YqdZjhCc/edit?usp=drivesdk), capítulo 15, «El Jardinero del Manantial».*
 
 ## Véase también
 

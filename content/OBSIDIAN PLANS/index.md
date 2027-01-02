@@ -5,8 +5,8 @@ aliases:
   - Guía de Ellea
 title: ArkeoFicta
 created: 2026-11-23T15:13:58.824Z
-modified: 2026-12-26T17:09:39.004Z
-published: 2026-12-26T17:09:39.004Z
+modified: 2027-01-02T12:28:13.043Z
+published: 2027-01-02T12:28:13.043Z
 resumen: Índice público para explorar el mundo, la historia, las sociedades y la magia de Ellea.
 ---
 
@@ -23,7 +23,7 @@ _Quaerite et invenietis._
 - [[ELLEA|Conocer Ellea]]
 - <a href="./static/arkeoficta-graph.html" data-no-spa="true" data-no-popover="true">Vista gráfica</a>
 - [Personajes](./galeria-de-personajes)
-- [Bitácora de jugadores](./bitacora-jugadores)
+- [[WIKI/Bitacora jugadores|Bitácora de jugadores]]
 - [[Timeline del Albedrío|Cronología]]
 
 ## Durante la partida

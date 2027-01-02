@@ -4,8 +4,8 @@ aliases:
   - C.C.0
   - Canal Occidental
 created: 2026-02-08T17:05:38.586Z
-modified: 2026-12-28T17:40:02.384Z
-published: 2026-12-28T17:40:02.384Z
+modified: 2027-01-02T13:07:38.652Z
+published: 2027-01-02T13:07:38.652Z
 resumen: Zaibatsu y compañía-estado que controla La Fuente, las ciudades del entorno de El Acueducto y una parte esencial de su infraestructura.
 topic: sociedad
 multi_tag:
@@ -95,6 +95,16 @@ La operación supuso una **reorganización del poder interno de la compañía**,
 La ideología y doctrina organizativa asociada a la C.C.O. es **La Sincronización**, una corriente vinculada a la organización y conexión de sistemas inteligentes. La Sincronización busca organizar y conectar múltiples redes de inteligencias no creadas, como constructos, autómatas y sistemas mecánicos, en nodos cooperativos.
 
 En los territorios controlados por la C.C.O., los constructos y autómatas son reconocidos formalmente como ciudadanos de primera clase, con derechos, espíritu y voluntad. Esta concepción de la sociedad y de la tecnología distingue a la C.C.O. de muchas de las estructuras políticas tradicionales del [[Mar del Albedrío]].
+
+Según contó [[El Duxe]] a los Peregrinos Sordos en [[Peralte del Lago]], la compañía sigue un patrón de **sincronización arrítmica**. Varios nodos se comunican y colaboran para reunir distintas perspectivas y garantizar la seguridad. Algunas inteligencias no creadas actúan como interfaz con esos nodos.
+
+La bitácora atribuye a **S. Érrasmos de Vuk** la compilación original de la teoría y recoge críticas por sus efectos sobre el estado natural de [[Primordia]]. El Duxe citó la ciudad suspendida de **Gondoa** como el único caso que consideraba eficaz al aplicar la teoría a inteligencias no creadas. Aseguró que la C.C.O. no había participado en esos intentos y señaló que algunas corrientes del Adeptus Mechanicus parecían perseguir ese objetivo.
+
+*Fuente: [Bitácora de Viaje - Albedrio](https://docs.google.com/document/d/1OkHNyeiiJ9lOgz2RbNmzChIawYKYsJUWxS8YqdZjhCc/edit?usp=drivesdk), capítulo 23, «El Asedio de Peralte».*
+
+
+
+El [[Contrato de la C.C.O. para el asedio de Peralte]] recoge las condiciones que el Duxe ofreció a los Peregrinos Sordos durante ese mismo asedio.
 
 ## Industria y tecnología
 
